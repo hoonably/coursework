@@ -1,0 +1,25 @@
+# Runtime caches and downloaded datasets
+src/cache/
+src/local_cache/
+
+# Training logs and generated outputs
+src/logs/
+src/output/
+
+# Notebook and Python runtime artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Submission archives generated locally
+src/defaultproject_*.zip
+
+# Large model/checkpoint artifacts, in case they are created outside output/
+*.safetensors
+*.bin
+*.pt
+*.pth
+# Local smoke-test runners/logs
+src/smoke_*.log
+src/smoke_*_experiments.py
+src/smoke_*.py

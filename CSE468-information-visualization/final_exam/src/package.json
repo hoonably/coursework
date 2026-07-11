@@ -1,0 +1,21 @@
+{
+  "name": "cse468-final-exam",
+  "version": "1.0.0",
+  "description": "Interactive focus-and-context line chart for the CSE468 final examination.",
+  "main": "js/index.js",
+  "scripts": {
+    "start": "node js/index.js",
+    "dev": "nodemon js/index.js"
+  },
+  "keywords": [
+    "information-visualization",
+    "d3",
+    "focus-and-context"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2",
+    "nodemon": "^3.1.0"
+  }
+}

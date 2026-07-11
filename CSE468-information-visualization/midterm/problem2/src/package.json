@@ -1,0 +1,21 @@
+{
+  "name": "cse468-midterm-problem-2",
+  "version": "1.0.0",
+  "description": "Bubble chart solution for CSE468 Midterm Problem 2.",
+  "main": "js/index.js",
+  "scripts": {
+    "start": "node js/index.js",
+    "dev": "nodemon js/index.js"
+  },
+  "keywords": [
+    "information-visualization",
+    "d3",
+    "bubble-chart"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2",
+    "nodemon": "^3.1.0"
+  }
+}

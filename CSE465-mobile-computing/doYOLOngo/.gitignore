@@ -1,0 +1,13 @@
+# CocoaPods dependencies are recreated with `pod install`.
+src/Pods/
+
+# Xcode local user state.
+xcuserdata/
+*.xcuserstate
+
+# Local build output.
+src/DerivedData/
+src/build/
+
+# macOS metadata.
+.DS_Store

@@ -1,0 +1,21 @@
+{
+  "name": "cse468-assignment-3",
+  "version": "1.0.0",
+  "description": "Stacked vaccination-rate chart for CSE468 Assignment 3.",
+  "main": "js/index.js",
+  "scripts": {
+    "start": "node js/index.js",
+    "dev": "nodemon js/index.js"
+  },
+  "keywords": [
+    "information-visualization",
+    "d3",
+    "stacked-bar-chart"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2",
+    "nodemon": "^3.1.0"
+  }
+}

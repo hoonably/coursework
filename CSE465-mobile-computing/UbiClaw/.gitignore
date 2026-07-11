@@ -1,0 +1,14 @@
+src/Local.xcconfig
+*.xcuserstate
+xcuserdata/
+src/UbiClaw.xcodeproj/xcuserdata/
+src/UbiClaw.xcodeproj/project.xcworkspace/xcuserdata/
+DerivedData/
+.DS_Store
+src/llama.cpp/
+src/HexGL/
+src/UbiClaw/ExternalGames/HexGL.bundle/
+
+# Video workload assets are placed locally, not committed (large binaries)
+src/Videos/
+*.mp4

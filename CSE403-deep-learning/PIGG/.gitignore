@@ -1,0 +1,12 @@
+/src/dataset/fingertip-20k/*
+
+/src/dataset_pkl/
+__pycache__/
+.DS_Store/
+/src/checkpoints/
+/src/logs/
+/src/SM_section/
+/src/eval_results/
+/src/visualizations/
+/src/visualizations_personalized/
+/src/visualizations_global/
