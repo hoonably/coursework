@@ -2,7 +2,7 @@
 
 Selected coursework, implementations, and technical reports from the Computer Science and Engineering program at UNIST.
 
-The archive is organized by course and then by executable unit. Each `src/` directory contains the complete runnable workspace—source, configuration, input data, and raw or generated results—while the project boundary is reserved for the README, `.gitignore`, final documents, and curated figures.
+The archive is organized by course and then by project. Most projects keep their runnable workspace in `src/`. DynaLite retains its standalone layout so the same reproduction commands work in both repositories.
 
 ## Selected Work
 
@@ -18,7 +18,7 @@ The archive is organized by course and then by executable unit. Each `src/` dire
 | CSE465 | doYOLOngo | [Local archive](CSE465-mobile-computing/doYOLOngo/) | [Overview](https://jeonghoonpark.com/project/doYOLOngo) |
 | CSE465 | UbiClaw | [Local archive](CSE465-mobile-computing/UbiClaw/) | [Overview](https://jeonghoonpark.com/project/ubiclaw) |
 | CSE469 | CosmicMiner Robotics | [Local archive](CSE469-robotics/cosmic-miner/) | [Overview](https://jeonghoonpark.com/project/cosmicminer-robotics) |
-| AI502 | DynaLite | [Local archive](AI502-principles-of-deep-learning/DynaLite/) | [Final report](AI502-principles-of-deep-learning/DynaLite/final_report.pdf) |
+| AI502 | DynaLite | [Local archive](AI502-principles-of-deep-learning/DynaLite/) | [Final report](AI502-principles-of-deep-learning/DynaLite/publication/DynaLite-Final.pdf) |
 
 ## Course Index
 

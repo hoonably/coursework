@@ -6,13 +6,13 @@
 **Jihye Kim** · **Jeonghoon Park**<br>
 Ulsan National Institute of Science and Technology (UNIST) · 2026
 
-[Paper](final_report.pdf) · [Slides](final_presentation.pdf) · [Results](#robocasa-results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
+[Paper](publication/DynaLite-Final.pdf) · [Slides](publication/DynaLite-Slides.pdf) · [Results](#robocasa-results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
 
 </div>
 
 **Can a robot spend less time planning while considering just as many actions?** DynaLite reduces denoising calls from **224 to 96** per decision. On 500 matched RoboCasa starts, median planning time fell from **2.80 s to 1.55 s (1.81×)**. The full planner succeeded on 306 starts and the reduced planner on 304.
 
-![Side-by-side RoboCasa replay. Both robots move an onion into a microwave in 24 decisions. The reduced planner finishes first.](figures/robocasa.gif)
+![Side-by-side RoboCasa replay. Both robots move an onion into a microwave in 24 decisions. The reduced planner finishes first.](docs/robocasa.gif)
 
 *RoboCasa · Counter to microwave · Start 44 · 4× replay.* Both runs took 24 decisions. The clocks combine recorded planning delays with command execution at 20 Hz. The reduced planner finished this task in **56 s** versus **86 s** for the full planner. The 1.81× result above measures planning alone.
 
@@ -20,10 +20,10 @@ Ulsan National Institute of Science and Technology (UNIST) · 2026
 
 We use [Cosmos Policy](https://github.com/NVlabs/cosmos-policy) with a sequential planner. Each decision still compares **4 actions**, predicts **3 futures per action**, and draws **5 scores per future**. We change which denoising calls run inside each draw. The model weights stay fixed.
 
-[![Figure 2. Generate and score actions, replay candidate schedules against a reference, then freeze the selected calls.](figures/planner.png)](src/report/final/figure/plots/fig01-stagewise-schedule.pdf)
+[![Figure 2. Generate and score actions, replay candidate schedules against a reference, then freeze the selected calls.](docs/planner.png)](report/final/figure/plots/fig01-stagewise-schedule.pdf)
 
 1. **Compare motion.** Replay the same observation and noise. For action generation alone, compare corresponding proposals. When reducing future prediction or scoring, compare the paths of the actions that win. A large score change can leave the robot's path unchanged, while a small one can switch the winner.
-2. **Search across stages.** Changing an action also changes what the planner predicts next. We extend [CliffStop](https://arxiv.org/abs/2612.02072)'s motion criterion to these dependent stages and reuse intermediate predictions across schedules. At the selected three-stage budget, just **1 of 72** placements with the same per-draw call counts met the [motion tolerance](src/report/final/figure/data/placement_control.json).
+2. **Search across stages.** Changing an action also changes what the planner predicts next. We extend [CliffStop](https://arxiv.org/abs/2612.02072)'s motion criterion to these dependent stages and reuse intermediate predictions across schedules. At the selected three-stage budget, just **1 of 72** placements with the same per-draw call counts met the [motion tolerance](report/final/figure/data/placement_control.json).
 3. **Freeze and evaluate.** Select schedules on 20 observations from five tasks. Reuse each schedule on ten different tasks without searching during execution.
 
 ## RoboCasa results
@@ -45,30 +45,29 @@ Each schedule starts from the same 50 states per task. A, F and V count denoiser
 
 **Two fewer successes, 40 different outcomes.** Compared with the full planner, the three-stage schedule gained 19 successes and lost 21. The paired difference was −0.4 percentage points (95% interval −2.8 to +2.0). These data do not establish equivalent performance.
 
-**The same budget can lead to different decisions.** Both 96-call schedules succeeded 304 times, yet they disagreed on success for 34 starts. In a separate intervention on the first three tasks, we replaced only the first action where Value-only disagreed with the full planner. This recovered eight failed mug placements but also reversed two successes. [See Figure 6](final_report.pdf#page=8).
+**The same budget can lead to different decisions.** Both 96-call schedules succeeded 304 times, yet they disagreed on success for 34 starts. In a separate intervention on the first three tasks, we replaced only the first action where Value-only disagreed with the full planner. This recovered eight failed mug placements but also reversed two successes. [See Figure 6](publication/DynaLite-Final.pdf#page=8).
 
 **ALOHA replay.** On 165 recorded scenes, reducing value scoring alone cut median planning time from 2.96 s to 1.91 s with a mean wrist path gap of 0.39 mm. Physical task success was not evaluated.
 
 ## Reproduce the results
 
-From this project directory, run the following with [uv](https://docs.astral.sh/uv/). No model download, GPU or simulator is required.
+From the DynaLite directory, run the following with [uv](https://docs.astral.sh/uv/). No model download, GPU or simulator is required.
 
 ```bash
-cd src
 uv run --locked --project report/final/figure python analysis/verify.py
 uv run --locked --project report/final/figure python -m unittest discover -s tests -v
 ```
 
-The first command checks that all eight schedules share the same initial states, recomputes the table from [4,000 rollout records](src/results/paper/README.md), and checks the results against the paper data.
+The first command checks that all eight schedules share the same initial states, recomputes the table from [4,000 rollout records](results/paper/README.md), and checks the results against the paper data.
 
 | Goal | Entry point |
 | --- | --- |
-| Inspect the selected denoising steps | [Schedule masks](src/report/final/figure/data/robocasa_joint_plans.json) · [Mask definitions](src/experiments/robocasa/planner/design.py) |
-| Follow calibration and search | [Pipeline](src/experiments/robocasa/planner/pipeline.py) · [Single-stage](src/experiments/robocasa/planner/select_only.py) · [Joint](src/experiments/robocasa/planner/select_joint.py) |
-| Study when decisions change | [Disagreement analysis](src/analysis/disagreement.py) · [Action intervention](src/experiments/robocasa/diagnostics/swap.py) |
-| Regenerate plots and tables | [Figure guide](src/report/final/figure/README.md) · [Measurements](src/report/final/figure/data/) |
-| Build the paper | Run `./report/final/build.sh` with pdfLaTeX and latexmk. [Source](src/report/final/final.tex) |
-| Run GPU experiments | [Pinned setup and commands](src/experiments/reproducing.md) · [RoboCasa](src/experiments/robocasa/) · [ALOHA](src/experiments/aloha/) |
+| Inspect the selected denoising steps | [Schedule masks](report/final/figure/data/robocasa_joint_plans.json) · [Mask definitions](experiments/robocasa/planner/design.py) |
+| Follow calibration and search | [Pipeline](experiments/robocasa/planner/pipeline.py) · [Single-stage](experiments/robocasa/planner/select_only.py) · [Joint](experiments/robocasa/planner/select_joint.py) |
+| Study when decisions change | [Disagreement analysis](analysis/disagreement.py) · [Action intervention](experiments/robocasa/diagnostics/swap.py) |
+| Regenerate plots and tables | [Figure guide](report/final/figure/README.md) · [Measurements](report/final/figure/data/) |
+| Build the paper | Run `./report/final/build.sh` with pdfLaTeX and latexmk. [Source](report/final/final.tex) |
+| Run GPU experiments | [Pinned setup and commands](experiments/reproducing.md) · [RoboCasa](experiments/robocasa/) · [ALOHA](experiments/aloha/) |
 
 The GPU launcher covers the initial 150 RoboCasa starts used for the intervention study. The released measurements include the subsequent 150- and 200-start batches. Model weights, simulator assets and full simulator traces are external.
 
@@ -83,4 +82,4 @@ The GPU launcher covers the initial 150 RoboCasa starts used for the interventio
 }
 ```
 
-The experiments build on [Cosmos Policy](https://arxiv.org/abs/2601.16163), [CliffStop](https://arxiv.org/abs/2612.02072), [RoboCasa](https://robocasa.ai/) and [ALOHA](https://tonyzhaozh.github.io/aloha/). See the [bibliography](src/report/final/references.bib) for the full references.
+The experiments build on [Cosmos Policy](https://arxiv.org/abs/2601.16163), [CliffStop](https://arxiv.org/abs/2612.02072), [RoboCasa](https://robocasa.ai/) and [ALOHA](https://tonyzhaozh.github.io/aloha/). See the [bibliography](report/final/references.bib) for the full references.

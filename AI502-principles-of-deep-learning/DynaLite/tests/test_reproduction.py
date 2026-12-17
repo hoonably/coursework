@@ -161,11 +161,11 @@ class FinalReport(unittest.TestCase):
         output = subprocess.check_output(
             [sys.executable, ROOT / "analysis/verify.py"], text=True
         )
-        self.assertIn(output.strip(), (ROOT.parent / "README.md").read_text())
+        self.assertIn(output.strip(), (ROOT / "README.md").read_text())
 
     def test_relative_links(self):
-        for path in ROOT.parent.rglob("*.md"):
-            if any(part.startswith(".") for part in path.relative_to(ROOT.parent).parts):
+        for path in ROOT.rglob("*.md"):
+            if any(part.startswith(".") for part in path.relative_to(ROOT).parts):
                 continue
             for link in re.findall(r"\]\(([^)]+)\)", path.read_text()):
                 if "://" not in link:

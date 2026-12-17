@@ -12,7 +12,7 @@
 | `gap_mm` | Mean first-chunk gripper distance from the full schedule in millimeters. |
 | `success` | Boolean simulator outcome at the end of the rollout. |
 
-Run [verify.py](../../analysis/verify.py) from the [quick start](../../../README.md#reproduce-the-results). It checks 10 tasks × 50 starts × 8 schedules. Stage budgets come from the plan masks. Each retained call runs once per proposal, with four proposals.
+Run [verify.py](../../analysis/verify.py) from the [quick start](../../README.md#reproduce-the-results). It checks 10 tasks × 50 starts × 8 schedules. Stage budgets come from the plan masks. Each retained call runs once per proposal, with four proposals.
 
 The [RoboCasa calibration cache](robocasa/calibration.json.gz) and [single-stage selection](robocasa/selection.json) support regression tests. The [ALOHA file](aloha-replay.json.gz) contains paired replay records. The [figure data](../../report/final/figure/data/) also include the numerical diagnostics and intervention summaries.
 

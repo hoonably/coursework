@@ -1,6 +1,6 @@
 # Replay and evaluation
 
-Start with [the CPU reproduction](../../README.md) if you want to verify the report or regenerate its plots. The GPU suite uses pinned inputs on two hosts with four GPUs each. The RoboCasa launcher runs the initial 150 starts. The two later batches are included in the released measurements only. One candidate occupies each GPU. Both replay workers and the simulator write per-case JSON atomically. ALOHA also writes raw EDM tensors. Budget at least 300 GiB of free space per host before starting the trace suite, plus room for model weights and simulator assets.
+Start with [the CPU reproduction](../README.md) if you want to verify the report or regenerate its plots. The GPU suite uses pinned inputs on two hosts with four GPUs each. The RoboCasa launcher runs the initial 150 starts. The two later batches are included in the released measurements only. One candidate occupies each GPU. Both replay workers and the simulator write per-case JSON atomically. ALOHA also writes raw EDM tensors. Budget at least 300 GiB of free space per host before starting the trace suite, plus room for model weights and simulator assets.
 
 ## Install the pinned runtime
 
@@ -19,7 +19,7 @@ Start with [the CPU reproduction](../../README.md) if you want to verify the rep
 
 ## Stage both hosts
 
-On both hosts, clone the same DynaLite revision. Pick a new workspace path on each host and stage a copy of the source. The stage command fails if the target already exists. It copies the source and small frozen inputs without launching GPU work.
+On both hosts, use the same archive revision and start inside the DynaLite directory. Pick a new workspace path on each host and stage a copy of the source. The stage command fails if the target already exists. It copies the source and small frozen inputs without launching GPU work.
 
 ```bash
 export PAPER_RUNS="$HOME/dynalite-reproduction"

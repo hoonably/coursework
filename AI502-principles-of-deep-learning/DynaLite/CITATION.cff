@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying technical report when using this research."
+title: "From Denoising to Decisions: Understanding Computational Redundancy in Cosmos Policy"
+type: software
+authors:
+  - family-names: Kim
+    given-names: Jihye
+  - family-names: Park
+    given-names: Jeonghoon
+repository-code: "https://github.com/hoonably/cse-archive"
