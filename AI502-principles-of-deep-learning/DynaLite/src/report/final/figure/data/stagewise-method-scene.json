@@ -1,0 +1,33 @@
+{
+  "task": "TurnSinkSpout",
+  "instruction": "turn the sink spout to the left",
+  "case": "calibration/TurnSinkSpout-30/chunk-04",
+  "reference_seed": 4000796,
+  "source_planner": "RoboCasa reranking comparison, full unshortened schedule, before value aggregation",
+  "candidate_index_zero_based": 3,
+  "camera": "secondary",
+  "crop_xywh": [
+    10,
+    55,
+    204,
+    130
+  ],
+  "observation": "stagewise-robocasa-observation.jpg",
+  "futures": [
+    {
+      "filename": "stagewise-robocasa-future-1.jpg",
+      "draw": 1,
+      "denoiser_calls": 1
+    },
+    {
+      "filename": "stagewise-robocasa-future-2.jpg",
+      "draw": 2,
+      "denoiser_calls": 3
+    },
+    {
+      "filename": "stagewise-robocasa-future-3.jpg",
+      "draw": 3,
+      "denoiser_calls": 5
+    }
+  ]
+}

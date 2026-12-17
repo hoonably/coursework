@@ -1,0 +1,30 @@
+{
+  "source": "Kim et al. (ICLR 2026), Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning",
+  "url": "https://openreview.net/pdf/2ed054bb4e6122ecbc757ad979ada03813e0dc2b.pdf",
+  "score_source": "Figure 7, p. 10. Task scores on challenging ALOHA starts. Planning uses a rollout-refined world model and value function, V(s').",
+  "latency_source": "Appendix A.4.2, pp. 21–22. Reported inference time per 50-command action chunk.",
+  "execution_seconds": 2,
+  "tasks": [
+    "Put candies in bowl",
+    "Put candy in ziploc bag"
+  ],
+  "direct": {
+    "scores": [
+      49,
+      70
+    ],
+    "mean_score": 59.5,
+    "seconds": 0.95,
+    "h100": 1
+  },
+  "planning": {
+    "scores": [
+      60,
+      84
+    ],
+    "mean_score": 72,
+    "seconds": 4.9,
+    "h100": 8,
+    "proposals": 8
+  }
+}

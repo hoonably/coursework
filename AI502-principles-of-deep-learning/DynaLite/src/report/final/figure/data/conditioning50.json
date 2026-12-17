@@ -1,0 +1,408 @@
+{
+  "sigma": [
+    80.0,
+    42.29112243652344,
+    20.972448348999023,
+    9.618250846862793,
+    4.0
+  ],
+  "ordered": [
+    50,
+    50,
+    50,
+    50,
+    50
+  ],
+  "blocks": {
+    "AA": {
+      "q25": [
+        0.002335478144674701,
+        0.004438577914685664,
+        0.008957586599410587,
+        0.019092486391518816,
+        0.04064445328221448
+      ],
+      "median": [
+        0.0023611752269754767,
+        0.0044977706355682386,
+        0.009082716970307703,
+        0.019289937192636532,
+        0.04130728355253156
+      ],
+      "q75": [
+        0.0023939032489116593,
+        0.004561969649056759,
+        0.009245584601662336,
+        0.019673981325184983,
+        0.04225661590273755
+      ]
+    },
+    "FF": {
+      "q25": [
+        0.0027874499693148645,
+        0.00528690401967653,
+        0.010627139875175346,
+        0.02285134782050109,
+        0.050260358647414016
+      ],
+      "median": [
+        0.0028407479909612387,
+        0.0054329267917794,
+        0.010938834712396383,
+        0.02374842031533389,
+        0.05216468620592375
+      ],
+      "q75": [
+        0.002999005850417585,
+        0.005688397311756273,
+        0.011557032370141296,
+        0.02484957168669287,
+        0.054827095483367
+      ]
+    },
+    "VV": {
+      "q25": [
+        0.002238233634454417,
+        0.004254621221156123,
+        0.008615350253273599,
+        0.018335700816698795,
+        0.03879013892459147
+      ],
+      "median": [
+        0.0023371519066780156,
+        0.0044039062668388826,
+        0.008951291119205632,
+        0.018984385207317968,
+        0.04025635773316158
+      ],
+      "q75": [
+        0.002406702954294007,
+        0.004554098218471855,
+        0.00919376909867944,
+        0.019579924267472768,
+        0.041235461492380665
+      ]
+    },
+    "AF": {
+      "q25": [
+        0.3926181343642937,
+        0.3953276536846704,
+        0.3941930458468683,
+        0.3843741228155596,
+        0.3585713585212292
+      ],
+      "median": [
+        0.42274634119155585,
+        0.41830115850484273,
+        0.42297526313253,
+        0.4128925644581636,
+        0.3829081783829851
+      ],
+      "q75": [
+        0.4519802642355256,
+        0.46710053024568154,
+        0.45210242648492005,
+        0.4456323668526115,
+        0.4107503557971154
+      ]
+    },
+    "AV": {
+      "q25": [
+        0.23924673554268017,
+        0.23824304803375645,
+        0.23731182306477178,
+        0.22013616670194616,
+        0.20274262287030023
+      ],
+      "median": [
+        0.25772989294960863,
+        0.2514633091542353,
+        0.24876711650230188,
+        0.23784733788104395,
+        0.2176142996399264
+      ],
+      "q75": [
+        0.2782637467317391,
+        0.2708490830397404,
+        0.2672274551651065,
+        0.2544264367113813,
+        0.22955405360738196
+      ]
+    },
+    "FV": {
+      "q25": [
+        0.1250337805312552,
+        0.12086347678283067,
+        0.11965158136013151,
+        0.11447555841943105,
+        0.10396435067130544
+      ],
+      "median": [
+        0.1334352870147692,
+        0.13226676044253044,
+        0.1285429822179831,
+        0.122908849830544,
+        0.11204764122175903
+      ],
+      "q75": [
+        0.14311229356969185,
+        0.14110670877640097,
+        0.13941221143411103,
+        0.13106652028460772,
+        0.11873808301068586
+      ]
+    }
+  },
+  "observations": [
+    {
+      "task": "CloseDoubleDoor",
+      "episode": 0,
+      "decision": 1
+    },
+    {
+      "task": "CloseDoubleDoor",
+      "episode": 10,
+      "decision": 5
+    },
+    {
+      "task": "CloseDoubleDoor",
+      "episode": 20,
+      "decision": 9
+    },
+    {
+      "task": "CloseDoubleDoor",
+      "episode": 30,
+      "decision": 26
+    },
+    {
+      "task": "CloseDoubleDoor",
+      "episode": 40,
+      "decision": 17
+    },
+    {
+      "task": "CoffeeServeMug",
+      "episode": 0,
+      "decision": 8
+    },
+    {
+      "task": "CoffeeServeMug",
+      "episode": 10,
+      "decision": 15
+    },
+    {
+      "task": "CoffeeServeMug",
+      "episode": 20,
+      "decision": 23
+    },
+    {
+      "task": "CoffeeServeMug",
+      "episode": 30,
+      "decision": 14
+    },
+    {
+      "task": "CoffeeServeMug",
+      "episode": 40,
+      "decision": 1
+    },
+    {
+      "task": "CoffeeSetupMug",
+      "episode": 0,
+      "decision": 7
+    },
+    {
+      "task": "CoffeeSetupMug",
+      "episode": 10,
+      "decision": 23
+    },
+    {
+      "task": "CoffeeSetupMug",
+      "episode": 20,
+      "decision": 30
+    },
+    {
+      "task": "CoffeeSetupMug",
+      "episode": 30,
+      "decision": 1
+    },
+    {
+      "task": "CoffeeSetupMug",
+      "episode": 40,
+      "decision": 3
+    },
+    {
+      "task": "OpenDrawer",
+      "episode": 0,
+      "decision": 8
+    },
+    {
+      "task": "OpenDrawer",
+      "episode": 10,
+      "decision": 11
+    },
+    {
+      "task": "OpenDrawer",
+      "episode": 20,
+      "decision": 1
+    },
+    {
+      "task": "OpenDrawer",
+      "episode": 30,
+      "decision": 3
+    },
+    {
+      "task": "OpenDrawer",
+      "episode": 40,
+      "decision": 5
+    },
+    {
+      "task": "PnPCounterToCab",
+      "episode": 0,
+      "decision": 11
+    },
+    {
+      "task": "PnPCounterToCab",
+      "episode": 10,
+      "decision": 1
+    },
+    {
+      "task": "PnPCounterToCab",
+      "episode": 20,
+      "decision": 7
+    },
+    {
+      "task": "PnPCounterToCab",
+      "episode": 30,
+      "decision": 6
+    },
+    {
+      "task": "PnPCounterToCab",
+      "episode": 40,
+      "decision": 10
+    },
+    {
+      "task": "PnPCounterToMicrowave",
+      "episode": 0,
+      "decision": 1
+    },
+    {
+      "task": "PnPCounterToMicrowave",
+      "episode": 10,
+      "decision": 8
+    },
+    {
+      "task": "PnPCounterToMicrowave",
+      "episode": 20,
+      "decision": 10
+    },
+    {
+      "task": "PnPCounterToMicrowave",
+      "episode": 30,
+      "decision": 23
+    },
+    {
+      "task": "PnPCounterToMicrowave",
+      "episode": 40,
+      "decision": 30
+    },
+    {
+      "task": "PnPSinkToCounter",
+      "episode": 0,
+      "decision": 4
+    },
+    {
+      "task": "PnPSinkToCounter",
+      "episode": 10,
+      "decision": 13
+    },
+    {
+      "task": "PnPSinkToCounter",
+      "episode": 20,
+      "decision": 19
+    },
+    {
+      "task": "PnPSinkToCounter",
+      "episode": 30,
+      "decision": 10
+    },
+    {
+      "task": "PnPSinkToCounter",
+      "episode": 40,
+      "decision": 1
+    },
+    {
+      "task": "TurnOnMicrowave",
+      "episode": 0,
+      "decision": 7
+    },
+    {
+      "task": "TurnOnMicrowave",
+      "episode": 10,
+      "decision": 19
+    },
+    {
+      "task": "TurnOnMicrowave",
+      "episode": 20,
+      "decision": 10
+    },
+    {
+      "task": "TurnOnMicrowave",
+      "episode": 30,
+      "decision": 1
+    },
+    {
+      "task": "TurnOnMicrowave",
+      "episode": 40,
+      "decision": 4
+    },
+    {
+      "task": "TurnOnSinkFaucet",
+      "episode": 0,
+      "decision": 8
+    },
+    {
+      "task": "TurnOnSinkFaucet",
+      "episode": 10,
+      "decision": 13
+    },
+    {
+      "task": "TurnOnSinkFaucet",
+      "episode": 20,
+      "decision": 1
+    },
+    {
+      "task": "TurnOnSinkFaucet",
+      "episode": 30,
+      "decision": 2
+    },
+    {
+      "task": "TurnOnSinkFaucet",
+      "episode": 40,
+      "decision": 7
+    },
+    {
+      "task": "TurnOnStove",
+      "episode": 0,
+      "decision": 5
+    },
+    {
+      "task": "TurnOnStove",
+      "episode": 10,
+      "decision": 1
+    },
+    {
+      "task": "TurnOnStove",
+      "episode": 20,
+      "decision": 7
+    },
+    {
+      "task": "TurnOnStove",
+      "episode": 30,
+      "decision": 5
+    },
+    {
+      "task": "TurnOnStove",
+      "episode": 40,
+      "decision": 19
+    }
+  ]
+}

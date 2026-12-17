@@ -1,0 +1,17 @@
+\input{sections/rc_main}
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccrrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{Denoiser calls per decision} & & & & \\
+\cmidrule(lr){2-5}
+\spanhead{Schedule} & Action & Future & Value & Total & \spanhead{Speedup\,$\uparrow$} & \spanhead{Same winner\,$\uparrow$} & \spanhead{Mean gap (mm)\,$\downarrow$} & \spanhead{Success (\%)\,$\uparrow$} \\
+\midrule
+\rcmainrows
+\bottomrule
+\end{tabular*}
+\caption{RoboCasa planning on 500 matched starts ($N=4$). Shading marks reduced call counts. Same winner counts matching proposal indices at the first decision. Gap compares the two selected gripper paths at that decision. Success covers the full rollout. Speedup uses median decision latency.}
+\label{tab:robot}
+\end{table*}

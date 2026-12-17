@@ -1,0 +1,52 @@
+\documentclass[11pt]{article}
+\usepackage[preprint]{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\captionsetup[subfigure]{font=small,skip=1pt}
+\usepackage{amsmath}
+\usepackage{booktabs}
+% Center a single heading between the two baselines around a booktabs rule.
+\newcommand{\spanhead}[1]{%
+  \raisebox{\dimexpr(\arraystretch\ht\strutbox+\arraystretch\dp\strutbox+\aboverulesep+\cmidrulewidth+\belowrulesep)/2\relax}[0pt][0pt]{#1}}
+\usepackage{xcolor}
+\usepackage{adjustbox}
+% Revisions use normal text color. New material remains red.
+\DeclareRobustCommand{\revised}[1]{\textcolor{black}{#1}}
+\DeclareRobustCommand{\added}[1]{\textcolor{red}{#1}}
+\graphicspath{{figure/plots/}}
+\DeclareRobustCommand{\researchtodo}[1]{\textcolor{blue}{[TODO: #1]}}
+% Stage colors match the method and allocation figures.
+\definecolor{actionshade}{HTML}{DCE8F2}
+\definecolor{futureshade}{HTML}{D9EEE9}
+\definecolor{valueshade}{HTML}{F6E5DA}
+\newcommand{\reducedcalls}[2]{%
+  \begingroup\setlength{\fboxsep}{0pt}%
+  \colorbox{#1shade}{\makebox[2.25em]{\rule[-.16em]{0pt}{.98em}#2}}%
+  \endgroup}
+\title{\revised{From Denoising to Decisions: Understanding Computational \\ Redundancy in Cosmos Policy}}
+\author{Jihye Kim \and Jeonghoon Park \\
+  Ulsan National Institute of Science and Technology (UNIST) \\
+  \texttt{rvqilin26@unist.ac.kr}\qquad\texttt{hoonably@unist.ac.kr}}
+\begin{document}
+\maketitle
+\input{sections/abstract}
+\input{sections/introduction}
+\input{sections/related_work}
+\input{sections/approach}
+\input{sections/experimental_setup}
+\input{sections/results_and_analysis}
+\input{sections/limitations}
+\input{sections/conclusion}
+\clearpage
+\bibliography{references}
+\appendix
+\input{sections/evaluation_protocol}
+\input{sections/latency}
+\input{sections/first_disagreement}
+\input{sections/sensitivity_appendix}
+\end{document}

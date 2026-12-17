@@ -1,0 +1,31 @@
+\begin{abstract}
+Diffusion-based robot planning incurs substantial
+inference latency through repeated action generation,
+future prediction, and value estimation.
+Building on CliffStop, we investigate motion-guided
+denoising schedule selection in Cosmos Policy,
+jointly reducing computation across planning stages
+without changing model parameters or sample counts.
+
+On ten RoboCasa tasks, our approach reduces denoiser
+evaluations from 224 to 96 and median planning
+latency from 2.80 to 1.55 seconds ($1.81\times$
+speedup), with success rates of 60.8\% and 61.2\%
+for the reduced and full planners, respectively,
+across 500 matched trials.
+
+\revised{
+Our numerical analysis shows that individual
+predictions can be approximated with substantially
+fewer denoiser evaluations.
+However, prediction accuracy and initial motion
+agreement do not fully characterize planning behavior.
+Ranking disagreement is more frequent when candidate
+scores are close, and closed-loop interventions
+demonstrate that even a single change in action
+selection can affect task success.
+These findings motivate evaluating computation
+reduction through its effects on planning decisions,
+rather than prediction accuracy alone.
+}
+\end{abstract}

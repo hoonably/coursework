@@ -1,0 +1,9 @@
+\section{Analysis of the First Disagreement}
+\label{app:fork}
+Across 500 starts, we compare 2,953 decisions through the first disagreement or termination. Figure~\ref{fig:margin-flips} excludes 717 decisions with a zero winning score under Value-only, including four disagreements. We keep equal margins together and weight decisions equally, so longer shared histories contribute more observations.
+
+Disagreement rates are higher in the lowest margin quartile than in the highest for nine tasks. Drawer opening reverses this pattern (10/33 versus 13/33).
+
+In all 13 interventions, both schedules score identical candidates and reproduce their logged scores and choices. We exclude these runs (four streams on two GPUs) from timing. MuJoCo replay reproduces success and termination steps for all 13 interventions and the 600 full and single-stage rollouts on the same three tasks.
+
+A grasp requires both finger pads to contact the mug. Placement requires horizontal and vertical offsets below 40 and 100\,mm, respectively, with the gripper over 250\,mm from the mug. Figure~\ref{fig:mug-swap} reports each rollout's terminal offset.

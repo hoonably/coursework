@@ -1,0 +1,122 @@
+{
+  "canvas": {
+    "width": 1188,
+    "height": 798
+  },
+  "nodes": [
+    {
+      "id": "observation",
+      "label": "Record observation and matched noise",
+      "x": 102.0,
+      "y": 166.5,
+      "width": 136,
+      "height": 85,
+      "fill": "#F7F4EE",
+      "shape": "rounded"
+    },
+    {
+      "id": "action",
+      "label": "Shared checkpoint · 4 actions · 5 calls each",
+      "x": 291.5,
+      "y": 218.0,
+      "width": 155,
+      "height": 186,
+      "fill": "#EAF1F7",
+      "shape": "rounded"
+    },
+    {
+      "id": "future",
+      "label": "Shared checkpoint · 3 futures per action",
+      "x": 546.5,
+      "y": 218.0,
+      "width": 263,
+      "height": 186,
+      "fill": "#E9F4EF",
+      "shape": "rounded"
+    },
+    {
+      "id": "value",
+      "label": "Shared checkpoint · 5 values per future",
+      "x": 803.0,
+      "y": 218.0,
+      "width": 150,
+      "height": 186,
+      "fill": "#FCF0E8",
+      "shape": "rounded"
+    },
+    {
+      "id": "winner",
+      "label": "Majority mean over 15 values and select the best action",
+      "x": 923,
+      "y": 75,
+      "width": 229,
+      "height": 245,
+      "fill": "#EFF6F2",
+      "shape": "rounded"
+    },
+    {
+      "id": "paired",
+      "label": "Compare the mean gripper-path gap with the proposal tolerance",
+      "x": 205.0,
+      "y": 545,
+      "width": 344,
+      "height": 286,
+      "fill": "#F7F8FA",
+      "shape": "rounded"
+    },
+    {
+      "id": "placement",
+      "label": "Compare call placements and select the smallest stable budget",
+      "x": 592.0,
+      "y": 545,
+      "width": 344,
+      "height": 358,
+      "fill": "#F7F8FA",
+      "shape": "rounded"
+    },
+    {
+      "id": "schedules",
+      "label": "Illustrative call placements on the three stage grids",
+      "x": 802,
+      "y": 355,
+      "width": 369,
+      "height": 436,
+      "fill": "#EFF6F2",
+      "shape": "rounded"
+    }
+  ],
+  "edges": [
+    {
+      "from": "observation",
+      "to": "action"
+    },
+    {
+      "from": "action",
+      "to": "future"
+    },
+    {
+      "from": "future",
+      "to": "value"
+    },
+    {
+      "from": "value",
+      "to": "winner"
+    },
+    {
+      "from": "action",
+      "to": "paired"
+    },
+    {
+      "from": "winner",
+      "to": "paired"
+    },
+    {
+      "from": "paired",
+      "to": "placement"
+    },
+    {
+      "from": "placement",
+      "to": "schedules"
+    }
+  ]
+}

@@ -1,0 +1,2222 @@
+[
+  {
+    "index": 4,
+    "job": [
+      "preprocessed/fold_shirt_demos_1500_steps_each_pt1/train/episode_2.hdf5",
+      "fold_shirt",
+      50,
+      724,
+      610040000
+    ],
+    "split": "cal",
+    "sha": "0bbcfe150a68c0b1baba0ab90b6367b9b848418a85ac2888381c0bc8e33e6529"
+  },
+  {
+    "index": 46,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_0.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      50,
+      99,
+      610460000
+    ],
+    "split": "cal",
+    "sha": "962e6ade9604d43ac387f28678259ca08b78274ca50b6f04409e7b6184f9cdd6"
+  },
+  {
+    "index": 72,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_13.hdf5",
+      "put_candies_in_bowl",
+      75,
+      711,
+      610720000
+    ],
+    "split": "cal",
+    "sha": "c323d90018980fdcb7ca6c2d499e9e28eb92cc4853d7ff071cf1c44c8a174e11"
+  },
+  {
+    "index": 122,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt1/train/episode_6.hdf5",
+      "put_candy_in_bag",
+      50,
+      474,
+      611220000
+    ],
+    "split": "cal",
+    "sha": "a6938aa499685d3903cbcfcb7ee77b94e51e0a2e499887400038f6b16b60c8f3"
+  },
+  {
+    "index": 175,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_38.hdf5",
+      "put_purple_eggplant_on_plate",
+      25,
+      49,
+      611750000
+    ],
+    "split": "cal",
+    "sha": "d5cd2440075972636807a50a82c9a375d9ede2dfe615fd4963ced54571c11e2f"
+  },
+  {
+    "index": 8,
+    "job": [
+      "preprocessed/fold_shirt_demos_1500_steps_each_pt2/train/episode_6.hdf5",
+      "fold_shirt",
+      75,
+      1086,
+      610080000
+    ],
+    "split": "cal",
+    "sha": "685f9dd7ab23b719e5e774988fa3bee612f6ff2d1b98aa987bffda66abd35b6c"
+  },
+  {
+    "index": 50,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_26.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      75,
+      149,
+      610500000
+    ],
+    "split": "cal",
+    "sha": "4a63bcd70373685f571b78e33a0d3f31678eb26802e5f5ea0af358830a33b342"
+  },
+  {
+    "index": 62,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt1/train/episode_2.hdf5",
+      "put_candies_in_bowl",
+      50,
+      474,
+      610620000
+    ],
+    "split": "cal",
+    "sha": "37c6ea1462df0cc59d4488092ecf83776ce6beda0198a33c199c013647b46aee"
+  },
+  {
+    "index": 135,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt1/train/episode_17.hdf5",
+      "put_candy_in_bag",
+      75,
+      711,
+      611350000
+    ],
+    "split": "cal",
+    "sha": "0e7ed2bca59da6b5a996e0a9b38211a08e3aa05d8cc7ed09d38639dc9fb6c663"
+  },
+  {
+    "index": 163,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_36.hdf5",
+      "put_purple_eggplant_on_plate",
+      25,
+      49,
+      611630000
+    ],
+    "split": "cal",
+    "sha": "4ea12712885ea921f132cc60be67d5e45dbcb62df6e7ab2e12ea80345a562c8d"
+  },
+  {
+    "index": 9,
+    "job": [
+      "preprocessed/fold_shirt_demos_1500_steps_each_pt1/train/episode_1.hdf5",
+      "fold_shirt",
+      25,
+      362,
+      610090000
+    ],
+    "split": "cal",
+    "sha": "8fc01faeb332cdf7a56f66846d48ac8195cc14c4a8ff306b532139b575cd4c55"
+  },
+  {
+    "index": 34,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_32.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      50,
+      99,
+      610340000
+    ],
+    "split": "cal",
+    "sha": "76fbb84869a2ef2e7f7f4a93bdab7b0b36fa126f2cd721791b0af61fa870af06"
+  },
+  {
+    "index": 98,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt3/train/episode_5.hdf5",
+      "put_candies_in_bowl",
+      50,
+      474,
+      610980000
+    ],
+    "split": "cal",
+    "sha": "6efac667ce40cbfb5a18a557cf295430d2eb544089e94e3c1befb8945b14a793"
+  },
+  {
+    "index": 134,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_4.hdf5",
+      "put_candy_in_bag",
+      50,
+      474,
+      611340000
+    ],
+    "split": "cal",
+    "sha": "f5a6655987e6c08687ad4fc8c59717979f57af3d3b3ffedff5a4947b1fded6cf"
+  },
+  {
+    "index": 165,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_17.hdf5",
+      "put_purple_eggplant_on_plate",
+      75,
+      149,
+      611650000
+    ],
+    "split": "cal",
+    "sha": "a8bad36899cfe3ac6532fe8870af3573b394067b9c8d7d9d13c83c7dbc9ce5d2"
+  },
+  {
+    "index": 6,
+    "job": [
+      "preprocessed/fold_shirt_demos_1500_steps_each_pt2/train/episode_7.hdf5",
+      "fold_shirt",
+      25,
+      362,
+      610060000
+    ],
+    "split": "cal",
+    "sha": "da9888d550ae7d5f383fdb1060a0ae917fc573f799177ac8eea3e505def8aad1"
+  },
+  {
+    "index": 52,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_4.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      50,
+      99,
+      610520000
+    ],
+    "split": "cal",
+    "sha": "28d555611fe1be0bb4485146424e5a38e8707561b5f3dedb201eafdcd1dd7080"
+  },
+  {
+    "index": 99,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_4.hdf5",
+      "put_candies_in_bowl",
+      75,
+      711,
+      610990000
+    ],
+    "split": "cal",
+    "sha": "e89cd8fe98680945beb93eb2b98c7ca62ae4e93ad3656cff55f5334d2c349a08"
+  },
+  {
+    "index": 139,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt1/train/episode_3.hdf5",
+      "put_candy_in_bag",
+      25,
+      237,
+      611390000
+    ],
+    "split": "cal",
+    "sha": "0ef2b59997c3cf3d3eb08d06dc6174670e74768f018f9cbc84d0eb5d3bc9958b"
+  },
+  {
+    "index": 151,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_2.hdf5",
+      "put_purple_eggplant_on_plate",
+      25,
+      49,
+      611510000
+    ],
+    "split": "cal",
+    "sha": "7aa555dc925e1eaaa9c553bd42094b0dd22e7e765201a6da143b2248afd523e6"
+  },
+  {
+    "index": 0,
+    "job": [
+      "preprocessed/fold_shirt_demos_1500_steps_each_pt2/train/episode_3.hdf5",
+      "fold_shirt",
+      25,
+      362,
+      610000000
+    ],
+    "split": "test",
+    "sha": "f10b0e99290a0fb4dca1e30c65a28f83f6adea3e82c91c1c81d20667200e4155"
+  },
+  {
+    "index": 15,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_23.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      25,
+      49,
+      610150000
+    ],
+    "split": "test",
+    "sha": "24156f2a7a524e137a0a8a4adf13a6f11bf79812f6164563c9892629040f4333"
+  },
+  {
+    "index": 55,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_11.hdf5",
+      "put_candies_in_bowl",
+      25,
+      237,
+      610550000
+    ],
+    "split": "test",
+    "sha": "92c58cf252987bfa106486d5ef09f7115ba06b8c70076cc2a2d8e91dbf801f11"
+  },
+  {
+    "index": 100,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_1.hdf5",
+      "put_candy_in_bag",
+      25,
+      237,
+      611000000
+    ],
+    "split": "test",
+    "sha": "a1708206f24bad9cbe0a91155a8867fface12461db942d07c20ec85a751633df"
+  },
+  {
+    "index": 145,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_28.hdf5",
+      "put_purple_eggplant_on_plate",
+      25,
+      49,
+      611450000
+    ],
+    "split": "test",
+    "sha": "3da6f41703c395e30ea937e30d4ec75b2ce2682f53442059dd4ca81ef2e2c6f9"
+  },
+  {
+    "index": 1,
+    "job": [
+      "preprocessed/fold_shirt_demos_1500_steps_each_pt2/train/episode_5.hdf5",
+      "fold_shirt",
+      50,
+      724,
+      610010000
+    ],
+    "split": "test",
+    "sha": "981eaa2f51d79f8c4c77f089e64c795fd47e9d6ae23b0c8e5ee097848b36e5e0"
+  },
+  {
+    "index": 16,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_3.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      50,
+      99,
+      610160000
+    ],
+    "split": "test",
+    "sha": "5fb9bc4f484b9d26faf00bc26f76a08e1e756adb55f17c39385d345fd80feaab"
+  },
+  {
+    "index": 56,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_17.hdf5",
+      "put_candies_in_bowl",
+      50,
+      474,
+      610560000
+    ],
+    "split": "test",
+    "sha": "e6ffe86c6bb1ca00a88c4a54f134645f87c8e1bcd18ee779406e6f8c6e11f28f"
+  },
+  {
+    "index": 101,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_7.hdf5",
+      "put_candy_in_bag",
+      50,
+      474,
+      611010000
+    ],
+    "split": "test",
+    "sha": "67aedb53c6fa2f588c26e35db26de8ae43b9c93a78361b2cc81aad1b5e8dfbb2"
+  },
+  {
+    "index": 146,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_10.hdf5",
+      "put_purple_eggplant_on_plate",
+      50,
+      99,
+      611460000
+    ],
+    "split": "test",
+    "sha": "7132f6dc03c9f8bf2d47b4111d4b7c9f1141da76260e308f9163a3bf9aa15efd"
+  },
+  {
+    "index": 2,
+    "job": [
+      "preprocessed/fold_shirt_demos_1500_steps_each_pt1/train/episode_3.hdf5",
+      "fold_shirt",
+      75,
+      1086,
+      610020000
+    ],
+    "split": "test",
+    "sha": "03979762f3b0ba52432fa6eaf0c0a4bb69520eab2c8ae303f264f77f85ccae98"
+  },
+  {
+    "index": 17,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_8.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      75,
+      149,
+      610170000
+    ],
+    "split": "test",
+    "sha": "51c6f8da51cdd6eb21af2d4bc3b1668010fb375c262ab0b244a6a5b06a60ae4a"
+  },
+  {
+    "index": 57,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt1/train/episode_6.hdf5",
+      "put_candies_in_bowl",
+      75,
+      711,
+      610570000
+    ],
+    "split": "test",
+    "sha": "a39517d1b034700fa9ef050f56d2d71d441629aeb4e22ef3bb45c30079d1a08c"
+  },
+  {
+    "index": 102,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt1/train/episode_18.hdf5",
+      "put_candy_in_bag",
+      75,
+      711,
+      611020000
+    ],
+    "split": "test",
+    "sha": "a3d81ecf0e5a9519a801502ed59f375e915acbeb4049fb50667163d03d5ee2ab"
+  },
+  {
+    "index": 147,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_34.hdf5",
+      "put_purple_eggplant_on_plate",
+      75,
+      149,
+      611470000
+    ],
+    "split": "test",
+    "sha": "d8c989e05cee2b48933783474c6dc3782962d7e4fd90438fbeecbd9b6f949e9a"
+  },
+  {
+    "index": 3,
+    "job": [
+      "preprocessed/fold_shirt_demos_1500_steps_each_pt2/train/episode_2.hdf5",
+      "fold_shirt",
+      25,
+      362,
+      610030000
+    ],
+    "split": "test",
+    "sha": "38cf46ce4d6051fe3faf12873868ba50d11cca68f82f68f2b5b835d62fac4406"
+  },
+  {
+    "index": 18,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_19.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      25,
+      49,
+      610180000
+    ],
+    "split": "test",
+    "sha": "9fe9184c32820cb49b963e95cea8a9b377fb1c220df6d2fae9146cfff52075e0"
+  },
+  {
+    "index": 58,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_9.hdf5",
+      "put_candies_in_bowl",
+      25,
+      237,
+      610580000
+    ],
+    "split": "test",
+    "sha": "93e481951d6f0919ef3bc78bebb35fa69ff8cf05427d7f587371d92b0f63f800"
+  },
+  {
+    "index": 103,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_24.hdf5",
+      "put_candy_in_bag",
+      25,
+      237,
+      611030000
+    ],
+    "split": "test",
+    "sha": "3b558b2f594f7f9ce8181ea385d1ea35ea6c3bef7dbabbafa30d2f05d7127a42"
+  },
+  {
+    "index": 148,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_37.hdf5",
+      "put_purple_eggplant_on_plate",
+      25,
+      49,
+      611480000
+    ],
+    "split": "test",
+    "sha": "7c0b53001edf39786cadcd52a1a64adc92913febad51bbc3d0ab2a831b9040fc"
+  },
+  {
+    "index": 5,
+    "job": [
+      "preprocessed/fold_shirt_demos_1500_steps_each_pt2/train/episode_8.hdf5",
+      "fold_shirt",
+      75,
+      1086,
+      610050000
+    ],
+    "split": "test",
+    "sha": "ecb789c11227ffb06aeb6cd45b02877513d76c5a02eab9f8a04c9c29282a6474"
+  },
+  {
+    "index": 19,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_33.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      50,
+      99,
+      610190000
+    ],
+    "split": "test",
+    "sha": "dbd61ece0ec596e21da74fdd904c87a7e105ece6668c23b229f94dceb450e1ab"
+  },
+  {
+    "index": 59,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_7.hdf5",
+      "put_candies_in_bowl",
+      50,
+      474,
+      610590000
+    ],
+    "split": "test",
+    "sha": "97c952c62c8399f4bc1911adac3ee3822d2666b8537a45c066a8021624585991"
+  },
+  {
+    "index": 104,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt1/train/episode_15.hdf5",
+      "put_candy_in_bag",
+      50,
+      474,
+      611040000
+    ],
+    "split": "test",
+    "sha": "0a61c4270971d50d9c6451ca9df3944c6d5d45ddb8492b32de4fcf8004aa5f95"
+  },
+  {
+    "index": 149,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_31.hdf5",
+      "put_purple_eggplant_on_plate",
+      50,
+      99,
+      611490000
+    ],
+    "split": "test",
+    "sha": "b0769a59695654392e7b83cf31fa0c4a46b32b77582821f810c276ec2ef7d003"
+  },
+  {
+    "index": 7,
+    "job": [
+      "preprocessed/fold_shirt_demos_1500_steps_each_pt1/train/episode_0.hdf5",
+      "fold_shirt",
+      50,
+      724,
+      610070000
+    ],
+    "split": "test",
+    "sha": "d552991372a9d16d54937c1e5e0f10bb16bc1c093344dac4ea3a6226b45cc1c5"
+  },
+  {
+    "index": 20,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_6.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      75,
+      149,
+      610200000
+    ],
+    "split": "test",
+    "sha": "692c8c72eae60818fb543a20653c8bd0a8096bc96d206ab56bed5d4fb831a940"
+  },
+  {
+    "index": 60,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_6.hdf5",
+      "put_candies_in_bowl",
+      75,
+      711,
+      610600000
+    ],
+    "split": "test",
+    "sha": "228f2ddfd56526a83f3b12a359ab4345910b883db7d07bafa7f300b55f6c428b"
+  },
+  {
+    "index": 105,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt1/train/episode_8.hdf5",
+      "put_candy_in_bag",
+      75,
+      711,
+      611050000
+    ],
+    "split": "test",
+    "sha": "114f5ffb7e6e92378d659343c94e684f6b2b2de74f055e1fa54c3bb7dbd39c30"
+  },
+  {
+    "index": 150,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_9.hdf5",
+      "put_purple_eggplant_on_plate",
+      75,
+      149,
+      611500000
+    ],
+    "split": "test",
+    "sha": "3bf5ce7456e787ac8e3b20be56787e4b98de43a20d18309ebe617b6fdf903df7"
+  },
+  {
+    "index": 10,
+    "job": [
+      "preprocessed/fold_shirt_demos_1500_steps_each_pt2/train/episode_0.hdf5",
+      "fold_shirt",
+      50,
+      724,
+      610100000
+    ],
+    "split": "test",
+    "sha": "2665ee7f553f2925d06385e124877882c78ac8554e42028e381a87905ffb1d7a"
+  },
+  {
+    "index": 21,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_37.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      25,
+      49,
+      610210000
+    ],
+    "split": "test",
+    "sha": "f09649671fa5551d87d4fb512c5a1c1120ea431ab1d569da172a9ba6a38772c5"
+  },
+  {
+    "index": 61,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt3/train/episode_6.hdf5",
+      "put_candies_in_bowl",
+      25,
+      237,
+      610610000
+    ],
+    "split": "test",
+    "sha": "0e16f7890805d61d4e6ab95cda8ecacfd03ae837b6f26f587507d3a9c544632d"
+  },
+  {
+    "index": 106,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_2.hdf5",
+      "put_candy_in_bag",
+      25,
+      237,
+      611060000
+    ],
+    "split": "test",
+    "sha": "aa6de9225b9ea2106f3e183fd88d6aadb38e474ac146198e4fbe68d5791b5e45"
+  },
+  {
+    "index": 152,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_11.hdf5",
+      "put_purple_eggplant_on_plate",
+      50,
+      99,
+      611520000
+    ],
+    "split": "test",
+    "sha": "a87cb3479fba1701adab563bb0364962361e4be423f96520c1641321d9992fd1"
+  },
+  {
+    "index": 11,
+    "job": [
+      "preprocessed/fold_shirt_demos_1500_steps_each_pt1/train/episode_5.hdf5",
+      "fold_shirt",
+      75,
+      1086,
+      610110000
+    ],
+    "split": "test",
+    "sha": "53da60858ac62faeddfb65bb6b5c258cb085acd4593ca2ba97f2b7227dab3328"
+  },
+  {
+    "index": 22,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_35.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      50,
+      99,
+      610220000
+    ],
+    "split": "test",
+    "sha": "b58a28218f7ac090f2d7add3ce926314e80288f2666cbb05bca083d05b33f0f5"
+  },
+  {
+    "index": 63,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_19.hdf5",
+      "put_candies_in_bowl",
+      75,
+      711,
+      610630000
+    ],
+    "split": "test",
+    "sha": "7e736f5fe357d454490651cb023357e7bf7231eff738cf5e5895a299f7dab681"
+  },
+  {
+    "index": 107,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_14.hdf5",
+      "put_candy_in_bag",
+      50,
+      474,
+      611070000
+    ],
+    "split": "test",
+    "sha": "fef10849e69f14e3bec200a27a9686c3ec209b6f41836f4d903f131fdb7d33b7"
+  },
+  {
+    "index": 153,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_8.hdf5",
+      "put_purple_eggplant_on_plate",
+      75,
+      149,
+      611530000
+    ],
+    "split": "test",
+    "sha": "4d1424e6d34d6fb1f4df23a8fa63adada4c96a8894cd3bc173427d1a484a50ea"
+  },
+  {
+    "index": 12,
+    "job": [
+      "preprocessed/fold_shirt_demos_1500_steps_each_pt1/train/episode_4.hdf5",
+      "fold_shirt",
+      25,
+      362,
+      610120000
+    ],
+    "split": "test",
+    "sha": "62f92c28a2021f157a314f9d912d648f2d5d6e8d920b42b8c1d3ec450af95497"
+  },
+  {
+    "index": 23,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_17.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      75,
+      149,
+      610230000
+    ],
+    "split": "test",
+    "sha": "02bde39714c3f15ba27962a30fd250c86551e8ad9e629aea6b8d7a147476d682"
+  },
+  {
+    "index": 64,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_1.hdf5",
+      "put_candies_in_bowl",
+      25,
+      237,
+      610640000
+    ],
+    "split": "test",
+    "sha": "27bf95824ba17fcab307cb03fc615c6326a1f380b75b695eb044f1e46fc56bf6"
+  },
+  {
+    "index": 108,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt1/train/episode_9.hdf5",
+      "put_candy_in_bag",
+      75,
+      711,
+      611080000
+    ],
+    "split": "test",
+    "sha": "a98ab6b53593e96efd337321ee2ca07448f140e69fa1ba719832f79f58a94fe4"
+  },
+  {
+    "index": 154,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_26.hdf5",
+      "put_purple_eggplant_on_plate",
+      25,
+      49,
+      611540000
+    ],
+    "split": "test",
+    "sha": "b95a1b2af60d2c59712903aac411909fd2be2a592d844bc4f45dcc8212876da6"
+  },
+  {
+    "index": 13,
+    "job": [
+      "preprocessed/fold_shirt_demos_1500_steps_each_pt2/train/episode_4.hdf5",
+      "fold_shirt",
+      50,
+      724,
+      610130000
+    ],
+    "split": "test",
+    "sha": "45e3a75ed4a6e09560a522a84b7f8df79e66d0a7ccd17c7e44e022311b9bfcde"
+  },
+  {
+    "index": 24,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_29.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      25,
+      49,
+      610240000
+    ],
+    "split": "test",
+    "sha": "62f5f083d8cd80167313eed522980563d949c17d3692765386adb01c65bcd08d"
+  },
+  {
+    "index": 65,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt1/train/episode_0.hdf5",
+      "put_candies_in_bowl",
+      50,
+      474,
+      610650000
+    ],
+    "split": "test",
+    "sha": "670d93997c5893c835e154549b7c3f0c77fc35d6d850c65ad0964d258fcb39ab"
+  },
+  {
+    "index": 109,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_18.hdf5",
+      "put_candy_in_bag",
+      25,
+      237,
+      611090000
+    ],
+    "split": "test",
+    "sha": "c7a4e2647b869b35018ffd8a51fc8fa96b62e6701503a71cfeb4f48d662392a8"
+  },
+  {
+    "index": 155,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_23.hdf5",
+      "put_purple_eggplant_on_plate",
+      50,
+      99,
+      611550000
+    ],
+    "split": "test",
+    "sha": "ac1401fbffe4c563c82e00a6342cf850cae3f44e4bb0f77107d3d186d115a865"
+  },
+  {
+    "index": 14,
+    "job": [
+      "preprocessed/fold_shirt_demos_1500_steps_each_pt2/train/episode_1.hdf5",
+      "fold_shirt",
+      75,
+      1086,
+      610140000
+    ],
+    "split": "test",
+    "sha": "d608de20be40722c58b538f2b55319ef830c2d011202f25ab4120aade1351e41"
+  },
+  {
+    "index": 25,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_38.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      50,
+      99,
+      610250000
+    ],
+    "split": "test",
+    "sha": "4d6f0b874f49fcd432a0dd7ab3c76282e6911bb3aed9ade135223807fa56b4ec"
+  },
+  {
+    "index": 66,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_15.hdf5",
+      "put_candies_in_bowl",
+      75,
+      711,
+      610660000
+    ],
+    "split": "test",
+    "sha": "9f5eacfbdab712baa548496c7b9f3adef1654c981543e291ab665abf72c7f63b"
+  },
+  {
+    "index": 110,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt1/train/episode_5.hdf5",
+      "put_candy_in_bag",
+      50,
+      474,
+      611100000
+    ],
+    "split": "test",
+    "sha": "7a7858b5958aec7637ca8dc8d1170789b1a909a01616f33bd24a74331931d71c"
+  },
+  {
+    "index": 156,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_20.hdf5",
+      "put_purple_eggplant_on_plate",
+      75,
+      149,
+      611560000
+    ],
+    "split": "test",
+    "sha": "9188e112683c4c120f510384e1d68d706e3fe5085bd296e11254551d3ca4ab6f"
+  },
+  {
+    "index": 26,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_7.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      75,
+      149,
+      610260000
+    ],
+    "split": "test",
+    "sha": "72fce836fcc628a9cbff33dcb8d95fc7ebd2de49ed69278531ab8e9b5501401b"
+  },
+  {
+    "index": 67,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt1/train/episode_8.hdf5",
+      "put_candies_in_bowl",
+      25,
+      237,
+      610670000
+    ],
+    "split": "test",
+    "sha": "0f213f6b873e4af404559e3b124ed1f7cb9f0aa2b0a47dbb9ab12c28e4d40b1d"
+  },
+  {
+    "index": 111,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_8.hdf5",
+      "put_candy_in_bag",
+      75,
+      711,
+      611110000
+    ],
+    "split": "test",
+    "sha": "aa6dd72459a5c7770a667aebe4598da0d51b046fb7bb3731ee9d8b14d70653a3"
+  },
+  {
+    "index": 157,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_3.hdf5",
+      "put_purple_eggplant_on_plate",
+      25,
+      49,
+      611570000
+    ],
+    "split": "test",
+    "sha": "5ae3b01a7fb1c260d37c0baf390a1a04f1649a7f0f0dba5d4bce2a91649072c5"
+  },
+  {
+    "index": 27,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_16.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      25,
+      49,
+      610270000
+    ],
+    "split": "test",
+    "sha": "fd7dda2844b25bae48026702e9a2d8a2102cc96566440384747c70e3110da2bd"
+  },
+  {
+    "index": 68,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_12.hdf5",
+      "put_candies_in_bowl",
+      50,
+      474,
+      610680000
+    ],
+    "split": "test",
+    "sha": "7c8b893b45d7c7a359a6b096bfd12e9ed835799ca8e5778cd07aa59a424ddb72"
+  },
+  {
+    "index": 112,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_17.hdf5",
+      "put_candy_in_bag",
+      25,
+      237,
+      611120000
+    ],
+    "split": "test",
+    "sha": "1ecb858a3d88a02efb1722c08008c736861ff284767905bf911b79a5e3aa2327"
+  },
+  {
+    "index": 158,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_32.hdf5",
+      "put_purple_eggplant_on_plate",
+      50,
+      99,
+      611580000
+    ],
+    "split": "test",
+    "sha": "2b9961934a02c31bd88c37e61eff95291e7220f2c59fdc38f579ebf8d43dd34c"
+  },
+  {
+    "index": 28,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_27.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      50,
+      99,
+      610280000
+    ],
+    "split": "test",
+    "sha": "6de5850da9bc98ef11dd4b727bf85080440c66a1b5bc311446e5fc2f52b67df4"
+  },
+  {
+    "index": 69,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt1/train/episode_7.hdf5",
+      "put_candies_in_bowl",
+      75,
+      711,
+      610690000
+    ],
+    "split": "test",
+    "sha": "2a071b44faf381c4e0e08c55d1a8b1e112d084c536114c594e01b0a9e99a189a"
+  },
+  {
+    "index": 113,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt1/train/episode_4.hdf5",
+      "put_candy_in_bag",
+      50,
+      474,
+      611130000
+    ],
+    "split": "test",
+    "sha": "3600a2273f79d9567b6edfaa5731e6933cb0c7fb3ea14bac1ca8ed6a26fe4071"
+  },
+  {
+    "index": 159,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_29.hdf5",
+      "put_purple_eggplant_on_plate",
+      75,
+      149,
+      611590000
+    ],
+    "split": "test",
+    "sha": "60ff234df5b6e480d626596cfc6da22176b0464e4324256077b4284e2a2089c6"
+  },
+  {
+    "index": 29,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_30.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      75,
+      149,
+      610290000
+    ],
+    "split": "test",
+    "sha": "ca95999a98d59ba92291102cb515e5c8e01233d26157614e229c87155daa4cbd"
+  },
+  {
+    "index": 70,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_14.hdf5",
+      "put_candies_in_bowl",
+      25,
+      237,
+      610700000
+    ],
+    "split": "test",
+    "sha": "e6fe37fbcb90888eed7a8169b0c0fbb85e170fe0cec89f9f3a2e9ea50c8cd385"
+  },
+  {
+    "index": 114,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt1/train/episode_10.hdf5",
+      "put_candy_in_bag",
+      75,
+      711,
+      611140000
+    ],
+    "split": "test",
+    "sha": "6825c5f1f07ea79d6259cf1377bdb7ce17409c5e28fac3f5efc4883eceef9ef1"
+  },
+  {
+    "index": 160,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_6.hdf5",
+      "put_purple_eggplant_on_plate",
+      25,
+      49,
+      611600000
+    ],
+    "split": "test",
+    "sha": "5a1c0a09ffd8fb587169158f3eb060059aa4ea1e999c501810b7261913eeb6b4"
+  },
+  {
+    "index": 30,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_21.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      25,
+      49,
+      610300000
+    ],
+    "split": "test",
+    "sha": "62b330a26d1989ac8d03220fe24c7ba0ba3e1c107592617b5168197533fd8793"
+  },
+  {
+    "index": 71,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt3/train/episode_8.hdf5",
+      "put_candies_in_bowl",
+      50,
+      474,
+      610710000
+    ],
+    "split": "test",
+    "sha": "c322b0be3f5066ea38d7916072aa147776b6a01412ce000c2e598172b3c27c12"
+  },
+  {
+    "index": 115,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt1/train/episode_0.hdf5",
+      "put_candy_in_bag",
+      25,
+      237,
+      611150000
+    ],
+    "split": "test",
+    "sha": "1745328eaa536f845dd557c5de81ca2075536185ef8e82b8c3c136fee039ea17"
+  },
+  {
+    "index": 161,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_7.hdf5",
+      "put_purple_eggplant_on_plate",
+      50,
+      99,
+      611610000
+    ],
+    "split": "test",
+    "sha": "e5b5199d93ea8ceed0160af072bed64f4a6b0c006cf161ed5bccd6fd4d8b5b90"
+  },
+  {
+    "index": 31,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_31.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      50,
+      99,
+      610310000
+    ],
+    "split": "test",
+    "sha": "2e2a2dd1cc89346b17f6639548a2ba51f7a2558f1ff08bbfd12cc9039ea0ad26"
+  },
+  {
+    "index": 73,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_21.hdf5",
+      "put_candies_in_bowl",
+      25,
+      237,
+      610730000
+    ],
+    "split": "test",
+    "sha": "aef4ec75001808103ebd2d290a0e346a6860010c5f6dc712c2f4e0b7482a9179"
+  },
+  {
+    "index": 116,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_19.hdf5",
+      "put_candy_in_bag",
+      50,
+      474,
+      611160000
+    ],
+    "split": "test",
+    "sha": "90608b6e9fc0130c4163627a18df6b83c065eb5955734221d4326a95f59ed4d9"
+  },
+  {
+    "index": 162,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_14.hdf5",
+      "put_purple_eggplant_on_plate",
+      75,
+      149,
+      611620000
+    ],
+    "split": "test",
+    "sha": "608ffd61d7440857eb8921d13e8abcd4d3f4b4c9eae846bf9c2d5c897006ee19"
+  },
+  {
+    "index": 32,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_9.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      75,
+      149,
+      610320000
+    ],
+    "split": "test",
+    "sha": "d9a4e9cdd31ea4a4f546572706287a611df253f70b9d822c5aae0ed3485fc785"
+  },
+  {
+    "index": 74,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt3/train/episode_9.hdf5",
+      "put_candies_in_bowl",
+      50,
+      474,
+      610740000
+    ],
+    "split": "test",
+    "sha": "6fad169d302c2c0b231535bb8ccf083179b878e08d397a987bc7ccebbc2f55cd"
+  },
+  {
+    "index": 117,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_12.hdf5",
+      "put_candy_in_bag",
+      75,
+      711,
+      611170000
+    ],
+    "split": "test",
+    "sha": "6b1fc2d15f146a9be2fea5a1af0d471b07eb6478961ebe8f8edd172ae12d850f"
+  },
+  {
+    "index": 164,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_13.hdf5",
+      "put_purple_eggplant_on_plate",
+      50,
+      99,
+      611640000
+    ],
+    "split": "test",
+    "sha": "61cff6ec2a192260e08baaf766e182c2654210c433e20b862bccd9567657efcf"
+  },
+  {
+    "index": 33,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_36.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      25,
+      49,
+      610330000
+    ],
+    "split": "test",
+    "sha": "b3b2168150782de8c996e3eda4ebae94058cb6ea07fab27717fd7b8f942a77f4"
+  },
+  {
+    "index": 75,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt1/train/episode_9.hdf5",
+      "put_candies_in_bowl",
+      75,
+      711,
+      610750000
+    ],
+    "split": "test",
+    "sha": "71cde5c185d44a23216ecb161edf8f3274ca4874841002275418c135c828cdb1"
+  },
+  {
+    "index": 118,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt1/train/episode_1.hdf5",
+      "put_candy_in_bag",
+      25,
+      237,
+      611180000
+    ],
+    "split": "test",
+    "sha": "126d2e0d5efdb2bce7dc018a1d60da88d204c9548418a1093daddcb705be55d1"
+  },
+  {
+    "index": 166,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_18.hdf5",
+      "put_purple_eggplant_on_plate",
+      25,
+      49,
+      611660000
+    ],
+    "split": "test",
+    "sha": "5c341191ec91dd11f1996c45b568f30375bda475a4559238ef78721847441f0e"
+  },
+  {
+    "index": 35,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_28.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      75,
+      149,
+      610350000
+    ],
+    "split": "test",
+    "sha": "0c0f3178204bee0f6af1723432d1ef5a4853519d07bab8cb028ae8adebbf1a05"
+  },
+  {
+    "index": 76,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_23.hdf5",
+      "put_candies_in_bowl",
+      25,
+      237,
+      610760000
+    ],
+    "split": "test",
+    "sha": "709aa303783a7b210a1896c62798a23fbe9e47c9739c3c35af0174129ac0c5eb"
+  },
+  {
+    "index": 119,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt1/train/episode_12.hdf5",
+      "put_candy_in_bag",
+      50,
+      474,
+      611190000
+    ],
+    "split": "test",
+    "sha": "4cd03ca5af544e26860049276294f403ae87c537cc5e1e8189a500a6597a32a1"
+  },
+  {
+    "index": 167,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_19.hdf5",
+      "put_purple_eggplant_on_plate",
+      50,
+      99,
+      611670000
+    ],
+    "split": "test",
+    "sha": "259d6167894bdb9a715788a5bd93b483e4fd8276cfeffcb83afb41612adb853f"
+  },
+  {
+    "index": 36,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_24.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      25,
+      49,
+      610360000
+    ],
+    "split": "test",
+    "sha": "a97c18ff9d6893b103c37a581a23f153dff1da79ae00bca686b2e16d5c85b39c"
+  },
+  {
+    "index": 77,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt1/train/episode_1.hdf5",
+      "put_candies_in_bowl",
+      50,
+      474,
+      610770000
+    ],
+    "split": "test",
+    "sha": "4605330a8c09ce8ee474b05e26b403e3e9bf41f01601c3774894a291250f3c74"
+  },
+  {
+    "index": 120,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt1/train/episode_19.hdf5",
+      "put_candy_in_bag",
+      75,
+      711,
+      611200000
+    ],
+    "split": "test",
+    "sha": "e7efd887dd988573e0440c16a6dfa36e6841af4a4d985560455dbebc487d79ac"
+  },
+  {
+    "index": 168,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_35.hdf5",
+      "put_purple_eggplant_on_plate",
+      75,
+      149,
+      611680000
+    ],
+    "split": "test",
+    "sha": "1d38ace40690bbdfea190991997cf15b43c85abc21014348f959883862bf1f00"
+  },
+  {
+    "index": 37,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_14.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      50,
+      99,
+      610370000
+    ],
+    "split": "test",
+    "sha": "c051a1d891726c5df433c38c6e5ebd2580031bf1e4d2dae94b5d6cf98803bb3d"
+  },
+  {
+    "index": 78,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_0.hdf5",
+      "put_candies_in_bowl",
+      75,
+      711,
+      610780000
+    ],
+    "split": "test",
+    "sha": "b96803fc74fc849ef1865982dc7c70b9949548421093d7a3a4746ab1acb61a35"
+  },
+  {
+    "index": 121,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt1/train/episode_14.hdf5",
+      "put_candy_in_bag",
+      25,
+      237,
+      611210000
+    ],
+    "split": "test",
+    "sha": "aa8f3f097324692b1db993d105a3a7e99a0a64132376f584c82839e44c197bc0"
+  },
+  {
+    "index": 169,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_15.hdf5",
+      "put_purple_eggplant_on_plate",
+      25,
+      49,
+      611690000
+    ],
+    "split": "test",
+    "sha": "f3b537ae433b95872c5c6e8762a43873a2ac01410e8684edba2e79456ff9fd0b"
+  },
+  {
+    "index": 38,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_20.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      75,
+      149,
+      610380000
+    ],
+    "split": "test",
+    "sha": "d87d8db0490ebe22d9c5a92658556211c59ce33501e68a5c76707c743b32326a"
+  },
+  {
+    "index": 79,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_16.hdf5",
+      "put_candies_in_bowl",
+      25,
+      237,
+      610790000
+    ],
+    "split": "test",
+    "sha": "7a39a6df07508b1818d3c90a9ee0b8349f36856b649a0433c22857050203980a"
+  },
+  {
+    "index": 123,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt1/train/episode_7.hdf5",
+      "put_candy_in_bag",
+      75,
+      711,
+      611230000
+    ],
+    "split": "test",
+    "sha": "369a1cbeecab0d8d5a0cacb3e8da568d3ef4514d18b1f6d75945e83941dfdc43"
+  },
+  {
+    "index": 170,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_5.hdf5",
+      "put_purple_eggplant_on_plate",
+      50,
+      99,
+      611700000
+    ],
+    "split": "test",
+    "sha": "690d14230ba11e820f74fa6b319dcbf131ed29e3d6f699202a2ebe7f78812079"
+  },
+  {
+    "index": 39,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_5.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      25,
+      49,
+      610390000
+    ],
+    "split": "test",
+    "sha": "7428c1069329bc06004831e8075724ab686ec21ee3a2919fa6b225293201ff9b"
+  },
+  {
+    "index": 80,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt3/train/episode_7.hdf5",
+      "put_candies_in_bowl",
+      50,
+      474,
+      610800000
+    ],
+    "split": "test",
+    "sha": "29b04ed0e988b50bb99d339488d149520794691c87aa11716bba96263c6c805f"
+  },
+  {
+    "index": 124,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt1/train/episode_11.hdf5",
+      "put_candy_in_bag",
+      25,
+      237,
+      611240000
+    ],
+    "split": "test",
+    "sha": "cad6f09a5371eaa075e4065224f1f0b0a464888e206f2c5b96a2b46f05b82457"
+  },
+  {
+    "index": 171,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_39.hdf5",
+      "put_purple_eggplant_on_plate",
+      75,
+      149,
+      611710000
+    ],
+    "split": "test",
+    "sha": "2213fd7a67a2ef437861c50cd7bab29f7f785eb2ae9c3f8fa6ca49ccaf598ce2"
+  },
+  {
+    "index": 40,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_11.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      50,
+      99,
+      610400000
+    ],
+    "split": "test",
+    "sha": "850ccfec70e4db4251c42f63d1a6bd212337060ce1919d0258112e635524bb6d"
+  },
+  {
+    "index": 81,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_8.hdf5",
+      "put_candies_in_bowl",
+      75,
+      711,
+      610810000
+    ],
+    "split": "test",
+    "sha": "3d600e71338d4a1791118cdc4087b5a78ba9899f5f53b3b8ac782ffd557d3e2d"
+  },
+  {
+    "index": 125,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_15.hdf5",
+      "put_candy_in_bag",
+      50,
+      474,
+      611250000
+    ],
+    "split": "test",
+    "sha": "f284f86598229e0700dd4d1774e6c7cc6a66e5a9e322e41141496446ff3f5bee"
+  },
+  {
+    "index": 172,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_33.hdf5",
+      "put_purple_eggplant_on_plate",
+      25,
+      49,
+      611720000
+    ],
+    "split": "test",
+    "sha": "133f44ef849dfd17cdb86fd417375b10b071283ea6669c52e4aa110f145e861b"
+  },
+  {
+    "index": 41,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_25.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      75,
+      149,
+      610410000
+    ],
+    "split": "test",
+    "sha": "5d960b6ed62bcd1f5e021acbdf6393ead89e4e02e7db996746f4c2804eac3cc0"
+  },
+  {
+    "index": 82,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_24.hdf5",
+      "put_candies_in_bowl",
+      25,
+      237,
+      610820000
+    ],
+    "split": "test",
+    "sha": "a356a678144f4dbcf11b01e1e0c466c7c964ee7489a59e64b0345baac14b7623"
+  },
+  {
+    "index": 126,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_20.hdf5",
+      "put_candy_in_bag",
+      75,
+      711,
+      611260000
+    ],
+    "split": "test",
+    "sha": "2eef9571bd8cdbdfa600343fae2800e37e5cc13aea62cf1a24109a2844a54310"
+  },
+  {
+    "index": 173,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_1.hdf5",
+      "put_purple_eggplant_on_plate",
+      50,
+      99,
+      611730000
+    ],
+    "split": "test",
+    "sha": "b6ccd5f2eb49c7563f81ef3b492c9aa0fe60909a93a80cd0431d4660ac99ef49"
+  },
+  {
+    "index": 42,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_1.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      25,
+      49,
+      610420000
+    ],
+    "split": "test",
+    "sha": "d611217ce57e32251a4a38b4d565bb91882258ec79a054a376cf883fc8273b30"
+  },
+  {
+    "index": 83,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt3/train/episode_4.hdf5",
+      "put_candies_in_bowl",
+      50,
+      474,
+      610830000
+    ],
+    "split": "test",
+    "sha": "a982cacb5382215f51c3e59117d5494023b7f14bb4ff0759f4eb38d5f75ec2f1"
+  },
+  {
+    "index": 127,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_0.hdf5",
+      "put_candy_in_bag",
+      25,
+      237,
+      611270000
+    ],
+    "split": "test",
+    "sha": "8f9d590ba6537b245d27bfa9124f73cb7fa9715f910bf1d69bc88ac3772c300b"
+  },
+  {
+    "index": 174,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_12.hdf5",
+      "put_purple_eggplant_on_plate",
+      75,
+      149,
+      611740000
+    ],
+    "split": "test",
+    "sha": "2def9d5104dd27a45f4aed106a43685be8fa593cf32bf66e1aef5ba905d26672"
+  },
+  {
+    "index": 43,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_22.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      50,
+      99,
+      610430000
+    ],
+    "split": "test",
+    "sha": "e08c0f1f361e5321ae7c696e1ad2f4977be9f36b22143ccde812a83742774f15"
+  },
+  {
+    "index": 84,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_18.hdf5",
+      "put_candies_in_bowl",
+      75,
+      711,
+      610840000
+    ],
+    "split": "test",
+    "sha": "faba7fa838a836c1dad4346e0910be4dc3562448b6c198960396d58c22c17822"
+  },
+  {
+    "index": 128,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_21.hdf5",
+      "put_candy_in_bag",
+      50,
+      474,
+      611280000
+    ],
+    "split": "test",
+    "sha": "d25fce3f2953d55df0fef91f1efab5338c14bca250cee86094b90f5892274d5c"
+  },
+  {
+    "index": 176,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_25.hdf5",
+      "put_purple_eggplant_on_plate",
+      50,
+      99,
+      611760000
+    ],
+    "split": "test",
+    "sha": "baff3ed4bacd05be54a6075453dbf9ed573ab1cc81c3b0850f388ae726f16b61"
+  },
+  {
+    "index": 44,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_13.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      75,
+      149,
+      610440000
+    ],
+    "split": "test",
+    "sha": "543a1817ed0262cb0ad0d88e3f166a11c814de3b043235081f30b4d597f3f909"
+  },
+  {
+    "index": 85,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt3/train/episode_1.hdf5",
+      "put_candies_in_bowl",
+      25,
+      237,
+      610850000
+    ],
+    "split": "test",
+    "sha": "187b631d5f32f004cd26a2b3be229e5f23ff138883667b1bad307a03e92990a2"
+  },
+  {
+    "index": 129,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_6.hdf5",
+      "put_candy_in_bag",
+      75,
+      711,
+      611290000
+    ],
+    "split": "test",
+    "sha": "57d8cb5a36d493fb117c7f3acf99bcb27560c2bbf13e322d60ed2508503cdad6"
+  },
+  {
+    "index": 177,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_22.hdf5",
+      "put_purple_eggplant_on_plate",
+      75,
+      149,
+      611770000
+    ],
+    "split": "test",
+    "sha": "bbf2e645b017e5f569f824bdd2a61aa2f87e2b56f521c0b77fdbc6b10d5fd090"
+  },
+  {
+    "index": 45,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_15.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      25,
+      49,
+      610450000
+    ],
+    "split": "test",
+    "sha": "09057eff03d219239363380c96d1f6f080f90492f69636bf818cf33c83ef3976"
+  },
+  {
+    "index": 86,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_22.hdf5",
+      "put_candies_in_bowl",
+      50,
+      474,
+      610860000
+    ],
+    "split": "test",
+    "sha": "bf649b180ecb8fea0259658f914ac87820fc8dd1645193e7ef5b19720b7846de"
+  },
+  {
+    "index": 130,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_3.hdf5",
+      "put_candy_in_bag",
+      25,
+      237,
+      611300000
+    ],
+    "split": "test",
+    "sha": "33fdb0ffedbf392b151e59cefe3cd78f589b8e84880653c6fb3e0819138ee013"
+  },
+  {
+    "index": 178,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_16.hdf5",
+      "put_purple_eggplant_on_plate",
+      25,
+      49,
+      611780000
+    ],
+    "split": "test",
+    "sha": "029d2b23a4b0394b2bf03e80850a2a8ea46c2b5abf1e4f6e1eb2d4cd38a9a1af"
+  },
+  {
+    "index": 47,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_34.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      75,
+      149,
+      610470000
+    ],
+    "split": "test",
+    "sha": "71933512644e3fd20c50b5130bee66b62e312099a4438f24505f06799a642dbd"
+  },
+  {
+    "index": 87,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_2.hdf5",
+      "put_candies_in_bowl",
+      75,
+      711,
+      610870000
+    ],
+    "split": "test",
+    "sha": "d933e2401730bcc7869fc6a83971d8b92356888bb52533266a45dc9fbf4d9aec"
+  },
+  {
+    "index": 131,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt1/train/episode_16.hdf5",
+      "put_candy_in_bag",
+      50,
+      474,
+      611310000
+    ],
+    "split": "test",
+    "sha": "764d494110a1574587d4c911e27b4b69f2a20fa9e856ed5b967974788841c499"
+  },
+  {
+    "index": 179,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_4.hdf5",
+      "put_purple_eggplant_on_plate",
+      50,
+      99,
+      611790000
+    ],
+    "split": "test",
+    "sha": "42a5cab2375789a6eadd89bf83260617d3ae496efed4637b84bc4bf9e89abc9b"
+  },
+  {
+    "index": 48,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_10.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      25,
+      49,
+      610480000
+    ],
+    "split": "test",
+    "sha": "2c8f7cf381118c5ea2dfdc89712b3d3b8daaf25f990a26d2bdd8aa7495db30d0"
+  },
+  {
+    "index": 88,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_3.hdf5",
+      "put_candies_in_bowl",
+      25,
+      237,
+      610880000
+    ],
+    "split": "test",
+    "sha": "a403fc5141dcc0f6a9768fefb7a26b5c1fdbb714b068f1714f6afe5dc4a2ae94"
+  },
+  {
+    "index": 132,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_13.hdf5",
+      "put_candy_in_bag",
+      75,
+      711,
+      611320000
+    ],
+    "split": "test",
+    "sha": "f9a1641b456651eb3252e67ff20567f43413169ce074bb6ce46381cad7c1d870"
+  },
+  {
+    "index": 180,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_21.hdf5",
+      "put_purple_eggplant_on_plate",
+      75,
+      149,
+      611800000
+    ],
+    "split": "test",
+    "sha": "585592c8f7299f5329b2280fdd5a0306261ac6adbb47df34ccca2e25b7ce6584"
+  },
+  {
+    "index": 49,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_12.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      50,
+      99,
+      610490000
+    ],
+    "split": "test",
+    "sha": "68cb2f42e0c3b9c82a200e5ccf3b2a1974e26154946d1e64423536abc920752c"
+  },
+  {
+    "index": 89,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt1/train/episode_3.hdf5",
+      "put_candies_in_bowl",
+      50,
+      474,
+      610890000
+    ],
+    "split": "test",
+    "sha": "206b72a6034bff943fecd391671ee70b6516626137f674f8621234d15d80b1ea"
+  },
+  {
+    "index": 133,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_22.hdf5",
+      "put_candy_in_bag",
+      25,
+      237,
+      611330000
+    ],
+    "split": "test",
+    "sha": "490f8d925fff4e19005d8130d320265e8eacbcaa9a1ec0a2f37689ae9785b065"
+  },
+  {
+    "index": 181,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_27.hdf5",
+      "put_purple_eggplant_on_plate",
+      25,
+      49,
+      611810000
+    ],
+    "split": "test",
+    "sha": "2ebf6809a106e1128eca12b938bb13ab41013bb3ca86318bd06bfdf7c09497bc"
+  },
+  {
+    "index": 51,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_39.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      25,
+      49,
+      610510000
+    ],
+    "split": "test",
+    "sha": "c79e25da0d17c45007d97ef8521ef392e65ab9f8eeb11d7852312716e8caa155"
+  },
+  {
+    "index": 90,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt1/train/episode_5.hdf5",
+      "put_candies_in_bowl",
+      75,
+      711,
+      610900000
+    ],
+    "split": "test",
+    "sha": "07611f94e95c87b2d8383ace00d20ecb8044786c6d2e81be4febd5df6cf0604f"
+  },
+  {
+    "index": 136,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_11.hdf5",
+      "put_candy_in_bag",
+      25,
+      237,
+      611360000
+    ],
+    "split": "test",
+    "sha": "6c9bd052eb0a1acede3621c5194ed7fc07b3a75e89fadc9f4e22b4a1c237cce9"
+  },
+  {
+    "index": 182,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_24.hdf5",
+      "put_purple_eggplant_on_plate",
+      50,
+      99,
+      611820000
+    ],
+    "split": "test",
+    "sha": "05d4dafcecc14becadf32fe48a37f0f0c4984da664280552f4ef1181eda96e28"
+  },
+  {
+    "index": 53,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_2.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      75,
+      149,
+      610530000
+    ],
+    "split": "test",
+    "sha": "3dcf5332f7adb0036e3ef7eaba0f8d9a902f942f8aed7d376c75956fae12369e"
+  },
+  {
+    "index": 91,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_5.hdf5",
+      "put_candies_in_bowl",
+      25,
+      237,
+      610910000
+    ],
+    "split": "test",
+    "sha": "e5413d181a9ec5f70a96cc77ea78861c29fe06a3d334f942d1d1262af76e31a8"
+  },
+  {
+    "index": 137,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_9.hdf5",
+      "put_candy_in_bag",
+      50,
+      474,
+      611370000
+    ],
+    "split": "test",
+    "sha": "9a422b29f58ea1dd08964f3539adea29c0590eef5bfac9560ccf9c24203b493d"
+  },
+  {
+    "index": 183,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_0.hdf5",
+      "put_purple_eggplant_on_plate",
+      75,
+      149,
+      611830000
+    ],
+    "split": "test",
+    "sha": "d62f2217f21560d88585df81b6449193879398f387f8f1b7e88e7e87b9f71ab5"
+  },
+  {
+    "index": 54,
+    "job": [
+      "preprocessed/put_brown_chicken_wing_on_plate_demos_250_steps_each/train/episode_18.hdf5",
+      "put_brown_chicken_wing_on_plate",
+      25,
+      49,
+      610540000
+    ],
+    "split": "test",
+    "sha": "9330f0445754c226acb6aafe44ef121b2b275f10e82c257a0ea424dac069c2b4"
+  },
+  {
+    "index": 92,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt3/train/episode_3.hdf5",
+      "put_candies_in_bowl",
+      50,
+      474,
+      610920000
+    ],
+    "split": "test",
+    "sha": "822651d45c510c0995c4faec3f41ae9997f6c8082cfe80453469112a59af705f"
+  },
+  {
+    "index": 138,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_10.hdf5",
+      "put_candy_in_bag",
+      75,
+      711,
+      611380000
+    ],
+    "split": "test",
+    "sha": "3d02b30473fbcb2d2cf4857f8e18b25b7a3f4d4ad949d7e9baea7816805dbaed"
+  },
+  {
+    "index": 184,
+    "job": [
+      "preprocessed/put_purple_eggplant_on_plate_demos_250_steps_each/train/episode_30.hdf5",
+      "put_purple_eggplant_on_plate",
+      25,
+      49,
+      611840000
+    ],
+    "split": "test",
+    "sha": "2339b75c6540a1972b141fac6527314d45e724775ceef6268c468aad48dab622"
+  },
+  {
+    "index": 93,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt3/train/episode_0.hdf5",
+      "put_candies_in_bowl",
+      75,
+      711,
+      610930000
+    ],
+    "split": "test",
+    "sha": "0d6192a24a6d82f173334523d870c8f79447309bd1f83d1c54e07ecd6cddf3fa"
+  },
+  {
+    "index": 140,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_16.hdf5",
+      "put_candy_in_bag",
+      50,
+      474,
+      611400000
+    ],
+    "split": "test",
+    "sha": "188bc150ef462410131c134f8f3f2e8215f96ea0711df4361ef790a5830d9655"
+  },
+  {
+    "index": 94,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_20.hdf5",
+      "put_candies_in_bowl",
+      25,
+      237,
+      610940000
+    ],
+    "split": "test",
+    "sha": "95b808d23078d1144680cd0094d25b78a7717285107fe7cff24ff102b3a65159"
+  },
+  {
+    "index": 141,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt1/train/episode_2.hdf5",
+      "put_candy_in_bag",
+      75,
+      711,
+      611410000
+    ],
+    "split": "test",
+    "sha": "150f08cfe757846d96fa2bf6f6b7f959a21930ac9ed25f13bf02ec38ace8a335"
+  },
+  {
+    "index": 95,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt1/train/episode_4.hdf5",
+      "put_candies_in_bowl",
+      50,
+      474,
+      610950000
+    ],
+    "split": "test",
+    "sha": "2e8c55e8ad928f1f89ab42d08722b54c1af0804edb2e2b7eecf0bf6310e23186"
+  },
+  {
+    "index": 142,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt1/train/episode_13.hdf5",
+      "put_candy_in_bag",
+      25,
+      237,
+      611420000
+    ],
+    "split": "test",
+    "sha": "e8374089a5897f2f60c5c3611b3778f7bfc7d2a829e11ee8dd437d5404bdd17d"
+  },
+  {
+    "index": 96,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt3/train/episode_2.hdf5",
+      "put_candies_in_bowl",
+      75,
+      711,
+      610960000
+    ],
+    "split": "test",
+    "sha": "751d17fb1eb10b4d3ba8012f180e14ef4633fce348c5aed4d9c7066f4cd327f3"
+  },
+  {
+    "index": 143,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_5.hdf5",
+      "put_candy_in_bag",
+      50,
+      474,
+      611430000
+    ],
+    "split": "test",
+    "sha": "597f71efa1796042276f09440f39b23d6e6bce9a6c4b7932fab98dbb8f482009"
+  },
+  {
+    "index": 97,
+    "job": [
+      "preprocessed/put_candies_in_bowl_demos_1000_steps_each_pt2/train/episode_10.hdf5",
+      "put_candies_in_bowl",
+      25,
+      237,
+      610970000
+    ],
+    "split": "test",
+    "sha": "472d36cd6751451d30bfa8956fe313b05ef44fd9c36973edd7f9da7eac7d3941"
+  },
+  {
+    "index": 144,
+    "job": [
+      "preprocessed/put_candy_in_bag_demos_1000_steps_each_pt2/train/episode_23.hdf5",
+      "put_candy_in_bag",
+      75,
+      711,
+      611440000
+    ],
+    "split": "test",
+    "sha": "9cbd859e3afe05da418ee4803e5d293586c28d654dd2387ab5838cd29f5966be"
+  }
+]

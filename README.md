@@ -18,6 +18,7 @@ The archive is organized by course and then by executable unit. Each `src/` dire
 | CSE465 | doYOLOngo | [Local archive](CSE465-mobile-computing/doYOLOngo/) | [Overview](https://jeonghoonpark.com/project/doYOLOngo) |
 | CSE465 | UbiClaw | [Local archive](CSE465-mobile-computing/UbiClaw/) | [Overview](https://jeonghoonpark.com/project/ubiclaw) |
 | CSE469 | CosmicMiner Robotics | [Local archive](CSE469-robotics/cosmic-miner/) | [Overview](https://jeonghoonpark.com/project/cosmicminer-robotics) |
+| AI502 | DynaLite | [Local archive](AI502-principles-of-deep-learning/DynaLite/) | [Final report](AI502-principles-of-deep-learning/DynaLite/final_report.pdf) |
 
 ## Course Index
 
@@ -36,3 +37,4 @@ The archive is organized by course and then by executable unit. Each `src/` dire
 | [CSE468](CSE468-information-visualization/) | Information Visualization | D3 assignments, exercises, and exam work |
 | [CSE469](CSE469-robotics/) | Introduction to Robotics | Three Unity robotics projects |
 | [CSE472](CSE472-computer-vision/) | Computer Vision | Bag-of-Words, CNN, and vision assignments |
+| [AI502](AI502-principles-of-deep-learning/) | Principles of Deep Learning | DynaLite · Efficient robot planning with Cosmos Policy |
