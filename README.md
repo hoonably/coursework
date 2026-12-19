@@ -1,42 +1,61 @@
-# CSE Archive
+# UNIST Coursework
 
-Selected coursework, implementations, and technical reports from the Computer Science and Engineering program at UNIST.
+Notes, assignments, and projects from my undergraduate and graduate coursework at UNIST, spanning computer science, engineering, and AI.
 
-The archive is organized by course and then by project. Most projects keep their runnable workspace in `src/`. DynaLite and DeltaAgents retain their standalone layouts so their reproduction commands work inside the archive.
+[Selected projects](#selected-projects) · [Graduate courses](#graduate-courses) · [Undergraduate courses](#undergraduate-courses)
 
-## Selected Work
+## Selected projects
 
-| Course | Project | Repository | Project page |
-|---|---|---|---|
-| CSE311 | Pintos | [External repository](https://github.com/hoonably/pintos) | [Overview](https://jeonghoonpark.com/project/pintos) |
-| CSE331 | Sorting Algorithm Benchmark | [Local archive](CSE331-algorithms/SortingAlgorithm/) | [Overview](https://jeonghoonpark.com/project/sorting-algorithm) |
-| CSE331 | Traveling Salesman Solver | [Local archive](CSE331-algorithms/TravelingSalesman/) | [Overview](https://jeonghoonpark.com/project/traveling-salesman) |
-| CSE363 | SKiP | [External repository](https://github.com/hoonably/SKiP) | [Overview](https://jeonghoonpark.com/project/skip) |
-| CSE402 | ConstraintRAG | [Local archive](CSE402-natural-language-processing/ConstraintRAG/) | [Overview](https://jeonghoonpark.com/project/constraint-rag) |
-| CSE403 | PIGG | [Local archive](CSE403-deep-learning/PIGG/) | [Overview](https://jeonghoonpark.com/project/pigg) |
-| CSE465 | HARmony | [Local archive](CSE465-mobile-computing/HARmony/) | [Overview](https://jeonghoonpark.com/project/harmony) |
-| CSE465 | doYOLOngo | [Local archive](CSE465-mobile-computing/doYOLOngo/) | [Overview](https://jeonghoonpark.com/project/doYOLOngo) |
-| CSE465 | UbiClaw | [Local archive](CSE465-mobile-computing/UbiClaw/) | [Overview](https://jeonghoonpark.com/project/ubiclaw) |
-| CSE469 | CosmicMiner Robotics | [Local archive](CSE469-robotics/cosmic-miner/) | [Overview](https://jeonghoonpark.com/project/cosmicminer-robotics) |
-| CSE524 | DeltaAgents | [Local archive](CSE524–advanced-software-engineering/DeltaAgents/) | [Final report](CSE524–advanced-software-engineering/DeltaAgents/publication/DeltaAgents-Report.pdf) |
-| AI502 | DynaLite | [Local archive](AI502-principles-of-deep-learning/DynaLite/) | [Final report](AI502-principles-of-deep-learning/DynaLite/publication/DynaLite-Final.pdf) |
+### [DynaLite](AI502-principles-of-deep-learning/DynaLite/) · AI502
 
-## Course Index
+How many denoising steps does a robot need to choose its next action? On 500 matched RoboCasa starts, reducing Cosmos Policy's denoising calls from 224 to 96 per decision brought median planning time from **2.80 s to 1.55 s**. The reduced planner succeeded on 304 starts, compared with 306 for the full planner.
 
-| Course | Subject | Archive |
-|---|---|---|
-| [CSE221](CSE221-data-structures/) | Data Structures | Five C++ assignments and exam notes |
-| [CSE261](CSE261-computer-architecture/) | Computer Architecture | Summaries and practice material |
-| [CSE271](CSE271-programming-languages/) | Principles of Programming Languages | Interpreters, evaluation strategies, and type systems |
-| [CSE303](CSE303-basic-math-for-ai/) | Basic Mathematics for AI | Bandits, numerical optimization, and exam notes |
-| [CSE311](CSE311-operating-systems/) | Operating Systems | Pintos documents and course summaries |
-| [CSE331](CSE331-algorithms/) | Algorithms | Sorting benchmarks, TSP solvers, and notes |
-| [CSE363](CSE363-machine-learning/) | Machine Learning | Four assignments and the external SKiP project |
-| [CSE402](CSE402-natural-language-processing/) | Natural Language Processing | Language-model assignments and ConstraintRAG |
-| [CSE403](CSE403-deep-learning/) | Deep Learning | Personalized GUI grounding and quiz material |
-| [CSE465](CSE465-mobile-computing/) | Mobile Computing | Three on-device and systems projects |
-| [CSE468](CSE468-information-visualization/) | Information Visualization | D3 assignments, exercises, and exam work |
-| [CSE469](CSE469-robotics/) | Introduction to Robotics | Three Unity robotics projects |
-| [CSE472](CSE472-computer-vision/) | Computer Vision | Bag-of-Words, CNN, and vision assignments |
-| [CSE524](CSE524–advanced-software-engineering/) | Advanced Software Engineering | DeltaAgents · LLM-enhanced commit-aware mutation testing |
-| [AI502](AI502-principles-of-deep-learning/) | Principles of Deep Learning | DynaLite · Efficient robot planning with Cosmos Policy |
+[Final report](AI502-principles-of-deep-learning/DynaLite/publication/DynaLite-Final.pdf) · [Slides](AI502-principles-of-deep-learning/DynaLite/publication/DynaLite-Slides.pdf)
+
+### [DeltaAgents](CSE524%E2%80%93advanced-software-engineering/DeltaAgents/) · CSE524
+
+Which tests and mutants should run after a code change? DeltaAgents ranks candidate pairs and adapts its choices based on test outcomes. Across 20 commits, its best-performing configuration detected **40 of 59** known commit-relevant mutants under the same execution budget as the baselines.
+
+[Final report](CSE524%E2%80%93advanced-software-engineering/DeltaAgents/publication/DeltaAgents-Report.pdf) · [Reproduction guide](CSE524%E2%80%93advanced-software-engineering/DeltaAgents/reproduction/README.md)
+
+### More projects
+
+| Project | Focus | Project page |
+| --- | --- | --- |
+| [ConstraintRAG](CSE402-natural-language-processing/ConstraintRAG/) · CSE402 | Reranking retrieved passages by the constraints they satisfy | [Overview](https://jeonghoonpark.com/project/constraint-rag) |
+| [PIGG](CSE403-deep-learning/PIGG/) · CSE403 | Personalizing Qwen3-VL to locate click targets in GUIs | [Overview](https://jeonghoonpark.com/project/pigg) |
+| [UbiClaw](CSE465-mobile-computing/UbiClaw/) · CSE465 | Throttling local LLM inference to protect foreground responsiveness on macOS | [Overview](https://jeonghoonpark.com/project/ubiclaw) |
+| [HARmony](CSE465-mobile-computing/HARmony/) · CSE465 | Real-time activity recognition from iPhone motion sensors | [Overview](https://jeonghoonpark.com/project/harmony) |
+| [doYOLOngo](CSE465-mobile-computing/doYOLOngo/) · CSE465 | Voice-directed object detection on iOS | [Overview](https://jeonghoonpark.com/project/doYOLOngo) |
+| [CosmicMiner Robotics](CSE469-robotics/cosmic-miner/) · CSE469 | Rocket control, waypoint navigation, and multi-drone exploration in Unity | [Overview](https://jeonghoonpark.com/project/cosmicminer-robotics) |
+| [SKiP](https://github.com/hoonably/SKiP) · CSE363 | An SVM classifier with k-nearest-neighbor weighting for noisy data | [Overview](https://jeonghoonpark.com/project/skip) |
+| [Pintos](https://github.com/hoonably/pintos) · CSE311 | Threads, user programs, virtual memory, and file systems in a teaching kernel | [Overview](https://jeonghoonpark.com/project/pintos) |
+| [Sorting Algorithm Benchmark](CSE331-algorithms/SortingAlgorithm/) · CSE331 | Comparing 13 C++ sorting variants across input distributions | [Overview](https://jeonghoonpark.com/project/sorting-algorithm) |
+| [Traveling Salesman Solver](CSE331-algorithms/TravelingSalesman/) · CSE331 | Comparing exact and heuristic solvers on Euclidean instances | [Overview](https://jeonghoonpark.com/project/traveling-salesman) |
+
+## Course index
+
+### Graduate courses
+
+| Course | Materials |
+| --- | --- |
+| [AI502 · Principles of Deep Learning](AI502-principles-of-deep-learning/) | DynaLite experiments, results, and final report |
+| [CSE524 · Advanced Software Engineering](CSE524%E2%80%93advanced-software-engineering/) | DeltaAgents implementation, evaluation, and reproduction guide |
+
+### Undergraduate courses
+
+| Course | Materials |
+| --- | --- |
+| [CSE221 · Data Structures](CSE221-data-structures/) | Five C++ assignments and exam notes |
+| [CSE261 · Computer Architecture](CSE261-computer-architecture/) | Summaries and practice material |
+| [CSE271 · Principles of Programming Languages](CSE271-programming-languages/) | Interpreters, evaluation strategies, and type systems |
+| [CSE303 · Basic Mathematics for AI](CSE303-basic-math-for-ai/) | Bandits, numerical optimization, and exam notes |
+| [CSE311 · Operating Systems](CSE311-operating-systems/) | Pintos design documents and exam summaries |
+| [CSE331 · Algorithms](CSE331-algorithms/) | Sorting benchmarks, traveling salesman solvers, and notes |
+| [CSE363 · Machine Learning](CSE363-machine-learning/) | Four assignments and the SKiP project |
+| [CSE402 · Natural Language Processing](CSE402-natural-language-processing/) | Language modeling assignments and ConstraintRAG |
+| [CSE403 · Deep Learning](CSE403-deep-learning/) | PIGG and quiz material |
+| [CSE465 · Mobile Computing](CSE465-mobile-computing/) | HARmony, doYOLOngo, and UbiClaw |
+| [CSE468 · Information Visualization](CSE468-information-visualization/) | D3 assignments, exercises, and exam work |
+| [CSE469 · Introduction to Robotics](CSE469-robotics/) | Three CosmicMiner projects in Unity |
+| [CSE472 · Computer Vision](CSE472-computer-vision/) | Bag-of-visual-words and CNN assignments |
