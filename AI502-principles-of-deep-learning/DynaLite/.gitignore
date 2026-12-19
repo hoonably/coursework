@@ -9,7 +9,8 @@ runs/
 
 # Downloaded dependencies and research assets
 third_party/
-data/
+/data/*
+!/data/aloha/
 datasets/
 models/
 checkpoints/
@@ -23,8 +24,6 @@ checkpoints/
 .env.*
 .DS_Store
 
-# Paper figure inputs are checked in.
-!report/final/figure/data/
-!report/final/figure/data/**
+/results/report-build/
 *.part
 *.pyc

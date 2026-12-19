@@ -6,7 +6,9 @@
 **Jeonghoon Park**<br>
 UNIST · CSE465
 
-[Report](report.pdf) · [Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
+[![Report (PDF)](https://img.shields.io/badge/Report-PDF-285E59?style=flat-square)](docs/report.pdf)
+
+[Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
 
 </div>
 
@@ -22,14 +24,14 @@ https://github.com/user-attachments/assets/8f2721d0-d26c-4be7-a1b5-bb688907dcb5
 - Live charts expose raw signals and classifier behavior on the device.
 
 <p align="center">
-  <img src="figures/raw_signals_group1.png" alt="Raw motion signals for still, walking, and running" width="49%">
-  <img src="figures/raw_signals_group2.png" alt="Raw motion signals for stairs up, stairs down, and moonwalk" width="49%">
+  <img src="docs/figures/raw_signals_group1.png" alt="Raw motion signals for still, walking, and running" width="49%">
+  <img src="docs/figures/raw_signals_group2.png" alt="Raw motion signals for stairs up, stairs down, and moonwalk" width="49%">
 </p>
 
 *Accelerometer and gyroscope traces for each of the six activities.*
 
 <p align="center">
-  <a href="report.pdf#page=5"><img src="figures/ios-screens.png" width="560" alt="HARmony on iPhone, showing live motion signals, collection controls, and activity recognition"></a>
+  <a href="docs/report.pdf#page=5"><img src="docs/figures/ios-screens.png" width="560" alt="HARmony on iPhone, showing live motion signals, collection controls, and activity recognition"></a>
 </p>
 
 *The iPhone app records labeled sensor data and shows live signals alongside its current activity prediction.*
@@ -46,7 +48,7 @@ https://github.com/user-attachments/assets/8f2721d0-d26c-4be7-a1b5-bb688907dcb5
 | Moonwalk | 0.57 | 0.74 |
 | **Overall accuracy** | **82.54%** | **84.23%** |
 
-The app uses the shorter window for more responsive updates. The test recordings were held apart from threshold tuning. [Report, Table 1](report.pdf#page=4)
+The app uses the shorter window for more responsive updates. The test recordings were held apart from threshold tuning. [Report, Table 1](docs/report.pdf#page=4)
 
 The project placed first in the course evaluation.
 
@@ -65,7 +67,7 @@ uv run --no-project --with pandas --with numpy --with matplotlib --with seaborn 
 | Goal | Entry point |
 | --- | --- |
 | Inspect activity recognition on device | [Motion capture](src/HARmony/MotionManager.swift) · [Activity classifier](src/HARmony/ActivityClassifier.swift) |
-| Inspect the offline comparison | [Analysis script](src/analysis/analysis.py) · [Archived results](src/analysis/results/) |
+| Inspect the offline comparison | [Analysis script](src/analysis/analysis.py) · [Archived results](results/evaluation/) |
 
 ## Citation
 
@@ -75,6 +77,6 @@ uv run --no-project --with pandas --with numpy --with matplotlib --with seaborn 
   author       = {Park, Jeonghoon},
   institution  = {Ulsan National Institute of Science and Technology},
   year         = {2026},
-  url          = {https://github.com/hoonably/coursework/blob/main/CSE465-mobile-computing/HARmony/report.pdf}
+  url          = {https://github.com/hoonably/coursework/blob/main/CSE465-mobile-computing/HARmony/docs/report.pdf}
 }
 ```

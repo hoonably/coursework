@@ -1,3 +1,4 @@
+from config import RESULTS_ROOT
 """
 Qwen3-VL Vanilla Evaluation Script
 Evaluate zero-shot performance of the vanilla Qwen3-VL model on specified users.
@@ -16,7 +17,7 @@ from scripts.eval_qwen3 import eval_user
 def vanilla_eval(user_list):
     """Evaluate vanilla Qwen3-VL on specified users"""
     for i in user_list:
-        save_root = f"./eval_results/qwen3_vanilla/user_{i}"
+        save_root = f"{RESULTS_ROOT}/eval_results/qwen3_vanilla/user_{i}"
         result = eval_user("Qwen/Qwen3-VL-8B-Instruct", [i], save_root, is_lora=False)
         print(f'===== User {i} =====')
         print(result)

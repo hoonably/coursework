@@ -3,8 +3,7 @@ from pathlib import Path
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-SOURCE_ROOT = PROJECT_ROOT / "src"
-OUTPUT_FILE = SOURCE_ROOT / "input" / "stability" / "stability_1000.txt"
+OUTPUT_FILE = PROJECT_ROOT / "data" / "stability" / "stability_1000.txt"
 
 def generate_stability_input(n):
     data = []

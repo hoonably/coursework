@@ -26,6 +26,6 @@ xcuserdata/
 *.~
 
 # Analysis artifacts
-src/analysis/processed_features/
+/results/processed_features/
 src/analysis/analysis_results/
-src/analysis/expanded_features/
+/results/expanded_features/

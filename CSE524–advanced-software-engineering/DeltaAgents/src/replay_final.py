@@ -9,7 +9,7 @@ from tempfile import TemporaryDirectory
 
 
 def replay(bundle, script, variable, output, *args):
-    source = Path("src") / bundle
+    source = Path("results") / bundle
     with TemporaryDirectory() as tmp:
         with tarfile.open(source / "runs.tar.gz") as archive:
             archive.extractall(tmp, filter="data")

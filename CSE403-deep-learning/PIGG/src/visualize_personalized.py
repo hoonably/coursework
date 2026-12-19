@@ -21,6 +21,7 @@ from peft import PeftModel
 import pickle
 
 from config import (
+    RESULTS_ROOT,
     DATASET_ROOT, 
     MAX_PIXELS, 
     CHECKPOINT_PERSON_LORA, 
@@ -178,7 +179,7 @@ def get_fold_test_samples(user_id: int, fold_idx: int):
     return test_samples
 
 
-def visualize_sample(user_id, fold_idx, sample_idx, is_lora=True, output_dir="./visualizations_personalized"):
+def visualize_sample(user_id, fold_idx, sample_idx, is_lora=True, output_dir=str(RESULTS_ROOT / "visualizations_personalized")):
     """
     Visualize a specific sample from personalized model's test fold.
     
@@ -384,8 +385,8 @@ if __name__ == "__main__":
         help='Use LoRA personalized model (default: full fine-tuned model)'
     )
     parser.add_argument(
-        '--output', '-o', type=str, default='./visualizations_personalized',
-        help='Output directory for visualizations (default: ./visualizations_personalized)'
+        '--output', '-o', type=str, default=str(RESULTS_ROOT / "visualizations_personalized"),
+        help='Output directory for visualizations (default: results/visualizations_personalized)'
     )
     
     args = parser.parse_args()

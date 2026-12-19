@@ -372,7 +372,7 @@ private struct HexGLWebView: NSViewRepresentable {
 
         private static func resolveHexGLRootURL() -> URL? {
             let externalCheckoutURL = AppConfig.repoRoot()
-                .appendingPathComponent("HexGL", isDirectory: true)
+                .appendingPathComponent("data/hexgl", isDirectory: true)
 
             if FileManager.default.fileExists(
                 atPath: externalCheckoutURL.appendingPathComponent("index.html").path

@@ -6,7 +6,9 @@
 **Wooyoung Song** · **Seong-Ji Yang** · **Jeonghoon Park**<br>
 UNIST · CSE469
 
-[Report](report_project3.pdf) · [Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
+[![Report (PDF)](https://img.shields.io/badge/Report-PDF-285E59?style=flat-square)](docs/project-3-report.pdf)
+
+[Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
 
 </div>
 
@@ -18,7 +20,7 @@ https://github.com/user-attachments/assets/59b4587c-8ea5-40d2-82bc-0040ec75b10e
 
 Project 3 builds on the waypoint follower from Project 2. It tracks explored passages in a shared map and allocates different branches to the lead drones. The third drone holds at a junction until a lead drone confirms a route or frees a branch by finding a dead end.
 
-[![Two Unity views of branch coordination, with one drone waiting at a junction and then joining the confirmed route.](figures/wait-and-join.png)](report_project3.pdf#page=9)
+[![Two Unity views of branch coordination, with one drone waiting at a junction and then joining the confirmed route.](docs/figures/wait-and-join.png)](docs/project-3-report.pdf#page=9)
 
 *Wait-and-join in the Project 3 simulation. On the left, two leads explore while the third waits. On the right, it joins the confirmed route after a lead discovers a dead end.*
 
@@ -29,9 +31,9 @@ Project 3 builds on the waypoint follower from Project 2. It tracks explored pas
 | Single drone | 67.93 s | 2 |
 | Three drones with a shared map | **57.69 s** | **5** |
 
-This is the single-versus-team verification case in the Unity simulation. [Project 3 report](report_project3.pdf#page=8)
+This is the single-versus-team verification case in the Unity simulation. [Project 3 report](docs/project-3-report.pdf#page=8)
 
-[![Unity map views after exploration by one drone and by three drones sharing a map.](figures/single-vs-team-exploration.png)](report_project3.pdf#page=8)
+[![Unity map views after exploration by one drone and by three drones sharing a map.](docs/figures/single-vs-team-exploration.png)](docs/project-3-report.pdf#page=8)
 
 *Project 3’s verification case. The left view records the single-drone run. The right shows the map from the three-drone run.*
 
@@ -41,10 +43,10 @@ Create a Unity project with the .NET Framework scripting runtime, then import th
 
 | Goal | Entry point |
 | --- | --- |
-| Run manual flight control | [Unity package](src/project1.unitypackage) · [Scripts](src/project1/) · [Report](report_project1.pdf) |
-| Run single-drone waypoint navigation | [Unity package](src/project2.unitypackage) · [Scripts](src/project2/) · [Report](report_project2.pdf) |
-| Run cooperative exploration | [Unity package](src/project3.unitypackage) · [Scripts](src/project3/) · [Report](report_project3.pdf) |
-| Check the Unity setup | [New project](figures/unity-1.png) · [Runtime setting](figures/unity-2.png) |
+| Run manual flight control | [Unity package](data/project1.unitypackage) · [Scripts](src/project1/) · [Report](docs/project-1-report.pdf) |
+| Run single-drone waypoint navigation | [Unity package](data/project2.unitypackage) · [Scripts](src/project2/) · [Report](docs/project-2-report.pdf) |
+| Run cooperative exploration | [Unity package](data/project3.unitypackage) · [Scripts](src/project3/) · [Report](docs/project-3-report.pdf) |
+| Check the Unity setup | [New project](docs/figures/unity-1.png) · [Runtime setting](docs/figures/unity-2.png) |
 
 Built on the [CosmicMiner starter framework](https://github.com/nshbae/CosmicMiner) and distributed under the [MIT License](LICENSE).
 

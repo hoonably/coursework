@@ -14,7 +14,7 @@ from cohort import CACHE, git, load as read
 from group_baseline import repo_for
 
 def cases():
-    selected = read(HERE.parent / "commits.json")
+    selected = read(SRC.parent / "data/benchmark/project-20/commits.json")
     return [dict(c, path=str(CACHE / "portable-20" / c["path"]), portable=True) for c in selected]
 
 

@@ -2,8 +2,8 @@ from pathlib import Path
 import shutil
 
 
-SOURCE_ROOT = Path(__file__).resolve().parents[1]
-DATASET_ROOT = SOURCE_ROOT / "dataset" / "fingertip-20k"
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+DATASET_ROOT = PROJECT_ROOT / "data" / "fingertip-20k"
 
 
 def main() -> None:

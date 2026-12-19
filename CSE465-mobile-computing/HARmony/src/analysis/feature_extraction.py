@@ -1,3 +1,4 @@
+from pathlib import Path
 import pandas as pd
 import numpy as np
 import os
@@ -49,10 +50,12 @@ def split_into_trials(df):
     df['trial_id'] = boundary.cumsum()
     return df
 
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+
 if __name__ == "__main__":
-    raw_data_path = 'data/test_fixed.csv'
-    summary_dir = 'processed_features'
-    expanded_dir = 'expanded_features' # [수정] 폴더 분리
+    raw_data_path = PROJECT_ROOT / 'data/test_fixed.csv'
+    summary_dir = PROJECT_ROOT / 'results/processed_features'
+    expanded_dir = PROJECT_ROOT / 'results/expanded_features' # [수정] 폴더 분리
     
     for d in [summary_dir, expanded_dir]:
         if not os.path.exists(d): os.makedirs(d)

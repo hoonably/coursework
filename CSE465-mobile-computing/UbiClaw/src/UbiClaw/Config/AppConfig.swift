@@ -309,7 +309,7 @@ final class AppConfig {
     }
 
     private static func defaultOutputDirectory() -> String {
-        repoRoot().appendingPathComponent("Logs", isDirectory: true).path
+        repoRoot().appendingPathComponent("results/logs", isDirectory: true).path
     }
 
     private static func parseBool(_ value: String) -> Bool? {
@@ -331,7 +331,7 @@ final class AppConfig {
     }
 
     static func modelsDirectory() -> URL {
-        repoRoot().appendingPathComponent("Models", isDirectory: true)
+        repoRoot().appendingPathComponent("data/models", isDirectory: true)
     }
 
     static func availableModelPaths() -> [String] {
@@ -356,6 +356,7 @@ final class AppConfig {
     static func repoRoot() -> URL {
         let sourceFile = URL(fileURLWithPath: #filePath)
         return sourceFile
+            .deletingLastPathComponent()
             .deletingLastPathComponent()
             .deletingLastPathComponent()
             .deletingLastPathComponent()

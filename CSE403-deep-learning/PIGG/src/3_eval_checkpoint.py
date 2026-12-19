@@ -16,7 +16,7 @@ import argparse
 from datetime import datetime
 from scripts.eval_qwen3 import eval_user
 from utils.eval import save_results
-from config import USER_TEST, CHECKPOINT_GLOBAL_LORA, CHECKPOINT_GLOBAL_FULL
+from config import USER_TEST, CHECKPOINT_GLOBAL_LORA, CHECKPOINT_GLOBAL_FULL, RESULTS_ROOT
 import json
 
 
@@ -45,7 +45,7 @@ def eval_checkpoint(checkpoint_path, user_list, gpu, is_lora=False):
     
     # Evaluate each user (following 1_vanilla_eval.py pattern)
     for user_id in user_list:
-        save_root = f"./eval_results/{checkpoint_name}/user_{user_id}"
+        save_root = f"{RESULTS_ROOT}/eval_results/{checkpoint_name}/user_{user_id}"
         result = eval_user(checkpoint_path, [user_id], save_root, is_lora=is_lora)
         print(f'===== User {user_id} =====')
         print(result)

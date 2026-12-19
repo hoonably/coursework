@@ -18,7 +18,7 @@ from datetime import datetime
 from scripts.train_qwen3 import train_lora, train_full
 from scripts.eval_qwen3 import eval_user
 from utils.eval import save_results
-from config import USER_TEST, USER_TRAIN, USER_VAL, CHECKPOINT_GLOBAL_LORA, CHECKPOINT_GLOBAL_FULL
+from config import USER_TEST, USER_TRAIN, USER_VAL, CHECKPOINT_GLOBAL_LORA, CHECKPOINT_GLOBAL_FULL, RESULTS_ROOT
 
 
 class TeeLogger:
@@ -98,7 +98,7 @@ if __name__ == "__main__":
     # Setup logging
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     method = "lora" if args.lora else "full"
-    log_dir = "./logs"
+    log_dir = str(RESULTS_ROOT / "logs")
     os.makedirs(log_dir, exist_ok=True)
     log_file = f"{log_dir}/finetune_global_{method}_{timestamp}.log"
     

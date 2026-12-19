@@ -6,7 +6,9 @@
 **Jeonghoon Park**<br>
 UNIST · CSE465
 
-[Report](report.pdf) · [Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
+[![Report (PDF)](https://img.shields.io/badge/Report-PDF-285E59?style=flat-square)](docs/report.pdf)
+
+[Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
 
 </div>
 
@@ -22,7 +24,7 @@ https://github.com/user-attachments/assets/0300fa75-6a0d-4395-b54b-dd1725f4f051
 - Session logging records throughput, latency, detections, and memory use.
 
 <p align="center">
-  <a href="report.pdf#page=3"><img src="figures/app-screens.png" width="660" alt="Three iPhone screens showing live object detection, the benchmark dashboard, and result export"></a>
+  <a href="docs/report.pdf#page=3"><img src="docs/figures/app-screens.png" width="660" alt="Three iPhone screens showing live object detection, the benchmark dashboard, and result export"></a>
 </p>
 
 *Live detection, model benchmarking, and result export use the same camera and inference pipeline.*
@@ -40,7 +42,7 @@ Both lighting conditions use an iPhone 15 Pro Max.
 | Bright | FP16 | 8.65 | 114.32 | 138.8 |
 | Bright | INT8 | **9.13** | **103.81** | **109.8** |
 
-The report also compares detection counts and tail latency. [Report, Table 2](report.pdf#page=4)
+The report also compares detection counts and tail latency. [Report, Table 2](docs/report.pdf#page=4)
 
 ## Reproduce the results
 
@@ -56,8 +58,9 @@ Configure signing for the doYOLOngo target, run on a physical iPhone, and allow 
 
 | Goal | Entry point |
 | --- | --- |
-| Match the device and lighting protocol | [Report, Section 5](report.pdf#page=3) |
+| Match the device and lighting protocol | [Report, Section 5](docs/report.pdf#page=3) |
 | Inspect the inference and benchmarking paths | [Camera, speech, inference, and logging](src/doYOLOngo/Services/) · [Benchmark view](src/doYOLOngo/Views/Benchmark/) |
+| Inspect the bundled model inputs | [FP32, FP16, and INT8 models](data/models/) |
 | Check dependency versions | [CocoaPods lockfile](src/Podfile.lock) |
 
 ## Citation
@@ -68,6 +71,6 @@ Configure signing for the doYOLOngo target, run on a physical iPhone, and allow 
   author       = {Park, Jeonghoon},
   institution  = {Ulsan National Institute of Science and Technology},
   year         = {2026},
-  url          = {https://github.com/hoonably/coursework/blob/main/CSE465-mobile-computing/doYOLOngo/report.pdf}
+  url          = {https://github.com/hoonably/coursework/blob/main/CSE465-mobile-computing/doYOLOngo/docs/report.pdf}
 }
 ```

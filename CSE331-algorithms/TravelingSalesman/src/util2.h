@@ -58,7 +58,7 @@ void apply_2_opt(vector<int>& tour) {
 }
 
 bool loadTSPFile(const string& filename) {
-    ifstream infile("src/dataset/" + filename);
+    ifstream infile("data/" + filename);
     if (!infile) {
         cerr << "파일 열기 실패: " << filename << endl;
         exit(1);
@@ -102,7 +102,7 @@ void create_directories(const string& path) {
 
 void save(string file, string algo, vector<int>& tour, int total_length, chrono::duration<double> elapsed) {
     string basename = file.substr(0, file.find(".tsp"));
-    string folder = "src/tour_paths/" + basename;
+    string folder = "results/tour_paths/" + basename;
     string outname = folder + "/" + algo + "-" + basename + ".tour";
 
     create_directories(folder);

@@ -34,6 +34,7 @@ from utils.kfold import create_k_folds, get_training_folds, get_test_fold
 from utils.eval import save_results, parse_inference
 from scripts.eval_qwen3 import eval_user
 from config import (
+    RESULTS_ROOT,
     MAX_PIXELS, 
     DATASET_ROOT,
     CHECKPOINT_GLOBAL_LORA,
@@ -195,7 +196,7 @@ def eval_fold(user_id: int, fold_idx: int, checkpoint_path: str, folds: list, is
     eval_dataset = FoldEvalDataset(fold_samples)
     
     # Evaluate
-    save_root = f"./eval_results/personalized/user_{user_id}/fold_{fold_idx}"
+    save_root = f"{RESULTS_ROOT}/eval_results/personalized/user_{user_id}/fold_{fold_idx}"
     result = eval_user(
         checkpoint_path,
         [user_id],
@@ -562,7 +563,7 @@ if __name__ == "__main__":
     # Setup logging
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     method = "lora" if args.lora else "full"
-    log_dir = "./logs"
+    log_dir = str(RESULTS_ROOT / "logs")
     os.makedirs(log_dir, exist_ok=True)
     os.makedirs(f"{log_dir}/finetune_person_{method}_{timestamp}", exist_ok=True)
     
@@ -711,7 +712,7 @@ if __name__ == "__main__":
             print()
             
             # Save user summary
-            save_root = f"./eval_results/personalized/"
+            save_root = f"{RESULTS_ROOT}/eval_results/personalized/"
             os.makedirs(save_root, exist_ok=True)
             with open(os.path.join(save_root, f"user_{user_id}_summary.json"), "w") as f:
                 json.dump(user_summary, f, indent=4)
@@ -741,7 +742,7 @@ if __name__ == "__main__":
                   f"Median L2={result['avg_median_l2']:.2f}")
         
         # Save overall summary
-        save_root = f"./eval_results/personalized_summary/{method}"
+        save_root = f"{RESULTS_ROOT}/eval_results/personalized_summary/{method}"
         overall_summary = {
             "n_users": len(all_user_results),
             "overall_accuracy": float(overall_acc),

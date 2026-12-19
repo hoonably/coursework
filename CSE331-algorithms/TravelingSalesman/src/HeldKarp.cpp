@@ -3,7 +3,7 @@
 #include <map>
 
 //! This algorithm is O(n^2 * 2^n), so it can handle up to 20 cities.
-// Dataset names are resolved from the project-root src/dataset/ directory.
+// Dataset names are resolved from the project-root data/ directory.
 vector<string> files = {
     "weird20.tsp",
 };

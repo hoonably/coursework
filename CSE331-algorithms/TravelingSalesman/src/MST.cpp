@@ -5,7 +5,7 @@
 #include "util.h"
 #endif
 
-// Dataset names are resolved from the project-root src/dataset/ directory.
+// Dataset names are resolved from the project-root data/ directory.
 #ifdef TSP_LARGE_INSTANCE
 vector<string> files = {"mona_lisa100K.tsp"};
 bool use_2opt = false;

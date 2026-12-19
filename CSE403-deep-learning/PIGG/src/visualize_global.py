@@ -22,6 +22,7 @@ from transformers import Qwen3VLForConditionalGeneration, AutoTokenizer, Qwen3VL
 from peft import PeftModel
 
 from config import (
+    RESULTS_ROOT,
     DATASET_ROOT, 
     MAX_PIXELS, 
     CHECKPOINT_GLOBAL_LORA, 
@@ -158,7 +159,7 @@ def draw_prediction_visualization(
     return is_accurate
 
 
-def visualize_sample(checkpoint_path, user_id, sample_idx, is_lora=False, output_dir="./visualizations_global"):
+def visualize_sample(checkpoint_path, user_id, sample_idx, is_lora=False, output_dir=str(RESULTS_ROOT / "visualizations_global")):
     """
     Visualize a specific sample from global model.
     
@@ -333,8 +334,8 @@ if __name__ == "__main__":
         help='Custom checkpoint path (overrides --lora)'
     )
     parser.add_argument(
-        '--output', '-o', type=str, default='./visualizations_global',
-        help='Output directory for visualizations (default: ./visualizations_global)'
+        '--output', '-o', type=str, default=str(RESULTS_ROOT / "visualizations_global"),
+        help='Output directory for visualizations (default: results/visualizations_global)'
     )
     
     args = parser.parse_args()

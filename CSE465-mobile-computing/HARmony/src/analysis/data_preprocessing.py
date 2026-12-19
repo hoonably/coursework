@@ -1,3 +1,4 @@
+from pathlib import Path
 import pandas as pd
 import numpy as np
 
@@ -43,5 +44,7 @@ def preprocess_test_data(input_path, output_path):
     final_df.to_csv(output_path, index=False)
     print(f"\n--- Success! Saved to {output_path} ---")
 
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+
 if __name__ == "__main__":
-    preprocess_test_data('data/test.csv', 'data/test_fixed.csv')
+    preprocess_test_data(PROJECT_ROOT / 'data/test.csv', PROJECT_ROOT / 'data/test_fixed.csv')

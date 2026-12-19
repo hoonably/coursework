@@ -170,26 +170,19 @@ struct VideoPlaybackWorkloadView: View {
         let candidates: [URL] = [
             Bundle.main.url(forResource: "whiplash_8k", withExtension: "mp4"),
             videosDirectory()?.appendingPathComponent(videoFileName),
-            repoRoot()?.appendingPathComponent(videoFileName),
+            AppConfig.repoRoot().appendingPathComponent(videoFileName),
             // Fall back to the 4K source if 8K hasn't been generated yet.
             videosDirectory()?.appendingPathComponent("whiplash_4k.mp4"),
-            repoRoot()?.appendingPathComponent("whiplash_4k.mp4")
+            AppConfig.repoRoot().appendingPathComponent("whiplash_4k.mp4")
         ].compactMap { $0 }
 
         return candidates.first { fileManager.fileExists(atPath: $0.path) }
     }
 
     static func videosDirectory() -> URL? {
-        repoRoot()?.appendingPathComponent("Videos", isDirectory: true)
+        AppConfig.repoRoot().appendingPathComponent("data/videos", isDirectory: true)
     }
 
-    private static func repoRoot() -> URL? {
-        let sourceFile = URL(fileURLWithPath: #filePath)
-        return sourceFile
-            .deletingLastPathComponent()
-            .deletingLastPathComponent()
-            .deletingLastPathComponent()
-    }
 }
 
 struct VideoPlaybackInfo: Equatable {
@@ -345,7 +338,7 @@ private final class VideoPlaybackCoordinator: NSObject {
         self.fallbackHandler = fallbackHandler
 
         guard let videoURL else {
-            fallbackHandler("Place \(VideoPlaybackWorkloadView.videoFileName) in the src/Videos/ directory.")
+            fallbackHandler("Place \(VideoPlaybackWorkloadView.videoFileName) in the data/videos/ directory.")
             publishInfo()
             return
         }

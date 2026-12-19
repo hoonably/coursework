@@ -1,3 +1,4 @@
+from pathlib import Path
 import pandas as pd
 import numpy as np
 import os
@@ -9,11 +10,13 @@ from scipy.stats import trim_mean
 # 1. Load Rule-Based Classifier
 import rule_based_classifier as rbc
 
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+
 if __name__ == "__main__":
     # [수정] 상세 데이터 소스 폴더 변경
-    expanded_dir = 'expanded_features'
-    output_dir = 'results'
-    if not os.path.exists(output_dir): os.makedirs(output_dir)
+    expanded_dir = PROJECT_ROOT / 'results/expanded_features'
+    output_dir = PROJECT_ROOT / 'results/evaluation'
+    if not os.path.exists(output_dir): os.makedirs(output_dir, exist_ok=True)
     
     labels = ['Still', 'Walk', 'Running', 'Stairs Up', 'Stairs Down', 'Moonwalk']
     performance_log = []

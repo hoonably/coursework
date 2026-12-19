@@ -3,6 +3,11 @@ Configuration for Qwen3-VL Training
 Following official Qwen3-VL recommendations
 """
 
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+RESULTS_ROOT = PROJECT_ROOT / "results"
+
 # Training hyperparameters (Qwen3-VL recommended)
 LR = 1e-6  # Learning rate: 1e-6 to 2e-7 recommended
 EPOCHS = 1
@@ -10,11 +15,11 @@ BATCH_SIZE = 1
 GRADIENT_ACCUMULATION_STEPS = 8  # Effective batch size = 8
 
 # Data paths
-DATASET_ROOT = "./dataset_pkl"
-RAW_DATASET_ROOT = "./dataset/fingertip-20k"
+DATASET_ROOT = str(PROJECT_ROOT / "data" / "dataset_pkl")
+RAW_DATASET_ROOT = str(PROJECT_ROOT / "data" / "fingertip-20k")
 
 # Checkpoint paths
-CHECKPOINT = "./checkpoints"
+CHECKPOINT = str(RESULTS_ROOT / "checkpoints")
 CHECKPOINT_GLOBAL_LORA = f"{CHECKPOINT}/global_agent_lora"
 CHECKPOINT_GLOBAL_FULL = f"{CHECKPOINT}/global_agent_full"
 CHECKPOINT_PERSON_LORA = f"{CHECKPOINT}/personalized_lora"

@@ -36,7 +36,7 @@ def main() -> None:
         "vsco_algorithm": vsco_algorithm,
     }
 
-    out_dir = Path(__file__).resolve().parent / "plots"
+    out_dir = Path(__file__).resolve().parents[1] / "results" / "plots"
     out_dir.mkdir(parents=True, exist_ok=True)
 
     for env in envs:

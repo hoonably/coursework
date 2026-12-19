@@ -2,8 +2,9 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from pathlib import Path
 
-CSV_PATH = "data/test_fixed.csv"   # 네 파일명으로 수정
-OUT_DIR = Path("report_figures")
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+CSV_PATH = PROJECT_ROOT / "data/test_fixed.csv"   # 네 파일명으로 수정
+OUT_DIR = PROJECT_ROOT / "results/report_figures"
 OUT_DIR.mkdir(exist_ok=True)
 
 def split_into_trials(df):

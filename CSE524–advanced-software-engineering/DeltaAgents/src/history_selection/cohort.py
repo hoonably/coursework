@@ -6,7 +6,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-DATA = ROOT / "src/datasets"
+DATA = ROOT / "data/datasets"
 CACHE = ROOT / ".local/datasets/mutation-selection"
 def digest(value):
     return hashlib.sha256(value).hexdigest()

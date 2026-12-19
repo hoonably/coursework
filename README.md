@@ -28,6 +28,7 @@ Notes, assignments, and projects from my undergraduate and graduate coursework a
 | Course | Subject | Materials |
 | --- | --- | --- |
 | [AI502](AI502-principles-of-deep-learning/) | Principles of Deep Learning | DynaLite experiments, results, and final report |
+| [AI515](AI515-distributed-learning/) | Distributed Learning | Lecture materials |
 | [CSE524](CSE524%E2%80%93advanced-software-engineering/) | Advanced Software Engineering | DeltaAgents implementation, evaluation, and reproduction guide |
 
 ### Undergraduate courses

@@ -22,7 +22,7 @@ GRID_SIZE = 140
 FIG_SIZE = (8.0, 8.0)
 FIG_DPI = 80
 FINAL_FIG_DPI = 180
-GENERATED_PLOTS_DIR = Path(__file__).resolve().parent / "plots"
+GENERATED_PLOTS_DIR = Path(__file__).resolve().parents[1] / "results" / "plots"
 
 OPT_COLORS = {
     "Vanilla GD": "#1f77b4",

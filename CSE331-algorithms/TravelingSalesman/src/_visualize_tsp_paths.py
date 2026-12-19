@@ -2,11 +2,12 @@ import matplotlib.pyplot as plt
 import os
 from pathlib import Path
 
-SOURCE_ROOT = Path(__file__).resolve().parent
-tsp_dir = SOURCE_ROOT / "dataset"
-tour_dir = SOURCE_ROOT / "tour_paths"
-output_dir = SOURCE_ROOT / "tour_image"
-pdf_output_dir = SOURCE_ROOT / "tour_image_pdf"
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+RESULTS = PROJECT_ROOT / "results"
+tsp_dir = PROJECT_ROOT / "data"
+tour_dir = RESULTS / "tour_paths"
+output_dir = RESULTS / "tour_image"
+pdf_output_dir = RESULTS / "tour_image_pdf"
 os.makedirs(output_dir, exist_ok=True)
 os.makedirs(pdf_output_dir, exist_ok=True)
 

@@ -136,7 +136,7 @@ struct ContentView: View {
                                     Image(systemName: "arrow.clockwise")
                                 }
                                 .buttonStyle(.borderless)
-                                .help("Rescan src/Models/ directory")
+                                .help("Rescan data/models/ directory")
                             }
                         }
                         if availableModelPaths.isEmpty {

@@ -18,7 +18,7 @@ import numpy as np
 from transformers import Qwen3VLForConditionalGeneration, AutoTokenizer
 from peft import PeftModel
 
-from config import DATASET_ROOT, MAX_PIXELS
+from config import DATASET_ROOT, MAX_PIXELS, RESULTS_ROOT
 from dataset import Qwen3VLEvalDataset
 from utils.eval import parse_inference
 
@@ -158,7 +158,7 @@ def draw_prediction_visualization(
     return is_accurate
 
 
-def visualize_sample(user_id, sample_idx, output_dir="./visualizations"):
+def visualize_sample(user_id, sample_idx, output_dir=str(RESULTS_ROOT / "visualizations")):
     """
     Visualize a specific sample from evaluation dataset using vanilla Qwen3-VL.
     
@@ -290,8 +290,8 @@ if __name__ == "__main__":
         help='Visualize all samples for the user'
     )
     parser.add_argument(
-        '--output', '-o', type=str, default='./visualizations',
-        help='Output directory for visualizations (default: ./visualizations)'
+        '--output', '-o', type=str, default=str(RESULTS_ROOT / "visualizations"),
+        help='Output directory for visualizations (default: results/visualizations)'
     )
     
     args = parser.parse_args()

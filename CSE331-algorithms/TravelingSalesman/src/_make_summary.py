@@ -5,9 +5,9 @@ from pathlib import Path
 import pandas as pd
 from tabulate import tabulate
 
-SOURCE_ROOT = Path(__file__).resolve().parent
-tour_root = SOURCE_ROOT / "tour_paths"
-output_dir = SOURCE_ROOT / "summary"
+RESULTS = Path(__file__).resolve().parents[1] / "results"
+tour_root = RESULTS / "tour_paths"
+output_dir = RESULTS / "summary"
 os.makedirs(output_dir, exist_ok=True)
 
 all_data = []

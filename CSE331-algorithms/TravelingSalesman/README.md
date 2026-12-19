@@ -6,15 +6,17 @@
 **Jeonghoon Park**<br>
 UNIST · CSE331
 
-[Report](report.pdf) · [Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
+[![Report (PDF)](https://img.shields.io/badge/Report-PDF-285E59?style=flat-square)](docs/report.pdf)
+
+[Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
 
 </div>
 
 **What does a tour through 100,000 cities look like?** On the Mona Lisa instance, the nearest-neighbor tour traces the portrait using distances computed on demand. On the smaller 280-city instance, 2-opt shortened the Flow-kNN tour from **3,348 to 2,696 (19.5%)**, finishing **4.5% above the known optimum**.
 
 <p align="center">
-  <img src="figures/mona_lisa100K/Greedy-mona_lisa100K.png" alt="Greedy tour on mona_lisa100K" width="48%">
-  <img src="figures/mona_lisa100K/MST-mona_lisa100K.png" alt="MST tour on mona_lisa100K" width="48%">
+  <img src="docs/figures/mona_lisa100K/Greedy-mona_lisa100K.png" alt="Greedy tour on mona_lisa100K" width="48%">
+  <img src="docs/figures/mona_lisa100K/MST-mona_lisa100K.png" alt="MST tour on mona_lisa100K" width="48%">
 </p>
 
 *Mona Lisa, 100,000 cities. Greedy nearest neighbor (left) and minimum-spanning-tree traversal (right) produce two different tours through the same points.*
@@ -28,8 +30,8 @@ UNIST · CSE331
 We compare these solvers against constructive heuristics and reference optima where available. The matrix-based solver precomputes distances on small and medium instances. The 100,000-city configuration computes distances on demand to keep memory linear in the number of cities.
 
 <p align="center">
-  <img src="figures/a280/Flow_kNN-a280.png" alt="Flow-kNN tour before local search on a280" width="48%">
-  <img src="figures/a280/Flow_kNN(+2opt)-a280.png" alt="Flow-kNN tour after 2-opt local search on a280" width="48%">
+  <img src="docs/figures/a280/Flow_kNN-a280.png" alt="Flow-kNN tour before local search on a280" width="48%">
+  <img src="docs/figures/a280/Flow_kNN(+2opt)-a280.png" alt="Flow-kNN tour after 2-opt local search on a280" width="48%">
 </p>
 
 *a280 before and after 2-opt. The refinement removes crossings and shortens the tour by 652 distance units.*
@@ -44,11 +46,11 @@ We compare these solvers against constructive heuristics and reference optima wh
 | `kz9976` | 1,061,882 | Flow + 2-opt | 1,138,579 | 1.0722 |
 | `mona_lisa100K` | 5,757,191 | Greedy | 6,846,598 | 1.1892 |
 
-The complete measurements are available in [`src/summary/summary_table.csv`](src/summary/summary_table.csv). Across the medium instances, 2-opt sharply improves even weak initial tours, while its running time grows rapidly with instance size.
+The complete measurements are available in [`src/summary/summary_table.csv`](results/summary/summary_table.csv). Across the medium instances, 2-opt sharply improves even weak initial tours, while its running time grows rapidly with instance size.
 
 ## Reproduce the results
 
-Run the matrix-based suite and the linear-memory Greedy/MST comparisons from the project directory. Both runners regenerate summaries and render tours.
+Run the matrix-based suite and the linear-memory Greedy/MST comparisons from the project directory. Both runners write tours, summaries, and renderings to `results/`.
 
 ```bash
 bash src/run_all_small.sh
@@ -64,8 +66,8 @@ python3 src/_visualize_tsp_paths.py
 
 | Goal | Entry point |
 | --- | --- |
-| Compare tours with reference optima | [Coordinates](src/dataset/) · [Archived tours](src/tour_paths/) · [Summary CSV](src/summary/summary_table.csv) |
-| Browse the experiment figures | [Report viewer](src/index.html) · [Vector exports](src/tour_image_pdf/) |
+| Compare tours with reference optima | [Coordinates](data/) · [Archived tours](results/tour_paths/) · [Summary CSV](results/summary/summary_table.csv) |
+| Browse the experiment figures | [Report viewer](docs/demo/index.html) · [Vector exports](results/tour_image_pdf/) |
 
 ## Citation
 
@@ -76,6 +78,6 @@ python3 src/_visualize_tsp_paths.py
   institution  = {Ulsan National Institute of Science and Technology},
   year         = {2025},
   note         = {CSE331 Assignment 2},
-  url          = {https://github.com/hoonably/coursework/blob/main/CSE331-algorithms/TravelingSalesman/report.pdf}
+  url          = {https://github.com/hoonably/coursework/blob/main/CSE331-algorithms/TravelingSalesman/docs/report.pdf}
 }
 ```

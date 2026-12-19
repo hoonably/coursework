@@ -8,6 +8,9 @@
 
 /* Begin PBXBuildFile section */
 		26FC53F4A18E94AD866ED2F3 /* Pods_doYOLOngo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F0A986AAECA645B9489CADC4 /* Pods_doYOLOngo.framework */; };
+		71D130000000000000000011 /* yolo26n_fp32.tflite in Resources */ = {isa = PBXBuildFile; fileRef = 71D130000000000000000001 /* yolo26n_fp32.tflite */; };
+		71D130000000000000000012 /* yolo26n_fp16.tflite in Resources */ = {isa = PBXBuildFile; fileRef = 71D130000000000000000002 /* yolo26n_fp16.tflite */; };
+		71D130000000000000000013 /* yolo26n_int8.tflite in Resources */ = {isa = PBXBuildFile; fileRef = 71D130000000000000000003 /* yolo26n_int8.tflite */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -15,6 +18,9 @@
 		5236C4758B6D75999C18AE2D /* Pods-doYOLOngo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-doYOLOngo.release.xcconfig"; path = "Target Support Files/Pods-doYOLOngo/Pods-doYOLOngo.release.xcconfig"; sourceTree = "<group>"; };
 		78FCA8B02F99238300112048 /* doYOLOngo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = doYOLOngo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		F0A986AAECA645B9489CADC4 /* Pods_doYOLOngo.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_doYOLOngo.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		71D130000000000000000001 /* yolo26n_fp32.tflite */ = {isa = PBXFileReference; lastKnownFileType = file; name = yolo26n_fp32.tflite; path = "../data/models/yolo26n_fp32.tflite"; sourceTree = SOURCE_ROOT; };
+		71D130000000000000000002 /* yolo26n_fp16.tflite */ = {isa = PBXFileReference; lastKnownFileType = file; name = yolo26n_fp16.tflite; path = "../data/models/yolo26n_fp16.tflite"; sourceTree = SOURCE_ROOT; };
+		71D130000000000000000003 /* yolo26n_int8.tflite */ = {isa = PBXFileReference; lastKnownFileType = file; name = yolo26n_int8.tflite; path = "../data/models/yolo26n_int8.tflite"; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -54,6 +60,7 @@
 			isa = PBXGroup;
 			children = (
 				78FCA8B22F99238300112048 /* doYOLOngo */,
+				71D130000000000000000020 /* Models */,
 				78FCA8B12F99238300112048 /* Products */,
 				DE343D29B61D515B582B9E95 /* Pods */,
 				C84C5F6B65931A29003AD7D7 /* Frameworks */,
@@ -83,6 +90,16 @@
 				5236C4758B6D75999C18AE2D /* Pods-doYOLOngo.release.xcconfig */,
 			);
 			path = Pods;
+			sourceTree = "<group>";
+		};
+		71D130000000000000000020 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				71D130000000000000000001 /* yolo26n_fp32.tflite */,
+				71D130000000000000000002 /* yolo26n_fp16.tflite */,
+				71D130000000000000000003 /* yolo26n_int8.tflite */,
+			);
+			name = Models;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -149,6 +166,9 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				71D130000000000000000011 /* yolo26n_fp32.tflite in Resources */,
+				71D130000000000000000012 /* yolo26n_fp16.tflite in Resources */,
+				71D130000000000000000013 /* yolo26n_int8.tflite in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

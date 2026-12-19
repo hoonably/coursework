@@ -6,9 +6,9 @@ src/UbiClaw.xcodeproj/project.xcworkspace/xcuserdata/
 DerivedData/
 .DS_Store
 src/llama.cpp/
-src/HexGL/
+data/hexgl/
 src/UbiClaw/ExternalGames/HexGL.bundle/
 
 # Video workload assets are placed locally, not committed (large binaries)
-src/Videos/
+data/videos/
 *.mp4

@@ -4,7 +4,7 @@ Course archive spanning regression, classical classifiers, ensemble methods, neu
 
 | Category | Item | Focus |
 | --- | --- | --- |
-| Lecture | [Lecture slides](https://naver.me/x0OkUE5A) | External course slide archive |
+| Lecture | [Lecture slides](https://mybox.naver.com/share/list?shareKey=33qlPEs8aV9zT_Sk8Ppiw1LEtHRX3RMCWLIkr9KC37EC&resourceKey=aG9vbmFibHl8MzQ3MjU5OTQ0Njg0MzYwMDE5NnxEfDIwOTQxNDEy&time=1797703852115) | External course slide archive |
 | Assignment | [Assignment 1](assignment1/) | Linear algebra and linear regression |
 | Assignment | [Assignment 2](assignment2/) | Naive Bayes, k-nearest neighbors, and evaluation metrics |
 | Assignment | [Assignment 3](assignment3/) | Ensembles, dimensionality reduction, and neural networks |

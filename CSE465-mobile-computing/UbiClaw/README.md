@@ -6,7 +6,9 @@
 **Jeonghoon Park** · **Jaemin Kim** · **Seongwoon Jo** · **Jongwon Lee**<br>
 UNIST · CSE465
 
-[Report](report.pdf) · [Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
+[![Report (PDF)](https://img.shields.io/badge/Report-PDF-285E59?style=flat-square)](docs/report.pdf) [![Slides (Google Slides)](https://img.shields.io/badge/Slides-Online-385C85?style=flat-square)](https://docs.google.com/presentation/d/e/2PACX-1vSAO-N-gveVLR_gMnv4WLcAizFNVs1CONNIiPV7jL9MpsSgX6Yh6jMqfAMZFSIUEQ/pub?start=false)
+
+[Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
 
 </div>
 
@@ -18,7 +20,7 @@ https://github.com/user-attachments/assets/bdf7fbd3-572e-4c91-9000-89634bc16d86
 
 UbiClaw profiles the foreground workload alone to set a frame-rate target and establish its CPU, GPU, and memory pressure. During overlap, it responds to frame-rate shortfall by adding delay at token boundaries or lowering the LLM worker’s scheduling priority. It restores throughput as headroom returns. The benchmark records a foreground-only reference, an overlap run, and standalone LLM throughput. Overlap traces mark the lead-in, concurrent inference, and recovery phases.
 
-[![UbiClaw profiles a foreground workload, then uses measured pressure to control background inference.](figures/control-overview.png)](report.pdf#page=4)
+[![UbiClaw profiles a foreground workload, then uses measured pressure to control background inference.](docs/figures/control-overview.png)](docs/report.pdf#page=4)
 
 *The controller profiles the app first, then raises or lowers throttling as the foreground workload’s headroom changes.*
 
@@ -33,17 +35,17 @@ UbiClaw profiles the foreground workload alone to set a frame-rate target and es
 | 3D rendering | 150 ms static delay | 11.5 ± 9.3 | 3.6 ± 1.5 | 6.3 ± 0.0 |
 | 3D rendering | UbiClaw | **70.1 ± 18.7** | **14.2 ± 2.3** | **9.6 ± 0.3** |
 
-Mean ± sample standard deviation over five runs per configuration. Static delay protects the foreground more aggressively at the cost of lower generation throughput. [Report, Tables 2–3](report.pdf#page=5)
+Mean ± sample standard deviation over five runs per configuration. Static delay protects the foreground more aggressively at the cost of lower generation throughput. [Report, Tables 2–3](docs/report.pdf#page=5)
 
-[![2D rendering trade-off: UbiClaw and static baselines compared on background LLM throughput, cumulative SLO deficit, and violation time.](figures/foreground-tradeoff.png)](report.pdf#page=5)
+[![2D rendering trade-off: UbiClaw and static baselines compared on background LLM throughput, cumulative SLO deficit, and violation time.](docs/figures/foreground-tradeoff.png)](docs/report.pdf#page=5)
 
 *2D rendering. The left panel captures the depth and duration of frame-rate drops. The right panel measures time below the foreground target. Higher LLM throughput is better.*
 
 ## Reproduce the results
 
-Use an Apple Silicon Mac with macOS 15 or later, Xcode 26 or later, a static [llama.cpp](https://github.com/ggml-org/llama.cpp) build at `src/llama.cpp/`, and a GGUF checkpoint in `src/Models/`.
+Use an Apple Silicon Mac with macOS 15 or later, Xcode 26 or later, a static [llama.cpp](https://github.com/ggml-org/llama.cpp) build at `src/llama.cpp/`, and a GGUF checkpoint in `data/models/`.
 
-Open [UbiClaw.xcodeproj](src/UbiClaw.xcodeproj/), select the UbiClaw scheme, and adjust include and library paths if your build uses different locations. Select the rendering workload, scenario, model, and control policy in the app. CSV traces are written to `src/Logs/`.
+Open [UbiClaw.xcodeproj](src/UbiClaw.xcodeproj/), select the UbiClaw scheme, and adjust include and library paths if your build uses different locations. Select the rendering workload, scenario, model, and control policy in the app. CSV traces are written to `results/logs/`.
 
 Prepare the optional HexGL workload from the project directory with:
 
@@ -53,7 +55,7 @@ Prepare the optional HexGL workload from the project directory with:
 
 | Goal | Entry point |
 | --- | --- |
-| Match the evaluation settings | [Report, Sections 5–6](report.pdf#page=4) |
+| Match the evaluation settings | [Report, Sections 5–6](docs/report.pdf#page=4) |
 | Inspect scheduling and decode pacing | [Controller](src/UbiClaw/Scenario/PoliteLLMController.swift) · [Inference engines](src/UbiClaw/LLM/) |
 | Trace the recorded measurements | [Instruments hooks](src/UbiClaw/Instrumentation/) · [CSV logging](src/UbiClaw/Logging/) |
 
@@ -65,6 +67,6 @@ Prepare the optional HexGL workload from the project directory with:
   author       = {Park, Jeonghoon and Kim, Jaemin and Jo, Seongwoon and Lee, Jongwon},
   institution  = {Ulsan National Institute of Science and Technology},
   year         = {2026},
-  url          = {https://github.com/hoonably/coursework/blob/main/CSE465-mobile-computing/UbiClaw/report.pdf}
+  url          = {https://github.com/hoonably/coursework/blob/main/CSE465-mobile-computing/UbiClaw/docs/report.pdf}
 }
 ```

@@ -8,7 +8,7 @@ from tempfile import TemporaryDirectory
 
 from verify import references, score_filters, study
 
-HERE = Path(__file__).resolve().parent
+RESULTS = Path(__file__).resolve().parents[1] / "results"
 
 
 def pairs(record):
@@ -60,8 +60,8 @@ def score_group(root):
 
 if __name__ == "__main__":
     with TemporaryDirectory() as scratch:
-        with tarfile.open(HERE / "paper-runs.tar.gz") as bundle:
+        with tarfile.open(RESULTS / "paper-runs.tar.gz") as bundle:
             bundle.extractall(scratch, filter="data")
         result = score_group(Path(scratch) / "comparators")
-    assert result == study.read(HERE / "results.json")["group"], "Sol group replay mismatch"
+    assert result == study.read(RESULTS / "results.json")["group"], "Sol group replay mismatch"
     print("Verified Sol group scoring")

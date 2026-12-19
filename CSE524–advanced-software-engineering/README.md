@@ -4,4 +4,5 @@ Fall 2026 graduate coursework in advanced software engineering, including a fina
 
 | Category | Item | Focus |
 | --- | --- | --- |
+| Lecture | [Lecture materials](https://mybox.naver.com/share/list?shareKey=33qlPEs8aV9zT_Sk8Ppiw1LEtHRX3RMCWLIkr9KC37EC&resourceKey=aG9vbmFibHl8MzQ3MjYwMDU5MjkwMDA1NTYyMHxEfDIwOTQxNDEy&time=1797703883209) | External course material archive |
 | Project | [DeltaAgents](DeltaAgents/) | Prioritizing mutant–test pairs under a fixed execution budget |

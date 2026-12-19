@@ -4,7 +4,7 @@ set -euo pipefail
 SOURCE_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 HEXGL_URL="https://github.com/BKcore/HexGL.git"
 HEXGL_COMMIT="6addc95a2fce3bf05f4d751823cc054c61a16d68"
-TARGET_DIR="$SOURCE_ROOT/HexGL"
+TARGET_DIR="$SOURCE_ROOT/../data/hexgl"
 
 mkdir -p "$(dirname "$TARGET_DIR")"
 

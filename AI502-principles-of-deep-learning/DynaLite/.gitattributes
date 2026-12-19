@@ -2,4 +2,4 @@
 *.jpg binary
 *.gz binary
 # Preserve the distributed ACL bibliography style byte for byte.
-report/final/acl_natbib.bst -whitespace
+src/report/final/acl_natbib.bst -whitespace

@@ -2,7 +2,7 @@
 #include "util.h"
 // #include "util2.h"
 
-// Dataset names are resolved from the project-root src/dataset/ directory.
+// Dataset names are resolved from the project-root data/ directory.
 vector<string> files = {
     "weird20.tsp",
     "a280.tsp", 

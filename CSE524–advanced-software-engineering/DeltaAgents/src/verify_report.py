@@ -5,7 +5,7 @@ import re
 from statistics import mean
 
 ROOT = Path(__file__).resolve().parents[1]
-PAPER = ROOT / "src"
+PAPER = ROOT / "results"
 
 
 def load(path):
@@ -26,10 +26,10 @@ def check(label, actual, expected):
 
 
 def main():
-    controls = load("src/qwen-study/scores.json")
-    sol_group = load("src/results.json")["group"]
-    qwen = load("src/qwen-conditional/results.json")
-    sol = load("src/sol-conditional/results.json")
+    controls = load("results/qwen-study/scores.json")
+    sol_group = load("results/results.json")["group"]
+    qwen = load("results/qwen-conditional/results.json")
+    sol = load("results/sol-conditional/results.json")
     ref = controls["parent"]["rows"]
     runs = [(controls[k], controls[k]["summary"]["seconds"])
             for k in ("parent", "overlap", "retrieval", "group")]

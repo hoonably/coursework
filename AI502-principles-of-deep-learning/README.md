@@ -4,4 +4,5 @@ Fall 2026 graduate coursework in deep learning, including a final project on eff
 
 | Category | Item | Focus |
 | --- | --- | --- |
+| Lecture | [Lecture materials](https://mybox.naver.com/share/list?shareKey=33qlPEs8aV9zT_Sk8Ppiw1LEtHRX3RMCWLIkr9KC37EC&resourceKey=aG9vbmFibHl8MzQ3MjYwMDU5Mjk1MzA4OTM0OHxEfDIwOTQxNDEy&time=1797704588567) | External course material archive |
 | Project | [DynaLite](DynaLite/) | Reducing denoising calls while measuring changes in robot decisions |

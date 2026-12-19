@@ -4,8 +4,8 @@ import shutil
 import kagglehub
 
 
-SOURCE_ROOT = Path(__file__).resolve().parents[1]
-TARGET = SOURCE_ROOT / "dataset" / "fingertip-20k"
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+TARGET = PROJECT_ROOT / "data" / "fingertip-20k"
 
 
 def main() -> None:

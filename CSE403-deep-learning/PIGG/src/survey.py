@@ -4,8 +4,8 @@ from collections import Counter
 from pathlib import Path
 
 
-SOURCE_ROOT = Path(__file__).resolve().parent
-DATASET_ROOT = SOURCE_ROOT / "dataset" / "fingertip-20k"
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+DATASET_ROOT = PROJECT_ROOT / "data" / "fingertip-20k"
 
 def print_period_summary(sorted_results):
     """
@@ -207,7 +207,8 @@ def analyze_all_users(base_dir='.'):
         output_lines.append("No user data found to analyze. Please check folder structure.\n")
         output_lines.append("Base directory should contain numbered folders like '1', '3'.\n")
         # Save to file
-        output_file = os.path.join(base_dir, "survey_result.txt")
+        output_file = PROJECT_ROOT / "results/survey" / Path(base_dir).name / "survey_result.txt"
+        output_file.parent.mkdir(parents=True, exist_ok=True)
         with open(output_file, 'w', encoding='utf-8') as f:
             f.writelines(output_lines)
         print(f"Analysis results saved to '{output_file}'.")
@@ -278,7 +279,8 @@ def analyze_all_users(base_dir='.'):
     output_lines.append("\n----------------------------------------------------\n")
     
     # Save to file
-    output_file = SOURCE_ROOT / "survey_result.txt"
+    output_file = PROJECT_ROOT / "results" / "survey_result.txt"
+    output_file.parent.mkdir(parents=True, exist_ok=True)
     with open(output_file, 'w', encoding='utf-8') as f:
         f.writelines(output_lines)
     

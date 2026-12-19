@@ -3,8 +3,7 @@ from pathlib import Path
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-SOURCE_ROOT = PROJECT_ROOT / "src"
-OUTPUT_DIR = SOURCE_ROOT / "input"
+OUTPUT_DIR = PROJECT_ROOT / "data"
 
 def generate_sorted(n, descending=False):
     data = list(range(n))
