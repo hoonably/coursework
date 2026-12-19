@@ -25,25 +25,25 @@ Notes, assignments, and projects from my undergraduate and graduate coursework a
 
 ### Graduate courses
 
-| Course | Materials |
-| --- | --- |
-| [AI502 · Principles of Deep Learning](AI502-principles-of-deep-learning/) | DynaLite experiments, results, and final report |
-| [CSE524 · Advanced Software Engineering](CSE524%E2%80%93advanced-software-engineering/) | DeltaAgents implementation, evaluation, and reproduction guide |
+| Course | Subject | Materials |
+| --- | --- | --- |
+| [AI502](AI502-principles-of-deep-learning/) | Principles of Deep Learning | DynaLite experiments, results, and final report |
+| [CSE524](CSE524%E2%80%93advanced-software-engineering/) | Advanced Software Engineering | DeltaAgents implementation, evaluation, and reproduction guide |
 
 ### Undergraduate courses
 
-| Course | Materials |
-| --- | --- |
-| [CSE221 · Data Structures](CSE221-data-structures/) | Five C++ assignments and exam notes |
-| [CSE261 · Computer Architecture](CSE261-computer-architecture/) | Summaries and practice material |
-| [CSE271 · Principles of Programming Languages](CSE271-programming-languages/) | Interpreters, evaluation strategies, and type systems |
-| [CSE303 · Basic Mathematics for AI](CSE303-basic-math-for-ai/) | Bandits, numerical optimization, and exam notes |
-| [CSE311 · Operating Systems](CSE311-operating-systems/) | Pintos design documents and exam summaries |
-| [CSE331 · Algorithms](CSE331-algorithms/) | Sorting benchmarks, traveling salesman solvers, and notes |
-| [CSE363 · Machine Learning](CSE363-machine-learning/) | Four assignments and the SKiP project |
-| [CSE402 · Natural Language Processing](CSE402-natural-language-processing/) | Language modeling assignments and ConstraintRAG |
-| [CSE403 · Deep Learning](CSE403-deep-learning/) | PIGG and quiz material |
-| [CSE465 · Mobile Computing](CSE465-mobile-computing/) | HARmony, doYOLOngo, and UbiClaw |
-| [CSE468 · Information Visualization](CSE468-information-visualization/) | D3 assignments, exercises, and exam work |
-| [CSE469 · Introduction to Robotics](CSE469-robotics/) | Three CosmicMiner projects in Unity |
-| [CSE472 · Computer Vision](CSE472-computer-vision/) | Bag-of-visual-words and CNN assignments |
+| Course | Subject | Materials |
+| --- | --- | --- |
+| [CSE221](CSE221-data-structures/) | Data Structures | Five C++ assignments and exam notes |
+| [CSE261](CSE261-computer-architecture/) | Computer Architecture | Summaries and practice material |
+| [CSE271](CSE271-programming-languages/) | Principles of Programming Languages | Interpreters, evaluation strategies, and type systems |
+| [CSE303](CSE303-basic-math-for-ai/) | Basic Mathematics for AI | Bandits, numerical optimization, and exam notes |
+| [CSE311](CSE311-operating-systems/) | Operating Systems | Pintos design documents and exam summaries |
+| [CSE331](CSE331-algorithms/) | Algorithms | Sorting benchmarks, traveling salesman solvers, and notes |
+| [CSE363](CSE363-machine-learning/) | Machine Learning | Four assignments and the SKiP project |
+| [CSE402](CSE402-natural-language-processing/) | Natural Language Processing | Language modeling assignments and ConstraintRAG |
+| [CSE403](CSE403-deep-learning/) | Deep Learning | PIGG and quiz material |
+| [CSE465](CSE465-mobile-computing/) | Mobile Computing | HARmony, doYOLOngo, and UbiClaw |
+| [CSE468](CSE468-information-visualization/) | Information Visualization | D3 assignments, exercises, and exam work |
+| [CSE469](CSE469-robotics/) | Introduction to Robotics | Three CosmicMiner projects in Unity |
+| [CSE472](CSE472-computer-vision/) | Computer Vision | Bag-of-visual-words and CNN assignments |
