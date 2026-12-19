@@ -10,9 +10,9 @@ This reconstructs the schedules for the **seven methods in Table 2** and scores 
 
 | Table 2 row | Implementation and evidence |
 | --- | --- |
-| ReMT, patch word overlap, REPiR, Qwen group scoring | [Ordering](../src2/baselines.py), [verification](../src2/qwen_verify.py), [recorded scores](../src2/qwen-study/scores.json) |
-| Sol group scoring | [Scoring](../src2/tables.py), [recorded results](../src2/results.json) |
-| DeltaAgents with Qwen and Sol | [Conditional ranking and allocation](../src2/qwen_conditional.py), [Qwen results](../src2/qwen-conditional/results.json), [Sol results](../src2/sol-conditional/results.json) |
+| ReMT, patch word overlap, REPiR, Qwen group scoring | [Ordering](../src/baselines.py), [verification](../src/qwen_verify.py), [recorded scores](../src/qwen-study/scores.json) |
+| Sol group scoring | [Scoring](../src/tables.py), [recorded results](../src/results.json) |
+| DeltaAgents with Qwen and Sol | [Conditional ranking and allocation](../src/qwen_conditional.py), [Qwen results](../src/qwen-conditional/results.json), [Sol results](../src/sol-conditional/results.json) |
 
 The [commit manifest](main/manifest.json) pins the 20 source snapshots and their reference observations. The benchmark uses stored paired source-level mutants. Skipped predictions do not contribute to the table. Recall divides detected relevant mutants by 59. Pair detection rate averages the 13 commits with known relevant pairs. Each row has a budget of 14,038 execution slots.
 

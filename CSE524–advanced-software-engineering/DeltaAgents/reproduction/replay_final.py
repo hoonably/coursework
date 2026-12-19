@@ -9,12 +9,12 @@ from tempfile import TemporaryDirectory
 
 
 def replay(bundle, script, variable, output, *args):
-    source = Path("src2") / bundle
+    source = Path("src") / bundle
     with TemporaryDirectory() as tmp:
         with tarfile.open(source / "runs.tar.gz") as archive:
             archive.extractall(tmp, filter="data")
         subprocess.run(
-            [sys.executable, "src2/" + script, *args],
+            [sys.executable, "src/" + script, *args],
             env={**os.environ, variable: tmp}, check=True,
         )
         if json.loads((Path(tmp) / output).read_text()) != json.loads((source / output).read_text()):

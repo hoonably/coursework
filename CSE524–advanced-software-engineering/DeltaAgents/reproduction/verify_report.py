@@ -26,10 +26,10 @@ def check(label, actual, expected):
 
 
 def main():
-    controls = load("src2/qwen-study/scores.json")
-    sol_group = load("src2/results.json")["group"]
-    qwen = load("src2/qwen-conditional/results.json")
-    sol = load("src2/sol-conditional/results.json")
+    controls = load("src/qwen-study/scores.json")
+    sol_group = load("src/results.json")["group"]
+    qwen = load("src/qwen-conditional/results.json")
+    sol = load("src/sol-conditional/results.json")
     ref = controls["parent"]["rows"]
     runs = [(controls[k], controls[k]["summary"]["seconds"])
             for k in ("parent", "overlap", "retrieval", "group")]

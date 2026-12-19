@@ -7,6 +7,6 @@ if [[ ${1:-main} != main || $# -gt 1 ]]; then
     exit 2
 fi
 "$python_bin" datasets/setup_50.py --cohort 20
-"$python_bin" src2/tables.py
+"$python_bin" src/tables.py
 "$python_bin" reproduction/replay_final.py
 "$python_bin" reproduction/verify_report.py
