@@ -1,14 +1,9 @@
 # CSE403 · Deep Learning
 
-Course archive centered on personalized multimodal GUI grounding.
+Deep learning coursework, including a final project on personalized multimodal GUI grounding.
 
-## Coursework
-
-| Work | Focus | Artifacts |
-|---|---|---|
-| [PIGG](PIGG/) | Global and user-specific adaptation of Qwen3-VL for GUI interaction | Source, proposal, specifications, presentation |
-| Quiz | Course assessment material | [Solution](quiz_solution.pdf) |
-
-## Resources
-
-[PIGG project page](https://jeonghoonpark.com/project/pigg) · [Lecture materials](https://naver.me/Frit7b3P)
+| Category | Item | Focus |
+| --- | --- | --- |
+| Lecture | [Lecture materials](https://naver.me/Frit7b3P) | External course material archive |
+| Quiz | [Quiz solutions](quiz_solution.pdf) | Worked solutions for the course quiz |
+| Project | [PIGG](PIGG/) | Global and user-specific fine-tuning of Qwen3-VL for GUI grounding |

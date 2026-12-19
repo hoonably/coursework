@@ -1,20 +1,12 @@
 # CSE465 · Mobile Computing
 
-Three systems projects spanning mobile sensing, on-device vision, and foreground-aware local language-model inference.
+Mobile and on-device systems projects spanning sensing, vision, and local language-model inference.
 
-## Projects
-
-| Project | Focus | Artifacts |
-|---|---|---|
-| [HARmony](HARmony/) | Real-time iOS activity recognition from inertial sensors | Swift app, analysis, [report](HARmony/report.pdf) |
-| [doYOLOngo](doYOLOngo/) | Voice-directed on-device object detection | Swift app, benchmarks, [report](doYOLOngo/report.pdf) |
-| [UbiClaw](UbiClaw/) | SLO-aware foreground workloads and polite LLM control on Apple Silicon | macOS app, instrumentation, [report](UbiClaw/report.pdf) |
-| Course notes | Summary and assessment material | [Summary](summary.pdf), [quiz](quiz.pdf) |
-
-## Project Pages
-
-[HARmony](https://jeonghoonpark.com/project/harmony) · [doYOLOngo](https://jeonghoonpark.com/project/doYOLOngo) · [UbiClaw](https://jeonghoonpark.com/project/ubiclaw)
-
-## Resources
-
-[Lecture materials](https://naver.me/IFErgCD6)
+| Category | Item | Focus |
+| --- | --- | --- |
+| Lecture | [Lecture materials](https://naver.me/IFErgCD6) | External course material archive |
+| Notes | [Course summary](summary.pdf) | Consolidated mobile computing notes |
+| Quiz | [Quiz](quiz.pdf) | Archived course assessment |
+| Project | [HARmony](HARmony/) | Real-time iPhone activity recognition from accelerometer and gyroscope data |
+| Project | [doYOLOngo](doYOLOngo/) | Voice-directed object detection with on-device YOLO |
+| Project | [UbiClaw](UbiClaw/) | Protecting foreground responsiveness during local LLM inference on Apple Silicon |

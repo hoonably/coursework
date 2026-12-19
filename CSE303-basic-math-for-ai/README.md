@@ -1,17 +1,13 @@
 # CSE303 · Basic Mathematics for AI
 
-Coursework on probabilistic decision-making, numerical optimization, and the mathematical foundations used in machine learning.
+Probabilistic decision-making and numerical optimization for machine learning.
 
-## Coursework
-
-| Work | Focus | Artifacts |
-|---|---|---|
-| [VSCO](VSCO/) | Variance-scaled confidence and overlap pruning for multi-armed bandits | Source, figures, [report](VSCO/report.pdf) |
-| [Gradient Optimizer](gradient-optimizer/) | Momentum, RMSProp, Adam, and AdamW on four loss landscapes | Source, trajectories, [report](gradient-optimizer/report.pdf) |
-| Course summary | Consolidated notes | [PDF](summary.pdf) |
-| Practice | Problems and solutions | [Problems](practice.pdf), [answers](practice_answer.pdf) |
-| Exams | Midterm and final papers | [Archive](exam/) |
-
-## Resources
-
-[Lecture materials](https://naver.me/xvCx35YO)
+| Category | Item | Focus |
+| --- | --- | --- |
+| Lecture | [Lecture materials](https://naver.me/xvCx35YO) | External course material archive |
+| Notes | [Course summary](summary.pdf) | Consolidated course notes |
+| Exam | [Exam archive](exam/) | Midterm and final papers with solutions |
+| Practice | [Practice problems](practice.pdf) | Course review problems |
+| Practice | [Practice solutions](practice_answer.pdf) | Solutions to the review problems |
+| Project | [VSCO](VSCO/) | Variance-scaled confidence and overlap pruning for multi-armed bandits |
+| Project | [Gradient Optimizer Study](gradient-optimizer/) | Momentum, RMSProp, Adam, and AdamW on four loss landscapes |

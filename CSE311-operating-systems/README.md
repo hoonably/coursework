@@ -1,18 +1,11 @@
 # CSE311 · Operating Systems
 
-Course archive centered on operating-system principles and the Pintos instructional kernel.
+Operating-system concepts and kernel implementation in Pintos.
 
-## Coursework
-
-| Component | Scope | Materials |
-|---|---|---|
-| Pintos | Threads, user programs, virtual memory, and file systems | [Implementation repository](https://github.com/hoonably/pintos), [project summaries](pintos_summary/) |
-| Midterm | Core operating-system concepts | [Midterm summary](midterm_summary.pdf) |
-| Final | Advanced operating-system concepts | [Final summary](final_summary.pdf) |
-
-## Resources
-
-| Resource | Description |
-|---|---|
-| [Pintos project page](https://jeonghoonpark.com/project/pintos) | Project overview and design documents |
-| [Lecture slides](https://naver.me/Gntm04y9) | External course slide archive |
+| Category | Item | Focus |
+| --- | --- | --- |
+| Lecture | [Lecture slides](https://naver.me/Gntm04y9) | External course slide archive |
+| Notes | [Pintos design summaries](pintos_summary/) | Design documents from the kernel projects |
+| Notes | [Midterm summary](midterm_summary.pdf) | Core operating-system concepts |
+| Notes | [Final summary](final_summary.pdf) | Advanced operating-system concepts |
+| Project | [Pintos](https://github.com/hoonably/pintos) | Threads, user programs, virtual memory, and file systems |

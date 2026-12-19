@@ -1,15 +1,10 @@
 # CSE469 · Introduction to Robotics
 
-Three progressive control and exploration projects built on the CosmicMiner Unity simulation framework.
+Robot control, waypoint navigation, and cooperative exploration in the CosmicMiner Unity simulator.
 
-## Projects
-
-| Project | Focus | Source |
-|---|---|---|
-| Project 1 | Arduino-style joystick control, thrust vectoring, and braking | [`src/project1`](cosmic-miner/src/project1/) |
-| Project 2 | GPS waypoint navigation and checkpoint tracking | [`src/project2`](cosmic-miner/src/project2/) |
-| Project 3 | Multi-agent deployment, exploration, and shared map state | [`src/project3`](cosmic-miner/src/project3/) |
-
-## Resources
-
-[CosmicMiner project archive](cosmic-miner/) · [Project page](https://jeonghoonpark.com/project/cosmicminer-robotics)
+| Category | Item | Focus |
+| --- | --- | --- |
+| Project | [Rocket Control](cosmic-miner/src/project1/) | Manual flight control in the Unity simulator |
+| Project | [GPS Navigation](cosmic-miner/src/project2/) | Single-drone waypoint following and checkpoint tracking |
+| Project | [Multi-Agent Exploration](cosmic-miner/src/project3/) | Coordinated exploration with a shared map |
+| Resource | [CosmicMiner project archive](cosmic-miner/) | Reports, demo, and Unity packages for all three projects |
