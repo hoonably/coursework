@@ -1,0 +1,742 @@
+{
+  "all": {
+    "hash_only": {
+      "bad_reuse": 677,
+      "known_skipped": 92172,
+      "observed_witness_pairs": 214,
+      "possible": 129838,
+      "relevant_observed": 28,
+      "relevant_selected": 31,
+      "scheduled": 32710,
+      "witness_pairs": 906
+    },
+    "individual_lexical": {
+      "bad_reuse": 482,
+      "known_skipped": 92622,
+      "observed_witness_pairs": 428,
+      "possible": 129838,
+      "relevant_observed": 25,
+      "relevant_selected": 31,
+      "scheduled": 32710,
+      "witness_pairs": 906
+    },
+    "kill_reach": {
+      "bad_reuse": 752,
+      "known_skipped": 91683,
+      "observed_witness_pairs": 95,
+      "possible": 129838,
+      "relevant_observed": 11,
+      "relevant_selected": 31,
+      "scheduled": 32710,
+      "witness_pairs": 906
+    },
+    "lexical": {
+      "bad_reuse": 455,
+      "known_skipped": 92437,
+      "observed_witness_pairs": 450,
+      "possible": 129838,
+      "relevant_observed": 25,
+      "relevant_selected": 31,
+      "scheduled": 32710,
+      "witness_pairs": 906
+    },
+    "qwen8_code": {
+      "bad_reuse": 694,
+      "known_skipped": 92153,
+      "observed_witness_pairs": 203,
+      "possible": 129838,
+      "relevant_observed": 28,
+      "relevant_selected": 31,
+      "scheduled": 32710,
+      "witness_pairs": 906
+    },
+    "qwen8_only": {
+      "bad_reuse": 692,
+      "known_skipped": 92236,
+      "observed_witness_pairs": 198,
+      "possible": 129838,
+      "relevant_observed": 28,
+      "relevant_selected": 31,
+      "scheduled": 32710,
+      "witness_pairs": 906
+    },
+    "qwen8_reserve": {
+      "bad_reuse": 516,
+      "known_skipped": 92284,
+      "observed_witness_pairs": 367,
+      "possible": 129838,
+      "relevant_observed": 28,
+      "relevant_selected": 31,
+      "scheduled": 32710,
+      "witness_pairs": 906
+    },
+    "reserve_hash": {
+      "bad_reuse": 518,
+      "known_skipped": 92308,
+      "observed_witness_pairs": 365,
+      "possible": 129838,
+      "relevant_observed": 26,
+      "relevant_selected": 31,
+      "scheduled": 32710,
+      "witness_pairs": 906
+    },
+    "reserve_parent": {
+      "bad_reuse": 528,
+      "known_skipped": 92187,
+      "observed_witness_pairs": 354,
+      "possible": 129838,
+      "relevant_observed": 28,
+      "relevant_selected": 31,
+      "scheduled": 32710,
+      "witness_pairs": 906
+    },
+    "sol_only": {
+      "bad_reuse": 343,
+      "known_skipped": 92376,
+      "observed_witness_pairs": 521,
+      "possible": 129838,
+      "relevant_observed": 31,
+      "relevant_selected": 31,
+      "scheduled": 32710,
+      "witness_pairs": 906
+    },
+    "sol_reserve": {
+      "bad_reuse": 486,
+      "known_skipped": 92347,
+      "observed_witness_pairs": 386,
+      "possible": 129838,
+      "relevant_observed": 29,
+      "relevant_selected": 31,
+      "scheduled": 32710,
+      "witness_pairs": 906
+    }
+  },
+  "build_or_test_errors": {
+    "individual_lexical": 0,
+    "qwen8_only": 0,
+    "qwen8_reserve": 0,
+    "sol_only": 0,
+    "sol_reserve": 0
+  },
+  "by_commit_vs_grouped_overlap": {
+    "no_witness_in_pool": 40,
+    "tie_with_witnesses": 1,
+    "win": 9
+  },
+  "checks": {
+    "additional_30_vs_grouped_overlap": true,
+    "additional_30_vs_hash_on_distinct": true,
+    "all_50_reuse_vs_grouped_overlap": true,
+    "all_50_vs_grouped_overlap": true
+  },
+  "extension": {
+    "hash_only": {
+      "bad_reuse": 8,
+      "known_skipped": 50990,
+      "observed_witness_pairs": 4,
+      "possible": 74023,
+      "relevant_observed": 1,
+      "relevant_selected": 3,
+      "scheduled": 18672,
+      "witness_pairs": 20
+    },
+    "individual_lexical": {
+      "bad_reuse": 15,
+      "known_skipped": 51401,
+      "observed_witness_pairs": 10,
+      "possible": 74023,
+      "relevant_observed": 1,
+      "relevant_selected": 3,
+      "scheduled": 18672,
+      "witness_pairs": 20
+    },
+    "kill_reach": {
+      "bad_reuse": 2,
+      "known_skipped": 50552,
+      "observed_witness_pairs": 12,
+      "possible": 74023,
+      "relevant_observed": 3,
+      "relevant_selected": 3,
+      "scheduled": 18672,
+      "witness_pairs": 20
+    },
+    "lexical": {
+      "bad_reuse": 18,
+      "known_skipped": 51204,
+      "observed_witness_pairs": 4,
+      "possible": 74023,
+      "relevant_observed": 1,
+      "relevant_selected": 3,
+      "scheduled": 18672,
+      "witness_pairs": 20
+    },
+    "qwen8_code": {
+      "bad_reuse": 8,
+      "known_skipped": 50988,
+      "observed_witness_pairs": 6,
+      "possible": 74023,
+      "relevant_observed": 2,
+      "relevant_selected": 3,
+      "scheduled": 18672,
+      "witness_pairs": 20
+    },
+    "qwen8_only": {
+      "bad_reuse": 8,
+      "known_skipped": 51052,
+      "observed_witness_pairs": 4,
+      "possible": 74023,
+      "relevant_observed": 1,
+      "relevant_selected": 3,
+      "scheduled": 18672,
+      "witness_pairs": 20
+    },
+    "qwen8_reserve": {
+      "bad_reuse": 6,
+      "known_skipped": 51089,
+      "observed_witness_pairs": 5,
+      "possible": 74023,
+      "relevant_observed": 2,
+      "relevant_selected": 3,
+      "scheduled": 18672,
+      "witness_pairs": 20
+    },
+    "reserve_hash": {
+      "bad_reuse": 8,
+      "known_skipped": 51094,
+      "observed_witness_pairs": 4,
+      "possible": 74023,
+      "relevant_observed": 1,
+      "relevant_selected": 3,
+      "scheduled": 18672,
+      "witness_pairs": 20
+    },
+    "reserve_parent": {
+      "bad_reuse": 6,
+      "known_skipped": 50994,
+      "observed_witness_pairs": 5,
+      "possible": 74023,
+      "relevant_observed": 2,
+      "relevant_selected": 3,
+      "scheduled": 18672,
+      "witness_pairs": 20
+    },
+    "sol_only": {
+      "bad_reuse": 0,
+      "known_skipped": 51152,
+      "observed_witness_pairs": 8,
+      "possible": 74023,
+      "relevant_observed": 3,
+      "relevant_selected": 3,
+      "scheduled": 18672,
+      "witness_pairs": 20
+    },
+    "sol_reserve": {
+      "bad_reuse": 1,
+      "known_skipped": 51137,
+      "observed_witness_pairs": 6,
+      "possible": 74023,
+      "relevant_observed": 3,
+      "relevant_selected": 3,
+      "scheduled": 18672,
+      "witness_pairs": 20
+    }
+  },
+  "grades": {
+    "qwen8": {
+      "constant_files": 38,
+      "files": 65,
+      "histogram": {
+        "0": 11317,
+        "1": 20,
+        "2": 31,
+        "3": 185,
+        "4": 155
+      },
+      "judgments": 11708,
+      "minimum_distinct_grades": 1
+    },
+    "sol": {
+      "constant_files": 2,
+      "files": 65,
+      "histogram": {
+        "0": 8518,
+        "1": 2088,
+        "2": 616,
+        "3": 277,
+        "4": 209
+      },
+      "judgments": 11708,
+      "minimum_distinct_grades": 1
+    }
+  },
+  "native_discrepancies": [],
+  "projects": {
+    "commons-cli-expansion": {
+      "hash_only": {
+        "bad_reuse": 25,
+        "known_skipped": 50496,
+        "observed_witness_pairs": 6,
+        "possible": 67470,
+        "relevant_observed": 3,
+        "relevant_selected": 3,
+        "scheduled": 16932,
+        "witness_pairs": 11
+      },
+      "individual_lexical": {
+        "bad_reuse": 22,
+        "known_skipped": 50537,
+        "observed_witness_pairs": 0,
+        "possible": 67470,
+        "relevant_observed": 0,
+        "relevant_selected": 3,
+        "scheduled": 16932,
+        "witness_pairs": 11
+      },
+      "kill_reach": {
+        "bad_reuse": 0,
+        "known_skipped": 50500,
+        "observed_witness_pairs": 11,
+        "possible": 67470,
+        "relevant_observed": 3,
+        "relevant_selected": 3,
+        "scheduled": 16932,
+        "witness_pairs": 11
+      },
+      "lexical": {
+        "bad_reuse": 23,
+        "known_skipped": 50502,
+        "observed_witness_pairs": 0,
+        "possible": 67470,
+        "relevant_observed": 0,
+        "relevant_selected": 3,
+        "scheduled": 16932,
+        "witness_pairs": 11
+      },
+      "qwen8_code": {
+        "bad_reuse": 26,
+        "known_skipped": 50511,
+        "observed_witness_pairs": 6,
+        "possible": 67470,
+        "relevant_observed": 3,
+        "relevant_selected": 3,
+        "scheduled": 16932,
+        "witness_pairs": 11
+      },
+      "qwen8_only": {
+        "bad_reuse": 24,
+        "known_skipped": 50514,
+        "observed_witness_pairs": 6,
+        "possible": 67470,
+        "relevant_observed": 3,
+        "relevant_selected": 3,
+        "scheduled": 16932,
+        "witness_pairs": 11
+      },
+      "qwen8_reserve": {
+        "bad_reuse": 19,
+        "known_skipped": 50528,
+        "observed_witness_pairs": 2,
+        "possible": 67470,
+        "relevant_observed": 2,
+        "relevant_selected": 3,
+        "scheduled": 16932,
+        "witness_pairs": 11
+      },
+      "reserve_hash": {
+        "bad_reuse": 22,
+        "known_skipped": 50502,
+        "observed_witness_pairs": 1,
+        "possible": 67470,
+        "relevant_observed": 1,
+        "relevant_selected": 3,
+        "scheduled": 16932,
+        "witness_pairs": 11
+      },
+      "reserve_parent": {
+        "bad_reuse": 19,
+        "known_skipped": 50513,
+        "observed_witness_pairs": 2,
+        "possible": 67470,
+        "relevant_observed": 2,
+        "relevant_selected": 3,
+        "scheduled": 16932,
+        "witness_pairs": 11
+      },
+      "sol_only": {
+        "bad_reuse": 0,
+        "known_skipped": 50538,
+        "observed_witness_pairs": 11,
+        "possible": 67470,
+        "relevant_observed": 3,
+        "relevant_selected": 3,
+        "scheduled": 16932,
+        "witness_pairs": 11
+      },
+      "sol_reserve": {
+        "bad_reuse": 14,
+        "known_skipped": 50536,
+        "observed_witness_pairs": 2,
+        "possible": 67470,
+        "relevant_observed": 1,
+        "relevant_selected": 3,
+        "scheduled": 16932,
+        "witness_pairs": 11
+      }
+    },
+    "commons-csv-16": {
+      "hash_only": {
+        "bad_reuse": 87,
+        "known_skipped": 30404,
+        "observed_witness_pairs": 21,
+        "possible": 47088,
+        "relevant_observed": 2,
+        "relevant_selected": 2,
+        "scheduled": 11876,
+        "witness_pairs": 82
+      },
+      "individual_lexical": {
+        "bad_reuse": 74,
+        "known_skipped": 30818,
+        "observed_witness_pairs": 54,
+        "possible": 47088,
+        "relevant_observed": 2,
+        "relevant_selected": 2,
+        "scheduled": 11876,
+        "witness_pairs": 82
+      },
+      "kill_reach": {
+        "bad_reuse": 55,
+        "known_skipped": 29923,
+        "observed_witness_pairs": 36,
+        "possible": 47088,
+        "relevant_observed": 1,
+        "relevant_selected": 2,
+        "scheduled": 11876,
+        "witness_pairs": 82
+      },
+      "lexical": {
+        "bad_reuse": 77,
+        "known_skipped": 30662,
+        "observed_witness_pairs": 53,
+        "possible": 47088,
+        "relevant_observed": 2,
+        "relevant_selected": 2,
+        "scheduled": 11876,
+        "witness_pairs": 82
+      },
+      "qwen8_code": {
+        "bad_reuse": 92,
+        "known_skipped": 30369,
+        "observed_witness_pairs": 18,
+        "possible": 47088,
+        "relevant_observed": 2,
+        "relevant_selected": 2,
+        "scheduled": 11876,
+        "witness_pairs": 82
+      },
+      "qwen8_only": {
+        "bad_reuse": 87,
+        "known_skipped": 30445,
+        "observed_witness_pairs": 21,
+        "possible": 47088,
+        "relevant_observed": 2,
+        "relevant_selected": 2,
+        "scheduled": 11876,
+        "witness_pairs": 82
+      },
+      "qwen8_reserve": {
+        "bad_reuse": 68,
+        "known_skipped": 30480,
+        "observed_witness_pairs": 44,
+        "possible": 47088,
+        "relevant_observed": 2,
+        "relevant_selected": 2,
+        "scheduled": 11876,
+        "witness_pairs": 82
+      },
+      "reserve_hash": {
+        "bad_reuse": 62,
+        "known_skipped": 30532,
+        "observed_witness_pairs": 46,
+        "possible": 47088,
+        "relevant_observed": 2,
+        "relevant_selected": 2,
+        "scheduled": 11876,
+        "witness_pairs": 82
+      },
+      "reserve_parent": {
+        "bad_reuse": 68,
+        "known_skipped": 30401,
+        "observed_witness_pairs": 44,
+        "possible": 47088,
+        "relevant_observed": 2,
+        "relevant_selected": 2,
+        "scheduled": 11876,
+        "witness_pairs": 82
+      },
+      "sol_only": {
+        "bad_reuse": 12,
+        "known_skipped": 30572,
+        "observed_witness_pairs": 70,
+        "possible": 47088,
+        "relevant_observed": 2,
+        "relevant_selected": 2,
+        "scheduled": 11876,
+        "witness_pairs": 82
+      },
+      "sol_reserve": {
+        "bad_reuse": 61,
+        "known_skipped": 30536,
+        "observed_witness_pairs": 47,
+        "possible": 47088,
+        "relevant_observed": 2,
+        "relevant_selected": 2,
+        "scheduled": 11876,
+        "witness_pairs": 82
+      }
+    },
+    "coreutils-18": {
+      "hash_only": {
+        "bad_reuse": 565,
+        "known_skipped": 11272,
+        "observed_witness_pairs": 187,
+        "possible": 15280,
+        "relevant_observed": 23,
+        "relevant_selected": 26,
+        "scheduled": 3902,
+        "witness_pairs": 813
+      },
+      "individual_lexical": {
+        "bad_reuse": 386,
+        "known_skipped": 11267,
+        "observed_witness_pairs": 374,
+        "possible": 15280,
+        "relevant_observed": 23,
+        "relevant_selected": 26,
+        "scheduled": 3902,
+        "witness_pairs": 813
+      },
+      "kill_reach": {
+        "bad_reuse": 697,
+        "known_skipped": 11260,
+        "observed_witness_pairs": 48,
+        "possible": 15280,
+        "relevant_observed": 7,
+        "relevant_selected": 26,
+        "scheduled": 3902,
+        "witness_pairs": 813
+      },
+      "lexical": {
+        "bad_reuse": 355,
+        "known_skipped": 11273,
+        "observed_witness_pairs": 397,
+        "possible": 15280,
+        "relevant_observed": 23,
+        "relevant_selected": 26,
+        "scheduled": 3902,
+        "witness_pairs": 813
+      },
+      "qwen8_code": {
+        "bad_reuse": 576,
+        "known_skipped": 11273,
+        "observed_witness_pairs": 179,
+        "possible": 15280,
+        "relevant_observed": 23,
+        "relevant_selected": 26,
+        "scheduled": 3902,
+        "witness_pairs": 813
+      },
+      "qwen8_only": {
+        "bad_reuse": 581,
+        "known_skipped": 11277,
+        "observed_witness_pairs": 171,
+        "possible": 15280,
+        "relevant_observed": 23,
+        "relevant_selected": 26,
+        "scheduled": 3902,
+        "witness_pairs": 813
+      },
+      "qwen8_reserve": {
+        "bad_reuse": 429,
+        "known_skipped": 11276,
+        "observed_witness_pairs": 321,
+        "possible": 15280,
+        "relevant_observed": 24,
+        "relevant_selected": 26,
+        "scheduled": 3902,
+        "witness_pairs": 813
+      },
+      "reserve_hash": {
+        "bad_reuse": 434,
+        "known_skipped": 11274,
+        "observed_witness_pairs": 318,
+        "possible": 15280,
+        "relevant_observed": 23,
+        "relevant_selected": 26,
+        "scheduled": 3902,
+        "witness_pairs": 813
+      },
+      "reserve_parent": {
+        "bad_reuse": 441,
+        "known_skipped": 11273,
+        "observed_witness_pairs": 308,
+        "possible": 15280,
+        "relevant_observed": 24,
+        "relevant_selected": 26,
+        "scheduled": 3902,
+        "witness_pairs": 813
+      },
+      "sol_only": {
+        "bad_reuse": 331,
+        "known_skipped": 11266,
+        "observed_witness_pairs": 440,
+        "possible": 15280,
+        "relevant_observed": 26,
+        "relevant_selected": 26,
+        "scheduled": 3902,
+        "witness_pairs": 813
+      },
+      "sol_reserve": {
+        "bad_reuse": 411,
+        "known_skipped": 11275,
+        "observed_witness_pairs": 337,
+        "possible": 15280,
+        "relevant_observed": 26,
+        "relevant_selected": 26,
+        "scheduled": 3902,
+        "witness_pairs": 813
+      }
+    }
+  },
+  "promote_to_main": true,
+  "usage": {
+    "qwen8": {
+      "input_tokens": 1028802,
+      "output_tokens": 14798,
+      "requests": 515,
+      "seconds": 77.04674121364951,
+      "summed_native_seconds": 1148.4514040872455,
+      "wall_span_seconds": 39.438305139541626
+    },
+    "sol": {
+      "input_tokens": 7474602,
+      "output_tokens": 65190,
+      "requests": 515,
+      "seconds": 4272.694539885968,
+      "summed_native_seconds": 1153.1685764975846,
+      "wall_span_seconds": 544.9330642223358
+    }
+  },
+  "without_cut": {
+    "hash_only": {
+      "bad_reuse": 137,
+      "known_skipped": 90625,
+      "observed_witness_pairs": 58,
+      "possible": 127758,
+      "relevant_observed": 9,
+      "relevant_selected": 12,
+      "scheduled": 32190,
+      "witness_pairs": 210
+    },
+    "individual_lexical": {
+      "bad_reuse": 125,
+      "known_skipped": 91074,
+      "observed_witness_pairs": 89,
+      "possible": 127758,
+      "relevant_observed": 6,
+      "relevant_selected": 12,
+      "scheduled": 32190,
+      "witness_pairs": 210
+    },
+    "kill_reach": {
+      "bad_reuse": 82,
+      "known_skipped": 90137,
+      "observed_witness_pairs": 84,
+      "possible": 127758,
+      "relevant_observed": 10,
+      "relevant_selected": 12,
+      "scheduled": 32190,
+      "witness_pairs": 210
+    },
+    "lexical": {
+      "bad_reuse": 125,
+      "known_skipped": 90890,
+      "observed_witness_pairs": 84,
+      "possible": 127758,
+      "relevant_observed": 6,
+      "relevant_selected": 12,
+      "scheduled": 32190,
+      "witness_pairs": 210
+    },
+    "qwen8_code": {
+      "bad_reuse": 146,
+      "known_skipped": 90606,
+      "observed_witness_pairs": 57,
+      "possible": 127758,
+      "relevant_observed": 9,
+      "relevant_selected": 12,
+      "scheduled": 32190,
+      "witness_pairs": 210
+    },
+    "qwen8_only": {
+      "bad_reuse": 136,
+      "known_skipped": 90688,
+      "observed_witness_pairs": 58,
+      "possible": 127758,
+      "relevant_observed": 9,
+      "relevant_selected": 12,
+      "scheduled": 32190,
+      "witness_pairs": 210
+    },
+    "qwen8_reserve": {
+      "bad_reuse": 110,
+      "known_skipped": 90735,
+      "observed_witness_pairs": 77,
+      "possible": 127758,
+      "relevant_observed": 9,
+      "relevant_selected": 12,
+      "scheduled": 32190,
+      "witness_pairs": 210
+    },
+    "reserve_hash": {
+      "bad_reuse": 109,
+      "known_skipped": 90759,
+      "observed_witness_pairs": 78,
+      "possible": 127758,
+      "relevant_observed": 7,
+      "relevant_selected": 12,
+      "scheduled": 32190,
+      "witness_pairs": 210
+    },
+    "reserve_parent": {
+      "bad_reuse": 110,
+      "known_skipped": 90639,
+      "observed_witness_pairs": 77,
+      "possible": 127758,
+      "relevant_observed": 9,
+      "relevant_selected": 12,
+      "scheduled": 32190,
+      "witness_pairs": 210
+    },
+    "sol_only": {
+      "bad_reuse": 35,
+      "known_skipped": 90829,
+      "observed_witness_pairs": 133,
+      "possible": 127758,
+      "relevant_observed": 12,
+      "relevant_selected": 12,
+      "scheduled": 32190,
+      "witness_pairs": 210
+    },
+    "sol_reserve": {
+      "bad_reuse": 93,
+      "known_skipped": 90799,
+      "observed_witness_pairs": 83,
+      "possible": 127758,
+      "relevant_observed": 10,
+      "relevant_selected": 12,
+      "scheduled": 32190,
+      "witness_pairs": 210
+    }
+  }
+}

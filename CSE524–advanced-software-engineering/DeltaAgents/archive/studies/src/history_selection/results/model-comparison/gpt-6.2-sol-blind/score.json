@@ -1,0 +1,101 @@
+{
+  "packet_sha256": "46c904c9d22f67f177364675c0a9190e8bcb892784b856d0441d6f239e084d5f",
+  "submission_sha256": "7b2c9752d902863f5623b0b10c79cc7879b3779e3242d792a525617d14fcc164",
+  "hits": {
+    "rule": 12,
+    "qwen8": 7,
+    "submission": 10
+  },
+  "per_commit": {
+    "ebf44d76": {
+      "rule": 0,
+      "qwen8": 0,
+      "submission": 0
+    },
+    "65ad352e": {
+      "rule": 0,
+      "qwen8": 0,
+      "submission": 0
+    },
+    "e8f528da": {
+      "rule": 0,
+      "qwen8": 0,
+      "submission": 0
+    },
+    "c5d5bd79": {
+      "rule": 0,
+      "qwen8": 0,
+      "submission": 0
+    },
+    "a69c6099": {
+      "rule": 0,
+      "qwen8": 1,
+      "submission": 1
+    },
+    "15cae660": {
+      "rule": 0,
+      "qwen8": 0,
+      "submission": 0
+    },
+    "89f06400": {
+      "rule": 0,
+      "qwen8": 0,
+      "submission": 0
+    },
+    "4a94c06a": {
+      "rule": 0,
+      "qwen8": 0,
+      "submission": 0
+    },
+    "9bb7164d": {
+      "rule": 1,
+      "qwen8": 0,
+      "submission": 1
+    },
+    "4611445f": {
+      "rule": 0,
+      "qwen8": 0,
+      "submission": 0
+    },
+    "9211df83": {
+      "rule": 0,
+      "qwen8": 0,
+      "submission": 0
+    },
+    "df75b5bb": {
+      "rule": 9,
+      "qwen8": 4,
+      "submission": 6
+    },
+    "e1bd55be": {
+      "rule": 0,
+      "qwen8": 0,
+      "submission": 0
+    },
+    "88a6fed9": {
+      "rule": 0,
+      "qwen8": 0,
+      "submission": 0
+    },
+    "f8e9d0e6": {
+      "rule": 0,
+      "qwen8": 0,
+      "submission": 0
+    },
+    "fae1ca9e": {
+      "rule": 0,
+      "qwen8": 0,
+      "submission": 0
+    },
+    "75034030": {
+      "rule": 2,
+      "qwen8": 2,
+      "submission": 2
+    },
+    "c1344401": {
+      "rule": 0,
+      "qwen8": 0,
+      "submission": 0
+    }
+  }
+}

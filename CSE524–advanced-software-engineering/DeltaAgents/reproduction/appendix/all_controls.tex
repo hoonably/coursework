@@ -1,0 +1,42 @@
+\section{All test-ranking controls}
+\label{app:all-controls}
+Table~\ref{tab:all-controls} gives the full equal-budget comparison, including the fixed hash, lexical and retrieval baselines, and the model that scores groups of tests per mutant. Witness counts total individual observations, while mean recall weights commits equally. Wrong reuse is the share of skipped pairs with known outcomes for which copying the parent kill status would give the wrong result.
+
+\begin{table}[!htbp]
+\centering
+\setlength{\tabcolsep}{4pt}
+\caption{Scheduling the same 14,038 executions. Mean recall weights each of the eight commits with witnesses equally. Total adds inference wall time to the sum of 20 commit-level build and test times. Blue rows show DeltaAgents. Bold marks the best value within each model.}
+\label{tab:all-controls}
+\begin{tabularx}{\linewidth}{Xrrrrrr}
+\toprule
+\multirow{2.5}{*}{Approach}
+ & \multirow{2.5}{*}{\tablehead{Mutants\\(of 28)}}
+ & \multirow{2.5}{*}{\tablehead{Witnesses\\(of 886)}}
+ & \multirow{2.5}{*}{\tablehead{Mean recall\\(\%)}}
+ & \multirow{2.5}{*}{\tablehead{Wrong\\reuse}}
+ & \multicolumn{2}{c}{Time (s)}\\
+\cmidrule(l){6-7}
+ & & & & & LLM & Total\\
+\midrule
+\tablegroup{7}{Model-free baselines}
+Fixed test-ID hash & 27 & 210 & 33.68 & 1.62\% & 0 & 460.5\\
+ReMT & 8 & 83 & 50.33 & 1.82\% & 0 & 531.3\\
+Patch word overlap & 24 & 446 & 33.39 & 1.06\% & 0 & 448.1\\
+Patch word overlap (single tests) & 24 & 420 & 33.52 & 1.13\% & 0 & 434.6\\
+REPiR & 26 & 415 & 57.04 & 1.16\% & 0 & 437.5\\
+\midrule
+\tablegroup{7}{Qwen3-8B}
+Group scoring & 26 & 197 & 26.49 & 1.67\% & 46.0 & 570.5\\
+\rowcolor{oursrow} DeltaAgents & \textbf{27} & 194 & \textbf{33.39} & 1.66\% & \textbf{13.2} & \textbf{454.2}\\
+Per-mutant ranking (analysis) & 25 & \textbf{213} & 27.47 & \textbf{1.64\%} & 195.9 & 643.7\\
+\midrule
+\tablegroup{7}{GPT-6.2 Sol}
+Group scoring & \textbf{28} & 279 & 69.69 & 1.37\% & 182.9 & 644.7\\
+\rowcolor{oursrow} DeltaAgents & \textbf{28} & 513 & \textbf{84.23} & 0.83\% & \textbf{179.9} & \textbf{639.2}\\
+Per-mutant ranking (analysis) & \textbf{28} & \textbf{593} & 75.07 & \textbf{0.60\%} & 1,907.6 & 2,387.5\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Ordinary mutant kill rate.}
+A scheduled test can kill a mutant even if the commit leaves its outcome unchanged. Across the 349 selected mutants, the ReMT-style ordering killed 334 (95.70\%), file-level Qwen killed 283 (81.09\%), and file-level Sol killed 299 (85.67\%). Each rate counts mutants with at least one observed kill on the target revision.

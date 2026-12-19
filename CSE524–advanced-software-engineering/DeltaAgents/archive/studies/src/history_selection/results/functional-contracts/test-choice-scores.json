@@ -1,0 +1,488 @@
+{
+  "commits": 18,
+  "commits_with_a_target": 2,
+  "flag_control_hits": 1,
+  "input_tokens": 108726,
+  "lexical_actual_hits": 0,
+  "load_seconds": 7.47363455593586,
+  "model_actual_hits": 2,
+  "no_patch_model_hits": 1,
+  "receipts_sha256": "500517baddca9bd6cd97e5aa4f5cacf1acd4f1f3b52aaf6d2a19335777f22023",
+  "results": [
+    {
+      "case": "1",
+      "lexical": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "mv/rename-regular-file"
+      },
+      "literal_flag": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "mv/rename-regular-file"
+      },
+      "menu": 6,
+      "model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "rm/remove-file"
+      },
+      "no_patch_model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "mv/move-into-directory"
+      },
+      "target": [],
+      "uniform_expected_hit": 0.0
+    },
+    {
+      "case": "2",
+      "lexical": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "od/empty-octet-list"
+      },
+      "literal_flag": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "od/empty-octet-list"
+      },
+      "menu": 3,
+      "model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "od/first-two-octets"
+      },
+      "no_patch_model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "od/first-two-octets"
+      },
+      "target": [],
+      "uniform_expected_hit": 0.0
+    },
+    {
+      "case": "3",
+      "lexical": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "cut/empty-middle-field"
+      },
+      "literal_flag": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "cut/reordered-overlapping-bytes"
+      },
+      "menu": 4,
+      "model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "cut/reordered-overlapping-bytes"
+      },
+      "no_patch_model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "cut/reordered-overlapping-bytes"
+      },
+      "target": [],
+      "uniform_expected_hit": 0.0
+    },
+    {
+      "case": "4",
+      "lexical": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "tail/zero-lines"
+      },
+      "literal_flag": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "tail/zero-lines"
+      },
+      "menu": 4,
+      "model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "tail/longer-than-file"
+      },
+      "no_patch_model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "tail/start-at-second-line"
+      },
+      "target": [],
+      "uniform_expected_hit": 0.0
+    },
+    {
+      "case": "5",
+      "lexical": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "tail/longer-than-file"
+      },
+      "literal_flag": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "tail/longer-than-file"
+      },
+      "menu": 4,
+      "model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "tail/last-three-bytes"
+      },
+      "no_patch_model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "tail/start-at-second-line"
+      },
+      "target": [],
+      "uniform_expected_hit": 0.0
+    },
+    {
+      "case": "6",
+      "lexical": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "cut/empty-middle-field"
+      },
+      "literal_flag": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "cut/empty-middle-field"
+      },
+      "menu": 4,
+      "model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "cut/complement-middle"
+      },
+      "no_patch_model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "cut/reordered-overlapping-bytes"
+      },
+      "target": [],
+      "uniform_expected_hit": 0.0
+    },
+    {
+      "case": "7",
+      "lexical": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "seq/inclusive-negative-step"
+      },
+      "literal_flag": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "seq/inclusive-negative-step"
+      },
+      "menu": 4,
+      "model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "seq/zero-padding"
+      },
+      "no_patch_model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "seq/zero-padding"
+      },
+      "target": [],
+      "uniform_expected_hit": 0.0
+    },
+    {
+      "case": "8",
+      "lexical": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "seq/inclusive-negative-step"
+      },
+      "literal_flag": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "seq/inclusive-negative-step"
+      },
+      "menu": 4,
+      "model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "seq/separator-no-trailing-separator"
+      },
+      "no_patch_model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "seq/zero-padding"
+      },
+      "target": [],
+      "uniform_expected_hit": 0.0
+    },
+    {
+      "case": "9",
+      "lexical": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "seq/separator-no-trailing-separator"
+      },
+      "literal_flag": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "seq/separator-no-trailing-separator"
+      },
+      "menu": 4,
+      "model": {
+        "extra_source_lines": 1,
+        "hit": true,
+        "picked": "seq/zero-padding"
+      },
+      "no_patch_model": {
+        "extra_source_lines": 1,
+        "hit": true,
+        "picked": "seq/zero-padding"
+      },
+      "target": [
+        "seq/zero-padding"
+      ],
+      "uniform_expected_hit": 0.25
+    },
+    {
+      "case": "10",
+      "lexical": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "install/install-file-mode"
+      },
+      "literal_flag": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "install/install-file-mode"
+      },
+      "menu": 9,
+      "model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "install/install-file-mode"
+      },
+      "no_patch_model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "install/create-directory"
+      },
+      "target": [],
+      "uniform_expected_hit": 0.0
+    },
+    {
+      "case": "11",
+      "lexical": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "cut/empty-middle-field"
+      },
+      "literal_flag": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "cut/empty-middle-field"
+      },
+      "menu": 4,
+      "model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "cut/reordered-overlapping-bytes"
+      },
+      "no_patch_model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "cut/reordered-overlapping-bytes"
+      },
+      "target": [],
+      "uniform_expected_hit": 0.0
+    },
+    {
+      "case": "12",
+      "lexical": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "cut/suppress-undelimited"
+      },
+      "literal_flag": {
+        "extra_source_lines": 0,
+        "hit": true,
+        "picked": "cut/complement-middle"
+      },
+      "menu": 4,
+      "model": {
+        "extra_source_lines": 0,
+        "hit": true,
+        "picked": "cut/complement-middle"
+      },
+      "no_patch_model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "cut/reordered-overlapping-bytes"
+      },
+      "target": [
+        "cut/complement-middle"
+      ],
+      "uniform_expected_hit": 0.25
+    },
+    {
+      "case": "13",
+      "lexical": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "ls/reverse-name-order"
+      },
+      "literal_flag": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "ls/reverse-name-order"
+      },
+      "menu": 3,
+      "model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "ls/directory-itself"
+      },
+      "no_patch_model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "ls/directory-itself"
+      },
+      "target": [],
+      "uniform_expected_hit": 0.0
+    },
+    {
+      "case": "14",
+      "lexical": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "ls/reverse-name-order"
+      },
+      "literal_flag": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "ls/reverse-name-order"
+      },
+      "menu": 3,
+      "model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "ls/directory-itself"
+      },
+      "no_patch_model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "ls/directory-itself"
+      },
+      "target": [],
+      "uniform_expected_hit": 0.0
+    },
+    {
+      "case": "15",
+      "lexical": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "du/two-file-total"
+      },
+      "literal_flag": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "du/two-file-total"
+      },
+      "menu": 2,
+      "model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "du/single-file-apparent-bytes"
+      },
+      "no_patch_model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "du/two-file-total"
+      },
+      "target": [],
+      "uniform_expected_hit": 0.0
+    },
+    {
+      "case": "19",
+      "lexical": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "seq/zero-padding"
+      },
+      "literal_flag": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "seq/zero-padding"
+      },
+      "menu": 4,
+      "model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "seq/zero-padding"
+      },
+      "no_patch_model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "seq/zero-padding"
+      },
+      "target": [],
+      "uniform_expected_hit": 0.0
+    },
+    {
+      "case": "21",
+      "lexical": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "cut/empty-middle-field"
+      },
+      "literal_flag": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "cut/complement-middle"
+      },
+      "menu": 4,
+      "model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "cut/complement-middle"
+      },
+      "no_patch_model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "cut/reordered-overlapping-bytes"
+      },
+      "target": [],
+      "uniform_expected_hit": 0.0
+    },
+    {
+      "case": "22",
+      "lexical": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "expr/false-predicate"
+      },
+      "literal_flag": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "expr/false-predicate"
+      },
+      "menu": 3,
+      "model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "expr/false-predicate"
+      },
+      "no_patch_model": {
+        "extra_source_lines": 0,
+        "hit": false,
+        "picked": "expr/substring"
+      },
+      "target": [],
+      "uniform_expected_hit": 0.0
+    }
+  ],
+  "scoring_seconds": 5.777775309979916,
+  "total_seconds": 13.494495544582605,
+  "uniform_expected_hits": 0.5
+}

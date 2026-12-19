@@ -1,0 +1,6 @@
+.env
+.cache/
+results/
+ai_runs/
+training_runs/
+__pycache__/

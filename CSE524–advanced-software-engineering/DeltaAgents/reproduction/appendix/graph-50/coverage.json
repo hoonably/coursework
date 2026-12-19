@@ -1,0 +1,157 @@
+{
+  "archive_bytes": 5742712,
+  "archive_sha256": "29a02a2210b2fcd91cfe8f7b32ddeedae54282ec8eaab107192c28de96238fcb",
+  "canonical_collection_sha256": "70a848de31f6b84454f4ab05712cf15ab19f474709184ff65402a80b08d667c7",
+  "example": {
+    "case": "Cli-38",
+    "edges": [
+      "result",
+      "result",
+      "result",
+      "control",
+      "control",
+      "control",
+      "argument"
+    ],
+    "id": "a06706d227c99d27",
+    "nodes": [
+      {
+        "file": "src/main/java/org/apache/commons/cli/DefaultParser.java",
+        "function": "org/apache/commons/cli/DefaultParser#isShortOption(Ljava/lang/String;)Z",
+        "line": 312,
+        "text": "return true;"
+      },
+      {
+        "file": "src/main/java/org/apache/commons/cli/DefaultParser.java",
+        "function": "org/apache/commons/cli/DefaultParser#isOption(Ljava/lang/String;)Z",
+        "line": 291,
+        "text": "return isLongOption(token) || isShortOption(token);"
+      },
+      {
+        "file": "src/main/java/org/apache/commons/cli/DefaultParser.java",
+        "function": "org/apache/commons/cli/DefaultParser#isArgument(Ljava/lang/String;)Z",
+        "line": 263,
+        "text": "return !isOption(token) || isNegativeNumber(token);"
+      },
+      {
+        "file": "src/main/java/org/apache/commons/cli/DefaultParser.java",
+        "function": "org/apache/commons/cli/DefaultParser#handleToken(Ljava/lang/String;)V",
+        "line": 233,
+        "text": "else if (currentOption != null && currentOption.acceptsArg() && isArgument(token))"
+      },
+      {
+        "file": "src/main/java/org/apache/commons/cli/DefaultParser.java",
+        "function": "org/apache/commons/cli/DefaultParser#handleToken(Ljava/lang/String;)V",
+        "line": 237,
+        "text": "else if (token.startsWith(\"--\"))"
+      },
+      {
+        "file": "src/main/java/org/apache/commons/cli/DefaultParser.java",
+        "function": "org/apache/commons/cli/DefaultParser#handleToken(Ljava/lang/String;)V",
+        "line": 241,
+        "text": "else if (token.startsWith(\"-\") && !\"-\".equals(token))"
+      },
+      {
+        "file": "src/main/java/org/apache/commons/cli/DefaultParser.java",
+        "function": "org/apache/commons/cli/DefaultParser#handleToken(Ljava/lang/String;)V",
+        "line": 247,
+        "text": "handleUnknownToken(token);"
+      },
+      {
+        "file": "src/main/java/org/apache/commons/cli/DefaultParser.java",
+        "function": "org/apache/commons/cli/DefaultParser#handleUnknownToken(Ljava/lang/String;)V",
+        "line": 358,
+        "text": "if (token.startsWith(\"-\") && token.length() > 1 && !stopAtNonOption)"
+      }
+    ],
+    "post": "ac2a1c85616f0140418de9190389fe7b80296c39",
+    "side": "post",
+    "source": "edit",
+    "status": "dependency_or_call"
+  },
+  "path_proofs_sha256": "e1fd78ee78f1b9b27db6e1c7df19e6fc871e51a45da500bafa2e6f08476631fe",
+  "projects": {
+    "commons-cli-expansion": {
+      "both_site_mapped": 501,
+      "candidates": 543,
+      "commits": 16,
+      "either_dependency_or_call": 255,
+      "either_path": 312,
+      "graphs": 32,
+      "post_control_flow": 55,
+      "post_cross_function": 265,
+      "post_dependency_or_call": 252,
+      "post_edit_lines": 180,
+      "post_mapped_edit_lines": 80,
+      "post_no_path_within_12": 194,
+      "post_path": 307,
+      "post_path_edge_steps": 1502,
+      "post_unmapped_site": 42,
+      "pre_control_flow": 52,
+      "pre_cross_function": 270,
+      "pre_dependency_or_call": 254,
+      "pre_edit_lines": 87,
+      "pre_mapped_edit_lines": 45,
+      "pre_no_mapped_edit": 1,
+      "pre_no_path_within_12": 194,
+      "pre_path": 306,
+      "pre_path_edge_steps": 1473,
+      "pre_unmapped_site": 42
+    },
+    "commons-csv-16": {
+      "both_site_mapped": 699,
+      "candidates": 699,
+      "commits": 16,
+      "either_dependency_or_call": 310,
+      "either_path": 346,
+      "graphs": 32,
+      "post_control_flow": 35,
+      "post_cross_function": 284,
+      "post_dependency_or_call": 294,
+      "post_edit_lines": 179,
+      "post_mapped_edit_lines": 77,
+      "post_no_path_within_12": 370,
+      "post_path": 329,
+      "post_path_edge_steps": 1406,
+      "pre_control_flow": 36,
+      "pre_cross_function": 243,
+      "pre_dependency_or_call": 251,
+      "pre_edit_lines": 101,
+      "pre_mapped_edit_lines": 46,
+      "pre_no_mapped_edit": 27,
+      "pre_no_path_within_12": 385,
+      "pre_path": 287,
+      "pre_path_edge_steps": 1250
+    },
+    "coreutils-18": {
+      "both_site_mapped": 2667,
+      "candidates": 2765,
+      "commits": 18,
+      "either_dependency_or_call": 1593,
+      "either_path": 1615,
+      "graphs": 36,
+      "post_control_flow": 20,
+      "post_cross_function": 1085,
+      "post_dependency_or_call": 1591,
+      "post_edit_lines": 1023,
+      "post_mapped_edit_lines": 464,
+      "post_no_path_within_12": 1053,
+      "post_path": 1614,
+      "post_path_edge_steps": 9890,
+      "post_same_compiled_location": 3,
+      "post_unmapped_site": 98,
+      "pre_control_flow": 8,
+      "pre_cross_function": 702,
+      "pre_dependency_or_call": 1078,
+      "pre_edit_lines": 640,
+      "pre_mapped_edit_lines": 237,
+      "pre_no_mapped_edit": 632,
+      "pre_no_path_within_12": 946,
+      "pre_path": 1089,
+      "pre_path_edge_steps": 6675,
+      "pre_same_compiled_location": 3,
+      "pre_unmapped_site": 98
+    }
+  },
+  "signed_evidence_sha256": "1ab6832851b71153c8b6bc25d73e6dff073ea3584596fe4496c4c3330e906362"
+}

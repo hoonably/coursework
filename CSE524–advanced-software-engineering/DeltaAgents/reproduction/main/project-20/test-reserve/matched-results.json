@@ -1,0 +1,804 @@
+{
+  "cases": [
+    {
+      "arms": {
+        "individual_overlap": {
+          "bad_reuse": 357,
+          "known_skipped": 1548,
+          "observed_witness_pairs": 339,
+          "possible": 2080,
+          "relevant_observed": 19,
+          "relevant_selected": 19,
+          "scheduled": 520,
+          "witness_pairs": 696
+        },
+        "retrieval": {
+          "bad_reuse": 368,
+          "known_skipped": 1548,
+          "observed_witness_pairs": 328,
+          "possible": 2080,
+          "relevant_observed": 19,
+          "relevant_selected": 19,
+          "scheduled": 520,
+          "witness_pairs": 696
+        },
+        "sol_groups": {
+          "bad_reuse": 500,
+          "known_skipped": 1551,
+          "observed_witness_pairs": 196,
+          "possible": 2080,
+          "relevant_observed": 19,
+          "relevant_selected": 19,
+          "scheduled": 520,
+          "witness_pairs": 696
+        }
+      },
+      "case": "12",
+      "commit": "7380cf792aa35b9328519c5f374036d5260704cb",
+      "project": "coreutils-18"
+    },
+    {
+      "arms": {
+        "individual_overlap": {
+          "bad_reuse": 1,
+          "known_skipped": 2800,
+          "observed_witness_pairs": 34,
+          "possible": 3740,
+          "relevant_observed": 1,
+          "relevant_selected": 1,
+          "scheduled": 940,
+          "witness_pairs": 35
+        },
+        "retrieval": {
+          "bad_reuse": 1,
+          "known_skipped": 2800,
+          "observed_witness_pairs": 34,
+          "possible": 3740,
+          "relevant_observed": 1,
+          "relevant_selected": 1,
+          "scheduled": 940,
+          "witness_pairs": 35
+        },
+        "sol_groups": {
+          "bad_reuse": 21,
+          "known_skipped": 2800,
+          "observed_witness_pairs": 14,
+          "possible": 3740,
+          "relevant_observed": 1,
+          "relevant_selected": 1,
+          "scheduled": 940,
+          "witness_pairs": 35
+        }
+      },
+      "case": "Csv-10",
+      "commit": "1282503fb97d621b4225bd031757adbfada66181",
+      "project": "commons-csv-16"
+    },
+    {
+      "arms": {
+        "individual_overlap": {
+          "bad_reuse": 0,
+          "known_skipped": 5020,
+          "observed_witness_pairs": 0,
+          "possible": 6700,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 1680,
+          "witness_pairs": 0
+        },
+        "retrieval": {
+          "bad_reuse": 0,
+          "known_skipped": 5020,
+          "observed_witness_pairs": 0,
+          "possible": 6700,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 1680,
+          "witness_pairs": 0
+        },
+        "sol_groups": {
+          "bad_reuse": 0,
+          "known_skipped": 5020,
+          "observed_witness_pairs": 0,
+          "possible": 6700,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 1680,
+          "witness_pairs": 0
+        }
+      },
+      "case": "Cli-30",
+      "commit": "324b7f901b91614927926a5bab1d9e0e2325f018",
+      "project": "commons-cli-expansion"
+    },
+    {
+      "arms": {
+        "individual_overlap": {
+          "bad_reuse": 8,
+          "known_skipped": 4700,
+          "observed_witness_pairs": 0,
+          "possible": 6280,
+          "relevant_observed": 0,
+          "relevant_selected": 2,
+          "scheduled": 1580,
+          "witness_pairs": 8
+        },
+        "retrieval": {
+          "bad_reuse": 8,
+          "known_skipped": 4700,
+          "observed_witness_pairs": 0,
+          "possible": 6280,
+          "relevant_observed": 0,
+          "relevant_selected": 2,
+          "scheduled": 1580,
+          "witness_pairs": 8
+        },
+        "sol_groups": {
+          "bad_reuse": 0,
+          "known_skipped": 4700,
+          "observed_witness_pairs": 8,
+          "possible": 6280,
+          "relevant_observed": 2,
+          "relevant_selected": 2,
+          "scheduled": 1580,
+          "witness_pairs": 8
+        }
+      },
+      "case": "Cli-37",
+      "commit": "1bf9e6c551b6a2e7d37291673a1ff77c338ce131",
+      "project": "commons-cli-expansion"
+    },
+    {
+      "arms": {
+        "individual_overlap": {
+          "bad_reuse": 0,
+          "known_skipped": 1544,
+          "observed_witness_pairs": 0,
+          "possible": 2080,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 520,
+          "witness_pairs": 0
+        },
+        "retrieval": {
+          "bad_reuse": 0,
+          "known_skipped": 1544,
+          "observed_witness_pairs": 0,
+          "possible": 2080,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 520,
+          "witness_pairs": 0
+        },
+        "sol_groups": {
+          "bad_reuse": 0,
+          "known_skipped": 1551,
+          "observed_witness_pairs": 0,
+          "possible": 2080,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 520,
+          "witness_pairs": 0
+        }
+      },
+      "case": "3",
+      "commit": "3e466ad05181d95057e6612ff11059c91396cd0e",
+      "project": "coreutils-18"
+    },
+    {
+      "arms": {
+        "individual_overlap": {
+          "bad_reuse": 19,
+          "known_skipped": 1541,
+          "observed_witness_pairs": 24,
+          "possible": 2080,
+          "relevant_observed": 2,
+          "relevant_selected": 2,
+          "scheduled": 520,
+          "witness_pairs": 94
+        },
+        "retrieval": {
+          "bad_reuse": 19,
+          "known_skipped": 1541,
+          "observed_witness_pairs": 24,
+          "possible": 2080,
+          "relevant_observed": 2,
+          "relevant_selected": 2,
+          "scheduled": 520,
+          "witness_pairs": 94
+        },
+        "sol_groups": {
+          "bad_reuse": 15,
+          "known_skipped": 1549,
+          "observed_witness_pairs": 26,
+          "possible": 2080,
+          "relevant_observed": 2,
+          "relevant_selected": 2,
+          "scheduled": 520,
+          "witness_pairs": 94
+        }
+      },
+      "case": "21",
+      "commit": "ae5717158f1b9f31b986b0f4416582684039ec55",
+      "project": "coreutils-18"
+    },
+    {
+      "arms": {
+        "individual_overlap": {
+          "bad_reuse": 0,
+          "known_skipped": 1547,
+          "observed_witness_pairs": 0,
+          "possible": 2080,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 520,
+          "witness_pairs": 0
+        },
+        "retrieval": {
+          "bad_reuse": 0,
+          "known_skipped": 1547,
+          "observed_witness_pairs": 0,
+          "possible": 2080,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 520,
+          "witness_pairs": 0
+        },
+        "sol_groups": {
+          "bad_reuse": 0,
+          "known_skipped": 1551,
+          "observed_witness_pairs": 0,
+          "possible": 2080,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 520,
+          "witness_pairs": 0
+        }
+      },
+      "case": "11",
+      "commit": "2e636af1ef3f6a5ef872bdd2297dd25198c69395",
+      "project": "coreutils-18"
+    },
+    {
+      "arms": {
+        "individual_overlap": {
+          "bad_reuse": 25,
+          "known_skipped": 2257,
+          "observed_witness_pairs": 22,
+          "possible": 3111,
+          "relevant_observed": 1,
+          "relevant_selected": 1,
+          "scheduled": 782,
+          "witness_pairs": 47
+        },
+        "retrieval": {
+          "bad_reuse": 22,
+          "known_skipped": 2254,
+          "observed_witness_pairs": 25,
+          "possible": 3111,
+          "relevant_observed": 1,
+          "relevant_selected": 1,
+          "scheduled": 782,
+          "witness_pairs": 47
+        },
+        "sol_groups": {
+          "bad_reuse": 18,
+          "known_skipped": 2258,
+          "observed_witness_pairs": 29,
+          "possible": 3111,
+          "relevant_observed": 1,
+          "relevant_selected": 1,
+          "scheduled": 782,
+          "witness_pairs": 47
+        }
+      },
+      "case": "Csv-16",
+      "commit": "f368f64fa7f9acdcc01084f676e8b9c2b86f946e",
+      "project": "commons-csv-16"
+    },
+    {
+      "arms": {
+        "individual_overlap": {
+          "bad_reuse": 0,
+          "known_skipped": 78,
+          "observed_witness_pairs": 0,
+          "possible": 120,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 40,
+          "witness_pairs": 0
+        },
+        "retrieval": {
+          "bad_reuse": 0,
+          "known_skipped": 78,
+          "observed_witness_pairs": 0,
+          "possible": 120,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 40,
+          "witness_pairs": 0
+        },
+        "sol_groups": {
+          "bad_reuse": 0,
+          "known_skipped": 79,
+          "observed_witness_pairs": 0,
+          "possible": 120,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 40,
+          "witness_pairs": 0
+        }
+      },
+      "case": "13",
+      "commit": "84457c491e775f664a1c33274cd2c5acadb5be73",
+      "project": "coreutils-18"
+    },
+    {
+      "arms": {
+        "individual_overlap": {
+          "bad_reuse": 8,
+          "known_skipped": 4740,
+          "observed_witness_pairs": 0,
+          "possible": 6320,
+          "relevant_observed": 0,
+          "relevant_selected": 1,
+          "scheduled": 1580,
+          "witness_pairs": 3
+        },
+        "retrieval": {
+          "bad_reuse": 6,
+          "known_skipped": 4740,
+          "observed_witness_pairs": 1,
+          "possible": 6320,
+          "relevant_observed": 1,
+          "relevant_selected": 1,
+          "scheduled": 1580,
+          "witness_pairs": 3
+        },
+        "sol_groups": {
+          "bad_reuse": 0,
+          "known_skipped": 4740,
+          "observed_witness_pairs": 3,
+          "possible": 6320,
+          "relevant_observed": 1,
+          "relevant_selected": 1,
+          "scheduled": 1580,
+          "witness_pairs": 3
+        }
+      },
+      "case": "Cli-38",
+      "commit": "ac2a1c85616f0140418de9190389fe7b80296c39",
+      "project": "commons-cli-expansion"
+    },
+    {
+      "arms": {
+        "individual_overlap": {
+          "bad_reuse": 0,
+          "known_skipped": 900,
+          "observed_witness_pairs": 0,
+          "possible": 1200,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 300,
+          "witness_pairs": 0
+        },
+        "retrieval": {
+          "bad_reuse": 0,
+          "known_skipped": 900,
+          "observed_witness_pairs": 0,
+          "possible": 1200,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 300,
+          "witness_pairs": 0
+        },
+        "sol_groups": {
+          "bad_reuse": 0,
+          "known_skipped": 900,
+          "observed_witness_pairs": 0,
+          "possible": 1200,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 300,
+          "witness_pairs": 0
+        }
+      },
+      "case": "2",
+      "commit": "20c0b8701fda7e34f3a2f944d795da487274cf10",
+      "project": "coreutils-18"
+    },
+    {
+      "arms": {
+        "individual_overlap": {
+          "bad_reuse": 0,
+          "known_skipped": 2738,
+          "observed_witness_pairs": 0,
+          "possible": 3660,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 920,
+          "witness_pairs": 0
+        },
+        "retrieval": {
+          "bad_reuse": 13,
+          "known_skipped": 2737,
+          "observed_witness_pairs": 0,
+          "possible": 3660,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 920,
+          "witness_pairs": 0
+        },
+        "sol_groups": {
+          "bad_reuse": 0,
+          "known_skipped": 2740,
+          "observed_witness_pairs": 0,
+          "possible": 3660,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 920,
+          "witness_pairs": 0
+        }
+      },
+      "case": "Cli-25",
+      "commit": "6a585453d385449dc23d90479488f92f02cd6b83",
+      "project": "commons-cli-expansion"
+    },
+    {
+      "arms": {
+        "individual_overlap": {
+          "bad_reuse": 3,
+          "known_skipped": 134,
+          "observed_witness_pairs": 0,
+          "possible": 200,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 60,
+          "witness_pairs": 0
+        },
+        "retrieval": {
+          "bad_reuse": 3,
+          "known_skipped": 134,
+          "observed_witness_pairs": 0,
+          "possible": 200,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 60,
+          "witness_pairs": 0
+        },
+        "sol_groups": {
+          "bad_reuse": 2,
+          "known_skipped": 134,
+          "observed_witness_pairs": 0,
+          "possible": 200,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 60,
+          "witness_pairs": 0
+        }
+      },
+      "case": "7",
+      "commit": "77f89d014be68e42de5107aee0be95d18ee1735c",
+      "project": "coreutils-18"
+    },
+    {
+      "arms": {
+        "individual_overlap": {
+          "bad_reuse": 36,
+          "known_skipped": 3195,
+          "observed_witness_pairs": 0,
+          "possible": 4800,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 1200,
+          "witness_pairs": 0
+        },
+        "retrieval": {
+          "bad_reuse": 36,
+          "known_skipped": 3195,
+          "observed_witness_pairs": 0,
+          "possible": 4800,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 1200,
+          "witness_pairs": 0
+        },
+        "sol_groups": {
+          "bad_reuse": 8,
+          "known_skipped": 3184,
+          "observed_witness_pairs": 0,
+          "possible": 4800,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 1200,
+          "witness_pairs": 0
+        }
+      },
+      "case": "Csv-14",
+      "commit": "190390bf5dd83d6137ca3045902fcecbeafa3227",
+      "project": "commons-csv-16"
+    },
+    {
+      "arms": {
+        "individual_overlap": {
+          "bad_reuse": 5,
+          "known_skipped": 2650,
+          "observed_witness_pairs": 0,
+          "possible": 3540,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 890,
+          "witness_pairs": 0
+        },
+        "retrieval": {
+          "bad_reuse": 3,
+          "known_skipped": 2650,
+          "observed_witness_pairs": 0,
+          "possible": 3540,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 890,
+          "witness_pairs": 0
+        },
+        "sol_groups": {
+          "bad_reuse": 0,
+          "known_skipped": 2650,
+          "observed_witness_pairs": 0,
+          "possible": 3540,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 890,
+          "witness_pairs": 0
+        }
+      },
+      "case": "Cli-40",
+      "commit": "b0024d482050a08efc36c3cabee37c0af0e57a10",
+      "project": "commons-cli-expansion"
+    },
+    {
+      "arms": {
+        "individual_overlap": {
+          "bad_reuse": 0,
+          "known_skipped": 91,
+          "observed_witness_pairs": 1,
+          "possible": 140,
+          "relevant_observed": 1,
+          "relevant_selected": 1,
+          "scheduled": 42,
+          "witness_pairs": 2
+        },
+        "retrieval": {
+          "bad_reuse": 0,
+          "known_skipped": 91,
+          "observed_witness_pairs": 2,
+          "possible": 140,
+          "relevant_observed": 1,
+          "relevant_selected": 1,
+          "scheduled": 42,
+          "witness_pairs": 2
+        },
+        "sol_groups": {
+          "bad_reuse": 0,
+          "known_skipped": 95,
+          "observed_witness_pairs": 2,
+          "possible": 140,
+          "relevant_observed": 1,
+          "relevant_selected": 1,
+          "scheduled": 42,
+          "witness_pairs": 2
+        }
+      },
+      "case": "9",
+      "commit": "6c5f11fbfe56e4fa717953cdc3166d09fd8fd2ea",
+      "project": "coreutils-18"
+    },
+    {
+      "arms": {
+        "individual_overlap": {
+          "bad_reuse": 3,
+          "known_skipped": 135,
+          "observed_witness_pairs": 0,
+          "possible": 200,
+          "relevant_observed": 0,
+          "relevant_selected": 1,
+          "scheduled": 60,
+          "witness_pairs": 1
+        },
+        "retrieval": {
+          "bad_reuse": 0,
+          "known_skipped": 135,
+          "observed_witness_pairs": 1,
+          "possible": 200,
+          "relevant_observed": 1,
+          "relevant_selected": 1,
+          "scheduled": 60,
+          "witness_pairs": 1
+        },
+        "sol_groups": {
+          "bad_reuse": 2,
+          "known_skipped": 135,
+          "observed_witness_pairs": 1,
+          "possible": 200,
+          "relevant_observed": 1,
+          "relevant_selected": 1,
+          "scheduled": 60,
+          "witness_pairs": 1
+        }
+      },
+      "case": "8",
+      "commit": "3786fb6de3918692675287953825ef623bcff9b6",
+      "project": "coreutils-18"
+    },
+    {
+      "arms": {
+        "individual_overlap": {
+          "bad_reuse": 0,
+          "known_skipped": 2856,
+          "observed_witness_pairs": 0,
+          "possible": 3816,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 960,
+          "witness_pairs": 0
+        },
+        "retrieval": {
+          "bad_reuse": 0,
+          "known_skipped": 2856,
+          "observed_witness_pairs": 0,
+          "possible": 3816,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 960,
+          "witness_pairs": 0
+        },
+        "sol_groups": {
+          "bad_reuse": 0,
+          "known_skipped": 2856,
+          "observed_witness_pairs": 0,
+          "possible": 3816,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 960,
+          "witness_pairs": 0
+        }
+      },
+      "case": "Cli-28",
+      "commit": "3433f467554985a6bd9bf530a4810376be6fe250",
+      "project": "commons-cli-expansion"
+    },
+    {
+      "arms": {
+        "individual_overlap": {
+          "bad_reuse": 0,
+          "known_skipped": 2510,
+          "observed_witness_pairs": 0,
+          "possible": 3350,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 840,
+          "witness_pairs": 0
+        },
+        "retrieval": {
+          "bad_reuse": 0,
+          "known_skipped": 2510,
+          "observed_witness_pairs": 0,
+          "possible": 3350,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 840,
+          "witness_pairs": 0
+        },
+        "sol_groups": {
+          "bad_reuse": 0,
+          "known_skipped": 2510,
+          "observed_witness_pairs": 0,
+          "possible": 3350,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 840,
+          "witness_pairs": 0
+        }
+      },
+      "case": "Cli-39",
+      "commit": "0b453953fa5f55cf2e8fd034d4d55972deb7647a",
+      "project": "commons-cli-expansion"
+    },
+    {
+      "arms": {
+        "individual_overlap": {
+          "bad_reuse": 0,
+          "known_skipped": 233,
+          "observed_witness_pairs": 0,
+          "possible": 318,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 84,
+          "witness_pairs": 0
+        },
+        "retrieval": {
+          "bad_reuse": 0,
+          "known_skipped": 234,
+          "observed_witness_pairs": 0,
+          "possible": 318,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 84,
+          "witness_pairs": 0
+        },
+        "sol_groups": {
+          "bad_reuse": 0,
+          "known_skipped": 234,
+          "observed_witness_pairs": 0,
+          "possible": 318,
+          "relevant_observed": 0,
+          "relevant_selected": 0,
+          "scheduled": 84,
+          "witness_pairs": 0
+        }
+      },
+      "case": "Csv-1",
+      "commit": "de1838ea067f3fbc4c7c21b9eeae077c739ecb73",
+      "project": "commons-csv-16"
+    }
+  ],
+  "native_all": {
+    "individual_overlap": {
+      "bad_reuse": 465,
+      "known_skipped": 41217,
+      "mean_commit_recovery": 0.33523772403312024,
+      "observed_witness_pairs": 420,
+      "possible": 55815,
+      "relevant_observed": 24,
+      "relevant_selected": 28,
+      "scheduled": 14038,
+      "witness_pairs": 886
+    },
+    "retrieval": {
+      "bad_reuse": 479,
+      "known_skipped": 41214,
+      "mean_commit_recovery": 0.5704075393913985,
+      "observed_witness_pairs": 415,
+      "possible": 55815,
+      "relevant_observed": 26,
+      "relevant_selected": 28,
+      "scheduled": 14038,
+      "witness_pairs": 886
+    },
+    "sol_groups": {
+      "bad_reuse": 566,
+      "known_skipped": 41237,
+      "mean_commit_recovery": 0.6969032770848618,
+      "observed_witness_pairs": 279,
+      "possible": 55815,
+      "relevant_observed": 28,
+      "relevant_selected": 28,
+      "scheduled": 14038,
+      "witness_pairs": 886
+    }
+  },
+  "native_seconds": {
+    "individual_overlap": 434.60594441741705,
+    "retrieval": 437.504196472466,
+    "sol_groups": 461.8307639285922
+  },
+  "uniform_expected": {
+    "mean_commit_recovery": 0.2630369219127749,
+    "relevant_covered": 25.75502432223644,
+    "witness_pairs_covered": 221.77373794762667
+  },
+  "usage": {
+    "qwen": {
+      "input_tokens": 758760,
+      "mutant_group_grades": 9520,
+      "output_tokens": 20493,
+      "requests": 153
+    },
+    "sol": {
+      "input_tokens": 2642772,
+      "mutant_group_grades": 9520,
+      "output_tokens": 33111,
+      "requests": 153,
+      "wall_span_seconds": 13902.326693534851
+    }
+  }
+}

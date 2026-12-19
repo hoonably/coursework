@@ -1,0 +1,6 @@
+method,candidates,new_weak_failures,new_strong_failures,strong_hit_commits,strong_unknown,any_post_failure,both_fail_same_test,new_strong_failure_with_expected_exit,old_witness_among_strong,holdout_witness_among_strong
+all,2765,1,0,0,159,526,526,0,0,0
+parent_kill_count,168,1,0,0,3,154,154,0,0,0
+full_pipeline,168,1,0,0,8,96,96,0,0,0
+no_history,168,0,0,0,20,41,41,0,0,0
+distance,168,1,0,0,20,44,44,0,0,0

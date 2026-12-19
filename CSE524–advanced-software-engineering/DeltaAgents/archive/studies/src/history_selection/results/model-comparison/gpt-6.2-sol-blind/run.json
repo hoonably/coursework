@@ -1,0 +1,13 @@
+{
+  "packet_sha256": "46c904c9d22f67f177364675c0a9190e8bcb892784b856d0441d6f239e084d5f",
+  "model_requested": "gpt-6.2-sol",
+  "models_returned": [
+    "gpt-6.2-sol"
+  ],
+  "reasoning_effort": "medium",
+  "tasks": 18,
+  "seconds": 99.97640276327729,
+  "input_tokens": 243544,
+  "output_tokens": 13099,
+  "cached_input_tokens": 0
+}

@@ -1,0 +1,36 @@
+{
+  "protocol": "All requests were reissued in one queue invocation. Elapsed inference is the last response timestamp minus the first batch start, including service waits within that span. Qwen timing starts after model loading. Native reruns used the original grades.",
+  "request_keys_encoding": "Sorted, unique queue keys, joined by a newline with one trailing newline; UTF-8.",
+  "runs": {
+    "qwen8_code": {
+      "runner": "Qwen3-8B; two H200 GPUs, batch size 8",
+      "workers": 2,
+      "requests": 153,
+      "queue_invocations": 1,
+      "queue_sha256": "b43e96dffb9df55acbe2aefbaf97d6007173cf2ec320c4bc0523d7b9b50522e6",
+      "request_keys_sha256": "fcf0b883ab0e5dbf1e891ab958dd9772f9ac27b211ec912f920d542c0a792f92",
+      "first_batch_started_unix": 1796185182.4675844,
+      "last_batch_finished_unix": 1796185228.4932146
+    },
+    "sol_groups": {
+      "runner": "GPT-6.2 Sol (Low); concurrent Codex workers",
+      "workers": 8,
+      "requests": 153,
+      "queue_invocations": 1,
+      "queue_sha256": "b43e96dffb9df55acbe2aefbaf97d6007173cf2ec320c4bc0523d7b9b50522e6",
+      "request_keys_sha256": "fcf0b883ab0e5dbf1e891ab958dd9772f9ac27b211ec912f920d542c0a792f92",
+      "first_batch_started_unix": 1796185156.9024885,
+      "last_batch_finished_unix": 1796185339.7716842
+    },
+    "sol_status": {
+      "runner": "GPT-6.2 Sol (Low); concurrent Codex workers",
+      "workers": 8,
+      "requests": 1918,
+      "queue_invocations": 1,
+      "queue_sha256": "bde8cd9940504347b2eee62e74f58536019249c5f4bc133dcee4973c0f1f2468",
+      "request_keys_sha256": "fe54343a79e23cad1d32fe6be4af2753e46f5881e5129f0f7b319b9c757b85d9",
+      "first_batch_started_unix": 1796185340.3380253,
+      "last_batch_finished_unix": 1796187247.9451885
+    }
+  }
+}

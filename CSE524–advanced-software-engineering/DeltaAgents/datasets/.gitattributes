@@ -1,0 +1,4 @@
+# Preserve upstream fixture bytes across checkouts.
+** -text
+# Preserve formatting in upstream benchmark fixtures.
+**/benchmark/** -whitespace

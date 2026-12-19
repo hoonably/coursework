@@ -1,0 +1,557 @@
+{
+  "budgets": [
+    {
+      "percent": 5,
+      "all": {
+        "commits": 50,
+        "scheduled_pairs": 6885,
+        "selected_positives": 31,
+        "methods": {
+          "kill_reach": {
+            "confirmed": 8,
+            "witness_pairs": 23,
+            "reference_covered": 8,
+            "reference_pairs": 23
+          },
+          "lexical": {
+            "confirmed": 24,
+            "witness_pairs": 101,
+            "reference_covered": 24,
+            "reference_pairs": 101
+          },
+          "qwen8_code": {
+            "confirmed": 20,
+            "witness_pairs": 55,
+            "reference_covered": 20,
+            "reference_pairs": 55
+          },
+          "hash_only": {
+            "confirmed": 25,
+            "witness_pairs": 68,
+            "reference_covered": 25,
+            "reference_pairs": 68
+          }
+        },
+        "uniform_expected": {
+          "relevant_covered": 22.659586078569795,
+          "witness_pairs_covered": 52.00976222147519
+        },
+        "qwen_vs_hash_positive_commits": {
+          "win": 1,
+          "tie": 7,
+          "loss": 2
+        }
+      },
+      "coreutils_12": {
+        "commits": 1,
+        "scheduled_pairs": 120,
+        "selected_positives": 19,
+        "methods": {
+          "kill_reach": {
+            "confirmed": 1,
+            "witness_pairs": 4,
+            "reference_covered": 1,
+            "reference_pairs": 4
+          },
+          "lexical": {
+            "confirmed": 19,
+            "witness_pairs": 80,
+            "reference_covered": 19,
+            "reference_pairs": 80
+          },
+          "qwen8_code": {
+            "confirmed": 14,
+            "witness_pairs": 38,
+            "reference_covered": 14,
+            "reference_pairs": 38
+          },
+          "hash_only": {
+            "confirmed": 19,
+            "witness_pairs": 58,
+            "reference_covered": 19,
+            "reference_pairs": 58
+          }
+        },
+        "uniform_expected": {
+          "relevant_covered": 17.17727226265657,
+          "witness_pairs_covered": 40.15384615384615
+        },
+        "qwen_vs_hash_positive_commits": {
+          "win": 0,
+          "tie": 0,
+          "loss": 1
+        }
+      },
+      "other_49": {
+        "commits": 49,
+        "scheduled_pairs": 6765,
+        "selected_positives": 12,
+        "methods": {
+          "kill_reach": {
+            "confirmed": 7,
+            "witness_pairs": 19,
+            "reference_covered": 7,
+            "reference_pairs": 19
+          },
+          "lexical": {
+            "confirmed": 5,
+            "witness_pairs": 21,
+            "reference_covered": 5,
+            "reference_pairs": 21
+          },
+          "qwen8_code": {
+            "confirmed": 6,
+            "witness_pairs": 17,
+            "reference_covered": 6,
+            "reference_pairs": 17
+          },
+          "hash_only": {
+            "confirmed": 6,
+            "witness_pairs": 10,
+            "reference_covered": 6,
+            "reference_pairs": 10
+          }
+        },
+        "uniform_expected": {
+          "relevant_covered": 5.4823138159132245,
+          "witness_pairs_covered": 11.855916067629039
+        },
+        "qwen_vs_hash_positive_commits": {
+          "win": 1,
+          "tie": 7,
+          "loss": 1
+        }
+      }
+    },
+    {
+      "percent": 10,
+      "all": {
+        "commits": 50,
+        "scheduled_pairs": 13341,
+        "selected_positives": 31,
+        "methods": {
+          "kill_reach": {
+            "confirmed": 9,
+            "witness_pairs": 47,
+            "reference_covered": 9,
+            "reference_pairs": 47
+          },
+          "lexical": {
+            "confirmed": 24,
+            "witness_pairs": 198,
+            "reference_covered": 24,
+            "reference_pairs": 198
+          },
+          "qwen8_code": {
+            "confirmed": 25,
+            "witness_pairs": 99,
+            "reference_covered": 25,
+            "reference_pairs": 99
+          },
+          "hash_only": {
+            "confirmed": 25,
+            "witness_pairs": 114,
+            "reference_covered": 25,
+            "reference_pairs": 114
+          }
+        },
+        "uniform_expected": {
+          "relevant_covered": 25.208467535447504,
+          "witness_pairs_covered": 95.5127075536359
+        },
+        "qwen_vs_hash_positive_commits": {
+          "win": 1,
+          "tie": 8,
+          "loss": 1
+        }
+      },
+      "coreutils_12": {
+        "commits": 1,
+        "scheduled_pairs": 220,
+        "selected_positives": 19,
+        "methods": {
+          "kill_reach": {
+            "confirmed": 1,
+            "witness_pairs": 7,
+            "reference_covered": 1,
+            "reference_pairs": 7
+          },
+          "lexical": {
+            "confirmed": 19,
+            "witness_pairs": 159,
+            "reference_covered": 19,
+            "reference_pairs": 159
+          },
+          "qwen8_code": {
+            "confirmed": 19,
+            "witness_pairs": 73,
+            "reference_covered": 19,
+            "reference_pairs": 73
+          },
+          "hash_only": {
+            "confirmed": 19,
+            "witness_pairs": 93,
+            "reference_covered": 19,
+            "reference_pairs": 93
+          }
+        },
+        "uniform_expected": {
+          "relevant_covered": 18.62103898158443,
+          "witness_pairs_covered": 73.61538461538461
+        },
+        "qwen_vs_hash_positive_commits": {
+          "win": 0,
+          "tie": 1,
+          "loss": 0
+        }
+      },
+      "other_49": {
+        "commits": 49,
+        "scheduled_pairs": 13121,
+        "selected_positives": 12,
+        "methods": {
+          "kill_reach": {
+            "confirmed": 8,
+            "witness_pairs": 40,
+            "reference_covered": 8,
+            "reference_pairs": 40
+          },
+          "lexical": {
+            "confirmed": 5,
+            "witness_pairs": 39,
+            "reference_covered": 5,
+            "reference_pairs": 39
+          },
+          "qwen8_code": {
+            "confirmed": 6,
+            "witness_pairs": 26,
+            "reference_covered": 6,
+            "reference_pairs": 26
+          },
+          "hash_only": {
+            "confirmed": 6,
+            "witness_pairs": 21,
+            "reference_covered": 6,
+            "reference_pairs": 21
+          }
+        },
+        "uniform_expected": {
+          "relevant_covered": 6.587428553863075,
+          "witness_pairs_covered": 21.897322938251293
+        },
+        "qwen_vs_hash_positive_commits": {
+          "win": 1,
+          "tie": 7,
+          "loss": 1
+        }
+      }
+    },
+    {
+      "percent": 25,
+      "all": {
+        "commits": 50,
+        "scheduled_pairs": 32710,
+        "selected_positives": 31,
+        "methods": {
+          "kill_reach": {
+            "confirmed": 11,
+            "witness_pairs": 95,
+            "reference_covered": 11,
+            "reference_pairs": 95
+          },
+          "lexical": {
+            "confirmed": 25,
+            "witness_pairs": 450,
+            "reference_covered": 25,
+            "reference_pairs": 450
+          },
+          "qwen8_code": {
+            "confirmed": 28,
+            "witness_pairs": 203,
+            "reference_covered": 28,
+            "reference_pairs": 203
+          },
+          "hash_only": {
+            "confirmed": 28,
+            "witness_pairs": 214,
+            "reference_covered": 28,
+            "reference_pairs": 214
+          }
+        },
+        "uniform_expected": {
+          "relevant_covered": 27.64401494194235,
+          "witness_pairs_covered": 226.77373794762667
+        },
+        "qwen_vs_hash_positive_commits": {
+          "win": 1,
+          "tie": 8,
+          "loss": 1
+        }
+      },
+      "coreutils_12": {
+        "commits": 1,
+        "scheduled_pairs": 520,
+        "selected_positives": 19,
+        "methods": {
+          "kill_reach": {
+            "confirmed": 1,
+            "witness_pairs": 11,
+            "reference_covered": 1,
+            "reference_pairs": 11
+          },
+          "lexical": {
+            "confirmed": 19,
+            "witness_pairs": 366,
+            "reference_covered": 19,
+            "reference_pairs": 366
+          },
+          "qwen8_code": {
+            "confirmed": 19,
+            "witness_pairs": 146,
+            "reference_covered": 19,
+            "reference_pairs": 146
+          },
+          "hash_only": {
+            "confirmed": 19,
+            "witness_pairs": 156,
+            "reference_covered": 19,
+            "reference_pairs": 156
+          }
+        },
+        "uniform_expected": {
+          "relevant_covered": 18.992413234413554,
+          "witness_pairs_covered": 174.0
+        },
+        "qwen_vs_hash_positive_commits": {
+          "win": 0,
+          "tie": 1,
+          "loss": 0
+        }
+      },
+      "other_49": {
+        "commits": 49,
+        "scheduled_pairs": 32190,
+        "selected_positives": 12,
+        "methods": {
+          "kill_reach": {
+            "confirmed": 10,
+            "witness_pairs": 84,
+            "reference_covered": 10,
+            "reference_pairs": 84
+          },
+          "lexical": {
+            "confirmed": 6,
+            "witness_pairs": 84,
+            "reference_covered": 6,
+            "reference_pairs": 84
+          },
+          "qwen8_code": {
+            "confirmed": 9,
+            "witness_pairs": 57,
+            "reference_covered": 9,
+            "reference_pairs": 57
+          },
+          "hash_only": {
+            "confirmed": 9,
+            "witness_pairs": 58,
+            "reference_covered": 9,
+            "reference_pairs": 58
+          }
+        },
+        "uniform_expected": {
+          "relevant_covered": 8.651601707528792,
+          "witness_pairs_covered": 52.77373794762668
+        },
+        "qwen_vs_hash_positive_commits": {
+          "win": 1,
+          "tie": 7,
+          "loss": 1
+        }
+      }
+    }
+  ],
+  "cut_first_test_ranks_among_selected_positives": {
+    "qwen8_code": {
+      "15ee412c7972e3a4": {
+        "first_witness": 9,
+        "first_option": 9
+      },
+      "d45abaa06a0a15e8": {
+        "first_witness": 9,
+        "first_option": 9
+      },
+      "3ec2f5641fffa04c": {
+        "first_witness": 9,
+        "first_option": 9
+      },
+      "23d66a30a54f15cd": {
+        "first_witness": 9,
+        "first_option": 9
+      },
+      "26721c6b9b89cc69": {
+        "first_witness": 9,
+        "first_option": 9
+      },
+      "1b994e8b3888f85b": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "b5e64dec078c4961": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "827fddae258686c1": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "2212d505cb16a3ee": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "533c8af74c1f6ac0": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "f86fd0c41342dca6": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "8425c77e24d10cb9": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "bfde7dc3694e556a": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "0e943d960496d75b": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "01bbd52a58fc08cf": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "44fbc47dd1949de9": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "687436760d5036e6": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "8f890bb449abb966": {
+        "first_witness": 3,
+        "first_option": 1
+      },
+      "4cd1b3d5e0ee41ca": {
+        "first_witness": 1,
+        "first_option": 1
+      }
+    },
+    "hash_only": {
+      "15ee412c7972e3a4": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "d45abaa06a0a15e8": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "3ec2f5641fffa04c": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "23d66a30a54f15cd": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "26721c6b9b89cc69": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "1b994e8b3888f85b": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "b5e64dec078c4961": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "827fddae258686c1": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "2212d505cb16a3ee": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "533c8af74c1f6ac0": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "f86fd0c41342dca6": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "8425c77e24d10cb9": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "bfde7dc3694e556a": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "0e943d960496d75b": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "01bbd52a58fc08cf": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "44fbc47dd1949de9": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "687436760d5036e6": {
+        "first_witness": 1,
+        "first_option": 1
+      },
+      "8f890bb449abb966": {
+        "first_witness": 3,
+        "first_option": 1
+      },
+      "4cd1b3d5e0ee41ca": {
+        "first_witness": 1,
+        "first_option": 1
+      }
+    }
+  },
+  "neutral_order_sensitivity": {
+    "trials": 100000,
+    "seed": 20261130,
+    "percentiles": [
+      10,
+      50,
+      90
+    ],
+    "reference_coverage": {
+      "5": [
+        19,
+        23,
+        26
+      ],
+      "10": [
+        23,
+        25,
+        27
+      ],
+      "25": [
+        26,
+        28,
+        30
+      ]
+    }
+  }
+}

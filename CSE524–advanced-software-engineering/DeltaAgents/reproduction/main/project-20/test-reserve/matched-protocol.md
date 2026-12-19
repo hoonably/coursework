@@ -1,0 +1,10 @@
+# Matched controls on the report cohort
+
+The published file-order outcomes are known. For this follow-up we retain all 20 study commits, the original parent-kill selector, the per-mutant ceiling of one quarter of eligible tests, the target-independent hash tie-break, and the original metrics. Publish both new arms irrespective of direction. Freeze each schedule before its native measurements.
+
+- Mutant-level groups. Use the same source cards, masked candidate IDs, packets, group membership, system instruction, schema and grader-to-schedule procedure as the archived Qwen code-only arm. Check Qwen prompt signatures and reconstruct its published test lists before comparing Sol. Use the same isolated GPT-6.2 Sol (Low) runtime as the shared-order arm. Each request has up to five mutants and sixteen groups. No parent outcomes or target witness labels enter either LLM prompt.
+- Patch-to-test retrieval. Use the unstructured TF.IDF formulation in equations 5–7 of Saha et al., with the paper's fixed parameters (1, 1000, 0.3) and smoothed IDF squared. Use changed lines of the same 1,200-character file patch as a query. Index the same eligible individual-test descriptions, split camel case, lowercase and tokenize words and numbers. Each commit has its own collection. The C command inputs, truncated Java descriptions and tokenizer adapt the original Java/Indri pipeline; no stemming or stopword removal. Use the original hash to break ties.
+- Individual overlap correction. Separate edited lines with actual newlines when matching distinct identifiers. Freeze the corrected schedule and use fresh native execution. Preserve the original receipts for auditing.
+- Uniform selection. Report an analytical expectation over uniform subsets of the same size. Native schedules are compared with fresh executions and checked against stable replay. A zero-witness commit contributes to workload and pooled counts but has no defined commit recovery rate.
+
+[REPiR, ICSE 2015](https://lingming.cs.illinois.edu/publications/icse2015.pdf)

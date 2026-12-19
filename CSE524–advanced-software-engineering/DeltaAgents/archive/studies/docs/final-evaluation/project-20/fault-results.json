@@ -1,0 +1,106 @@
+{
+  "qwen_control": {
+    "budget": 100,
+    "registered_bounds": {
+      "detection_rate_at_budget": [
+        0.2475,
+        0.537
+      ],
+      "median_apfd": [
+        0.0,
+        0.89
+      ]
+    },
+    "registered_commits": 20,
+    "repeats": 100,
+    "reproduced": {
+      "detection_rate_at_budget": [
+        0.2911764705882353,
+        0.45529411764705885
+      ],
+      "median_apfd": [
+        0.0,
+        0.0
+      ]
+    },
+    "reproduced_commits": 17
+  },
+  "qwen_graph": {
+    "budget": 100,
+    "registered_bounds": {
+      "detection_rate_at_budget": [
+        0.2575,
+        0.5455
+      ],
+      "median_apfd": [
+        0.0,
+        0.73
+      ]
+    },
+    "registered_commits": 20,
+    "repeats": 100,
+    "reproduced": {
+      "detection_rate_at_budget": [
+        0.3029411764705882,
+        0.4652941176470588
+      ],
+      "median_apfd": [
+        0.0,
+        0.0
+      ]
+    },
+    "reproduced_commits": 17
+  },
+  "sol_control": {
+    "budget": 100,
+    "registered_bounds": {
+      "detection_rate_at_budget": [
+        0.292,
+        0.5765
+      ],
+      "median_apfd": [
+        0.0,
+        0.84
+      ]
+    },
+    "registered_commits": 20,
+    "repeats": 100,
+    "reproduced": {
+      "detection_rate_at_budget": [
+        0.34352941176470586,
+        0.5017647058823529
+      ],
+      "median_apfd": [
+        0.0,
+        0.705
+      ]
+    },
+    "reproduced_commits": 17
+  },
+  "sol_graph": {
+    "budget": 100,
+    "registered_bounds": {
+      "detection_rate_at_budget": [
+        0.2775,
+        0.568
+      ],
+      "median_apfd": [
+        0.0,
+        0.82
+      ]
+    },
+    "registered_commits": 20,
+    "repeats": 100,
+    "reproduced": {
+      "detection_rate_at_budget": [
+        0.3264705882352941,
+        0.49176470588235294
+      ],
+      "median_apfd": [
+        0.0,
+        0.0
+      ]
+    },
+    "reproduced_commits": 17
+  }
+}

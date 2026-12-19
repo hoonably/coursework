@@ -1,0 +1,12 @@
+#!/bin/sh
+# Run on the host that serves the temporary demo backend.
+set -eu
+cd "$(dirname "$0")/../.local/release"
+case "${1-status}" in
+  off) touch disabled ;;
+  on) test "$(date +%s)" -lt "$(cat deadline)" || { echo "Expired"; exit 1; }; rm -f disabled ;;
+  status) ;;
+  *) echo "Usage: demo/api-switch [on|off|status]" >&2; exit 2 ;;
+esac
+curl -fsS http://127.0.0.1:18769/status
+echo

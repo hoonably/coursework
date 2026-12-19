@@ -1,0 +1,59 @@
+{
+  "cut": [
+    {"name":"reordered-overlapping-bytes","argv":["-b","4,2-4,7"],"stdin":"ABCDEFGH\n12\n","stdout":"BCDG\n2\n"},
+    {"name":"empty-middle-field","argv":["-d","|","-f","2,4","--output-delimiter=:"],"stdin":"A||C|D\nno-separator\n","stdout":":D\nno-separator\n"},
+    {"name":"suppress-undelimited","argv":["-s","-d","|","-f","2"],"stdin":"single\nA|B\nX|\n","stdout":"B\n\n"},
+    {"name":"complement-middle","argv":["--complement","-c","2-4"],"stdin":"abcde\nxy\n","stdout":"ae\nx\n"}
+  ],
+  "tail": [
+    {"name":"start-at-second-line","argv":["-n","+2"],"stdin":"first\nsecond\nthird","stdout":"second\nthird"},
+    {"name":"longer-than-file","argv":["-n","9","a"],"stdout":"alpha\nquartz\n"},
+    {"name":"last-three-bytes","argv":["-c","3"],"stdin":"abcdef","stdout":"def"},
+    {"name":"zero-lines","argv":["-n","0"],"stdin":"one\ntwo\n","stdout":""}
+  ],
+  "seq": [
+    {"name":"inclusive-negative-step","argv":["6","-2","0"],"stdout":"6\n4\n2\n0\n"},
+    {"name":"separator-no-trailing-separator","argv":["-s","|","3","2","7"],"stdout":"3|5|7\n"},
+    {"name":"zero-padding","argv":["-w","08","1","11"],"stdout":"08\n09\n10\n11\n"},
+    {"name":"empty-progression","argv":["8","2","3"],"stdout":""}
+  ],
+  "od": [
+    {"name":"first-two-octets","argv":["-An","-v","-tu1","-N2"],"stdin":"ABC","tokens":["65","66"]},
+    {"name":"skip-an-octet","argv":["-An","-v","-tx1","-j1"],"stdin":"ACE","tokens":["43","45"]},
+    {"name":"empty-octet-list","argv":["-An","-tu1"],"tokens":[]}
+  ],
+  "ls": [
+    {"name":"list-directory-contents","argv":["-1","sub"],"stdout":"inside\n"},
+    {"name":"directory-itself","argv":["-d","sub"],"stdout":"sub\n"},
+    {"name":"reverse-name-order","argv":["-1r","a","b"],"stdout":"b\na\n"}
+  ],
+  "du": [
+    {"name":"single-file-apparent-bytes","argv":["-b","a"],"tokens":["13","a"]},
+    {"name":"two-file-total","argv":["-bc","a","b"],"tokens":["13","a","4","b","17","total"]}
+  ],
+  "expr": [
+    {"name":"nonzero-result","argv":["17","-","5"],"stdout":"12\n"},
+    {"name":"false-predicate","argv":["3",">","8"],"exit":1,"stdout":"0\n"},
+    {"name":"substring","argv":["substr","orchid","2","3"],"stdout":"rch\n"}
+  ],
+  "rm": [
+    {"name":"remove-file","argv":["a"],"files":{"a":null,"b":"red\n"}},
+    {"name":"decline-removal","argv":["-i","a"],"stdin":"n\n","files":{"a":"alpha\nquartz\n"}},
+    {"name":"remove-directory-tree","argv":["-r","sub"],"files":{"sub":null,"a":"alpha\nquartz\n"}}
+  ],
+  "mv": [
+    {"name":"rename-regular-file","argv":["a","c"],"files":{"a":null,"c":"alpha\nquartz\n","b":"red\n"}},
+    {"name":"decline-overwrite","argv":["-i","a","b"],"stdin":"n\n","files":{"a":"alpha\nquartz\n","b":"red\n"}},
+    {"name":"move-into-directory","argv":["b","sub"],"files":{"b":null,"sub/b":"red\n"}}
+  ],
+  "cp": [
+    {"name":"copy-file","argv":["a","c"],"files":{"a":"alpha\nquartz\n","c":"alpha\nquartz\n"}},
+    {"name":"decline-overwrite","argv":["-i","a","b"],"stdin":"n\n","files":{"b":"red\n"}},
+    {"name":"recursive-copy","argv":["-R","sub","dest"],"files":{"dest/inside":"p\n","sub/inside":"p\n"}}
+  ],
+  "install": [
+    {"name":"install-file-mode","argv":["-m","640","b","c"],"files":{"c":"red\n"},"modes":{"c":"0640"}},
+    {"name":"create-directory","argv":["-d","-m","750","nest"],"directories":["nest"],"modes":{"nest":"0750"}},
+    {"name":"create-parent-directory","argv":["-D","a","nested/c"],"files":{"nested/c":"alpha\nquartz\n"}}
+  ]
+}

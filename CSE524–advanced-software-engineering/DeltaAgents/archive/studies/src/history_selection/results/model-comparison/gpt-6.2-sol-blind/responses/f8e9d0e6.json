@@ -1,0 +1,36 @@
+{
+  "model": "gpt-6.2-sol",
+  "response_id": "resp_0122a4ec9093adc1016b0c06c785b887d09e66b05bedaaa829",
+  "request_id": "req_305ca4ffb5ed49cd9b3b0fea28d8e7b9",
+  "selected": [
+    "b0e1066b",
+    "06e534f4",
+    "a2be7edd",
+    "302a60bd",
+    "fd8a4b11",
+    "d2d289af",
+    "a92f28f3",
+    "0b1d639e",
+    "4593ddbd",
+    "b98d3670"
+  ],
+  "usage": {
+    "input_tokens": 13030,
+    "input_tokens_details": {
+      "cache_write_tokens": 12926,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 12926
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 528,
+    "output_tokens_details": {
+      "reasoning_tokens": 444
+    },
+    "total_tokens": 13558
+  },
+  "seconds": 9.823539189994335,
+  "attempts": 1,
+  "input_sha256": "2a388125c257d957bb67e1aeb500e320916a3ef561c94fb1b2f25d812f145e36"
+}

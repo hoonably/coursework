@@ -1,0 +1,57 @@
+\section{Introduction}
+Mutation testing is a widely used technique for assessing and 
+improving the quality of test suites by introducing artificial 
+faults (i.e., mutants) into a program and evaluating whether 
+the test suite can detect them~\cite{ma2021mudelta}. Despite its effectiveness, 
+mutation testing is computationally expensive due to the 
+substantial execution time required to run tests against 
+numerous mutants~\cite{zhang2012regression,ma2021mudelta}. This cost is particularly pronounced in 
+regression mutation testing, where mutation testing is 
+performed repeatedly for every commit.
+
+To mitigate this cost, recent studies have leveraged large 
+language models (LLMs) to filter out redundant tests or 
+mutants~\cite{Jain_2023}. By capturing the underlying semantics of programs 
+and tests, LLMs can effectively identify redundant executions 
+without substantially compromising mutation testing 
+effectiveness. However, the effectiveness of these approaches 
+degrades significantly when the underlying codebase undergoes 
+substantial changes~\cite{Jain_2023}. This limitation makes them particularly 
+unsuitable for regression mutation testing, where the codebase 
+continuously evolves over time.
+
+A straightforward approach to adapting LLMs to an evolving 
+codebase is to leverage historical execution information 
+through in-context learning~\cite{dong2024survey}. By providing LLMs with previous 
+mutation testing results, we can guide them toward more 
+informed filtering decisions for newly introduced code 
+changes. However, even a single commit can generate a 
+substantial amount of execution information, making it 
+infeasible to incorporate the entire execution history 
+within the limited context window of LLMs. Moreover, 
+processing extensive historical information incurs 
+significant computational overhead, potentially undermining 
+the efficiency gains achieved through execution filtering.
+
+This raises a key challenge: 
+\textit{How can we minimize the contextual information 
+required to adapt LLMs to an evolving codebase for effective 
+test and mutant filtering in regression mutation testing?}
+
+To address this challenge, we present \textsc{DeltaAgents},
+an agentic regression mutation testing system that leverages
+\textit{commit-relevant mutants}~\cite{ma2020commit} to guide test and mutant 
+filtering. Rather than incorporating information about all 
+executed mutants, their associated tests, and execution 
+outcomes, \textsc{DeltaAgents} selectively incorporates 
+such information only for commit-relevant mutants into 
+the prompt. This selective feedback mechanism enables 
+LLMs to effectively adapt to an evolving codebase through 
+in-context learning while requiring substantially less 
+contextual information. Across 20 commits, this selective feedback mechanism 
+reduced the feedback agent's total input by 57.8\% while 
+preserving the pair detection rate. Under an identical execution
+budget of 14,038 mutant--test executions per method, 
+\textsc{DeltaAgents} with Sol improved the pair detection rate
+by 35.12 percentage points over the ReMT ordering baseline,
+from 28.85\% to 63.97\%.

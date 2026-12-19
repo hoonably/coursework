@@ -1,0 +1,99 @@
+[
+  {
+    "id": "corebench-byte-zero",
+    "argv": [
+      "-b0"
+    ],
+    "stdin_hex": "3132330a",
+    "regression": true,
+    "regression_observations": [
+      "exit"
+    ]
+  },
+  {
+    "id": "bytes-single",
+    "argv": [
+      "-b2"
+    ],
+    "stdin_hex": "3132333435360a6162636465660a"
+  },
+  {
+    "id": "bytes-spans",
+    "argv": [
+      "-b1-2,5-"
+    ],
+    "stdin_hex": "3132333435360a6162636465660a"
+  },
+  {
+    "id": "bytes-complement",
+    "argv": [
+      "--complement",
+      "-b3-4"
+    ],
+    "stdin_hex": "3132333435360a6162636465660a"
+  },
+  {
+    "id": "bytes-delimiter",
+    "argv": [
+      "--output-delimiter=:",
+      "-b1,3-4"
+    ],
+    "stdin_hex": "3132333435360a6162636465660a"
+  },
+  {
+    "id": "fields-single",
+    "argv": [
+      "-d:",
+      "-f2"
+    ],
+    "stdin_hex": "613a623a630a783a793a7a0a"
+  },
+  {
+    "id": "fields-ranges",
+    "argv": [
+      "-d:",
+      "-f1-2,4-"
+    ],
+    "stdin_hex": "613a623a633a643a650a783a790a"
+  },
+  {
+    "id": "fields-suppress",
+    "argv": [
+      "-s",
+      "-d:",
+      "-f2"
+    ],
+    "stdin_hex": "616c6f6e650a783a790a"
+  },
+  {
+    "id": "fields-complement",
+    "argv": [
+      "--complement",
+      "-d:",
+      "-f2"
+    ],
+    "stdin_hex": "613a623a630a"
+  },
+  {
+    "id": "fields-empty",
+    "argv": [
+      "-d:",
+      "-f1,3"
+    ],
+    "stdin_hex": "613a3a630a3a3a0a"
+  },
+  {
+    "id": "bytes-empty",
+    "argv": [
+      "-b1-3"
+    ],
+    "stdin_hex": "0a"
+  },
+  {
+    "id": "bytes-reversed",
+    "argv": [
+      "-b4-2"
+    ],
+    "stdin_hex": "313233340a"
+  }
+]

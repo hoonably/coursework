@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DeltaAgents의 회귀 변이 테스팅 인터랙티브 데모">
+  <title>DeltaAgents · Regression Mutation Lab</title>
+  <link rel="icon" href="data:,">
+  <script>
+    try {
+      if (localStorage.getItem("deltaagents-theme") === "light") {
+        document.documentElement.dataset.theme = "light";
+      }
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="archive-data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="brand" href="./"><span class="logo" aria-hidden="true">Δ</span>DeltaAgents</a>
+      <span class="header-label">Regression Mutation Lab</span>
+      <button type="button" class="theme-toggle" id="theme-toggle">
+        <span class="theme-icon" aria-hidden="true"></span>
+        <span id="theme-label">라이트 모드</span>
+      </button>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="title">
+      <div class="intro-copy">
+        <span class="eyebrow">REGRESSION MUTATION TESTING</span>
+        <h1 id="title">어떤 테스트를 <em>다시 실행할까?</em></h1>
+        <p>커밋을 고르고 파이프라인을 실행하세요. 세 에이전트가 다시 실행할 테스트를 고르고, 피드백을 적용하면 선택이 어떻게 달라지는지 보여줍니다.</p>
+      </div>
+      <div class="hero-diagram" aria-hidden="true">
+        <div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <span class="diagram-edge"></span><div class="hero-node">Δ</div><span class="diagram-edge"></span>
+        <div class="dots final-dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </section>
+
+    <section class="lab" aria-label="에이전트 데모">
+      <div class="toolbar">
+        <div class="scenarios" role="group" aria-label="프로젝트 선택" id="scenarios"></div>
+        <div class="controls">
+          <label>Top K <select id="top-k"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+          <label>변이당 실행할 테스트 수 <select id="budget"><option value="1">6개 중 1개</option><option selected value="2">6개 중 2개</option><option value="3">6개 중 3개</option><option value="6">6개 모두</option></select></label>
+        </div>
+      </div>
+      <div class="pipeline" role="group" aria-label="파이프라인 단계" id="pipeline"></div>
+      <div class="workbench">
+        <section class="code-panel" aria-labelledby="code-title" id="input"></section>
+        <section class="output-panel" aria-labelledby="output-title" id="output"></section>
+      </div>
+      <div class="runbar">
+        <div class="round"><span id="round-indicator"></span><span id="round-label"></span></div>
+        <div class="run-actions">
+          <button type="button" class="secondary" id="reset">초기화</button>
+          <button type="button" class="primary" id="advance"></button>
+        </div>
+      </div>
+      <p class="sr-only" id="announcement" role="status"></p>
+    </section>
+
+  </main>
+  <footer class="wrap">DeltaAgents · 브라우저 데모</footer>
+</body>
+</html>

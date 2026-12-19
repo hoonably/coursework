@@ -1,0 +1,6 @@
+-r ../src/history_selection/requirements.txt
+xgboost-cpu==3.1.2
+scikit-learn==1.7.2
+jsonschema>=4.18,<5
+matplotlib==3.11.2
+PyMuPDF>=1.26,<2

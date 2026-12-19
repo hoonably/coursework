@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="only light">
+  <meta name="theme-color" content="#f3f7fb">
+  <style>
+    html, body {
+      color-scheme: only light;
+      background-color: #f3f7fb;
+      color: #142742;
+    }
+  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DeltaAgents의 회귀 변이 테스팅 인터랙티브 데모">
+  <title>DeltaAgents</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%2310192b%22/%3E%3Cpath%20fill%3D%22%2373eedb%22%20fill-rule%3D%22evenodd%22%20d%3D%22M16%204%2028%2026H4Z%20M16%2013%2011%2022H21Z%22/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="paper-data.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="views.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="brand" href="./"><span class="logo" aria-hidden="true">Δ</span>DeltaAgents</a>
+      <nav class="views" aria-label="데모 화면">
+        <button type="button" data-view="overview" aria-current="page">Overview</button>
+        <button type="button" data-view="replay">Replay</button>
+        <button type="button" data-view="api">실제 API</button>
+        <button type="button" data-view="results">결과 요약</button>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <section id="overview" aria-label="작동 원리"></section>
+    <section hidden id="replay" aria-label="저장된 실행"></section>
+    <section hidden id="api" aria-label="실제 API"></section>
+    <section hidden id="results" aria-label="보고서 결과"></section>
+  </main>
+  <footer id="controls"><div class="wrap" id="pager"></div></footer>
+  <dialog id="zoom"><form method="dialog"><button autofocus>닫기</button></form><div id="zoom-image"></div></dialog>
+  <noscript>데모를 보려면 JavaScript를 허용해 주세요.</noscript>
+</body>
+</html>

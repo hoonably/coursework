@@ -2,7 +2,7 @@
 
 Selected coursework, implementations, and technical reports from the Computer Science and Engineering program at UNIST.
 
-The archive is organized by course and then by project. Most projects keep their runnable workspace in `src/`. DynaLite retains its standalone layout so the same reproduction commands work in both repositories.
+The archive is organized by course and then by project. Most projects keep their runnable workspace in `src/`. DynaLite and DeltaAgents retain their standalone layouts so their reproduction commands work inside the archive.
 
 ## Selected Work
 
@@ -18,6 +18,7 @@ The archive is organized by course and then by project. Most projects keep their
 | CSE465 | doYOLOngo | [Local archive](CSE465-mobile-computing/doYOLOngo/) | [Overview](https://jeonghoonpark.com/project/doYOLOngo) |
 | CSE465 | UbiClaw | [Local archive](CSE465-mobile-computing/UbiClaw/) | [Overview](https://jeonghoonpark.com/project/ubiclaw) |
 | CSE469 | CosmicMiner Robotics | [Local archive](CSE469-robotics/cosmic-miner/) | [Overview](https://jeonghoonpark.com/project/cosmicminer-robotics) |
+| CSE524 | DeltaAgents | [Local archive](CSE524–advanced-software-engineering/DeltaAgents/) | [Final report](CSE524–advanced-software-engineering/DeltaAgents/publication/DeltaAgents-Report.pdf) |
 | AI502 | DynaLite | [Local archive](AI502-principles-of-deep-learning/DynaLite/) | [Final report](AI502-principles-of-deep-learning/DynaLite/publication/DynaLite-Final.pdf) |
 
 ## Course Index
@@ -37,4 +38,5 @@ The archive is organized by course and then by project. Most projects keep their
 | [CSE468](CSE468-information-visualization/) | Information Visualization | D3 assignments, exercises, and exam work |
 | [CSE469](CSE469-robotics/) | Introduction to Robotics | Three Unity robotics projects |
 | [CSE472](CSE472-computer-vision/) | Computer Vision | Bag-of-Words, CNN, and vision assignments |
+| [CSE524](CSE524–advanced-software-engineering/) | Advanced Software Engineering | DeltaAgents · LLM-enhanced commit-aware mutation testing |
 | [AI502](AI502-principles-of-deep-learning/) | Principles of Deep Learning | DynaLite · Efficient robot planning with Cosmos Policy |

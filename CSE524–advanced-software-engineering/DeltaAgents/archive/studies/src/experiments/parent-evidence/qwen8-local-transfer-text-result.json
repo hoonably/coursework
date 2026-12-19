@@ -1,0 +1,512 @@
+{
+  "commits": {
+    "0b453953fa5f55cf2e8fd034d4d55972deb7647a": {
+      "bounded_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 2510,
+        "native_sum_seconds": 74.06358706206083,
+        "observed_witness_pairs": 0,
+        "possible": 3350,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 840,
+        "witness_pairs": 0
+      },
+      "earned_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 2510,
+        "native_sum_seconds": 74.3773737102747,
+        "observed_witness_pairs": 0,
+        "possible": 3350,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 840,
+        "witness_pairs": 0
+      }
+    },
+    "1282503fb97d621b4225bd031757adbfada66181": {
+      "bounded_swaps": {
+        "bad_reuse": 1,
+        "known_skipped": 2800,
+        "native_sum_seconds": 61.063678219914436,
+        "observed_witness_pairs": 34,
+        "possible": 3740,
+        "relevant_observed": 1,
+        "relevant_selected": 1,
+        "scheduled": 940,
+        "witness_pairs": 35
+      },
+      "earned_swaps": {
+        "bad_reuse": 1,
+        "known_skipped": 2800,
+        "native_sum_seconds": 60.487020920962095,
+        "observed_witness_pairs": 34,
+        "possible": 3740,
+        "relevant_observed": 1,
+        "relevant_selected": 1,
+        "scheduled": 940,
+        "witness_pairs": 35
+      }
+    },
+    "190390bf5dd83d6137ca3045902fcecbeafa3227": {
+      "bounded_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 3204,
+        "native_sum_seconds": 105.17885525152087,
+        "observed_witness_pairs": 0,
+        "possible": 4800,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 1200,
+        "witness_pairs": 0
+      },
+      "earned_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 3204,
+        "native_sum_seconds": 104.94938791543245,
+        "observed_witness_pairs": 0,
+        "possible": 4800,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 1200,
+        "witness_pairs": 0
+      }
+    },
+    "1bf9e6c551b6a2e7d37291673a1ff77c338ce131": {
+      "bounded_swaps": {
+        "bad_reuse": 8,
+        "known_skipped": 4700,
+        "native_sum_seconds": 78.4858764782548,
+        "observed_witness_pairs": 0,
+        "possible": 6280,
+        "relevant_observed": 0,
+        "relevant_selected": 2,
+        "scheduled": 1580,
+        "witness_pairs": 8
+      },
+      "earned_swaps": {
+        "bad_reuse": 8,
+        "known_skipped": 4700,
+        "native_sum_seconds": 78.27570627257228,
+        "observed_witness_pairs": 0,
+        "possible": 6280,
+        "relevant_observed": 0,
+        "relevant_selected": 2,
+        "scheduled": 1580,
+        "witness_pairs": 8
+      }
+    },
+    "20c0b8701fda7e34f3a2f944d795da487274cf10": {
+      "bounded_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 900,
+        "native_sum_seconds": 13.639841888099909,
+        "observed_witness_pairs": 0,
+        "possible": 1200,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 300,
+        "witness_pairs": 0
+      },
+      "earned_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 900,
+        "native_sum_seconds": 13.804496977478266,
+        "observed_witness_pairs": 0,
+        "possible": 1200,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 300,
+        "witness_pairs": 0
+      }
+    },
+    "2e636af1ef3f6a5ef872bdd2297dd25198c69395": {
+      "bounded_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 1547,
+        "native_sum_seconds": 18.31803559884429,
+        "observed_witness_pairs": 0,
+        "possible": 2080,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 520,
+        "witness_pairs": 0
+      },
+      "earned_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 1547,
+        "native_sum_seconds": 18.274761229753494,
+        "observed_witness_pairs": 0,
+        "possible": 2080,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 520,
+        "witness_pairs": 0
+      }
+    },
+    "324b7f901b91614927926a5bab1d9e0e2325f018": {
+      "bounded_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 5020,
+        "native_sum_seconds": 74.13457988202572,
+        "observed_witness_pairs": 0,
+        "possible": 6700,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 1680,
+        "witness_pairs": 0
+      },
+      "earned_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 5020,
+        "native_sum_seconds": 74.34433081746101,
+        "observed_witness_pairs": 0,
+        "possible": 6700,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 1680,
+        "witness_pairs": 0
+      }
+    },
+    "3433f467554985a6bd9bf530a4810376be6fe250": {
+      "bounded_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 2856,
+        "native_sum_seconds": 72.14966324344277,
+        "observed_witness_pairs": 0,
+        "possible": 3816,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 960,
+        "witness_pairs": 0
+      },
+      "earned_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 2856,
+        "native_sum_seconds": 72.74094915390015,
+        "observed_witness_pairs": 0,
+        "possible": 3816,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 960,
+        "witness_pairs": 0
+      }
+    },
+    "3786fb6de3918692675287953825ef623bcff9b6": {
+      "bounded_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 135,
+        "native_sum_seconds": 20.037249017506838,
+        "observed_witness_pairs": 1,
+        "possible": 200,
+        "relevant_observed": 1,
+        "relevant_selected": 1,
+        "scheduled": 60,
+        "witness_pairs": 1
+      },
+      "earned_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 135,
+        "native_sum_seconds": 19.94914947077632,
+        "observed_witness_pairs": 1,
+        "possible": 200,
+        "relevant_observed": 1,
+        "relevant_selected": 1,
+        "scheduled": 60,
+        "witness_pairs": 1
+      }
+    },
+    "3e466ad05181d95057e6612ff11059c91396cd0e": {
+      "bounded_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 1547,
+        "native_sum_seconds": 23.368512134999037,
+        "observed_witness_pairs": 0,
+        "possible": 2080,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 520,
+        "witness_pairs": 0
+      },
+      "earned_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 1547,
+        "native_sum_seconds": 23.55362804234028,
+        "observed_witness_pairs": 0,
+        "possible": 2080,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 520,
+        "witness_pairs": 0
+      }
+    },
+    "6a585453d385449dc23d90479488f92f02cd6b83": {
+      "bounded_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 2738,
+        "native_sum_seconds": 89.34115451201797,
+        "observed_witness_pairs": 0,
+        "possible": 3660,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 920,
+        "witness_pairs": 0
+      },
+      "earned_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 2738,
+        "native_sum_seconds": 89.8716334067285,
+        "observed_witness_pairs": 0,
+        "possible": 3660,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 920,
+        "witness_pairs": 0
+      }
+    },
+    "6c5f11fbfe56e4fa717953cdc3166d09fd8fd2ea": {
+      "bounded_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 91,
+        "native_sum_seconds": 6.156290210783482,
+        "observed_witness_pairs": 2,
+        "possible": 140,
+        "relevant_observed": 1,
+        "relevant_selected": 1,
+        "scheduled": 42,
+        "witness_pairs": 2
+      },
+      "earned_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 91,
+        "native_sum_seconds": 6.124782487750053,
+        "observed_witness_pairs": 2,
+        "possible": 140,
+        "relevant_observed": 1,
+        "relevant_selected": 1,
+        "scheduled": 42,
+        "witness_pairs": 2
+      }
+    },
+    "7380cf792aa35b9328519c5f374036d5260704cb": {
+      "bounded_swaps": {
+        "bad_reuse": 320,
+        "known_skipped": 1548,
+        "native_sum_seconds": 14.051709689199924,
+        "observed_witness_pairs": 376,
+        "possible": 2080,
+        "relevant_observed": 19,
+        "relevant_selected": 19,
+        "scheduled": 520,
+        "witness_pairs": 696
+      },
+      "earned_swaps": {
+        "bad_reuse": 320,
+        "known_skipped": 1548,
+        "native_sum_seconds": 14.142134983092546,
+        "observed_witness_pairs": 376,
+        "possible": 2080,
+        "relevant_observed": 19,
+        "relevant_selected": 19,
+        "scheduled": 520,
+        "witness_pairs": 696
+      }
+    },
+    "77f89d014be68e42de5107aee0be95d18ee1735c": {
+      "bounded_swaps": {
+        "bad_reuse": 3,
+        "known_skipped": 134,
+        "native_sum_seconds": 17.092356372624636,
+        "observed_witness_pairs": 0,
+        "possible": 200,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 60,
+        "witness_pairs": 0
+      },
+      "earned_swaps": {
+        "bad_reuse": 3,
+        "known_skipped": 134,
+        "native_sum_seconds": 17.240510754287243,
+        "observed_witness_pairs": 0,
+        "possible": 200,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 60,
+        "witness_pairs": 0
+      }
+    },
+    "84457c491e775f664a1c33274cd2c5acadb5be73": {
+      "bounded_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 78,
+        "native_sum_seconds": 16.039568077772856,
+        "observed_witness_pairs": 0,
+        "possible": 120,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 40,
+        "witness_pairs": 0
+      },
+      "earned_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 78,
+        "native_sum_seconds": 15.956034634262323,
+        "observed_witness_pairs": 0,
+        "possible": 120,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 40,
+        "witness_pairs": 0
+      }
+    },
+    "ac2a1c85616f0140418de9190389fe7b80296c39": {
+      "bounded_swaps": {
+        "bad_reuse": 8,
+        "known_skipped": 4740,
+        "native_sum_seconds": 89.98990524932742,
+        "observed_witness_pairs": 0,
+        "possible": 6320,
+        "relevant_observed": 0,
+        "relevant_selected": 1,
+        "scheduled": 1580,
+        "witness_pairs": 3
+      },
+      "earned_swaps": {
+        "bad_reuse": 8,
+        "known_skipped": 4740,
+        "native_sum_seconds": 89.64401424303651,
+        "observed_witness_pairs": 0,
+        "possible": 6320,
+        "relevant_observed": 0,
+        "relevant_selected": 1,
+        "scheduled": 1580,
+        "witness_pairs": 3
+      }
+    },
+    "ae5717158f1b9f31b986b0f4416582684039ec55": {
+      "bounded_swaps": {
+        "bad_reuse": 20,
+        "known_skipped": 1545,
+        "native_sum_seconds": 17.117084186524153,
+        "observed_witness_pairs": 32,
+        "possible": 2080,
+        "relevant_observed": 2,
+        "relevant_selected": 2,
+        "scheduled": 520,
+        "witness_pairs": 94
+      },
+      "earned_swaps": {
+        "bad_reuse": 20,
+        "known_skipped": 1545,
+        "native_sum_seconds": 17.05286443606019,
+        "observed_witness_pairs": 30,
+        "possible": 2080,
+        "relevant_observed": 2,
+        "relevant_selected": 2,
+        "scheduled": 520,
+        "witness_pairs": 94
+      }
+    },
+    "b0024d482050a08efc36c3cabee37c0af0e57a10": {
+      "bounded_swaps": {
+        "bad_reuse": 3,
+        "known_skipped": 2650,
+        "native_sum_seconds": 73.36509654670954,
+        "observed_witness_pairs": 0,
+        "possible": 3540,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 890,
+        "witness_pairs": 0
+      },
+      "earned_swaps": {
+        "bad_reuse": 3,
+        "known_skipped": 2650,
+        "native_sum_seconds": 73.63798945769668,
+        "observed_witness_pairs": 0,
+        "possible": 3540,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 890,
+        "witness_pairs": 0
+      }
+    },
+    "de1838ea067f3fbc4c7c21b9eeae077c739ecb73": {
+      "bounded_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 234,
+        "native_sum_seconds": 25.641728337854147,
+        "observed_witness_pairs": 0,
+        "possible": 318,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 84,
+        "witness_pairs": 0
+      },
+      "earned_swaps": {
+        "bad_reuse": 0,
+        "known_skipped": 234,
+        "native_sum_seconds": 25.940105333924294,
+        "observed_witness_pairs": 0,
+        "possible": 318,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 84,
+        "witness_pairs": 0
+      }
+    },
+    "f368f64fa7f9acdcc01084f676e8b9c2b86f946e": {
+      "bounded_swaps": {
+        "bad_reuse": 23,
+        "known_skipped": 2258,
+        "native_sum_seconds": 148.06471901386976,
+        "observed_witness_pairs": 24,
+        "possible": 3111,
+        "relevant_observed": 1,
+        "relevant_selected": 1,
+        "scheduled": 782,
+        "witness_pairs": 47
+      },
+      "earned_swaps": {
+        "bad_reuse": 22,
+        "known_skipped": 2258,
+        "native_sum_seconds": 147.46920129284263,
+        "observed_witness_pairs": 25,
+        "possible": 3111,
+        "relevant_observed": 1,
+        "relevant_selected": 1,
+        "scheduled": 782,
+        "witness_pairs": 47
+      }
+    }
+  },
+  "discrepancies": [],
+  "schedule_sha256": "b8f4f5c6843aa07be10e959cfa422ed40651f5279ce9835329f18b081a7e4414",
+  "totals": {
+    "bounded_swaps": {
+      "bad_reuse": 386,
+      "known_skipped": 41235,
+      "mean_commit_recall": 0.5453402857841596,
+      "native_sum_seconds": 1037.2994909733534,
+      "observed_witness_pairs": 469,
+      "possible": 55815,
+      "relevant_observed": 25,
+      "relevant_selected": 28,
+      "scheduled": 14038,
+      "witness_pairs": 886
+    },
+    "earned_swaps": {
+      "bad_reuse": 385,
+      "known_skipped": 41235,
+      "mean_commit_recall": 0.5453402857841596,
+      "native_sum_seconds": 1037.836075540632,
+      "observed_witness_pairs": 468,
+      "possible": 55815,
+      "relevant_observed": 25,
+      "relevant_selected": 28,
+      "scheduled": 14038,
+      "witness_pairs": 886
+    }
+  }
+}

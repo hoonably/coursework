@@ -1,0 +1,25 @@
+{
+  "latex-workshop.latex.outDir": "%DIR%/build",
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "Tectonic",
+      "tools": ["tectonic-local"]
+    }
+  ],
+  "latex-workshop.latex.recipe.default": "first",
+  "latex-workshop.latex.tools": [
+    {
+      "name": "tectonic-local",
+      "command": "C:/Users/gu799/Documents/DeltaAgents/.local/tectonic/tectonic.exe",
+      "cwd": "%DIR%",
+      "args": [
+        "--synctex",
+        "--keep-logs",
+        "--reruns", "3",
+        "--outdir", "%OUTDIR%",
+        "%DOC_EXT%"
+      ]
+    }
+  ],
+  "latex-workshop.view.pdf.viewer": "tab"
+}

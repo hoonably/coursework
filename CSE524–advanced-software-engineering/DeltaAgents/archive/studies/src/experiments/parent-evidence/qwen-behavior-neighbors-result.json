@@ -1,0 +1,744 @@
+{
+  "commits": {
+    "0b453953fa5f55cf2e8fd034d4d55972deb7647a": {
+      "input_neighbors": {
+        "bad_reuse": 0,
+        "known_skipped": 2510,
+        "native_sum_seconds": 24.902966156601906,
+        "observed_witness_pairs": 0,
+        "possible": 3350,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 840,
+        "witness_pairs": 0
+      },
+      "parent_neighbors": {
+        "bad_reuse": 0,
+        "known_skipped": 2510,
+        "native_sum_seconds": 24.780701249837875,
+        "observed_witness_pairs": 0,
+        "possible": 3350,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 840,
+        "witness_pairs": 0
+      },
+      "parent_tiebreak": {
+        "bad_reuse": 0,
+        "known_skipped": 2510,
+        "native_sum_seconds": 25.975081969052553,
+        "observed_witness_pairs": 0,
+        "possible": 3350,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 840,
+        "witness_pairs": 0
+      }
+    },
+    "1282503fb97d621b4225bd031757adbfada66181": {
+      "input_neighbors": {
+        "bad_reuse": 1,
+        "known_skipped": 2800,
+        "native_sum_seconds": 26.98908407241106,
+        "observed_witness_pairs": 34,
+        "possible": 3740,
+        "relevant_observed": 1,
+        "relevant_selected": 1,
+        "scheduled": 940,
+        "witness_pairs": 35
+      },
+      "parent_neighbors": {
+        "bad_reuse": 1,
+        "known_skipped": 2800,
+        "native_sum_seconds": 26.60154128819704,
+        "observed_witness_pairs": 34,
+        "possible": 3740,
+        "relevant_observed": 1,
+        "relevant_selected": 1,
+        "scheduled": 940,
+        "witness_pairs": 35
+      },
+      "parent_tiebreak": {
+        "bad_reuse": 1,
+        "known_skipped": 2800,
+        "native_sum_seconds": 27.06174296885729,
+        "observed_witness_pairs": 34,
+        "possible": 3740,
+        "relevant_observed": 1,
+        "relevant_selected": 1,
+        "scheduled": 940,
+        "witness_pairs": 35
+      }
+    },
+    "190390bf5dd83d6137ca3045902fcecbeafa3227": {
+      "input_neighbors": {
+        "bad_reuse": 36,
+        "known_skipped": 3207,
+        "native_sum_seconds": 39.281390987336636,
+        "observed_witness_pairs": 0,
+        "possible": 4800,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 1200,
+        "witness_pairs": 0
+      },
+      "parent_neighbors": {
+        "bad_reuse": 17,
+        "known_skipped": 3207,
+        "native_sum_seconds": 38.920389607548714,
+        "observed_witness_pairs": 0,
+        "possible": 4800,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 1200,
+        "witness_pairs": 0
+      },
+      "parent_tiebreak": {
+        "bad_reuse": 36,
+        "known_skipped": 3204,
+        "native_sum_seconds": 40.79516841471195,
+        "observed_witness_pairs": 0,
+        "possible": 4800,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 1200,
+        "witness_pairs": 0
+      }
+    },
+    "1bf9e6c551b6a2e7d37291673a1ff77c338ce131": {
+      "input_neighbors": {
+        "bad_reuse": 3,
+        "known_skipped": 4700,
+        "native_sum_seconds": 35.01013223826885,
+        "observed_witness_pairs": 5,
+        "possible": 6280,
+        "relevant_observed": 2,
+        "relevant_selected": 2,
+        "scheduled": 1580,
+        "witness_pairs": 8
+      },
+      "parent_neighbors": {
+        "bad_reuse": 4,
+        "known_skipped": 4700,
+        "native_sum_seconds": 34.99129022657871,
+        "observed_witness_pairs": 4,
+        "possible": 6280,
+        "relevant_observed": 2,
+        "relevant_selected": 2,
+        "scheduled": 1580,
+        "witness_pairs": 8
+      },
+      "parent_tiebreak": {
+        "bad_reuse": 3,
+        "known_skipped": 4700,
+        "native_sum_seconds": 34.91409547626972,
+        "observed_witness_pairs": 5,
+        "possible": 6280,
+        "relevant_observed": 2,
+        "relevant_selected": 2,
+        "scheduled": 1580,
+        "witness_pairs": 8
+      }
+    },
+    "20c0b8701fda7e34f3a2f944d795da487274cf10": {
+      "input_neighbors": {
+        "bad_reuse": 0,
+        "known_skipped": 900,
+        "native_sum_seconds": 7.883324846625328,
+        "observed_witness_pairs": 0,
+        "possible": 1200,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 300,
+        "witness_pairs": 0
+      },
+      "parent_neighbors": {
+        "bad_reuse": 0,
+        "known_skipped": 900,
+        "native_sum_seconds": 7.864112991839647,
+        "observed_witness_pairs": 0,
+        "possible": 1200,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 300,
+        "witness_pairs": 0
+      },
+      "parent_tiebreak": {
+        "bad_reuse": 0,
+        "known_skipped": 900,
+        "native_sum_seconds": 7.71671174839139,
+        "observed_witness_pairs": 0,
+        "possible": 1200,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 300,
+        "witness_pairs": 0
+      }
+    },
+    "2e636af1ef3f6a5ef872bdd2297dd25198c69395": {
+      "input_neighbors": {
+        "bad_reuse": 0,
+        "known_skipped": 1549,
+        "native_sum_seconds": 12.921765211969614,
+        "observed_witness_pairs": 0,
+        "possible": 2080,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 520,
+        "witness_pairs": 0
+      },
+      "parent_neighbors": {
+        "bad_reuse": 0,
+        "known_skipped": 1548,
+        "native_sum_seconds": 12.827099051326513,
+        "observed_witness_pairs": 0,
+        "possible": 2080,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 520,
+        "witness_pairs": 0
+      },
+      "parent_tiebreak": {
+        "bad_reuse": 0,
+        "known_skipped": 1545,
+        "native_sum_seconds": 11.059884425252676,
+        "observed_witness_pairs": 0,
+        "possible": 2080,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 520,
+        "witness_pairs": 0
+      }
+    },
+    "324b7f901b91614927926a5bab1d9e0e2325f018": {
+      "input_neighbors": {
+        "bad_reuse": 0,
+        "known_skipped": 5020,
+        "native_sum_seconds": 33.090290140360594,
+        "observed_witness_pairs": 0,
+        "possible": 6700,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 1680,
+        "witness_pairs": 0
+      },
+      "parent_neighbors": {
+        "bad_reuse": 0,
+        "known_skipped": 5020,
+        "native_sum_seconds": 33.646693341434,
+        "observed_witness_pairs": 0,
+        "possible": 6700,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 1680,
+        "witness_pairs": 0
+      },
+      "parent_tiebreak": {
+        "bad_reuse": 0,
+        "known_skipped": 5020,
+        "native_sum_seconds": 33.591971915215254,
+        "observed_witness_pairs": 0,
+        "possible": 6700,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 1680,
+        "witness_pairs": 0
+      }
+    },
+    "3433f467554985a6bd9bf530a4810376be6fe250": {
+      "input_neighbors": {
+        "bad_reuse": 0,
+        "known_skipped": 2856,
+        "native_sum_seconds": 24.691573973745108,
+        "observed_witness_pairs": 0,
+        "possible": 3816,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 960,
+        "witness_pairs": 0
+      },
+      "parent_neighbors": {
+        "bad_reuse": 0,
+        "known_skipped": 2856,
+        "native_sum_seconds": 25.229864045977592,
+        "observed_witness_pairs": 0,
+        "possible": 3816,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 960,
+        "witness_pairs": 0
+      },
+      "parent_tiebreak": {
+        "bad_reuse": 0,
+        "known_skipped": 2856,
+        "native_sum_seconds": 25.080573920160532,
+        "observed_witness_pairs": 0,
+        "possible": 3816,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 960,
+        "witness_pairs": 0
+      }
+    },
+    "3786fb6de3918692675287953825ef623bcff9b6": {
+      "input_neighbors": {
+        "bad_reuse": 0,
+        "known_skipped": 135,
+        "native_sum_seconds": 7.370568625628948,
+        "observed_witness_pairs": 1,
+        "possible": 200,
+        "relevant_observed": 1,
+        "relevant_selected": 1,
+        "scheduled": 60,
+        "witness_pairs": 1
+      },
+      "parent_neighbors": {
+        "bad_reuse": 0,
+        "known_skipped": 135,
+        "native_sum_seconds": 7.477108009159565,
+        "observed_witness_pairs": 1,
+        "possible": 200,
+        "relevant_observed": 1,
+        "relevant_selected": 1,
+        "scheduled": 60,
+        "witness_pairs": 1
+      },
+      "parent_tiebreak": {
+        "bad_reuse": 0,
+        "known_skipped": 135,
+        "native_sum_seconds": 7.48958445340395,
+        "observed_witness_pairs": 1,
+        "possible": 200,
+        "relevant_observed": 1,
+        "relevant_selected": 1,
+        "scheduled": 60,
+        "witness_pairs": 1
+      }
+    },
+    "3e466ad05181d95057e6612ff11059c91396cd0e": {
+      "input_neighbors": {
+        "bad_reuse": 0,
+        "known_skipped": 1548,
+        "native_sum_seconds": 15.179603602737188,
+        "observed_witness_pairs": 0,
+        "possible": 2080,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 520,
+        "witness_pairs": 0
+      },
+      "parent_neighbors": {
+        "bad_reuse": 0,
+        "known_skipped": 1548,
+        "native_sum_seconds": 15.293365340679884,
+        "observed_witness_pairs": 0,
+        "possible": 2080,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 520,
+        "witness_pairs": 0
+      },
+      "parent_tiebreak": {
+        "bad_reuse": 0,
+        "known_skipped": 1547,
+        "native_sum_seconds": 14.456479996442795,
+        "observed_witness_pairs": 0,
+        "possible": 2080,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 520,
+        "witness_pairs": 0
+      }
+    },
+    "6a585453d385449dc23d90479488f92f02cd6b83": {
+      "input_neighbors": {
+        "bad_reuse": 0,
+        "known_skipped": 2740,
+        "native_sum_seconds": 53.17283205315471,
+        "observed_witness_pairs": 0,
+        "possible": 3660,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 920,
+        "witness_pairs": 0
+      },
+      "parent_neighbors": {
+        "bad_reuse": 0,
+        "known_skipped": 2740,
+        "native_sum_seconds": 51.532083466649055,
+        "observed_witness_pairs": 0,
+        "possible": 3660,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 920,
+        "witness_pairs": 0
+      },
+      "parent_tiebreak": {
+        "bad_reuse": 0,
+        "known_skipped": 2740,
+        "native_sum_seconds": 51.73287457972765,
+        "observed_witness_pairs": 0,
+        "possible": 3660,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 920,
+        "witness_pairs": 0
+      }
+    },
+    "6c5f11fbfe56e4fa717953cdc3166d09fd8fd2ea": {
+      "input_neighbors": {
+        "bad_reuse": 1,
+        "known_skipped": 91,
+        "native_sum_seconds": 2.8245665952563286,
+        "observed_witness_pairs": 0,
+        "possible": 140,
+        "relevant_observed": 0,
+        "relevant_selected": 1,
+        "scheduled": 42,
+        "witness_pairs": 2
+      },
+      "parent_neighbors": {
+        "bad_reuse": 1,
+        "known_skipped": 91,
+        "native_sum_seconds": 2.913306277245283,
+        "observed_witness_pairs": 0,
+        "possible": 140,
+        "relevant_observed": 0,
+        "relevant_selected": 1,
+        "scheduled": 42,
+        "witness_pairs": 2
+      },
+      "parent_tiebreak": {
+        "bad_reuse": 1,
+        "known_skipped": 91,
+        "native_sum_seconds": 2.8590662367641926,
+        "observed_witness_pairs": 0,
+        "possible": 140,
+        "relevant_observed": 0,
+        "relevant_selected": 1,
+        "scheduled": 42,
+        "witness_pairs": 2
+      }
+    },
+    "7380cf792aa35b9328519c5f374036d5260704cb": {
+      "input_neighbors": {
+        "bad_reuse": 319,
+        "known_skipped": 1547,
+        "native_sum_seconds": 9.18739890307188,
+        "observed_witness_pairs": 377,
+        "possible": 2080,
+        "relevant_observed": 19,
+        "relevant_selected": 19,
+        "scheduled": 520,
+        "witness_pairs": 696
+      },
+      "parent_neighbors": {
+        "bad_reuse": 319,
+        "known_skipped": 1547,
+        "native_sum_seconds": 9.472614500671625,
+        "observed_witness_pairs": 377,
+        "possible": 2080,
+        "relevant_observed": 19,
+        "relevant_selected": 19,
+        "scheduled": 520,
+        "witness_pairs": 696
+      },
+      "parent_tiebreak": {
+        "bad_reuse": 313,
+        "known_skipped": 1545,
+        "native_sum_seconds": 9.010508835315704,
+        "observed_witness_pairs": 383,
+        "possible": 2080,
+        "relevant_observed": 19,
+        "relevant_selected": 19,
+        "scheduled": 520,
+        "witness_pairs": 696
+      }
+    },
+    "77f89d014be68e42de5107aee0be95d18ee1735c": {
+      "input_neighbors": {
+        "bad_reuse": 3,
+        "known_skipped": 133,
+        "native_sum_seconds": 7.5541229248046875,
+        "observed_witness_pairs": 0,
+        "possible": 200,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 60,
+        "witness_pairs": 0
+      },
+      "parent_neighbors": {
+        "bad_reuse": 3,
+        "known_skipped": 133,
+        "native_sum_seconds": 7.246524270623922,
+        "observed_witness_pairs": 0,
+        "possible": 200,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 60,
+        "witness_pairs": 0
+      },
+      "parent_tiebreak": {
+        "bad_reuse": 3,
+        "known_skipped": 134,
+        "native_sum_seconds": 7.699749413877726,
+        "observed_witness_pairs": 0,
+        "possible": 200,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 60,
+        "witness_pairs": 0
+      }
+    },
+    "84457c491e775f664a1c33274cd2c5acadb5be73": {
+      "input_neighbors": {
+        "bad_reuse": 0,
+        "known_skipped": 79,
+        "native_sum_seconds": 6.830760046839714,
+        "observed_witness_pairs": 0,
+        "possible": 120,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 40,
+        "witness_pairs": 0
+      },
+      "parent_neighbors": {
+        "bad_reuse": 0,
+        "known_skipped": 78,
+        "native_sum_seconds": 6.553248804062605,
+        "observed_witness_pairs": 0,
+        "possible": 120,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 40,
+        "witness_pairs": 0
+      },
+      "parent_tiebreak": {
+        "bad_reuse": 0,
+        "known_skipped": 79,
+        "native_sum_seconds": 6.705727692693472,
+        "observed_witness_pairs": 0,
+        "possible": 120,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 40,
+        "witness_pairs": 0
+      }
+    },
+    "ac2a1c85616f0140418de9190389fe7b80296c39": {
+      "input_neighbors": {
+        "bad_reuse": 3,
+        "known_skipped": 4740,
+        "native_sum_seconds": 35.73129854351282,
+        "observed_witness_pairs": 1,
+        "possible": 6320,
+        "relevant_observed": 1,
+        "relevant_selected": 1,
+        "scheduled": 1580,
+        "witness_pairs": 3
+      },
+      "parent_neighbors": {
+        "bad_reuse": 2,
+        "known_skipped": 4740,
+        "native_sum_seconds": 34.593514524400234,
+        "observed_witness_pairs": 1,
+        "possible": 6320,
+        "relevant_observed": 1,
+        "relevant_selected": 1,
+        "scheduled": 1580,
+        "witness_pairs": 3
+      },
+      "parent_tiebreak": {
+        "bad_reuse": 3,
+        "known_skipped": 4740,
+        "native_sum_seconds": 34.3719976991415,
+        "observed_witness_pairs": 1,
+        "possible": 6320,
+        "relevant_observed": 1,
+        "relevant_selected": 1,
+        "scheduled": 1580,
+        "witness_pairs": 3
+      }
+    },
+    "ae5717158f1b9f31b986b0f4416582684039ec55": {
+      "input_neighbors": {
+        "bad_reuse": 16,
+        "known_skipped": 1543,
+        "native_sum_seconds": 11.143499325960875,
+        "observed_witness_pairs": 35,
+        "possible": 2080,
+        "relevant_observed": 2,
+        "relevant_selected": 2,
+        "scheduled": 520,
+        "witness_pairs": 94
+      },
+      "parent_neighbors": {
+        "bad_reuse": 16,
+        "known_skipped": 1543,
+        "native_sum_seconds": 10.948095701634884,
+        "observed_witness_pairs": 35,
+        "possible": 2080,
+        "relevant_observed": 2,
+        "relevant_selected": 2,
+        "scheduled": 520,
+        "witness_pairs": 94
+      },
+      "parent_tiebreak": {
+        "bad_reuse": 16,
+        "known_skipped": 1544,
+        "native_sum_seconds": 11.057970892637968,
+        "observed_witness_pairs": 35,
+        "possible": 2080,
+        "relevant_observed": 2,
+        "relevant_selected": 2,
+        "scheduled": 520,
+        "witness_pairs": 94
+      }
+    },
+    "b0024d482050a08efc36c3cabee37c0af0e57a10": {
+      "input_neighbors": {
+        "bad_reuse": 0,
+        "known_skipped": 2650,
+        "native_sum_seconds": 26.520593531429768,
+        "observed_witness_pairs": 0,
+        "possible": 3540,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 890,
+        "witness_pairs": 0
+      },
+      "parent_neighbors": {
+        "bad_reuse": 0,
+        "known_skipped": 2650,
+        "native_sum_seconds": 26.46402858570218,
+        "observed_witness_pairs": 0,
+        "possible": 3540,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 890,
+        "witness_pairs": 0
+      },
+      "parent_tiebreak": {
+        "bad_reuse": 0,
+        "known_skipped": 2650,
+        "native_sum_seconds": 26.359134074300528,
+        "observed_witness_pairs": 0,
+        "possible": 3540,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 890,
+        "witness_pairs": 0
+      }
+    },
+    "de1838ea067f3fbc4c7c21b9eeae077c739ecb73": {
+      "input_neighbors": {
+        "bad_reuse": 0,
+        "known_skipped": 234,
+        "native_sum_seconds": 8.477096527814865,
+        "observed_witness_pairs": 0,
+        "possible": 318,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 84,
+        "witness_pairs": 0
+      },
+      "parent_neighbors": {
+        "bad_reuse": 0,
+        "known_skipped": 234,
+        "native_sum_seconds": 8.361150607466698,
+        "observed_witness_pairs": 0,
+        "possible": 318,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 84,
+        "witness_pairs": 0
+      },
+      "parent_tiebreak": {
+        "bad_reuse": 0,
+        "known_skipped": 234,
+        "native_sum_seconds": 8.729416899383068,
+        "observed_witness_pairs": 0,
+        "possible": 318,
+        "relevant_observed": 0,
+        "relevant_selected": 0,
+        "scheduled": 84,
+        "witness_pairs": 0
+      }
+    },
+    "f368f64fa7f9acdcc01084f676e8b9c2b86f946e": {
+      "input_neighbors": {
+        "bad_reuse": 14,
+        "known_skipped": 2258,
+        "native_sum_seconds": 66.39511408284307,
+        "observed_witness_pairs": 33,
+        "possible": 3111,
+        "relevant_observed": 1,
+        "relevant_selected": 1,
+        "scheduled": 782,
+        "witness_pairs": 47
+      },
+      "parent_neighbors": {
+        "bad_reuse": 14,
+        "known_skipped": 2258,
+        "native_sum_seconds": 65.91074929386377,
+        "observed_witness_pairs": 33,
+        "possible": 3111,
+        "relevant_observed": 1,
+        "relevant_selected": 1,
+        "scheduled": 782,
+        "witness_pairs": 47
+      },
+      "parent_tiebreak": {
+        "bad_reuse": 13,
+        "known_skipped": 2258,
+        "native_sum_seconds": 66.36555552482605,
+        "observed_witness_pairs": 34,
+        "possible": 3111,
+        "relevant_observed": 1,
+        "relevant_selected": 1,
+        "scheduled": 782,
+        "witness_pairs": 47
+      }
+    }
+  },
+  "discrepancies": [],
+  "schedule_sha256": "a7dab102a9bf8b24ef4e88573537b20488635aa2822543dfb6d322ecce5b2692",
+  "totals": {
+    "input_neighbors": {
+      "bad_reuse": 396,
+      "known_skipped": 41240,
+      "mean_commit_recall": 0.5682370820668693,
+      "native_sum_seconds": 455.15798239037395,
+      "observed_witness_pairs": 486,
+      "possible": 55815,
+      "relevant_observed": 27,
+      "relevant_selected": 28,
+      "scheduled": 14038,
+      "witness_pairs": 886
+    },
+    "parent_neighbors": {
+      "bad_reuse": 377,
+      "known_skipped": 41238,
+      "mean_commit_recall": 0.5526120820668693,
+      "native_sum_seconds": 451.6274811848998,
+      "observed_witness_pairs": 485,
+      "possible": 55815,
+      "relevant_observed": 27,
+      "relevant_selected": 28,
+      "scheduled": 14038,
+      "witness_pairs": 886
+    },
+    "parent_tiebreak": {
+      "bad_reuse": 389,
+      "known_skipped": 41232,
+      "mean_commit_recall": 0.5719742427418509,
+      "native_sum_seconds": 453.033297136426,
+      "observed_witness_pairs": 493,
+      "possible": 55815,
+      "relevant_observed": 27,
+      "relevant_selected": 28,
+      "scheduled": 14038,
+      "witness_pairs": 886
+    }
+  }
+}
