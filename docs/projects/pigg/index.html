@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PIGG · UNIST</title>
+  <meta name="description" content="Personalized Interactive GUI Grounding with Qwen3-VL">
+  <link rel="stylesheet" href="../project.css">
+  <script src="../citation.js" defer></script>
+  <script src="../presentation.js" defer></script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="frame">
+    <p class="project-name">PIGG</p>
+    <nav aria-label="On this page">
+      <a href="#method">Method</a>
+      <a href="#results">Results</a>
+      <a href="#citation">Citation</a>
+    </nav>
+  </div>
+</header>
+<main class="frame" id="main">
+  <header class="intro">
+    <h1>PIGG</h1>
+    <p class="subtitle">Personalized Interactive GUI Grounding with Qwen3-VL</p>
+    <ul class="authors" aria-label="Authors"><li>Jeonghoon Park</li><li>Seungmin Cho</li></ul>
+    <div class="actions">
+<a class="action primary" href="assets/slides.pdf" title="Presentation PDF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg>PDF</a>
+<a class="action" href="https://github.com/hoonably/coursework/tree/main/CSE403-deep-learning/PIGG" title="Project source on GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-.95-2.7-.95-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.81.06 1.23.82 1.23.82.71 1.22 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.13 0 0 .67-.21 2.2.82A7.7 7.7 0 0 1 8 3.85c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.13.51.56.82 1.28.82 2.15 0 3.07-1.87 3.74-3.65 3.94.29.25.54.73.54 1.48v2.21c0 .21.14.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>GitHub</a>
+<button class="action slide-toggle" type="button" aria-expanded="false" aria-controls="slides-panel" hidden>
+  Slides
+  <svg class="slide-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+</button>
+    </div>
+  </header>
+  <section class="slides-panel" id="slides-panel" aria-label="Presentation slides" tabindex="0" hidden>
+<template class="slide-embed">
+  <iframe class="slide-iframe" title="PIGG presentation slides" src="https://docs.google.com/presentation/d/e/2PACX-1vQYBVi2tksulYIl3md-KFr21JECV8q4AXN1Gm8CWcmTEWtq4eKTPJDPCu4Zpybsrg/pubembed?start=false&amp;loop=false" allow="fullscreen" allowfullscreen></iframe>
+</template>
+  </section>
+  <section class="highlight" aria-labelledby="highlight-title">
+    <div class="highlight-copy">
+      <h2 id="highlight-title">Where would this user tap?</h2>
+      <p class="metric">26.03% → 44.42%</p>
+      <p>Click accuracy on fingertip-20k with Qwen3-VL, before adaptation and after global training followed by per-user LoRA.</p>
+    </div>
+    <figure><div class="plate"><a href="assets/slides.pdf#page=19"><img alt="Two GUI grounding examples showing the predicted tap, the reference tap, and the tolerance region." decoding="async" height="592" loading="eager" src="assets/qualitative-examples.webp" width="1417"/></a></div><figcaption><em>Qualitative examples from the presentation. The left prediction lands inside the tolerance region. The right one misses the target in a denser interface.</em></figcaption></figure>
+  </section>
+  <div class="article">
+<section id="method" aria-labelledby="method-title">
+<h2 id="method-title">Method</h2>
+<ul>
+<li>Qwen3-VL-8B-Instruct provides the multimodal base model.</li>
+<li>Global training adapts the model on users 11–83.</li>
+<li>Per-user LoRA starts from the global checkpoint and uses three-fold cross-validation on users 1–10.</li>
+<li>Evaluation reports click accuracy and Euclidean localization error.</li>
+</ul>
+<figure><div class="plate"><img alt="PIGG training pipeline. Qwen3-VL-8B-Instruct is fine-tuned on users 11–83 to create a global checkpoint. The checkpoint initializes rank-8 LoRA for each of users 1–10, evaluated with three-fold cross-validation." decoding="async" height="887" loading="lazy" src="assets/training-pipeline.webp" width="1774"/></div><figcaption><em>Stage one learns a shared model from users 11–83. Stage two starts from that checkpoint and trains a rank-8 LoRA adapter for each target user.</em></figcaption></figure>
+</section>
+<section id="results" aria-labelledby="results-title">
+<h2 id="results-title">Results</h2>
+<p>Evaluation uses the fingertip-20k dataset. Click accuracy measures whether the predicted point lies within 14% of the normalized 1,000-pixel reference width.</p>
+<div aria-label="Results table 1" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Model</th>
+<th scope="col" style="text-align: right;">Click accuracy (%)</th>
+<th scope="col" style="text-align: right;">Mean L2</th>
+<th scope="col" style="text-align: right;">Median L2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vanilla</td>
+<td style="text-align: right;">26.03</td>
+<td style="text-align: right;">373.39</td>
+<td style="text-align: right;">338.25</td>
+</tr>
+<tr>
+<td>Global</td>
+<td style="text-align: right;">34.22</td>
+<td style="text-align: right;">322.69</td>
+<td style="text-align: right;">290.15</td>
+</tr>
+<tr>
+<td>Global + personalized</td>
+<td style="text-align: right;"><strong>44.42</strong></td>
+<td style="text-align: right;"><strong>260.50</strong></td>
+<td style="text-align: right;"><strong>185.29</strong></td>
+</tr>
+</tbody>
+</table></div>
+<div class="result-analysis">
+<h3>Who benefits from personalization?</h3>
+<p>Personalization improved click accuracy for all ten evaluated users. The mean gain over global fine-tuning was 10.20 percentage points. User 10 gained 21.37 points and user 8 gained 1.57 points, showing how much the average can conceal.</p>
+<div class="table-scroll analysis-table" role="region" aria-label="Who benefits from personalization? table" tabindex="0">
+<table aria-label="Who benefits from personalization?">
+<thead><tr><th scope="col">User</th><th scope="col">Global accuracy</th><th scope="col">Personalized accuracy</th><th scope="col">Gain</th></tr></thead>
+<tbody>
+<tr><th scope="row">1</th><td>45.90%</td><td>51.09%</td><td>+5.19 pp</td></tr>
+<tr><th scope="row">2</th><td>22.52%</td><td>38.86%</td><td>+16.34 pp</td></tr>
+<tr><th scope="row">3</th><td>28.88%</td><td>38.68%</td><td>+9.80 pp</td></tr>
+<tr><th scope="row">4</th><td>38.66%</td><td>51.13%</td><td>+12.47 pp</td></tr>
+<tr><th scope="row">5</th><td>33.92%</td><td>42.23%</td><td>+8.31 pp</td></tr>
+<tr><th scope="row">6</th><td>36.72%</td><td>38.69%</td><td>+1.97 pp</td></tr>
+<tr><th scope="row">7</th><td>24.24%</td><td>37.30%</td><td>+13.06 pp</td></tr>
+<tr><th scope="row">8</th><td>38.82%</td><td>40.39%</td><td>+1.57 pp</td></tr>
+<tr><th scope="row">9</th><td>34.53%</td><td>46.44%</td><td>+11.91 pp</td></tr>
+<tr><th scope="row">10</th><td>37.99%</td><td>59.36%</td><td>+21.37 pp</td></tr>
+</tbody>
+</table>
+</div>
+<p class="analysis-source"><a href="assets/slides.pdf#page=23">Presentation, slides 23 and 25</a></p>
+</div>
+<div class="result-analysis">
+<h3>What the click metric captures</h3>
+<p>The evaluation uses a distance threshold because fingertip-20k provides tap points without clickable-element bounding boxes. The global-to-personalized improvement therefore measures taps landing closer to the reference point on this dataset. Small neighboring controls can still be hard to distinguish.</p>
+</div>
+</section>
+<section id="citation" aria-labelledby="citation-title">
+<h2 id="citation-title">Citation</h2>
+<div class="citation-box">
+  <div class="citation-toolbar">
+    <span class="citation-format">BibTeX</span>
+    <button class="citation-copy" type="button" hidden>
+      <svg class="copy-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+      <svg class="copy-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+      <span class="copy-label">Copy</span>
+    </button>
+  </div>
+<pre class="bibtex" tabindex="0" aria-label="BibTeX citation"><code>@misc{parkcho2025pigg,
+  title        = {{PIGG}: Personalized Interactive GUI Grounding},
+  author       = {Park, Jeonghoon and Cho, Seungmin},
+  howpublished = {Ulsan National Institute of Science and Technology CSE403 course project presentation},
+  year         = {2025},
+  url          = {https://github.com/hoonably/coursework/blob/main/CSE403-deep-learning/PIGG/docs/slides.pdf}
+}</code></pre>
+  <span class="citation-status" role="status"></span>
+</div>
+</section>
+  </div>
+</main>
+<footer class="frame page-end">
+  <span>PIGG</span>
+  <a href="#top">Back to top ↑</a>
+</footer>
+</body>
+</html>

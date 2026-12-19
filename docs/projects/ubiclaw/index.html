@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UbiClaw · UNIST</title>
+  <meta name="description" content="Foreground-Preserving Background LLM Inference on Apple Silicon">
+  <link rel="stylesheet" href="../project.css">
+  <script src="../citation.js" defer></script>
+  <script src="../presentation.js" defer></script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="frame">
+    <p class="project-name">UbiClaw</p>
+    <nav aria-label="On this page">
+      <a href="#method">Method</a>
+      <a href="#results">Results</a>
+      <a href="#citation">Citation</a>
+    </nav>
+  </div>
+</header>
+<main class="frame" id="main">
+  <header class="intro">
+    <h1>UbiClaw</h1>
+    <p class="subtitle">Foreground-Preserving Background LLM Inference on Apple Silicon</p>
+    <ul class="authors" aria-label="Authors"><li>Jeonghoon Park</li><li>Jaemin Kim</li><li>Seongwoon Jo</li><li>Jongwon Lee</li></ul>
+    <div class="actions">
+<a class="action primary" href="assets/report.pdf" title="Project report PDF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg>PDF</a>
+<a class="action" href="https://github.com/hoonably/coursework/tree/main/CSE465-mobile-computing/UbiClaw" title="Project source on GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-.95-2.7-.95-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.81.06 1.23.82 1.23.82.71 1.22 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.13 0 0 .67-.21 2.2.82A7.7 7.7 0 0 1 8 3.85c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.13.51.56.82 1.28.82 2.15 0 3.07-1.87 3.74-3.65 3.94.29.25.54.73.54 1.48v2.21c0 .21.14.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>GitHub</a>
+<button class="action slide-toggle" type="button" aria-expanded="false" aria-controls="slides-panel" hidden>
+  Slides
+  <svg class="slide-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+</button>
+    </div>
+  </header>
+  <section class="slides-panel" id="slides-panel" aria-label="Presentation slides" tabindex="0" hidden>
+<template class="slide-embed">
+  <iframe class="slide-iframe" title="UbiClaw presentation slides" src="https://docs.google.com/presentation/d/e/2PACX-1vSAO-N-gveVLR_gMnv4WLcAizFNVs1CONNIiPV7jL9MpsSgX6Yh6jMqfAMZFSIUEQ/pubembed?start=false&amp;loop=false" allow="fullscreen" allowfullscreen></iframe>
+</template>
+  </section>
+  <section class="highlight" aria-labelledby="highlight-title">
+    <div class="highlight-copy">
+      <h2 id="highlight-title">Let the foreground app keep its frames.</h2>
+      <p class="metric">96.8% less shortfall</p>
+      <p>UbiClaw reduced cumulative frame-rate shortfall in the 2D rendering workload versus unthrottled inference while sustaining 10.4 tokens/s. In the 3D workload, the reduction was 94.4%.</p>
+    </div>
+    <figure>
+  <video class="player release" controls playsinline preload="none" poster="assets/demo-poster.webp" aria-label="UbiClaw demo">
+    <source src="https://github.com/hoonably/coursework/releases/download/assets-v1/UbiClaw.mp4" type="video/mp4">
+  </video>
+  <figcaption>UbiClaw running local inference alongside a foreground workload on Apple Silicon.</figcaption>
+</figure>
+  </section>
+  <div class="article">
+<section id="method" aria-labelledby="method-title">
+<h2 id="method-title">Method</h2>
+<p>UbiClaw profiles the foreground workload alone to set a frame-rate target and establish its CPU, GPU, and memory pressure. During overlap, it responds to frame-rate shortfall by adding delay at token boundaries or lowering the LLM worker’s scheduling priority. It restores throughput as headroom returns. The benchmark records a foreground-only reference, an overlap run, and standalone LLM throughput. Overlap traces mark the lead-in, concurrent inference, and recovery phases.</p>
+<figure><div class="plate"><a href="assets/report.pdf#page=4"><img alt="UbiClaw profiles a foreground workload, then uses measured pressure to control background inference." decoding="async" height="563" loading="lazy" src="assets/control-overview.webp" width="1376"/></a></div><figcaption><em>The controller profiles the app first, then raises or lowers throttling as the foreground workload’s headroom changes.</em></figcaption></figure>
+</section>
+<section id="results" aria-labelledby="results-title">
+<h2 id="results-title">Results</h2>
+<div aria-label="Results table 1" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Foreground workload</th>
+<th scope="col">LLM policy</th>
+<th scope="col" style="text-align: right;">Cumulative SLO deficit ↓</th>
+<th scope="col" style="text-align: right;">Time below target (s) ↓</th>
+<th scope="col" style="text-align: right;">Tokens/s ↑</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2D rendering</td>
+<td>Unthrottled</td>
+<td style="text-align: right;">486.8 ± 93.5</td>
+<td style="text-align: right;">31.1 ± 2.4</td>
+<td style="text-align: right;">19.2 ± 0.2</td>
+</tr>
+<tr>
+<td>2D rendering</td>
+<td>150 ms static delay</td>
+<td style="text-align: right;">2.7 ± 1.8</td>
+<td style="text-align: right;">2.1 ± 1.1</td>
+<td style="text-align: right;">6.3 ± 0.0</td>
+</tr>
+<tr>
+<td>2D rendering</td>
+<td>UbiClaw</td>
+<td style="text-align: right;"><strong>15.5 ± 5.7</strong></td>
+<td style="text-align: right;"><strong>5.4 ± 1.4</strong></td>
+<td style="text-align: right;"><strong>10.4 ± 0.2</strong></td>
+</tr>
+<tr>
+<td>3D rendering</td>
+<td>Unthrottled</td>
+<td style="text-align: right;">1,250.0 ± 140.6</td>
+<td style="text-align: right;">42.6 ± 1.9</td>
+<td style="text-align: right;">19.3 ± 0.1</td>
+</tr>
+<tr>
+<td>3D rendering</td>
+<td>150 ms static delay</td>
+<td style="text-align: right;">11.5 ± 9.3</td>
+<td style="text-align: right;">3.6 ± 1.5</td>
+<td style="text-align: right;">6.3 ± 0.0</td>
+</tr>
+<tr>
+<td>3D rendering</td>
+<td>UbiClaw</td>
+<td style="text-align: right;"><strong>70.1 ± 18.7</strong></td>
+<td style="text-align: right;"><strong>14.2 ± 2.3</strong></td>
+<td style="text-align: right;"><strong>9.6 ± 0.3</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Mean ± sample standard deviation over five runs per configuration. Static delay protects the foreground more aggressively at the cost of lower generation throughput. <a href="assets/report.pdf#page=5">Report, Tables 2–3</a></p>
+<figure><div class="plate"><a href="assets/report.pdf#page=5"><img alt="2D rendering trade-off: UbiClaw and static baselines compared on background LLM throughput, cumulative SLO deficit, and violation time." decoding="async" height="561" loading="lazy" src="assets/foreground-tradeoff.webp" width="1215"/></a></div><figcaption><em>2D rendering. The left panel captures the depth and duration of frame-rate drops. The right panel measures time below the foreground target. Higher LLM throughput is better.</em></figcaption></figure>
+<div class="result-analysis">
+<h3>Ablation: pacing and scheduling priority</h3>
+<p>Turning on pacing alone cut foreground deficit much more than changing QoS alone in both rendering workloads. Combining the two reduced deficit a further 81.8% in 2D and 69.0% in 3D versus pacing alone, at a cost of 3.1 and 1.2 tokens/s, respectively. Values are mean ± sample standard deviation across five runs per setting.</p>
+<div class="table-scroll analysis-table" role="region" aria-label="Ablation: pacing and scheduling priority table" tabindex="0">
+<table aria-label="Ablation: pacing and scheduling priority">
+<thead><tr><th scope="col">Controller</th><th scope="col">2D deficit ↓</th><th scope="col">2D tokens/s ↑</th><th scope="col">3D deficit ↓</th><th scope="col">3D tokens/s ↑</th></tr></thead>
+<tbody>
+<tr><th scope="row">Delay only</th><td>85.0 ± 5.1</td><td>13.5 ± 0.3</td><td>226.1 ± 41.2</td><td>10.8 ± 0.3</td></tr>
+<tr><th scope="row">QoS only</th><td>346.9 ± 45.5</td><td><strong>16.9 ± 0.0</strong></td><td>727.1 ± 120.3</td><td><strong>16.5 ± 0.2</strong></td></tr>
+<tr><th scope="row">Joint control</th><td><strong>15.5 ± 5.7</strong></td><td>10.4 ± 0.2</td><td><strong>70.1 ± 18.7</strong></td><td>9.6 ± 0.3</td></tr>
+</tbody>
+</table>
+</div>
+<p class="analysis-source"><a href="assets/report.pdf#page=7">Report, Table 4</a></p>
+</div>
+</section>
+<section id="citation" aria-labelledby="citation-title">
+<h2 id="citation-title">Citation</h2>
+<div class="citation-box">
+  <div class="citation-toolbar">
+    <span class="citation-format">BibTeX</span>
+    <button class="citation-copy" type="button" hidden>
+      <svg class="copy-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+      <svg class="copy-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+      <span class="copy-label">Copy</span>
+    </button>
+  </div>
+<pre class="bibtex" tabindex="0" aria-label="BibTeX citation"><code>@techreport{park2026ubiclaw,
+  title        = {{UbiClaw}: Foreground-Preserving Background {LLM} Inference for On-Device Systems},
+  author       = {Park, Jeonghoon and Kim, Jaemin and Jo, Seongwoon and Lee, Jongwon},
+  institution  = {Ulsan National Institute of Science and Technology},
+  year         = {2026},
+  url          = {https://github.com/hoonably/coursework/blob/main/CSE465-mobile-computing/UbiClaw/docs/report.pdf}
+}</code></pre>
+  <span class="citation-status" role="status"></span>
+</div>
+</section>
+  </div>
+</main>
+<footer class="frame page-end">
+  <span>UbiClaw</span>
+  <a href="#top">Back to top ↑</a>
+</footer>
+</body>
+</html>
