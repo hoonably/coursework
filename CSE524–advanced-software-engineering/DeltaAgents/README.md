@@ -12,7 +12,7 @@ UNIST · CSE524 · Fall 2026
 
 **Which mutation tests should run after a code change?** Across 20 commits with matched execution budgets, DeltaAgents with GPT-6.2 Sol detected **40 of 59** known commit-relevant mutants in **99.1 s**. ReMT detected **8 of 59** in **75.7 s**.
 
-[![Per-commit pair detection rates for DeltaAgents with Sol and ReMT across the 13 commits with known pairs.](docs/pair-detection-by-commit.png)](report/final/figures/sol-vs-remt.pdf)
+[![Per-commit pair detection rates for DeltaAgents with Sol and ReMT across the 13 commits with known pairs.](docs/pair-detection-by-commit.png)](publication/DeltaAgents-Report.pdf#page=3)
 
 *Across the 13 commits with known pairs, DeltaAgents with Sol won 8 comparisons, tied 3, and lost 2.*
 
@@ -40,28 +40,15 @@ Recall counts each relevant mutant once. Pair detection rate averages the fracti
 
 ## Reproduce the results
 
-From the DeltaAgents directory, use Python 3.12 to check the report tables against the recorded data.
+From the DeltaAgents directory on Linux with Git and Python 3.12 or newer:
 
 ```bash
-python3.12 reproduction/verify_report.py
-```
-
-On Linux, run the main CPU replay to reproduce the comparison from saved model responses and test observations.
-
-```bash
-python3.12 -m venv .venv
-. .venv/bin/activate
-python -m pip install -r reproduction/requirements.txt
 bash reproduction/run.sh main
 ```
 
-The CPU replay requires no GPU or API key.
+The CPU replay reconstructs schedules and checks all seven rows of the submitted Table 2 against the recorded model responses, test observations and timing measurements. [Reproduction guide](reproduction/README.md) · [Commit manifest](reproduction/main/manifest.json)
 
-| Goal | Entry point |
-| --- | --- |
-| Inspect the runs, timing conventions, and datasets | [Reproduction guide](reproduction/README.md) · [Commit manifest](reproduction/main/manifest.json) |
-| Find the implementation for each reported comparison | [Experiment entry points](src2/README.md) · [Supplementary analyses](reproduction/appendix/) |
-| Open the offline demo or build the report | [Demo HTML](publication/DeltaAgents-Demo.html) · [Report source](report/final/final.tex) |
+Download the [self-contained demo HTML](publication/DeltaAgents-Demo.html) and open it in a browser to view the recorded cases and report exhibits offline.
 
 ## Citation
 
@@ -71,6 +58,6 @@ The CPU replay requires no GPU or API key.
   author       = {Kim, Mingyu and Park, Jeonghoon},
   institution  = {Ulsan National Institute of Science and Technology},
   year         = {2026},
-  url          = {https://github.com/hoonably/coursework/blob/main/CSE524%E2%80%93advanced-software-engineering/DeltaAgents/publication/DeltaAgents-Report.pdf}
+  url          = {https://github.com/hoonably/cse-archive/blob/main/CSE524%E2%80%93advanced-software-engineering/DeltaAgents/publication/DeltaAgents-Report.pdf}
 }
 ```

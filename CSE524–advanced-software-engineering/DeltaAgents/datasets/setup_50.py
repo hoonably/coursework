@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Install and verify the repository's offline 50-commit dataset."""
+"""Install and verify the repository's offline 20-commit Table 2 dataset."""
 import argparse
 import fcntl
 import hashlib
@@ -94,9 +94,9 @@ def verify(manifest, repos, cohort):
     return len(subjects), candidates, positives
 
 
-def install(size):
-    archive_dir = DATA / "cohort-50" if size == 50 else DATA.parent / "reproduction/main"
-    cohort = CACHE / f"portable-{size}"
+def install():
+    archive_dir = DATA.parent / "reproduction/main"
+    cohort = CACHE / "portable-20"
     sources = {
         "coreutils-18": "coreutils-18",
         "commons-csv-16": "commons-csv-16",
@@ -116,12 +116,12 @@ def install(size):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--cohort", type=int, choices=(20, 50), default=50)
-    args = parser.parse_args()
+    parser.add_argument("--cohort", type=int, choices=(20,), default=20)
+    parser.parse_args()
     CACHE.mkdir(parents=True, exist_ok=True)
     with (CACHE / "install.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
-        install(args.cohort)
+        install()
 
 
 if __name__ == "__main__":

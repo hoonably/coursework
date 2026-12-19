@@ -1,4 +1,0 @@
-{
-  "Functions": ["main", "print_numbers", "seq_fast", "scan_arg"],
-  "Source-Files": []
-}

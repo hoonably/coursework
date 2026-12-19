@@ -1,8 +1,0 @@
-[
-  {"id":"corebench-orphan-color","argv":["--color","tmp1"],"regression":true,"dangling_symlinks":["tmp1/xxx"],"environment":{"TERM":"xterm","LS_COLORS":"rs=0:ln=01;36:or=00"}},
-  {"id":"ls-orphan-no-color","argv":["--color=never","tmp1"],"dangling_symlinks":["tmp1/xxx"]},
-  {"id":"ls-orphan-color-explicit","argv":["--color=always","-d","tmp1/xxx"],"dangling_symlinks":["tmp1/xxx"],"environment":{"TERM":"xterm","LS_COLORS":"rs=0:ln=01;36:or=01;31"}},
-  {"id":"ls-orphan-classify","argv":["-F","tmp1"],"dangling_symlinks":["tmp1/xxx"]},
-  {"id":"ls-color-multiple-names","argv":["--color=always","-1","tmp1"],"dangling_symlinks":["tmp1/xxx","tmp1/zzz"],"environment":{"TERM":"xterm","LS_COLORS":"rs=0:ln=01;36:or=01;31"}},
-  {"id":"ls-auto-color","argv":["--color=auto","tmp1"],"dangling_symlinks":["tmp1/xxx"],"environment":{"TERM":"xterm","LS_COLORS":"rs=0:ln=01;36:or=00"}}
-]

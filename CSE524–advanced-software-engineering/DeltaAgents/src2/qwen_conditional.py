@@ -114,7 +114,7 @@ def ask(folder, name, task, data, check):
 
 def apply(x, verify=False):
     if any(h.hit(s) for s in x["obs"].values()):
-        row = h.decide(x, "relevant", offline=verify)
+        row = h.decide(x, offline=verify)
     else:
         seq = h.plan(
             x,

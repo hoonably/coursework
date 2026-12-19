@@ -1,8 +1,0 @@
-\section{Preliminary Related Work}
-
-\textbf{Regression Mutation Testing.}
-To improve the efficiency of mutation testing for evolving software, prior studies have explored filtering redundant mutants or test cases. Regression mutation testing~\cite{zhang2012regression} aims to reuse test results for mutants unaffected by code changes. MuDelta employs machine learning to identify and filter out redundant mutants. However, its limited ability to capture rich contextual
-information may affect prediction accuracy~\cite{ma2021mudelta}. Furthermore, machine learning-based approaches may require additional effort, such as model retraining, to adapt to new commits. In contrast, our approach leverages LLMs to capture rich semantic and structural context, enabling adaptation to evolving software without additional training.
-
-
-\textbf{LLM-Based Mutation Testing.} LLMs have been increasingly adopted for mutant generation due to their ability to capture semantic context~\cite{tip2025llmorpheus}. However, LLM-based mutant generation often produces a substantial number of uncompilable or duplicate mutants~\cite{wang2026comprehensive}. Unlike these approaches, we employ traditional mutation operators to generate mutants and leverage general-purpose LLMs to select relevant mutants rather than generating them directly. Furthermore, to improve decision-making in evolving software environments, our framework incorporates a feedback generation agent that analyzes execution outcomes and continuously refines the mutant selection process across software versions.
