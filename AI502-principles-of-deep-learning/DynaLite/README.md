@@ -4,9 +4,9 @@
 ### Understanding Computational Redundancy in Cosmos Policy
 
 **Jihye Kim** · **Jeonghoon Park**<br>
-Ulsan National Institute of Science and Technology (UNIST) · 2026
+Ulsan National Institute of Science and Technology (UNIST) · AI502 · 2026
 
-[Paper](publication/DynaLite-Final.pdf) · [Slides](publication/DynaLite-Slides.pdf) · [Results](#robocasa-results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
+[Paper](publication/DynaLite-Final.pdf) · [Slides](publication/DynaLite-Slides.pdf) · [Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
 
 </div>
 
@@ -16,7 +16,7 @@ Ulsan National Institute of Science and Technology (UNIST) · 2026
 
 *RoboCasa · Counter to microwave · Start 44 · 4× replay.* Both runs took 24 decisions. The clocks combine recorded planning delays with command execution at 20 Hz. The reduced planner finished this task in **56 s** versus **86 s** for the full planner. The 1.81× result above measures planning alone.
 
-## How it works
+## Method
 
 We use [Cosmos Policy](https://github.com/NVlabs/cosmos-policy) with a sequential planner. Each decision still compares **4 actions**, predicts **3 futures per action**, and draws **5 scores per future**. We change which denoising calls run inside each draw. The model weights stay fixed.
 
@@ -26,7 +26,9 @@ We use [Cosmos Policy](https://github.com/NVlabs/cosmos-policy) with a sequentia
 2. **Search across stages.** Changing an action also changes what the planner predicts next. We extend [CliffStop](https://arxiv.org/abs/2612.02072)'s motion criterion to these dependent stages and reuse intermediate predictions across schedules. At the selected three-stage budget, just **1 of 72** placements with the same per-draw call counts met the [motion tolerance](report/final/figure/data/placement_control.json).
 3. **Freeze and evaluate.** Select schedules on 20 observations from five tasks. Reuse each schedule on ten different tasks without searching during execution.
 
-## RoboCasa results
+<a id="robocasa-results"></a>
+
+## Results
 
 Each schedule starts from the same 50 states per task. A, F and V count denoiser calls for action generation, future prediction and value scoring. Four H200s evaluate the four action proposals in parallel.
 
@@ -75,10 +77,11 @@ The GPU launcher covers the initial 150 RoboCasa starts used for the interventio
 
 ```bibtex
 @techreport{kimpark2026dynalite,
-  title       = {From Denoising to Decisions: Understanding Computational Redundancy in {Cosmos Policy}},
-  author      = {Kim, Jihye and Park, Jeonghoon},
-  institution = {Ulsan National Institute of Science and Technology},
-  year        = {2026}
+  title        = {From Denoising to Decisions: Understanding Computational Redundancy in {Cosmos Policy}},
+  author       = {Kim, Jihye and Park, Jeonghoon},
+  institution  = {Ulsan National Institute of Science and Technology},
+  year         = {2026},
+  url          = {https://github.com/hoonably/coursework/blob/main/AI502-principles-of-deep-learning/DynaLite/publication/DynaLite-Final.pdf}
 }
 ```
 

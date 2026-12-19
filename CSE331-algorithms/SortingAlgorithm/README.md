@@ -1,36 +1,35 @@
+<div align="center">
+
 # Empirical Evaluation of Sorting Algorithms
+### Runtime, Stability, and Memory Across 13 C++ Implementations
 
-## Abstract
+**Jeonghoon Park**<br>
+UNIST · CSE331
 
-This project implements thirteen C++ sorting variants from twelve algorithm families and studies how their observed behavior changes with input size, presortedness, numeric type, and stability requirements. Runtime, memory, and correctness-oriented measurements are retained with the source so that the reported comparisons can be inspected independently of the narrative report.
+[Report](report.pdf) · [Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
 
-<p align="center">
-  <img src="src/results/runtime/compare/random.png" alt="Runtime comparison on random inputs" width="720">
-</p>
+</div>
 
-## Scope
+**How much does the input matter when choosing a sorting algorithm?** On one million random integers, Tim Sort completed in **40.7 ms**, Intro Sort in **49.2 ms**, and Merge Sort in **107.9 ms**. The study repeats the comparison across five input orders and separately measures memory use and whether equal keys retain their order.
 
-| Family | Implementations |
-|---|---|
-| Classical | Bubble, Heap, Insertion, Merge, Quick, randomized Quick, Selection |
-| Adaptive and advanced | Cocktail Shaker, Comb, Intro, Library, Tim, Tournament |
+![Runtime curves for the compared sorting algorithms at increasing random input sizes.](figures/random.png)
 
-The benchmark corpus contains arrays of 1,000 to 1,000,000 values in ascending, descending, random, and 50% or 80% partially sorted order. A separate duplicate-key corpus is used for stability testing.
+*Random integers from 1,000 to 1,000,000 elements. Each point is the mean of 10 executions for that algorithm and input.*
 
 ## Method
 
-| Experiment | Protocol | Archived output |
-|---|---|---|
-| Runtime | Mean of 10 executions per algorithm and input | [`src/results/runtime/`](src/results/runtime/) |
-| Memory | Resident-memory sampling before allocation, after allocation, and during sorting | [`src/results/memory/`](src/results/memory/) |
-| Stability | Ten repeated trials over `(value, original_index)` records | [`src/results/stability/`](src/results/stability/) |
-| Numeric type | `int`, `long long`, `float`, and `double` on the same random input | [`src/results/type/`](src/results/type/) |
+We benchmark 13 C++ implementations on arrays from 1,000 to 1,000,000 values in ascending, descending, random, and 50% or 80% partially sorted order.
 
-The reported accuracy is adjacent-order compliance, `1 - violations / (n - 1)`, expressed as a percentage. Memory measurement uses the macOS Mach API and therefore requires macOS.
+- **Runtime.** Average 10 runs per algorithm and input. [Measurements](src/results/runtime/)
+- **Memory.** Sample resident memory before allocation, after allocation, and during sorting, using the macOS Mach API. [Measurements](src/results/memory/)
+- **Stability.** Track each duplicate key’s original index across 10 trials. [Measurements](src/results/stability/)
+- **Numeric type.** Run the same random input as integers, long integers, floats, and doubles. [Measurements](src/results/type/)
 
-## Representative Results
+The table’s accuracy column is the percentage of adjacent pairs in sorted order.
 
-### Runtime on 1,000,000 random integers
+## Results
+
+Each entry below uses one million random integers.
 
 | Algorithm | Time (s) | Accuracy |
 |---|---:|---:|
@@ -43,9 +42,9 @@ The reported accuracy is adjacent-order compliance, `1 - violations / (n - 1)`, 
 
 Merge, Bubble, Insertion, Cocktail Shaker, Tim, and Tournament Sort preserve duplicate-key order in the archived stability test. Heap, Selection, Quick, Library, Comb, and Intro Sort do not. The memory study records zero additional sorting overhead for the in-place implementations, compared with approximately 947 KB for Merge Sort, 1,454 KB for Tournament Sort, and 2,602 KB for Library Sort.
 
-## Reproduction
+## Reproduce the results
 
-The scripts derive all paths from this project directory and can be launched from any working directory:
+Use a C++ compiler and Python 3. The resident-memory benchmark requires macOS. Full runs with quadratic algorithms can take hours at the largest input size.
 
 ```bash
 python3 src/test_algo/benchmark.py
@@ -54,7 +53,7 @@ python3 src/test_stability/benchmark.py
 python3 src/test_type/benchmark.py
 ```
 
-Runtime and type summaries can be regenerated after benchmarking:
+Regenerate the tables and plots from benchmark outputs.
 
 ```bash
 python3 src/test_algo/_merge_csv.py
@@ -64,18 +63,21 @@ python3 src/test_type/_merge_csv.py
 python3 src/test_type/_generate_pivot_table.py
 ```
 
-Input corpora may be regenerated with `src/utils/input_generator.py` and `src/utils/stability_input_generator.py`. Full runs include quadratic algorithms and can take many hours at the largest input size.
+| Goal | Entry point |
+| --- | --- |
+| Read the sorting implementations | [Classical](src/basic_sorting/) · [Adaptive and advanced](src/advanced_sorting/) |
+| Regenerate test inputs | [Runtime corpus](src/utils/input_generator.py) · [Stability corpus](src/utils/stability_input_generator.py) |
+| Inspect archived measurements | [Results and figures](src/results/) |
 
-## Repository and Materials
+## Citation
 
-| Path | Contents |
-|---|---|
-| [`src/basic_sorting/`](src/basic_sorting/) | Classical implementations |
-| [`src/advanced_sorting/`](src/advanced_sorting/) | Adaptive and advanced implementations |
-| [`src/test_*/`](src/) | C++ harnesses, benchmark drivers, and result-processing tools |
-| [`src/input/`](src/input/) | Runtime and stability input corpora |
-| [`src/results/`](src/results/) | CSV measurements and generated PDF/PNG figures |
-| [`manual.pdf`](manual.pdf) | Assignment specification |
-| [`report.pdf`](report.pdf) | Full project report |
-
-Project page: [Sorting Algorithm](https://jeonghoonpark.com/project/sorting-algorithm)
+```bibtex
+@techreport{park2025sorting,
+  title        = {Empirical Evaluation of Sorting Algorithms},
+  author       = {Park, Jeonghoon},
+  institution  = {Ulsan National Institute of Science and Technology},
+  year         = {2025},
+  note         = {CSE331 Assignment 1},
+  url          = {https://github.com/hoonably/coursework/blob/main/CSE331-algorithms/SortingAlgorithm/report.pdf}
+}
+```

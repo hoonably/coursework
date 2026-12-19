@@ -1,40 +1,50 @@
+<div align="center">
+
 # doYOLOngo
+### Voice-Directed Object Detection with On-Device YOLO on iOS
 
-*Voice-directed, real-time object detection on iOS.*
+**Jeonghoon Park**<br>
+UNIST · CSE465
 
-[Project page](https://jeonghoonpark.com/project/doYOLOngo)
+[Report](report.pdf) · [Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
 
-## Abstract
+</div>
 
-doYOLOngo combines on-device YOLO inference with speech recognition so a user can ask the camera to locate a specific object. The application compares FP32, FP16, and INT8 TensorFlow Lite models under a common capture and logging pipeline, keeping inference and interaction on the phone.
+**Ask the camera to find an object, then see where it is.** doYOLOngo turns a spoken request into a target class and highlights matching objects live. On an iPhone 15 Pro Max in dim light, INT8 YOLO reduced mean inference latency from **116.34 ms to 109.06 ms (6.3%)** versus FP32, while increasing throughput from **8.54 to 8.86 FPS**.
 
 https://github.com/user-attachments/assets/0300fa75-6a0d-4395-b54b-dd1725f4f051
 
-<p align="center">
-  <img src="figures/live_detection.png" alt="Live object detection interface" width="24%">
-  <img src="figures/fps_comparison.png" alt="Inference throughput comparison" width="74%">
-</p>
-
-## System
+## Method
 
 - AVFoundation streams camera frames into the inference pipeline.
 - TensorFlow Lite executes FP32, FP16, or INT8 YOLO models on device.
 - Speech recognition turns natural-language requests into target classes.
 - Session logging records throughput, latency, detections, and memory use.
 
-## Representative Results
+<p align="center">
+  <a href="report.pdf#page=3"><img src="figures/app-screens.png" width="660" alt="Three iPhone screens showing live object detection, the benchmark dashboard, and result export"></a>
+</p>
 
-Measurements below use an iPhone 15 Pro Max in the bright-light condition.
+*Live detection, model benchmarking, and result export use the same camera and inference pipeline.*
 
-| Precision | FPS | Mean latency (ms) | Memory (MB) |
-|---|---:|---:|---:|
-| FP32 | 9.06 | 109.42 | 118.9 |
-| FP16 | 8.65 | 114.32 | 138.8 |
-| INT8 | **9.13** | **103.81** | **109.8** |
+## Results
 
-The report includes the corresponding dim-light evaluation.
+Both lighting conditions use an iPhone 15 Pro Max.
 
-## Build and Run
+| Lighting | Precision | FPS ↑ | Mean latency (ms) ↓ | Memory (MB) ↓ |
+| --- | --- | ---: | ---: | ---: |
+| Dim | FP32 | 8.54 | 116.34 | 119.1 |
+| Dim | FP16 | 8.19 | 120.41 | 138.8 |
+| Dim | INT8 | **8.86** | **109.06** | **109.9** |
+| Bright | FP32 | 9.06 | 109.42 | 118.9 |
+| Bright | FP16 | 8.65 | 114.32 | 138.8 |
+| Bright | INT8 | **9.13** | **103.81** | **109.8** |
+
+The report also compares detection counts and tail latency. [Report, Table 2](report.pdf#page=4)
+
+## Reproduce the results
+
+Install the CocoaPods dependencies and open the workspace.
 
 ```bash
 cd src
@@ -42,19 +52,22 @@ pod install
 open doYOLOngo.xcworkspace
 ```
 
-Open the workspace rather than the project, configure signing for the `doYOLOngo` target, and run on a physical iPhone with camera and microphone access.
+Configure signing for the doYOLOngo target, run on a physical iPhone, and allow camera and microphone access. Use the benchmark view to compare FP32, FP16, and INT8 under the same lighting and capture conditions.
 
-## Repository
+| Goal | Entry point |
+| --- | --- |
+| Match the device and lighting protocol | [Report, Section 5](report.pdf#page=3) |
+| Inspect the inference and benchmarking paths | [Camera, speech, inference, and logging](src/doYOLOngo/Services/) · [Benchmark view](src/doYOLOngo/Views/Benchmark/) |
+| Check dependency versions | [CocoaPods lockfile](src/Podfile.lock) |
 
-| Path | Role |
-|---|---|
-| [`src/doYOLOngo/Services/`](src/doYOLOngo/Services/) | Camera, speech, inference, and logging services |
-| [`src/doYOLOngo/Views/Live/`](src/doYOLOngo/Views/Live/) | Live detection interface |
-| [`src/doYOLOngo/Views/Benchmark/`](src/doYOLOngo/Views/Benchmark/) | Precision and latency experiments |
-| [`src/doYOLOngo/Models/`](src/doYOLOngo/Models/) | Application models and class metadata |
-| [`src/doYOLOngo.xcworkspace`](src/doYOLOngo.xcworkspace/) | CocoaPods-enabled Xcode workspace |
-| [`figures/`](figures/) | Interface and benchmark figures |
+## Citation
 
-## Materials
-
-[Report](report.pdf) · [`Podfile`](src/Podfile) · [`Podfile.lock`](src/Podfile.lock)
+```bibtex
+@techreport{park2026doyolongo,
+  title        = {{doYOLOngo}: An On-Device Voice-Driven {YOLO} Detector},
+  author       = {Park, Jeonghoon},
+  institution  = {Ulsan National Institute of Science and Technology},
+  year         = {2026},
+  url          = {https://github.com/hoonably/coursework/blob/main/CSE465-mobile-computing/doYOLOngo/report.pdf}
+}
+```

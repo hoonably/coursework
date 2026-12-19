@@ -1,10 +1,20 @@
+<div align="center">
+
 # VSCO
+### Variance-Scaled Confidence Overlap for Multi-Armed Bandits
 
-*A variance-scaled confidence-overlap strategy for stochastic multi-armed bandits.*
+**Jeonghoon Park**<br>
+UNIST · CSE303
 
-## Abstract
+[Report](report.pdf) · [Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
 
-VSCO combines empirical uncertainty with confidence-overlap pruning to allocate pulls toward plausible optimal arms. A short horizon-aware warm-up stabilizes the empirical mean and variance estimates before pruning begins. On the five public environments, the method achieved substantially lower average regret than the strongest baseline selected separately for each environment.
+</div>
+
+**Which arms are still plausible winners?** VSCO uses observed reward variance to guide exploration and drops arms whose confidence intervals no longer overlap the leader. At **10,000 rounds** on five public environments, it reduced mean regret from **52.817 to 9.375 (82.2%)** against the best baseline selected separately for each environment.
+
+![Mean cumulative regret across public horizons for VSCO, Greedy, epsilon-greedy, and Softmax.](figures/public_horizon_average_regret.png)
+
+*Five public bandit environments. Lower cumulative regret means fewer pulls spent on suboptimal arms.*
 
 ## Method
 
@@ -15,20 +25,19 @@ VSCO combines empirical uncertainty with confidence-overlap pruning to allocate 
 
 ## Results
 
-<p align="center">
-  <img src="figures/public_horizon_average_regret.png" width="47%" alt="Average regret across evaluation horizons">
-  <img src="figures/public_h10000_regret_curves.png" width="48.5%" alt="Regret curves at horizon 10000">
-</p>
+Each environment uses seeds 0–9. VSCO had the lowest regret in all five. The report also evaluates 50 random seeds.
 
 | Aggregate | VSCO | Best baseline per environment |
 |---|---:|---:|
 | Mean regret | **9.375** | 52.817 |
 
+![Regret curves for each public environment at 10,000 rounds.](figures/public_h10000_regret_curves.png)
+
 Detailed per-environment plots are available in [`src/plots/`](src/plots/).
 
-## Reproduction
+## Reproduce the results
 
-Run the commands from this directory.
+Run the public 10,000-round benchmark and regenerate the regret plots from the VSCO directory.
 
 ```bash
 conda env create -f src/environment.yml
@@ -37,18 +46,20 @@ python src/evaluate_public.py
 python src/plot_regret.py
 ```
 
-## Repository
+| Goal | Entry point |
+| --- | --- |
+| Compare the policies | [VSCO](src/algorithms_vsco.py) · [Baselines](src/algorithms_baseline.py) |
+| Inspect the evaluation | [Public environments](src/public_envs.py) · [Per-environment curves](src/plots/) |
+| Read the experiment specification | [Assignment](manual.pdf) |
 
-| Path | Role |
-|---|---|
-| [`src/algorithms_vsco.py`](src/algorithms_vsco.py) | Proposed policy |
-| [`src/algorithms_baseline.py`](src/algorithms_baseline.py) | Greedy, epsilon-greedy, and softmax baselines |
-| [`src/bandit_core.py`](src/bandit_core.py) | Environment and evaluation utilities |
-| [`src/public_envs.py`](src/public_envs.py) | Public bandit environments |
-| [`src/environment.yml`](src/environment.yml) | Reproducible Conda environment |
-| [`src/plots/`](src/plots/) | Generated per-environment regret curves |
-| [`figures/`](figures/) | Summary figures |
+## Citation
 
-## Materials
-
-[Report](report.pdf) · [Assignment specification](manual.pdf)
+```bibtex
+@techreport{park2026vsco,
+  title        = {A Variance-Scaled Confidence-Overlap Strategy for Multi-Armed Bandits},
+  author       = {Park, Jeonghoon},
+  institution  = {Ulsan National Institute of Science and Technology},
+  year         = {2026},
+  url          = {https://github.com/hoonably/coursework/blob/main/CSE303-basic-math-for-ai/VSCO/report.pdf}
+}
+```

@@ -1,24 +1,31 @@
+<div align="center">
+
 # ConstraintRAG
+### Diagnosing Hard Negatives in Retrieval-Augmented Question Answering
 
-*Constraint-aware evidence selection for retrieval-augmented question answering.*
+**Jeonghoon Park**<br>
+UNIST · CSE402
 
-[Project page](https://jeonghoonpark.com/project/constraint-rag)
+[Report](report.pdf) · [Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
 
-## Abstract
+</div>
 
-ConstraintRAG augments sparse retrieval with lightweight question constraints and passage-level diagnostics. BM25 first retrieves candidate passages; the system then measures which question constraints each passage satisfies, reranks the evidence, and prompts an instruction-tuned Llama model for either a concise answer or a coverage-oriented candidate set. The design separates answer quality from evidence recall and makes that trade-off explicit during evaluation.
+**A passage can look relevant and still miss what the question asks for.** ConstraintRAG checks retrieved passages against question-specific constraints before generating an answer. On **6,515 Natural Questions examples**, the concise variant scored **32.29%** on normalized subspan exact match, close to the relevance-only baseline (**32.25%**). Returning candidate sets reached **38.63%** answer coverage with lower ROUGE-L.
 
-<p align="center">
-  <img src="figures/fig10_main_rag_value_matrix.png" alt="Natural Questions development-set results" width="56%">
-  <img src="figures/fig09_selected_vs_rejected_diagnostic_labels.png" alt="Constraint labels in selected and rejected passages" width="40%">
-</p>
+![Natural Questions development results for single-answer RAG variants, comparing accuracy and ROUGE.](figures/fig10_main_rag_value_matrix.png)
+
+*Single-answer evaluation. ConstraintRAG-Direct stays close to relevance-only retrieval on accuracy and improves ROUGE-L. Candidate-set coverage is reported separately below.*
 
 ## Method
+
+[![ConstraintRAG Figure 1. BM25 retrieval, question decomposition, passage-level constraint diagnostics, constraint-aware selection, and four output variants.](figures/constraint-rag-pipeline.png)](report.pdf#page=3)
+
+*Figure 1 from the report. For the question about “Twinkle, Twinkle, Little Star,” the diagnostic selector keeps evidence for the correct relation while flagging plausible passages that miss or contradict it.*
 
 1. Retrieve top-ranked passages with BM25 and Pyserini.
 2. Decompose each question into answer-relevant constraints.
 3. Diagnose retrieved passages against those constraints.
-4. Combine retrieval and diagnostic signals to select evidence.
+4. Keep the top BM25 passage as a recall anchor and use the diagnostic signals to select the remaining evidence.
 5. Generate a direct answer or a ranked candidate set.
 
 ## Results
@@ -27,40 +34,44 @@ Results use all 6,515 examples in the Natural Questions development set. Accurac
 
 | Variant | Accuracy | ROUGE-L | Interpretation |
 |---|---:|---:|---|
+| RelevanceOnlyRAG | 0.3225 | 0.2179 | Relevance-only baseline |
 | ConstraintRAG-Direct | 0.3229 | 0.2321 | Primary concise-answer system |
 | ConstraintRAG-FirstCandidate | 0.2809 | **0.3205** | Strongest lexical alignment |
-| ConstraintRAG-Candidates | 0.3863 | 0.1143 | Broader answer coverage |
-| ConstraintRAG-Recall | **0.4562** | 0.0289 | Maximum evidence recall, not concise output |
+| ConstraintRAG-Candidates | 0.3863 | 0.1143 | Multi-answer candidate set |
+| ConstraintRAG-Recall | **0.4562** | 0.0289 | Broadest candidate set |
 
 The full baseline, ablation, and hard-negative analyses are documented in the [report](report.pdf).
 
-## Reproduction
+![Diagnostic-label shares for selected and rejected passages.](figures/fig09_selected_vs_rejected_diagnostic_labels.png)
 
-Create a Python 3.12 environment, install the notebook dependencies, and run Jupyter from `src/`.
+## Reproduce the results
+
+Use Python 3.12 and a Java installation for Pyserini. The Llama-based runs require access to the model on Hugging Face.
 
 ```bash
 conda create -n cse402 python=3.12
 conda activate cse402
-pip install notebook torch torchvision torchaudio faiss-cpu pyserini wget transformers datasets "accelerate[torch]" evaluate absl-py nltk rouge_score
+python -m pip install notebook torch torchvision torchaudio faiss-cpu pyserini wget transformers datasets "accelerate[torch]" evaluate absl-py nltk rouge_score
 cd src
 jupyter lab main.ipynb
 ```
 
-Pyserini requires Java. Llama-based experiments also require Hugging Face authentication. The boolean switches near the top of the notebook select training, baseline, ConstraintRAG, ablation, and packaging runs. Caches, checkpoints, logs, generated outputs, and submission archives stay inside `src/` and are intentionally excluded from version control.
+Select the training, baseline, ConstraintRAG, or ablation run in the notebook’s configuration cell.
 
-## Repository
+| Goal | Entry point |
+| --- | --- |
+| Follow retrieval and evidence selection | [Notebook](src/main.ipynb) · [Constraint diagnostics](src/constraint_rag.py) |
+| Trace the baseline and ablation experiments | [Baselines](src/proposal_baselines.py) · [Metrics and experiments](src/extra_experiments.py) |
+| Read the original project design | [Proposal](proposal.pdf) |
 
-| Path | Role |
-|---|---|
-| [`src/main.ipynb`](src/main.ipynb) | End-to-end training and evaluation workflow |
-| [`src/constraint_rag.py`](src/constraint_rag.py) | Constraint diagnosis, selection, and answer parsing |
-| [`src/proposal_baselines.py`](src/proposal_baselines.py) | Sparse and relevance-only comparison systems |
-| [`src/extra_experiments.py`](src/extra_experiments.py) | Metrics, ablations, and hard-negative experiments |
-| [`src/model.py`](src/model.py) | Custom Transformer models |
-| [`src/model_rag.py`](src/model_rag.py) | Default retrieval-augmented model |
-| [`src/dataset/`](src/dataset/) | Pretraining and downstream dataset utilities |
-| [`src/utils/`](src/utils/) | Logging, metrics, and retrieval helpers |
+## Citation
 
-## Materials
-
-[Report](report.pdf) · [Proposal](proposal.pdf) · [Assignment specification](manual.pdf)
+```bibtex
+@techreport{park2026constraintrag,
+  title        = {{ConstraintRAG}: Constraint-Violation Diagnostics for Hard-Negative Filtering in {NQ RAG}},
+  author       = {Park, Jeonghoon},
+  institution  = {Ulsan National Institute of Science and Technology},
+  year         = {2026},
+  url          = {https://github.com/hoonably/coursework/blob/main/CSE402-natural-language-processing/ConstraintRAG/report.pdf}
+}
+```

@@ -1,59 +1,70 @@
+<div align="center">
+
 # UbiClaw
+### Foreground-Preserving Background LLM Inference on Apple Silicon
 
-*SLO-aware foreground benchmarking and polite local LLM control on Apple Silicon.*
+**Jeonghoon Park** · **Jaemin Kim** · **Seongwoon Jo** · **Jongwon Lee**<br>
+UNIST · CSE465
 
-[Project page](https://jeonghoonpark.com/project/ubiclaw)
+[Report](report.pdf) · [Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
 
-## Abstract
+</div>
 
-UbiClaw measures how local language-model inference interferes with interactive foreground workloads on macOS. It combines reproducible workload phases, in-process or external `llama.cpp` inference, Xcode signposts, and structured CSV telemetry. A controller can throttle and recover LLM execution when foreground service-level objectives come under pressure.
+**Can a local LLM share the machine without making the foreground app stutter?** On 2D and 3D rendering workloads, UbiClaw reduced cumulative frame-rate shortfall by **96.8%** and **94.4%**, respectively, compared with unthrottled inference. It sustained **10.4** and **9.6 tokens/s** while adapting decode delay and scheduling priority to foreground pressure.
 
 https://github.com/user-attachments/assets/bdf7fbd3-572e-4c91-9000-89634bc16d86
 
-## Experimental Design
+## Method
 
-| Scenario | Purpose |
-|---|---|
-| `foreground_only` | Establish foreground latency and throughput without LLM interference |
-| `overlap` | Run the foreground workload and LLM inference concurrently |
-| `llm_inference_only` | Measure standalone language-model throughput |
+UbiClaw profiles the foreground workload alone to set a frame-rate target and establish its CPU, GPU, and memory pressure. During overlap, it responds to frame-rate shortfall by adding delay at token boundaries or lowering the LLM worker’s scheduling priority. It restores throughput as headroom returns. The benchmark records a foreground-only reference, an overlap run, and standalone LLM throughput. Overlap traces mark the lead-in, concurrent inference, and recovery phases.
 
-Overlap runs include a foreground lead-in, concurrent inference, and a recovery period. Instruments signposts and CSV events preserve the phase boundaries for later analysis.
+[![UbiClaw profiles a foreground workload, then uses measured pressure to control background inference.](figures/control-overview.png)](report.pdf#page=4)
 
-## Requirements
+*The controller profiles the app first, then raises or lowers throttling as the foreground workload’s headroom changes.*
 
-- Apple Silicon Mac running macOS 15 or later
-- Xcode 26 or later
-- A local static build of [`llama.cpp`](https://github.com/ggerganov/llama.cpp) at `src/llama.cpp/`
-- A GGUF model checkpoint
+## Results
 
-The optional HexGL workload is prepared from the project root with:
+| Foreground workload | LLM policy | Cumulative SLO deficit ↓ | Time below target (s) ↓ | Tokens/s ↑ |
+| --- | --- | ---: | ---: | ---: |
+| 2D rendering | Unthrottled | 486.8 ± 93.5 | 31.1 ± 2.4 | 19.2 ± 0.2 |
+| 2D rendering | 150 ms static delay | 2.7 ± 1.8 | 2.1 ± 1.1 | 6.3 ± 0.0 |
+| 2D rendering | UbiClaw | **15.5 ± 5.7** | **5.4 ± 1.4** | **10.4 ± 0.2** |
+| 3D rendering | Unthrottled | 1,250.0 ± 140.6 | 42.6 ± 1.9 | 19.3 ± 0.1 |
+| 3D rendering | 150 ms static delay | 11.5 ± 9.3 | 3.6 ± 1.5 | 6.3 ± 0.0 |
+| 3D rendering | UbiClaw | **70.1 ± 18.7** | **14.2 ± 2.3** | **9.6 ± 0.3** |
+
+Mean ± sample standard deviation over five runs per configuration. Static delay protects the foreground more aggressively at the cost of lower generation throughput. [Report, Tables 2–3](report.pdf#page=5)
+
+[![2D rendering trade-off: UbiClaw and static baselines compared on background LLM throughput, cumulative SLO deficit, and violation time.](figures/foreground-tradeoff.png)](report.pdf#page=5)
+
+*2D rendering. The left panel captures the depth and duration of frame-rate drops. The right panel measures time below the foreground target. Higher LLM throughput is better.*
+
+## Reproduce the results
+
+Use an Apple Silicon Mac with macOS 15 or later, Xcode 26 or later, a static [llama.cpp](https://github.com/ggml-org/llama.cpp) build at `src/llama.cpp/`, and a GGUF checkpoint in `src/Models/`.
+
+Open [UbiClaw.xcodeproj](src/UbiClaw.xcodeproj/), select the UbiClaw scheme, and adjust include and library paths if your build uses different locations. Select the rendering workload, scenario, model, and control policy in the app. CSV traces are written to `src/Logs/`.
+
+Prepare the optional HexGL workload from the project directory with:
 
 ```bash
 ./src/scripts/setup_hexgl.sh
 ```
 
-The script prepares the pinned checkout at `src/HexGL/`. Place GGUF files in `src/Models/` and optional video workloads in `src/Videos/`. Generated telemetry is written to `src/Logs/`; the model and log directories retain only their placeholder `.gitignore` files in the archive.
+| Goal | Entry point |
+| --- | --- |
+| Match the evaluation settings | [Report, Sections 5–6](report.pdf#page=4) |
+| Inspect scheduling and decode pacing | [Controller](src/UbiClaw/Scenario/PoliteLLMController.swift) · [Inference engines](src/UbiClaw/LLM/) |
+| Trace the recorded measurements | [Instruments hooks](src/UbiClaw/Instrumentation/) · [CSV logging](src/UbiClaw/Logging/) |
 
-## Build and Run
+## Citation
 
-Open `src/UbiClaw.xcodeproj`, select the `UbiClaw` scheme, and configure the local `llama.cpp` include and library paths if they differ from the defaults in the project. The interface can then select a foreground workload, scenario, model, and control policy.
-
-## Repository
-
-| Path | Role |
-|---|---|
-| [`src/UbiClaw/App/`](src/UbiClaw/App/) | Application entry point and controls |
-| [`src/UbiClaw/Scenario/`](src/UbiClaw/Scenario/) | Phase and scenario orchestration |
-| [`src/UbiClaw/Workloads/`](src/UbiClaw/Workloads/) | UI, graphics, memory, video, and HexGL workloads |
-| [`src/UbiClaw/LLM/`](src/UbiClaw/LLM/) | In-process and external inference engines |
-| [`src/UbiClaw/Instrumentation/`](src/UbiClaw/Instrumentation/) | Instruments signposts and telemetry hooks |
-| [`src/UbiClaw/Logging/`](src/UbiClaw/Logging/) | Structured CSV logging |
-| [`src/UbiClaw.xcodeproj`](src/UbiClaw.xcodeproj/) | Xcode project metadata |
-| [`src/Models/`](src/Models/) | Local GGUF model location |
-| [`src/Logs/`](src/Logs/) | Generated experiment telemetry |
-| [`src/scripts/setup_hexgl.sh`](src/scripts/setup_hexgl.sh) | Pinned HexGL setup and compatibility patch |
-
-## Materials
-
-[Report](report.pdf)
+```bibtex
+@techreport{park2026ubiclaw,
+  title        = {{UbiClaw}: Foreground-Preserving Background {LLM} Inference for On-Device Systems},
+  author       = {Park, Jeonghoon and Kim, Jaemin and Jo, Seongwoon and Lee, Jongwon},
+  institution  = {Ulsan National Institute of Science and Technology},
+  year         = {2026},
+  url          = {https://github.com/hoonably/coursework/blob/main/CSE465-mobile-computing/UbiClaw/report.pdf}
+}
+```

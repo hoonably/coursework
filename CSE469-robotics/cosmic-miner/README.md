@@ -1,61 +1,60 @@
+<div align="center">
+
 # CosmicMiner Robotics
+### From Manual Control to Cooperative Exploration in Unity
 
-*Control, autonomous navigation, and multi-agent exploration in Unity.*
+**Wooyoung Song** · **Seong-Ji Yang** · **Jeonghoon Park**<br>
+UNIST · CSE469
 
-[Project page](https://jeonghoonpark.com/project/cosmicminer-robotics)
+[Report](report_project3.pdf) · [Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
 
-## Abstract
+</div>
 
-This archive contains three robotics projects developed on the CosmicMiner simulation framework. The sequence moves from direct rocket control to waypoint navigation and finally to coordinated multi-drone exploration. The implemented work centers on control logic, simulated sensing, path assignment, and deployable mechanisms rather than the Unity environment itself.
+**What changes when three drones share an exploration map?** In the Project 3 simulation comparison, the team reduced mission time from **67.93 s to 57.69 s** and collected **5 bonus items instead of 2**. The three course projects progress from manual controls to waypoint navigation and then coordinated exploration.
 
 https://github.com/user-attachments/assets/59b4587c-8ea5-40d2-82bc-0040ec75b10e
 
-## Projects
+## Method
 
-### Project 1 · Rocket Control
+Project 3 builds on the waypoint follower from Project 2. It tracks explored passages in a shared map and allocates different branches to the lead drones. The third drone holds at a junction until a lead drone confirms a route or frees a branch by finding a dead end.
 
-An Arduino-style joystick controls engine state, thrust-vectoring servos, and brakes with dead-zone filtering. The project placed first in the course performance evaluation.
+[![Two Unity views of branch coordination, with one drone waiting at a junction and then joining the confirmed route.](figures/wait-and-join.png)](report_project3.pdf#page=9)
 
-Core implementation: [`src/project1/ControlUnit.cs`](src/project1/ControlUnit.cs)
+*Wait-and-join in the Project 3 simulation. On the left, two leads explore while the third waits. On the right, it joins the confirmed route after a lead discovers a dead end.*
 
-### Project 2 · GPS Navigation
+## Results
 
-A single drone follows GPS waypoints, tracks checkpoints, estimates velocity, and schedules braking from the remaining stopping distance.
+| Project 3 configuration | Mission time | Bonus items collected |
+| --- | ---: | ---: |
+| Single drone | 67.93 s | 2 |
+| Three drones with a shared map | **57.69 s** | **5** |
 
-Core implementation: [`src/project2/DroneControlUnit.cs`](src/project2/DroneControlUnit.cs)
+This is the single-versus-team verification case in the Unity simulation. [Project 3 report](report_project3.pdf#page=8)
 
-### Project 3 · Multi-Agent Exploration
+[![Unity map views after exploration by one drone and by three drones sharing a map.](figures/single-vs-team-exploration.png)](report_project3.pdf#page=8)
 
-A carrier deploys multiple drones that coordinate takeoff, path allocation, exploration, and shared map updates.
+*Project 3’s verification case. The left view records the single-drone run. The right shows the map from the three-drone run.*
 
-Core implementations: [`ControlUnit.cs`](src/project3/ControlUnit.cs), [`DroneControlUnit.cs`](src/project3/DroneControlUnit.cs), [`ServoBehave.cs`](src/project3/ServoBehave.cs), and [`DroneSilo_behave.cs`](src/project3/DroneSilo_behave.cs)
+## Reproduce the results
 
-## Unity Setup
+Create a Unity project with the .NET Framework scripting runtime, then import the package for the exercise you want to run. The archive contains the corresponding C# control scripts alongside each package.
 
-1. Create a Unity project and configure the scripting runtime for the .NET Framework.
-2. Import the package for the project being reproduced.
-3. Replace or inspect the corresponding scripts under `src/project1`, `src/project2`, or `src/project3`.
+| Goal | Entry point |
+| --- | --- |
+| Run manual flight control | [Unity package](src/project1.unitypackage) · [Scripts](src/project1/) · [Report](report_project1.pdf) |
+| Run single-drone waypoint navigation | [Unity package](src/project2.unitypackage) · [Scripts](src/project2/) · [Report](report_project2.pdf) |
+| Run cooperative exploration | [Unity package](src/project3.unitypackage) · [Scripts](src/project3/) · [Report](report_project3.pdf) |
+| Check the Unity setup | [New project](figures/unity-1.png) · [Runtime setting](figures/unity-2.png) |
 
-<p align="center">
-  <img src="figures/unity-1.png" width="48%" alt="Unity project setup">
-  <img src="figures/unity-2.png" width="48%" alt="Unity .NET Framework setting">
-</p>
+Built on the [CosmicMiner starter framework](https://github.com/nshbae/CosmicMiner) and distributed under the [MIT License](LICENSE).
 
-## Repository
+## Citation
 
-| Path | Role |
-|---|---|
-| [`src/project1/`](src/project1/) | Rocket control system |
-| [`src/project2/`](src/project2/) | Single-drone waypoint navigation |
-| [`src/project3/`](src/project3/) | Multi-agent exploration and deployment |
-| [`src/project1.unitypackage`](src/project1.unitypackage) | Project 1 Unity package |
-| [`src/project2.unitypackage`](src/project2.unitypackage) | Project 2 Unity package |
-| [`src/project3.unitypackage`](src/project3.unitypackage) | Project 3 Unity package |
-
-## Materials
-
-[Project 1 report](report_project1.pdf) · [Project 2 report](report_project2.pdf) · [Project 3 report](report_project3.pdf)
-
-## Attribution
-
-Built on the [CosmicMiner starter framework](https://github.com/nshbae/CosmicMiner). The starter code and this archive are distributed under the [MIT License](LICENSE).
+```bibtex
+@misc{songyangparkcosmicminer,
+  title        = {{CosmicMiner Robotics}: From Manual Control to Cooperative Exploration in {Unity}},
+  author       = {Song, Wooyoung and Yang, Seong-Ji and Park, Jeonghoon},
+  howpublished = {Ulsan National Institute of Science and Technology CSE469 course project archive},
+  url          = {https://github.com/hoonably/coursework/tree/main/CSE469-robotics/cosmic-miner}
+}
+```

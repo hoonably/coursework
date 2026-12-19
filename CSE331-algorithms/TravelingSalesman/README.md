@@ -1,32 +1,40 @@
-# Exact and Heuristic Methods for the Traveling Salesman Problem
+<div align="center">
 
-## Abstract
+# The Traveling Salesman Problem
+### From Exact 20-City Tours to 100,000-City Heuristics
 
-This project compares exact, approximation, local-search, and flow-based methods for Euclidean traveling salesman instances ranging from 20 to 100,000 cities. Each solver emits a TSPLIB-style tour with its measured length and runtime; the repository retains those tours, aggregate tables, and visualizations together with the implementation.
+**Jeonghoon Park**<br>
+UNIST · CSE331
+
+[Report](report.pdf) · [Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
+
+</div>
+
+**What does a tour through 100,000 cities look like?** On the Mona Lisa instance, the nearest-neighbor tour traces the portrait using distances computed on demand. On the smaller 280-city instance, 2-opt shortened the Flow-kNN tour from **3,348 to 2,696 (19.5%)**, finishing **4.5% above the known optimum**.
 
 <p align="center">
-  <img src="figures/a280/Flow_kNN-a280.png" alt="Flow-kNN tour on a280" width="48%">
-  <img src="figures/a280/Flow_kNN(+2opt)-a280.png" alt="Flow-kNN with 2-opt on a280" width="48%">
+  <img src="figures/mona_lisa100K/Greedy-mona_lisa100K.png" alt="Greedy tour on mona_lisa100K" width="48%">
+  <img src="figures/mona_lisa100K/MST-mona_lisa100K.png" alt="MST tour on mona_lisa100K" width="48%">
 </p>
 
-## Scope
-
-| Method class | Implementations |
-|---|---|
-| Exact | Held–Karp dynamic programming for the 20-city instance |
-| Constructive | Random tour, greedy nearest neighbor, and preorder traversal of a minimum spanning tree |
-| Flow-based | Minimum-cost cycle cover and a k-nearest-neighbor-restricted flow variant |
-| Local search | First-improvement 2-opt applied to constructive tours |
-
-The datasets are `weird20`, `a280`, `xql662`, `kz9976`, and `mona_lisa100K`. Known optimum tours are retained where available for direct comparison.
+*Mona Lisa, 100,000 cities. Greedy nearest neighbor (left) and minimum-spanning-tree traversal (right) produce two different tours through the same points.*
 
 ## Method
 
-Small and medium instances use a precomputed distance matrix through `util.h`. The 100,000-city configuration substitutes `util2.h`, computing distances on demand to reduce space from quadratic to linear. Solver-generated `.tour` files record the algorithm, tour length, elapsed time, dimension, and, when applicable, the number of 2-opt iterations; reference optimum tours omit runtime.
+1. **Build candidate edges.** In Flow-kNN, restrict candidate assignment edges to each city’s nearest neighbors.
+2. **Solve and merge.** Solve a minimum-cost assignment, interpret its cycles as subtours, and greedily join them into one Hamiltonian cycle.
+3. **Refine the tour.** Run first-improvement 2-opt to shorten the cycle.
 
-The flow methods first construct a minimum-cost assignment, interpret its cycles as subtours, and greedily join those subtours into one Hamiltonian cycle. The kNN variant limits candidate assignment edges before the same merge and local-search stages.
+We compare these solvers against constructive heuristics and reference optima where available. The matrix-based solver precomputes distances on small and medium instances. The 100,000-city configuration computes distances on demand to keep memory linear in the number of cities.
 
-## Representative Results
+<p align="center">
+  <img src="figures/a280/Flow_kNN-a280.png" alt="Flow-kNN tour before local search on a280" width="48%">
+  <img src="figures/a280/Flow_kNN(+2opt)-a280.png" alt="Flow-kNN tour after 2-opt local search on a280" width="48%">
+</p>
+
+*a280 before and after 2-opt. The refinement removes crossings and shortens the tour by 652 distance units.*
+
+## Results
 
 | Dataset | Reference optimum | Best archived method in scope | Tour length | Ratio |
 |---|---:|---|---:|---:|
@@ -38,49 +46,36 @@ The flow methods first construct a minimum-cost assignment, interpret its cycles
 
 The complete measurements are available in [`src/summary/summary_table.csv`](src/summary/summary_table.csv). Across the medium instances, 2-opt sharply improves even weak initial tours, while its running time grows rapidly with instance size.
 
-<p align="center">
-  <img src="figures/mona_lisa100K/Greedy-mona_lisa100K.png" alt="Greedy tour on mona_lisa100K" width="48%">
-  <img src="figures/mona_lisa100K/MST-mona_lisa100K.png" alt="MST tour on mona_lisa100K" width="48%">
-</p>
+## Reproduce the results
 
-## Reproduction
-
-The runners locate the project root themselves and may be invoked from any working directory:
+Run the matrix-based suite and the linear-memory Greedy/MST comparisons from the project directory. Both runners regenerate summaries and render tours.
 
 ```bash
-src/run_all_small.sh
-src/run_all_large.sh
+bash src/run_all_small.sh
+bash src/run_all_large.sh
 ```
 
-The small runner compiles the matrix-based solvers and processes their tours. The large runner builds the linear-space Greedy and MST variants for `mona_lisa100K`. Both runners use a temporary build directory and then regenerate the summary and complete rendering set under `src/`; the four figures displayed here are retained separately as curated snapshots. These are full experiments and may run for a substantial amount of time.
-
-To rebuild only the derived materials from existing tours:
+To rebuild the tables and figures from archived tours without rerunning the solvers, use:
 
 ```bash
 python3 src/_make_summary.py
 python3 src/_visualize_tsp_paths.py
 ```
 
-For an individual matrix-based solver, compile from this project directory so its relative data and output paths resolve correctly:
+| Goal | Entry point |
+| --- | --- |
+| Compare tours with reference optima | [Coordinates](src/dataset/) · [Archived tours](src/tour_paths/) · [Summary CSV](src/summary/summary_table.csv) |
+| Browse the experiment figures | [Report viewer](src/index.html) · [Vector exports](src/tour_image_pdf/) |
 
-```bash
-clang++ -std=c++17 -O2 src/Greedy.cpp -o /tmp/tsp-greedy -lm
-/tmp/tsp-greedy
+## Citation
+
+```bibtex
+@techreport{park2025tsp,
+  title        = {Exact and Heuristic Methods for the Traveling Salesman Problem},
+  author       = {Park, Jeonghoon},
+  institution  = {Ulsan National Institute of Science and Technology},
+  year         = {2025},
+  note         = {CSE331 Assignment 2},
+  url          = {https://github.com/hoonably/coursework/blob/main/CSE331-algorithms/TravelingSalesman/report.pdf}
+}
 ```
-
-## Repository and Materials
-
-| Path | Contents |
-|---|---|
-| [`src/`](src/) | C++ solvers, shared headers, runners, and Python post-processing tools |
-| [`src/dataset/`](src/dataset/) | TSPLIB-style coordinate instances |
-| [`src/tour_paths/`](src/tour_paths/) | Archived solver and optimum tours |
-| [`src/tour_image/`](src/tour_image/) | Complete generated PNG rendering set |
-| [`src/tour_image_pdf/`](src/tour_image_pdf/) | Generated vector renderings |
-| [`src/summary/`](src/summary/) | Aggregate CSV and Markdown tables |
-| [`figures/`](figures/) | Selected PNG renderings used in this page |
-| [`src/index.html`](src/index.html) | Standalone report viewer |
-| [`manual.pdf`](manual.pdf) | Assignment specification |
-| [`report.pdf`](report.pdf) | Full project report |
-
-Project page: [Traveling Salesman](https://jeonghoonpark.com/project/traveling-salesman)
