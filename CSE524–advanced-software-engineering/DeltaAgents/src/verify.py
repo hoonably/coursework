@@ -5,7 +5,7 @@ import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "reproduction/main/project-20/test-reserve"))
+sys.path.insert(0, str(ROOT / "src/benchmark/project-20/test-reserve"))
 import study
 from group_baseline import JDK, references
 from filtering import execute

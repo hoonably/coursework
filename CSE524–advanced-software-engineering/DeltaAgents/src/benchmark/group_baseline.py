@@ -2,14 +2,11 @@
 import math
 from pathlib import Path
 
-from acquire import WORK
 from blind_order import key, ordered_tests
-from cohort import git
-from cohort_data import CACHE, cli_repository, read
+from cohort import CACHE, git, load as read
 from consensus import agree, parent_reference
 from evaluation import labels
 
-CLI = "commons-cli-expansion"
 JDK = CACHE / "tools/jdk-17.0.12+7"
 RADIUS = 12
 
@@ -18,26 +15,20 @@ FILTER = """Prioritize test groups to rerun for the current mutant. A rerun is u
 
 
 def repo_for(c):
-    return cli_repository() if c["project"] == CLI else CACHE/c["project"]/"source.git"
+    return CACHE / c["project"] / "source.git"
 
 
 def references(c):
-    bundled = c.get("portable", False)
-    staged = bundled or c["project"] == CLI
-    folder = Path(c["path"]) if staged else WORK/c["project"]/c["post"][:12]
-    base = folder/"initial" if staged else folder
-    plan = read(folder/"plan.json")
-    frozen = read(Path(c["path"])/"plan.json")
-    if plan != frozen:
-        raise ValueError(f"Frozen plan differs for {c['case']}")
+    folder = Path(c["path"])
+    base = folder / "initial"
+    plan = read(folder / "plan.json")
     raw_pre = read(base/"pre.json")
     p1,_ = parent_reference(base,raw_pre)
     p2,_ = parent_reference(folder/"repeat",read(folder/"repeat/pre.json"))
     pre,_ = agree(p1,p2,"pre")
     post,_ = agree(read(base/"post.json"),read(folder/"repeat/post.json"),"post")
     truth = labels(pre,post)
-    expected = (read(Path(c["path"])/"labels.json") if staged else
-                read(Path(c["path"])/"evaluation.json"))
+    expected = read(folder / "labels.json")
     frozen_truth = {k:(v["relevant"] if isinstance(v,dict) else v) for k,v in expected.items()}
     if {k:v["relevant"] for k,v in truth.items()} != frozen_truth:
         raise ValueError(f"Published relevance labels differ for {c['case']}")

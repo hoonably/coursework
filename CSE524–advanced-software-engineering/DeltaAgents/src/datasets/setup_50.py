@@ -10,7 +10,7 @@ import tarfile
 from tempfile import TemporaryDirectory
 
 DATA = Path(__file__).resolve().parent
-CACHE = DATA.parent / ".local/datasets/mutation-selection"
+CACHE = DATA.parents[1] / ".local/datasets/mutation-selection"
 
 
 def read(path):
@@ -95,7 +95,7 @@ def verify(manifest, repos, cohort):
 
 
 def install():
-    archive_dir = DATA.parent / "reproduction/main"
+    archive_dir = DATA.parent / "benchmark"
     cohort = CACHE / "portable-20"
     sources = {
         "coreutils-18": "coreutils-18",

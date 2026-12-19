@@ -43,10 +43,10 @@ Recall counts each relevant mutant once. Pair detection rate averages the fracti
 From the DeltaAgents directory on Linux with Git and Python 3.12 or newer:
 
 ```bash
-bash reproduction/run.sh main
+bash src/run.sh main
 ```
 
-The CPU replay reconstructs schedules and checks all seven rows of the submitted Table 2 against the recorded model responses, test observations and timing measurements. [Reproduction guide](reproduction/README.md) · [Commit manifest](reproduction/main/manifest.json)
+The CPU replay reconstructs schedules and checks all seven rows of the submitted Table 2 against the recorded model responses, test observations and timing measurements. [Reproduction guide](src/README.md) · [Commit manifest](src/benchmark/manifest.json)
 
 Download the [self-contained demo HTML](publication/DeltaAgents-Demo.html) and open it in a browser to view the recorded cases and report exhibits offline.
 

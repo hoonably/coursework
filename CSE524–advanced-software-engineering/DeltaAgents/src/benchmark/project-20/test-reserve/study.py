@@ -1,24 +1,16 @@
 """Load the Table 2 cohort and reconstruct test descriptions."""
 
-import hashlib
-import json
 import re
 import sys
 from functools import cache
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-REPO = HERE.parents[3]
-SWEEP = REPO / "src/ours/qwen_sweep"
-FIXED = REPO / "reproduction/main"
-sys.path[:0] = [str(SWEEP), str(FIXED)]
-from cohort_data import CACHE, read
-
-# The import above initializes the experiment module paths.
-# isort: split
+SRC = HERE.parents[2]
+sys.path[:0] = [str(SRC), str(SRC / "history_selection"), str(SRC / "benchmark")]
 from blind_order import key
 from cli_cases import ARGS, TEXT
-from cohort import git
+from cohort import CACHE, git, load as read
 from group_baseline import repo_for
 
 def cases():

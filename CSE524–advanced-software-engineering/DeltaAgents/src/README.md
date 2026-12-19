@@ -1,0 +1,19 @@
+# Reproduce the main results table
+
+From the DeltaAgents project directory on Linux with Git and Python 3.12 or newer:
+
+```sh
+bash src/run.sh main
+```
+
+This reconstructs the schedules for the **seven methods in Table 2** and scores their recorded native observations on the same 20 commits. It verifies the archived timing values and checks every displayed count, percentage and time against [the submitted table](main_table.tex). It runs on CPU and uses the Python standard library. Model responses and test observations come from the bundled archives.
+
+| Table 2 row | Implementation and evidence |
+| --- | --- |
+| ReMT, patch word overlap, REPiR, Qwen group scoring | [Ordering](baselines.py), [verification](qwen_verify.py), [recorded scores](qwen-study/scores.json) |
+| Sol group scoring | [Scoring](tables.py), [recorded results](results.json) |
+| DeltaAgents with Qwen and Sol | [Conditional ranking and allocation](qwen_conditional.py), [Qwen results](qwen-conditional/results.json), [Sol results](sol-conditional/results.json) |
+
+The [commit manifest](benchmark/manifest.json) pins the 20 source snapshots and their reference observations. The benchmark uses stored paired source-level mutants. Skipped predictions do not contribute to the table. Recall divides detected relevant mutants by 59. Pair detection rate averages the 13 commits with known relevant pairs. Each row has a budget of 14,038 execution slots.
+
+For a quick comparison using the stored per-commit score summaries, run `python3 src/verify_report.py`. The full replay reconstructs decisions and rescores outcomes. The timing column uses the original measurements.

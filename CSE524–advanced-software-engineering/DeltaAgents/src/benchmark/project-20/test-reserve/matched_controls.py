@@ -9,7 +9,7 @@ from statistics import mean
 import study
 import group_baseline as proposal
 from blind_order import ordered_tests
-from cohort_data import read
+from cohort import load as read
 from filtering import test_context
 from selection import history_vectors
 

@@ -1,5 +1,4 @@
 """Build an evaluation-only oracle from two complete executions of every candidate."""
-from acquire import read_stage
 from cohort import load
 
 
@@ -41,12 +40,3 @@ def agree(first, second, side):
     # Keep the registered parent test set fixed. Loss of an eligible original
     # on repetition makes the corresponding mutant outcome unknown.
     return {"original":originals if side=="pre" else baseline,"mutants":rows},counts
-
-
-def verified_reference(folder, plan, raw_pre, raw_post):
-    repeat = {s:read_stage(folder/"repeat",plan,s) for s in ("pre","post")}
-    pre, recover = parent_reference(folder,raw_pre)
-    second_pre, repeat_recover = parent_reference(folder/"repeat",repeat["pre"])
-    before, stats_pre = agree(pre,second_pre,"pre")
-    after, stats_post = agree(raw_post,repeat["post"],"post")
-    return before, after, pre, repeat, recover, repeat_recover, {"pre":stats_pre,"post":stats_post}

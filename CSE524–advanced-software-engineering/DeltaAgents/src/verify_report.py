@@ -5,7 +5,7 @@ import re
 from statistics import mean
 
 ROOT = Path(__file__).resolve().parents[1]
-PAPER = ROOT / "reproduction"
+PAPER = ROOT / "src"
 
 
 def load(path):
