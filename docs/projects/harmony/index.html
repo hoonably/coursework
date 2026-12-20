@@ -111,20 +111,28 @@
 <p>The project placed first in the course evaluation.</p>
 <div class="result-analysis">
 <h3>Window size changes which gestures get missed</h3>
-<p>Accuracy rose from 82.54% at 1.8 s to 84.23% at the best offline setting of 2.4 s. Moonwalk recall rose from 0.40 to 0.60 at unchanged precision of 0.99. Walking behaved differently: recall rose from 0.58 to 0.66 while precision fell from 0.71 to 0.59.</p>
-<figure class="analysis-figure">
-<div class="plate"><img src="assets/analysis-accuracy_trend_plot.webp" width="1549" height="1000" alt="Test accuracy measured across fixed motion-window sizes." loading="lazy" decoding="async"></div>
+<div class="figure-explainer">
+<figure>
+<div class="plate"><a href="assets/analysis-accuracy_trend_plot.webp"><img src="assets/analysis-accuracy_trend_plot.webp" width="1549" height="1000" alt="Test accuracy measured across fixed motion-window sizes." loading="lazy" decoding="async"></a></div>
 <figcaption>Fixed-window sweep on separately collected recordings. The 2.4 s window reached the highest offline accuracy.</figcaption>
 </figure>
+<div>
+<p>Accuracy rose from 82.54% at 1.8 s to 84.23% at the best offline setting of 2.4 s. Moonwalk recall rose from 0.40 to 0.60 at unchanged precision of 0.99. Walking behaved differently: recall rose from 0.58 to 0.66 while precision fell from 0.71 to 0.59.</p>
 <p class="analysis-source"><a href="assets/report.pdf#page=4">Report, Table 1</a></p>
+</div>
+</div>
 </div>
 <div class="result-analysis">
 <h3>Where the 1.8-second app window confuses activities</h3>
-<p>The strongest confusion was between walking and going upstairs. The app window achieved 0.99 recall for stairs up but 0.56 precision, consistent with some walking windows being classified as stairs. Still and running both scored 1.00 F1.</p>
-<figure class="analysis-figure">
-<div class="plate"><img src="assets/analysis-fixed_1.8s_window_confusion_matrix.webp" width="1026" height="1000" alt="Confusion matrix across six activities at the 1.8-second app window." loading="lazy" decoding="async"></div>
+<div class="figure-explainer square">
+<figure>
+<div class="plate"><a href="assets/analysis-fixed_1.8s_window_confusion_matrix.webp"><img src="assets/analysis-fixed_1.8s_window_confusion_matrix.webp" width="1026" height="1000" alt="Confusion matrix across six activities at the 1.8-second app window." loading="lazy" decoding="async"></a></div>
 <figcaption>Rows show the recorded activity. Columns show the app-window prediction for the same test set.</figcaption>
 </figure>
+<div>
+<p>The strongest confusion was between walking and going upstairs. The app window achieved 0.99 recall for stairs up but 0.56 precision, consistent with some walking windows being classified as stairs. Still and running both scored 1.00 F1.</p>
+</div>
+</div>
 </div>
 </section>
 <section id="citation" aria-labelledby="citation-title">

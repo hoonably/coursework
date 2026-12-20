@@ -68,6 +68,19 @@ figcaption { color: var(--quiet); margin: .55rem .1rem 0; font-size: .82rem; lin
 .article li + li { margin-top: .36rem; }
 .article figure { margin: 1.35rem 0 1.65rem; }
 .article figure.single-medium { max-width: 43rem; }
+.article figure.result-chart { max-width: 47rem; }
+.figure-explainer {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2rem);
+  margin: 1.35rem 0 1.65rem;
+}
+.figure-explainer.square { grid-template-columns: minmax(0, 30rem) minmax(0, 1fr); }
+.article .figure-explainer figure { margin: 0; }
+.figure-explainer h3 { margin: 0 0 .5rem; }
+.figure-explainer > div > :last-child { margin-bottom: 0; }
+
 .article section > :last-child { margin-bottom: 0; }
 .table-scroll { overflow-x: auto; margin: 1.15rem 0; }
 table { width: 100%; border-collapse: collapse; font-size: .87rem; font-variant-numeric: tabular-nums; }
@@ -82,6 +95,8 @@ p code, td code { overflow-wrap: anywhere; }
 @media (max-width: 48rem) {
   .frame { width: min(calc(100% - 2rem), 72rem); }
   .highlight { grid-template-columns: minmax(0, 1fr); }
+  .figure-explainer, .figure-explainer.square { grid-template-columns: minmax(0, 1fr); }
+  .figure-explainer.square figure { max-width: 30rem; }
   .highlight h2, .highlight-copy > :last-child { max-width: none; }
   .highlight.wide .highlight-copy { display: block; }
   .highlight.wide h2 { max-width: none; margin-bottom: .7rem; }

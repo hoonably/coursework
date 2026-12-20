@@ -107,7 +107,16 @@
 </tr>
 </tbody>
 </table></div>
-<figure><div class="plate"><img alt="Diagnostic-label shares for selected and rejected passages." decoding="async" height="907" loading="lazy" src="assets/fig09_selected_vs_rejected_diagnostic_labels.webp" width="1413"/></div></figure>
+<div class="figure-explainer">
+  <figure>
+    <div class="plate"><a href="assets/fig09_selected_vs_rejected_diagnostic_labels.webp"><img src="assets/fig09_selected_vs_rejected_diagnostic_labels.webp" width="1413" height="907" alt="Shares of satisfied, missing, contradicted, and unrelated checks for selected and rejected passages." loading="lazy" decoding="async"></a></div>
+  </figure>
+  <div>
+    <h3>Which evidence does the selector keep?</h3>
+    <p>Satisfied checks made up <strong>28.9%</strong> of labels on selected passages and <strong>8.1%</strong> on rejected passages. Missing checks were the largest category in both groups, at 48.2% and 78.1%, respectively.</p>
+    <p>Selected passages still had a 17.0% share of contradicted checks. The diagnostic labels help rank evidence, but retained passages can still violate constraints.</p>
+  </div>
+</div>
 <div class="result-analysis">
 <h3>What happens when retrieval gets noisier?</h3>
 <p>Adding lower-ranked BM25 hits moved ConstraintRAG-Direct from 32.29% to 28.70% exact match. Under the same stress test, relevance-only scored 30.42% and the direct variant retained slightly higher ROUGE-L, 0.2170 versus 0.2125. The recall variant still covered 42.84% of answers, with ROUGE-L of 0.0276.</p>

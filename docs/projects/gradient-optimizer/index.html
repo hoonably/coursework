@@ -101,7 +101,6 @@
 <p>The report averages over seeds 0–99 after excluding the slowest seed. NR means fewer than 99 seeds reached the target. Vanilla gradient descent serves as the trajectory reference in the animations. <a href="assets/report.pdf#page=2">Report, Table 1</a></p>
 <div class="result-analysis">
 <h3>Reaching the target and finishing closest</h3>
-<p>On the noisy saddle, RMSProp first reached the loss target in 243 steps and Momentum took 368. At the end of the full budget, Momentum finished closer to the nearest optimum and had lower final loss. The two metrics reward different behavior once noise enters the gradient.</p>
 <div class="table-scroll analysis-table" role="region" aria-label="Reaching the target and finishing closest table" tabindex="0">
 <table aria-label="Reaching the target and finishing closest">
 <thead><tr><th scope="col">Optimizer</th><th scope="col">Steps to target</th><th scope="col">Mean final loss</th><th scope="col">Mean distance to optimum</th></tr></thead>
@@ -113,11 +112,16 @@
 </tbody>
 </table>
 </div>
-<figure class="analysis-figure">
-<div class="plate"><img src="assets/analysis-env4_noisy_saddle_escape_final_iteration.webp" width="1000" height="1000" alt="Final optimizer trajectories in the noisy saddle environment." loading="lazy" decoding="async"></div>
+<div class="figure-explainer square">
+<figure>
+<div class="plate"><a href="assets/analysis-env4_noisy_saddle_escape_final_iteration.webp"><img src="assets/analysis-env4_noisy_saddle_escape_final_iteration.webp" width="1000" height="1000" alt="Final optimizer trajectories in the noisy saddle environment." loading="lazy" decoding="async"></a></div>
 <figcaption>Noisy-saddle trajectories at the final iteration, using the same selected settings as the convergence comparison.</figcaption>
 </figure>
+<div>
+<p>On the noisy saddle, RMSProp first reached the loss target in 243 steps and Momentum took 368. At the end of the full budget, Momentum finished closer to the nearest optimum and had lower final loss. The two metrics reward different behavior once noise enters the gradient.</p>
 <p class="analysis-source"><a href="assets/report.pdf#page=2">Report, Tables 1–2</a></p>
+</div>
+</div>
 </div>
 </section>
 <section id="citation" aria-labelledby="citation-title">
