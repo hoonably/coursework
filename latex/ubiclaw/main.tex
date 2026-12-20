@@ -1,0 +1,475 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% UbiClaw converted into the latex_practice_en ACM two-column template
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\PassOptionsToPackage{table}{xcolor}
+\documentclass[sigconf,nonacm]{acmart}
+
+%% Commonly used packages / packages carried over from the original UbiClaw project
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{url}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage{subcaption}
+\usepackage{makecell}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{amsthm}
+\usepackage{array}
+
+\graphicspath{{figures/}{Figure/}}
+\hypersetup{hidelinks}
+\setcitestyle{numbers,square}
+
+\setlength{\textfloatsep}{9pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\setlist[itemize]{leftmargin=*, itemsep=1pt, topsep=2pt}
+\setlist[enumerate]{leftmargin=*, itemsep=1pt, topsep=2pt}
+
+\newcommand{\method}{UbiClaw}
+\newcommand{\slo}{\mathrm{SLO}}
+\newcommand{\fps}{\mathrm{FPS}}
+\newcommand{\debt}{\mathrm{Debt}}
+\newcommand{\viotime}{\mathrm{ViolationTime}}
+\newcommand{\std}[1]{\textcolor{black!55}{\scriptsize{$\,\pm\,#1$}}}
+
+%% Metadata
+\title[UbiClaw]{\texorpdfstring{\raisebox{-0.22\height}{\includegraphics[height=1.3em]{figures/UbiClaw.png}}\quad UbiClaw: Foreground-Preserving Background LLM Inference for On-Device Systems}{UbiClaw: Foreground-Preserving Background LLM Inference for On-Device Systems}}
+
+\author{Jeonghoon Park}
+\email{hoonably@unist.ac.kr}
+\affiliation{% 
+  \institution{Department of Computer Science and Engineering, UNIST}
+  \city{Ulsan}
+  \country{Republic of Korea}}
+
+\author{Jaemin Kim}
+\email{jm611@unist.ac.kr}
+\affiliation{% 
+  \institution{Department of Computer Science and Engineering, UNIST}
+  \city{Ulsan}
+  \country{Republic of Korea}}
+
+\author{Seongwoon Jo}
+\email{whtjddns1234@unist.ac.kr}
+\affiliation{% 
+  \institution{Department of Computer Science and Engineering, UNIST}
+  \city{Ulsan}
+  \country{Republic of Korea}}
+
+\author{Jongwon Lee}
+\email{belluno@unist.ac.kr}
+\affiliation{% 
+  \institution{Department of Computer Science and Engineering, UNIST}
+  \city{Ulsan}
+  \country{Republic of Korea}}
+
+\setcopyright{none}
+\settopmatter{printacmref=false, printccs=false, printfolios=true}
+\acmConference[CSE465 Mobile Computing '26]{UNIST CSE465 Mobile Computing}{2026}{Ulsan, Republic of Korea}
+\acmYear{2026}
+\copyrightyear{2026}
+\acmDOI{}
+\acmISBN{}
+
+\keywords{on-device LLM, foreground SLO, mobile computing, resource scheduling, QoS}
+
+\begin{document}
+
+\begin{abstract}
+On-device LLMs are useful as background assistants, but token generation competes with the foreground app for CPU, GPU, memory bandwidth, power, and thermal headroom. Standard LLM benchmarks optimize tokens per second in isolation, which misses the user-visible failure mode: the foreground app becomes less responsive. \method{} reframes the problem as \emph{foreground-preserving background inference}: maximize background LLM throughput subject to a foreground responsiveness service-level objective (SLO). \method{} first profiles the foreground workload alone to derive an app-specific FPS SLO and hardware pressure profile. During overlap, it observes SLO deficit and CPU/GPU/DRAM pressure, then controls two lightweight actuators: token-boundary decode delay and operating-system QoS demotion. On 2D and 3D rendering workloads, \method{} reduces cumulative SLO deficit by 96.8\% and 94.4\% relative to no throttling, while retaining substantially more throughput than conservative static throttling. The main contribution is therefore not only the controller, but the metric and objective that make foreground responsiveness a first-class constraint. 
+
+
+\noindent\textbf{Project Page:} \url{https://jeonghoonpark.com/ubiclaw/}
+
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+\label{sec:introduction}
+
+Local LLM inference is no longer only an explicitly launched benchmark or developer workload. Recent desktop and phone platforms increasingly expose language models as ambient assistants that remain available while users continue working in foreground applications. Apple Intelligence integrates on-device foundation models into macOS and iOS for everyday actions such as writing assistance, notification summarization, and in-app actions; Microsoft's Windows AI APIs expose Phi Silica as a hardware-accelerated local language model for application features such as summarization and rewriting; and Android's AICore manages Gemini Nano as a system-level service for private, offline generative AI \citep{appleflm2024,microsoftphisilica,androidgemininano}. This setting changes the systems objective. A background LLM with high tokens/s is not useful if it makes the foreground application drop frames. For user-facing on-device computing, the foreground application is the user-visible workload, so the right question is: \emph{how fast can the LLM run without harming the foreground experience?}
+
+\method{} answers this question by protecting a foreground SLO. The runtime first measures the foreground app alone, derives a baseline FPS, and defines an acceptable lower bound. During foreground+LLM overlap, it continuously measures recent FPS and hardware pressure. If the foreground falls below the SLO, \method{} makes the LLM more polite by increasing decode delay, demoting the LLM worker's QoS, or both. If the foreground later has enough headroom, it restores the most recent throttle action conservatively.
+
+The project's central contribution is the problem formulation. Instead of treating LLM throughput as the only metric, \method{} introduces foreground SLO violation time and cumulative SLO deficit as first-class metrics, then maximizes tokens/s inside that constraint. This exposes an otherwise hidden failure mode: a policy can look excellent by LLM metrics while producing an unacceptable foreground experience.
+
+\begin{figure*}[t]
+    \centering
+    \includegraphics[width=0.85\linewidth]{figures/problem_motivation.pdf}
+    \caption{Problem formulation. Conventional local-LLM optimization maximizes background tokens/s, which can degrade the foreground app. \method{} instead maximizes background LLM throughput subject to a foreground SLO.}
+    \label{fig:problem-motivation}
+\end{figure*}
+
+\section{Problem Definition and Motivation}
+\label{sec:problem}
+
+The motivating workload is not that every user intentionally runs a 9B model while gaming. Instead, the broader trend is that local assistants are becoming resident OS/app services whose requests can naturally overlap with latency-sensitive foreground work. A user may ask an assistant to summarize documentation, explain an error, generate notes, tune settings, or provide system guidance without leaving a renderer, media pipeline, or game. NVIDIA's G-Assist is one concrete graphics-oriented example: it is a local assistant for RTX systems that responds to voice/text prompts and helps with game and system optimization~\citep{nvidiagassist}. We therefore use a 9B-class local model as a representative stress point for upper-end privacy-preserving local assistant workloads on commodity unified-memory systems, not as a claim that every deployed assistant has this exact size.
+
+\subsection{A constrained objective}
+
+A local LLM shares finite on-device resources with the foreground app. On Apple Silicon and many unified-memory SoCs, CPU cores, integrated GPUs, and accelerators access a shared memory system. Unified memory is useful for local LLMs because it avoids explicit CPU-GPU copies and supports large models in a common memory pool, but it also means foreground rendering and background decode can contend for GPU service time and DRAM bandwidth~\citep{benazir2025apple}. This motivates the foreground-preserving objective:
+\begin{equation}
+\label{eq:objective}
+\max_{\pi \in \Pi} R_{\mathrm{LLM}}(\pi)
+\quad \text{s.t.} \quad
+\debt(\pi) \leq \epsilon_D, \;
+\viotime(\pi) \leq \epsilon_T,
+\end{equation}
+where $\pi$ is a runtime policy, $R_{\mathrm{LLM}}$ is average LLM tokens/s, and $\debt$ and $\viotime$ measure foreground degradation. Equation~\ref{eq:objective} is the key design choice: LLM throughput is optimized only after foreground responsiveness is protected.
+
+\subsection{Foreground SLO metrics}
+
+The foreground SLO is derived from a foreground-only baseline rather than fixed globally. Let $f_{\mathrm{base}}$ be the baseline mean FPS. The default threshold is $\slo_{\fps}=0.9f_{\mathrm{base}}$. During overlap, recent FPS $f(t)$ is converted into:
+\begin{equation}
+\label{eq:slo}
+\begin{gathered}
+\mathrm{Deficit}(t)
+= \max\left(0, \frac{\slo_{\fps}-f(t)}{\slo_{\fps}}\right), \\[0.25em]
+\viotime
+= \sum_t \Delta t \cdot \mathbf{1}[f(t)<\slo_{\fps}], \\[0.25em]
+\debt
+= \sum_t \mathrm{Deficit}(t) \cdot \Delta t .
+\end{gathered}
+\end{equation}
+Violation time captures how long the foreground is below the SLO; cumulative deficit captures both duration and severity. This distinction matters because a short mild dip and a long severe drop should not be scored equally.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.98\linewidth]{figures/slo_metrics_example.pdf}
+    \caption{Foreground SLO metrics. The shaded area is cumulative SLO deficit, or responsiveness debt.}
+    \label{fig:slo-metrics}
+\end{figure}
+
+
+\section{Related Work and Positioning}
+\label{sec:related}
+
+
+\begin{table*}[!t]
+\centering
+\footnotesize
+\caption{Positioning of \method{} across related system lineages.}
+\label{tab:positioning}
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.18}
+\setlength{\extrarowheight}{1pt}
+\begin{tabular}{@{}
+>{\raggedright\arraybackslash}m{0.23\linewidth}
+>{\raggedright\arraybackslash}m{0.25\linewidth}
+>{\raggedright\arraybackslash}m{0.46\linewidth}
+@{}}
+\toprule
+Lineage & Main objective & Why it is not enough for \method{} \\
+\midrule
+LLM serving systems~\citep{kwon2023pagedattention,agrawal2024sarathi,zhong2024distserve}
+&
+LLM request throughput/latency
+&
+Protects LLM-side SLOs, not a co-running foreground app. \\[0.5em]
+
+On-device LLM systems~\citep{liu2024mobilellm,alizadeh2023llmflash,benazir2025apple}
+&
+Local model efficiency
+&
+Makes local inference feasible, but not foreground-aware. \\[0.5em]
+
+Edge/SoC LLM scheduling~\citep{chen2025heteroinfer,tian2025clone,wei2025agentxpu}
+&
+LLM latency/energy and flow scheduling
+&
+Optimizes AI flows rather than foreground responsiveness. \\[0.5em]
+
+SLO-aware GPU/ML serving~\citep{gujarati2020clockwork,choi2021gpulet,coppock2025lithos}
+&
+Inference SLOs and GPU sharing
+&
+Requires serving/GPU-control assumptions beyond lightweight app-level control. \\[0.5em]
+
+OS QoS principles~\citep{dean2013tail,appleqosmac,appleqosios}
+&
+Tail latency and priority
+&
+Supplies principles, not a foreground-preserving LLM objective. \\[0.5em]
+
+\rowcolor{gray!12}
+\textbf{\method{}}
+&
+\textbf{LLM tok/s under foreground SLO}
+&
+\textbf{SLO is the constraint; delay/QoS are online actuators.} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\textbf{LLM serving and scheduling systems.}
+Recent LLM serving systems optimize the LLM request path. vLLM improves throughput via PagedAttention and KV-cache memory management \citep{kwon2023pagedattention}, while Sarathi-Serve and DistServe schedule prefill/decode phases under LLM latency constraints \citep{agrawal2024sarathi,zhong2024distserve}. HeteroInfer, CLONE, and Agent.xpu further optimize local or edge LLM execution through heterogeneous acceleration, latency/energy adaptation, and LLM-flow scheduling \citep{chen2025heteroinfer,tian2025clone,wei2025agentxpu}. These systems can speed up the background engine, but their protected entity is still the LLM request rather than a co-running foreground app.
+
+\textbf{On-device LLM efficiency.}
+MobileLLM, LLM in a Flash, and Apple-Silicon characterization work make local assistants more practical by reducing model cost, handling limited DRAM, or characterizing unified-memory inference pressure \citep{liu2024mobilellm,alizadeh2023llmflash,benazir2025apple}. They motivate local assistant workloads, but do not define an app-derived SLO for foreground work that overlaps with assistant inference.
+
+\textbf{SLO-aware ML serving and GPU resource control.}
+Clockwork, GPU partitioning, and LithOS show how request-level SLOs and GPU sharing can improve ML serving predictability \citep{gujarati2020clockwork,choi2021gpulet,coppock2025lithos}. Their focus is server-side inference isolation or GPU scheduling. \method{} instead uses lightweight user-level controls on commodity on-device systems: foreground FPS debt is the correctness signal, QoS demotion provides scheduler-level politeness, and decode pacing handles GPU/DRAM contention that CPU priority alone cannot directly control.
+
+
+\section{Technical Approach}
+\label{sec:approach}
+
+\subsection{Two-stage runtime}
+
+\method{} has two stages. In the foreground-only lead-in, the runtime collects frame intervals and hardware telemetry. It computes the foreground SLO and an initial pressure profile from CPU utilization, GPU utilization, process GPU time, and DRAM bandwidth. The pressure score is a simple heuristic:
+\begin{equation}
+P = 0.10P_{\mathrm{CPU}} + 0.35P_{\mathrm{GPU}} + 0.25P_{\mathrm{procGPU}} + 0.30P_{\mathrm{DRAM}}.
+\end{equation}
+The score is not intended to be a learned resource model. It is a coarse admission signal for the first overlap decision and a bottleneck hint for choosing the first actuator. We weight GPU utilization and DRAM bandwidth most heavily because the target interference pattern is foreground rendering plus LLM decode on a unified-memory device; process GPU time separates global GPU pressure from pressure caused by the experiment process; CPU receives a smaller weight because CPU priority can already be addressed through QoS demotion. If the foreground already places high pressure on GPU or DRAM, the LLM starts at Background QoS; if pressure is moderate, it starts at Utility; otherwise it starts at Normal. This avoids beginning overlap with an overly aggressive LLM configuration.
+
+In the overlap phase, the controller receives foreground FPS observations and system telemetry. It then updates the LLM engine through two controls: decode delay and QoS mode. Decode delay inserts a sleep between token decode iterations, reducing the frequency of memory- and GPU-intensive LLM work. QoS demotion lowers the OS scheduling priority of the LLM worker so user-visible work can take precedence.
+
+\begin{figure*}[t]
+    \centering
+    \begin{subfigure}{0.39\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/foreground_profiling.pdf}
+        \caption{Foreground-only profiling.}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.57\linewidth}
+        \centering        \includegraphics[width=\linewidth]{figures/controller_policy_alt.pdf}
+        \caption{Closed-loop overlap control.}
+    \end{subfigure}
+    \caption{Technical overview. During lead-in, \method{} derives an FPS-based foreground SLO and a foreground pressure profile. During overlap, it monitors FPS and hardware pressure, then actuates decode delay and QoS mode to protect the foreground app.}
+    \label{fig:system-and-policy}
+\end{figure*}
+
+\subsection{Closed-loop control}
+
+The controller classifies each observation into three zones: deficit, near-SLO, and healthy. A 3\% deadband avoids oscillation around the SLO. Two consecutive deficit decisions are required before throttling, while four consecutive healthy decisions are required before recovery. Throttling can occur every 0.6 s, but recovery waits 1.8 s. This asymmetry clamps down quickly when the foreground is harmed and releases slowly to avoid reintroducing contention.
+
+Algorithm~\ref{alg:controller} summarizes the policy. Severe deficits ($\geq$20\%) can trigger both delay increase and QoS demotion. If CPU pressure dominates, QoS demotion is preferred. If GPU or DRAM pressure dominates, delay is preferred. The delay increases in small steps and is capped at 160 ms. Recovery uses a last-in-first-out stack: when the foreground has sustained headroom and hardware pressure is below a recovery gate, the most recent throttle is undone first.
+
+The threshold values are conservative control parameters, not claimed optima. The 3\% deadband filters small FPS jitter around the SLO, while the 6\% healthy margin requires visible headroom before recovery. The throttle cooldown is shorter than the recovery cooldown because foreground degradation should be corrected quickly but released slowly. The 160 ms delay cap prevents decode pacing from becoming an implicit pause; beyond that point, QoS demotion is the safer remaining action. Since the policy re-observes SLO deficit after every action, pressure weights only affect which actuator is tried first, not the correctness criterion.
+
+\begin{algorithm}[h]
+\small
+\caption{SLO-aware Polite LLM control}
+\label{alg:controller}
+\begin{algorithmic}[1]
+\State Observe recent FPS $f$, SLO $\slo_{\fps}$, and pressure profile $P$
+\State $\delta \gets (\slo_{\fps}-f)/\slo_{\fps}$
+\If{$\delta>0.03$ for two decisions and throttle cooldown expired}
+    \If{$\delta\geq0.20$} \State increase delay and demote QoS if possible
+    \ElsIf{CPU pressure dominates} \State demote QoS
+    \ElsIf{GPU/DRAM pressure dominates} \State increase decode delay
+    \Else \State apply the least intrusive available throttle
+    \EndIf
+    \State push action to throttle-history stack
+\ElsIf{$f>1.06\cdot\slo_{\fps}$ for four decisions and recovery cooldown expired}
+    \If{pressure is below recovery gate} \State pop and undo latest throttle
+    \EndIf
+\Else \State no operation
+\EndIf
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{Implementation}
+
+The prototype uses an in-process llama.cpp Metal backend. The Swift runtime passes decode delay and QoS mode through an Objective-C++ bridge into the generation loop. The loop reads these atomic values at token boundaries, applies the current QoS, and sleeps before token sampling. This design is simple and deployable: it does not require custom Metal kernels or hardware partitioning, yet it can react during an active generation. Greedy decoding is used to reduce sampling variance. Logs include phase markers, foreground FPS, controller actions, LLM throughput summaries, and CPU/GPU/DRAM telemetry, allowing post-run alignment of SLO debt, actions, and tokens/s.
+
+The controller is lightweight by construction: each decision is an $O(1)$ update over scalar telemetry, and actions only update atomic delay/QoS variables read at token boundaries. The full telemetry and overhead path is summarized in Appendix~\ref{sec:appendix-overhead}.
+
+\subsection{Execution scenario and measurement pipeline}
+
+Each overlap run separates model loading from measured interference. The in-process model is preloaded, the foreground workload runs alone to establish both FPS baseline and hardware profile, and only then does the LLM begin generating tokens. The logger records phase markers, recent FPS, SLO deficit/debt, hardware snapshots, LLM throughput, and every controller action. Thus, each aggregate number in Tables~\ref{tab:comparative-2d} and~\ref{tab:comparative-3d} can be traced back to the moment when foreground FPS dropped, the controller reacted, and LLM throughput changed. Appendix~\ref{sec:appendix-protocol} provides the repeated-run protocol and telemetry audit details.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.98\linewidth]{figures/metric_dual_objective.pdf}
+    \caption{Dual-objective evaluation. Foreground protection is measured by SLO violation time and cumulative SLO deficit, while background usefulness is measured by LLM tokens/s.}
+    \label{fig:dual-objective}
+\end{figure}
+
+\section{Experimental Setup}
+\label{sec:setup}
+
+Experiments use a 13-inch MacBook Air with Apple M5, a 10-core CPU, an 8-core GPU, and 16 GB unified memory. The background model is a 4-bit quantized Qwen3.5-9B model running through llama.cpp with Metal. We use this 9B-class model as a stress workload for upper-end local assistants rather than as a claim about the exact model size used by all platform assistants. Because the device is fanless, it is cooled for two minutes before each run. The prototype supports multiple foreground scenarios, but the main quantitative study focuses on 2D rendering and 3D rendering because they provide continuously sampled FPS and expose repeatable user-visible frame-rate degradation.
+
+We compare against static delay and static QoS baselines. Static delay fixes QoS to Normal and inserts 0, 50, 100, or 150 ms delay between token decode iterations. Static QoS fixes delay to 0 and uses Normal, Utility, or Background QoS. We also evaluate two ablations: Delay Only and QoS Mode Only. Each configuration is repeated five times with the same prompt, model, foreground configuration, and measurement window; the tables report mean $\pm$ sample standard deviation across the five runs. We report cumulative SLO deficit and SLO violation time for foreground protection, and LLM tokens/s for background progress.
+
+\begin{table*}[t]
+\centering
+\caption{Comparative study on the 2D rendering task. Values are mean $\pm$ sample standard deviation over five repeated runs. Static baselines vary either the delay (with QoS fixed to Normal) or the QoS mode (with delay fixed to 0); the (Delay\,=\,0 / QoS Normal) setting is shared by both groups.}
+\label{tab:comparative-2d}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccc}
+\toprule
+Method & \makecell{Cumulative SLO Deficit $\downarrow$} & \makecell{SLO Violation Time $\downarrow$} & \makecell{LLM Tokens/s $\uparrow$} \\
+\midrule
+\rowcolor{gray!20}
+\multicolumn{4}{c}{\textbf{\textit{Static Delay Baselines (QoS Normal)}}} \\
+Delay = 0   & 486.8\std{93.5} & 31.1\std{2.4} & 19.2\std{0.2} \\
+Delay = 50  & 334.2\std{32.3} & 26.5\std{1.9} & 16.7\std{0.0} \\
+Delay = 100 & 33.6\std{7.5} & 10.5\std{2.4} & 9.2\std{0.0} \\
+Delay = 150 & 2.7\std{1.8} & 2.1\std{1.1} & 6.3\std{0.0} \\
+\rowcolor{gray!20}
+\multicolumn{4}{c}{\textbf{\textit{Static QoS Mode Baselines (Delay = 0)}}} \\
+QoS Normal     & 486.8\std{93.5} & 31.1\std{2.4} & 19.2\std{0.2} \\
+QoS Utility    & 452.2\std{16.9} & 29.1\std{1.2} & 19.3\std{0.1} \\
+QoS Background & 180.2\std{41.6} & 18.6\std{2.4} & 14.9\std{0.1} \\
+\midrule
+\textbf{Ours} & \textbf{15.5\std{5.7}} & \textbf{5.4\std{1.4}} & \textbf{10.4\std{0.2}} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[t]
+    \centering
+    \begin{subfigure}{0.35\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/tradeoff_2d_deficit.pdf}
+        \caption{Cumulative SLO deficit.}
+        \label{fig:tradeoff-2d-deficit}
+    \end{subfigure}
+    \hspace{0.04\linewidth}
+    \begin{subfigure}{0.35\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/tradeoff_2d_violation.pdf}
+        \caption{SLO violation time.}
+        \label{fig:tradeoff-2d-violation}
+    \end{subfigure}
+    \caption{2D rendering trade-off between background LLM throughput and foreground SLO preservation. The left plot uses cumulative SLO deficit, which captures both drop duration and severity; the right plot uses violation time, which captures how long the foreground remains below the SLO.}
+    \label{fig:tradeoff}
+\end{figure*}
+
+
+\section{Results and Analysis}
+\label{sec:results}
+
+\subsection{Static policies expose the throughput-SLO trade-off}
+
+Tables~\ref{tab:comparative-2d} and~\ref{tab:comparative-3d} report the main comparison using mean $\pm$ standard deviation over five repeated runs per configuration. With no throttling, the LLM reaches about 19 tokens/s, but foreground SLO debt is severe: $486.8\pm93.5$ cumulative deficit on 2D and $1250.0\pm140.6$ on 3D. This is the failure mode that ordinary LLM throughput benchmarks hide. Static delay reduces deficit, but only by sacrificing throughput. On 2D, a 150 ms delay lowers deficit to $2.7\pm1.8$, but throughput falls to $6.3\pm0.0$ tokens/s. On 3D, the same delay lowers deficit to $11.5\pm9.3$, again at only $6.3\pm0.0$ tokens/s. Static QoS is less effective: Background QoS improves foreground metrics compared with Normal, but still leaves large deficit, especially on 3D. This indicates that CPU priority alone cannot regulate all contention on a unified-memory device.
+
+\method{} moves toward the useful knee of the trade-off. On 2D, it reduces cumulative deficit by 96.8\% and violation time by 82.6\% relative to no throttling, while keeping $10.4\pm0.2$ tokens/s. Compared with static 100 ms delay, \method{} has lower deficit ($15.5\pm5.7$ vs. $33.6\pm7.5$) and higher throughput ($10.4\pm0.2$ vs. $9.2\pm0.0$). Compared with conservative 150 ms delay, it accepts a small amount of extra debt but provides 64.4\% higher throughput. On 3D, \method{} reduces cumulative deficit by 94.4\% and violation time by 66.6\% relative to no throttling. It is also slightly better than static 100 ms delay on both deficit and tokens/s. Across the five runs, throughput variance is small while SLO-debt variance reflects bursty foreground interference; the ordering of the main baselines remains consistent.
+
+\begin{table*}[t]
+\centering
+\caption{Comparative study on the 3D rendering task. Values are mean $\pm$ sample standard deviation over five repeated runs. Static baselines vary either the delay (with QoS fixed to Normal) or the QoS mode (with delay fixed to 0); the (Delay\,=\,0 / QoS Normal) setting is shared by both groups.}
+\label{tab:comparative-3d}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccc}
+\toprule
+Method & \makecell{Cumulative SLO Deficit $\downarrow$} & \makecell{SLO Violation Time $\downarrow$} & \makecell{LLM Tokens/s $\uparrow$} \\
+\midrule
+\rowcolor{gray!20}
+\multicolumn{4}{c}{\textbf{\textit{Static Delay Baselines (QoS Normal)}}} \\
+Delay = 0   & 1250.0\std{140.6} & 42.6\std{1.9} & 19.3\std{0.1} \\
+Delay = 50  & 1052.6\std{68.0} & 39.8\std{2.1} & 16.6\std{0.1} \\
+Delay = 100 & 116.6\std{15.0} & 14.7\std{1.0} & 9.2\std{0.0} \\
+Delay = 150 & 11.5\std{9.3} & 3.6\std{1.5} & 6.3\std{0.0} \\
+\rowcolor{gray!20}
+\multicolumn{4}{c}{\textbf{\textit{Static QoS Mode Baselines (Delay = 0)}}} \\
+QoS Normal     & 1250.0\std{140.6} & 42.6\std{1.9} & 19.3\std{0.1} \\
+QoS Utility    & 1003.6\std{94.1} & 38.7\std{3.7} & 19.2\std{0.2} \\
+QoS Background & 518.9\std{32.4} & 29.7\std{2.4} & 14.9\std{0.1} \\
+\midrule
+\textbf{Ours} & \textbf{70.1\std{18.7}} & \textbf{14.2\std{2.3}} & \textbf{9.6\std{0.3}} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[t]
+    \centering
+    \begin{subfigure}{0.35\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/tradeoff_3d_deficit.pdf}
+        \caption{Cumulative SLO deficit.}
+        \label{fig:tradeoff-3d-deficit}
+    \end{subfigure}
+    \hspace{0.04\linewidth}
+    \begin{subfigure}{0.35\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/tradeoff_3d_violation.pdf}
+        \caption{SLO violation time.}
+        \label{fig:tradeoff-3d-violation}
+    \end{subfigure}
+    \caption{3D rendering trade-off between background LLM throughput and foreground SLO preservation. The left plot uses cumulative SLO deficit, which captures both drop duration and severity; the right plot uses violation time, which captures how long the foreground remains below the SLO.}
+    \label{fig:tradeoff}
+\end{figure*}
+
+The 2D result shows why fixed delay is too coarse. Delay=100 is near the useful operating region, but it is still static: it pays the same cost after the foreground has recovered and cannot become more conservative only during harmful intervals. Delay=150 nearly eliminates SLO debt, but over-paces the LLM throughout the whole overlap interval. \method{} changes delay only when recent SLO observations justify it, then restores constraints when the foreground remains healthy.
+
+The 3D workload is more stressful and makes the same point more strongly. The large gap between Delay=50 and Delay=100 indicates a threshold effect: once rendering is close to saturation, small changes in decode aggressiveness can produce large changes in SLO debt. In this regime, choosing too little delay leaves the foreground harmed, while choosing too much delay wastes LLM progress. The online controller tracks the workload state better than any single fixed setting.
+
+Static QoS also reveals an operating-system lesson. Demoting the LLM to Background QoS improves SLO metrics, but not enough to match decode pacing. This is expected because QoS is primarily a scheduler hint for CPU-side work. It can help foreground threads run sooner, but it does not directly reserve GPU time or memory bandwidth for rendering. The full controller therefore treats QoS as a complementary actuator rather than the sole mechanism.
+
+\begin{table*}[t]
+\centering
+\small
+\caption{Ablation study on the 2D and 3D rendering tasks. Values are mean $\pm$ sample standard deviation over five repeated runs; Delay Only and QoS Mode Only isolate each actuator, while \textit{Ours} jointly controls both.}
+\label{tab:ablation}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{6pt}
+
+% \resizebox를 추가하여 표 너비를 가로 폭에 맞춤
+\resizebox{0.9\textwidth}{!}{
+\begin{tabular}{lcccccc}
+\toprule
+& \multicolumn{3}{c}{\textbf{2D}} & \multicolumn{3}{c}{\textbf{3D}} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+Method & \makecell{Cumulative\\SLO Deficit $\downarrow$} & \makecell{SLO Violation\\Time $\downarrow$} & \makecell{LLM\\Tokens/s $\uparrow$}
+       & \makecell{Cumulative\\SLO Deficit $\downarrow$} & \makecell{SLO Violation\\Time $\downarrow$} & \makecell{LLM\\Tokens/s $\uparrow$} \\
+\midrule
+No Throttling & 486.8\std{93.5} & 31.1\std{2.4} & 19.2\std{0.2} & 1250.0\std{140.6} & 42.6\std{1.9} & 19.3\std{0.1} \\
+Delay Only    & 85.0\std{5.1} & 21.8\std{1.5} & 13.5\std{0.3} & 226.1\std{41.2} & 33.0\std{4.3} & 10.8\std{0.3} \\
+QoS Mode Only & 346.9\std{45.5} & 29.9\std{2.7} & 16.9\std{0.0} & 727.1\std{120.3} & 38.6\std{3.9} & 16.5\std{0.2}\\
+\midrule
+\textbf{Ours} & \textbf{15.5\std{5.7}} & \textbf{5.4\std{1.4}} & \textbf{10.4\std{0.2}}
+              & \textbf{70.1\std{18.7}} & \textbf{14.2\std{2.3}} & \textbf{9.6\std{0.3}} \\
+\bottomrule
+\end{tabular}
+} % \resizebox 닫기
+\end{table*}
+
+\subsection{Why joint control matters}
+
+Table~\ref{tab:ablation} isolates the two actuators. Delay Only is much better than no throttling, confirming that decode pacing reduces GPU/DRAM pressure. However, it still leaves $85.0\pm5.1$ cumulative deficit on 2D and $226.1\pm41.2$ on 3D. QoS Mode Only keeps more LLM throughput but protects the foreground poorly, especially for 3D. The full controller has the best foreground metrics among adaptive policies: it reduces cumulative deficit by 81.8\% over Delay Only on 2D and by 69.0\% on 3D. The cost is lower tokens/s, but that cost is intentional because the objective is to maximize throughput only after respecting foreground SLOs.
+
+The ablation also validates the bottleneck-aware design. Delay Only is strong when the main bottleneck is GPU or memory bandwidth, but it has no way to communicate background priority to the OS scheduler. QoS Mode Only gives that priority signal, but it cannot directly slow the memory-bound token loop. The full controller combines both: it uses delay as a physical pacing mechanism and QoS as a priority mechanism. This is why the two knobs should not be interpreted as redundant. They affect different layers of the system stack.
+
+
+
+\subsection{Metric-level interpretation}
+
+The results show why the proposed metrics are necessary. If only tokens/s were reported, no throttling would look best; if only foreground preservation were reported, a very conservative static delay would look best. Neither matches the desired behavior of an on-device background assistant. Cumulative SLO deficit and violation time reveal whether a policy is merely fast or actually polite, so \method{} treats background throughput as the reward and foreground SLO debt as the guardrail.
+
+\section{Discussion and Future Work}
+\label{sec:discussion}
+
+\method{} is a polite co-scheduling layer rather than strict resource isolation: QoS mainly affects CPU scheduling, and decode delay reduces access frequency rather than reserving GPU or DRAM bandwidth. The controller is also heuristic and FPS-oriented by design. In this prototype, its thresholds, pressure weights, and recovery rules are tuned for one fanless device and two rendering workloads, which keeps the policy simple and interpretable. Five-run averages reduce run-level noise, but the strongest claim within this scope is that foreground-preserving background inference is measurable and controllable on a real on-device system. A natural next step is to collect traces across multiple devices, thermal designs, foreground workloads, and model backends, then use them to auto-tune or learn controller policies that adapt these parameters per device while keeping the foreground SLO as the guardrail. Future work should also add SLO-multiplier sweeps, richer foreground workloads, and SLOs beyond FPS or graphics.
+
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+\method{} reframes local LLM scheduling around the foreground user experience. It defines foreground SLO violation time and cumulative SLO deficit, then uses these metrics to control background LLM decode delay and QoS. The experiments show that dynamic, bottleneck-aware control keeps the LLM useful while keeping the foreground app close to its responsiveness target.
+
+\input{apendix}
+
+\newpage
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+
+
+\end{document}

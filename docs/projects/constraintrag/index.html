@@ -52,14 +52,12 @@
   <div class="article">
 <section id="method" aria-labelledby="method-title">
 <h2 id="method-title">Method</h2>
-<figure><div class="plate"><a href="assets/report.pdf#page=3"><img alt="ConstraintRAG Figure 1. BM25 retrieval, question decomposition, passage-level constraint diagnostics, constraint-aware selection, and four output variants." decoding="async" height="794" loading="lazy" src="assets/constraint-rag-pipeline.webp" width="1800"/></a></div><figcaption><em>Figure 1 from the report. For the question about “Twinkle, Twinkle, Little Star,” the diagnostic selector keeps evidence for the correct relation while flagging plausible passages that miss or contradict it.</em></figcaption></figure>
+<figure><div class="plate"><a href="assets/report.pdf#page=3"><img src="assets/constraint-rag-pipeline.webp" width="1875" height="728" alt="ConstraintRAG groups BM25 retrieval and question checks, passage diagnostics, and evidence selection with four output modes." loading="lazy" decoding="async"></a></div><figcaption>Figure 1. The Natural Questions example shows how the same three passages can yield a plausible distractor in Direct and surface the gold span in candidate-oriented modes.</figcaption></figure>
 
 <ol type="1">
-<li>Retrieve top-ranked passages with BM25 and Pyserini.</li>
-<li>Decompose each question into answer-relevant constraints.</li>
-<li>Diagnose retrieved passages against those constraints.</li>
-<li>Keep the top BM25 passage as a recall anchor and use the diagnostic signals to select the remaining evidence.</li>
-<li>Generate a direct answer or a ranked candidate set.</li>
+<li><strong>Retrieval + checks.</strong> BM25 retrieves five passages. Llama decomposes the question into answer-relevant checks.</li>
+<li><strong>Passage diagnostics.</strong> Label each check for each passage. Combine the diagnostic counts with the BM25 score.</li>
+<li><strong>Select + decode.</strong> Keep the BM25 leader as a recall anchor and select two more passages. Decode the same evidence in four modes: Direct, First candidate, Candidates, and Recall.</li>
 </ol>
 </section>
 <section id="results" aria-labelledby="results-title">

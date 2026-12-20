@@ -1,0 +1,109 @@
+\appendix
+
+\section{Controller constants}
+Table~\ref{tab:controller-constants} lists the main constants used by the heuristic controller. The values are intentionally simple so that the policy remains interpretable and easy to tune. The constants should be read as a safety policy rather than as fitted model parameters: the FPS-derived SLO remains the primary correctness signal, and the pressure score only guides which actuator to try first.
+
+\begin{table}[h]
+\centering
+\small
+\caption{Main controller constants used in the prototype.}
+\label{tab:controller-constants}
+\renewcommand{\arraystretch}{1.3} % 행 간격을 조금 더 넓혀 줄바꿈 시 가독성을 높입니다.
+% X 열의 비율을 각각 0.6 : 0.6 : 1.8 로 설정하여 앞의 두 열을 좁게 만듭니다. (합이 3이 되어야 함)
+\renewcommand{\tabularxcolumn}[1]{m{#1}}
+
+\begin{tabularx}{\linewidth}{
+  >{\hsize=0.8\hsize\raggedright\arraybackslash}X 
+  >{\hsize=0.6\hsize\raggedright\arraybackslash}X 
+  >{\hsize=1.6\hsize\raggedright\arraybackslash}X
+}
+\toprule
+Parameter & Value & Role \\
+\midrule
+SLO deadband & $\approx 0.03$ & Near-SLO zone width used to avoid oscillation. \\
+Throttle streak & 2 decisions & Consecutive deficit decisions required before throttling. \\
+Recovery streak & 4 decisions & Consecutive healthy decisions required before releasing. \\
+Throttle cooldown & 0.6 s & Minimum interval between throttle actions. \\
+Recovery cooldown & 1.8 s & Conservative interval between restores. \\
+Severe deficit & $\delta \geq 20\%$ & Allows simultaneous delay increase and QoS demotion. \\
+Delay ceiling & 160 ms & Maximum controller delay before relying more on QoS. \\
+Recovery pressure gate & maxPressure $< 0.45$ & Requires hardware headroom before restoring. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% \begin{table}[h]
+% \centering
+% \small
+% \caption{Main controller constants used in the prototype.}
+% \label{tab:controller-constants}
+% \renewcommand{\arraystretch}{1.15}
+% \begin{tabularx}{\linewidth}{l l X}
+% \toprule
+% Parameter & Value & Role \\
+% \midrule
+% SLO deadband & $\approx 0.03$ & Near-SLO zone width used to avoid oscillation. \\
+% Throttle streak & 2 decisions & Consecutive deficit decisions required before throttling. \\
+% Recovery streak & 4 decisions & Consecutive healthy decisions required before releasing. \\
+% Throttle cooldown & 0.6 s & Minimum interval between demotions. \\
+% Recovery cooldown & 1.8 s & Conservative interval between restores. \\
+% Severe deficit & $\delta \geq 20\%$ & Allows simultaneous delay increase and QoS demotion. \\
+% Delay ceiling & 160 ms & Maximum controller delay before relying more on QoS. \\
+% Recovery pressure gate & maxPressure $< 0.45$ & Requires hardware headroom before restoring. \\
+% \bottomrule
+% \end{tabularx}
+% \end{table}
+
+\section{Measurement protocol and repeated-run aggregation}
+\label{sec:appendix-protocol}
+Each quantitative configuration in the main tables was repeated five times. In each run, the model and prompt were fixed, the in-process backend was preloaded before the measured overlap phase, and the device was cooled before the next run. Reported values are arithmetic means over the run-level CSV summaries. This protocol does not claim cross-device generality, but avoids relying on a single lucky trace and makes comparisons among static delay, static QoS, ablations, and the full controller more stable.
+
+The telemetry stream serves both control and diagnosis. It gives the controller a low-dimensional view of CPU, GPU, process-GPU, and DRAM pressure, while also providing an audit trail for SLO debt. Per-run logs align foreground FPS drops, controller actions, and resulting LLM tokens/s changes on the same time axis. For this reason, we report both SLO violation time and cumulative deficit rather than average FPS alone.
+
+\section{Controller overhead and telemetry path}
+\label{sec:appendix-overhead}
+The closed-loop controller is intentionally lightweight. Each decision reads a fixed-size observation, updates deficit/healthy streaks and cooldowns, and writes atomic delay or QoS values only when an action is selected. It does not run a second model, launch additional GPU kernels, or modify the Metal execution plan. Since telemetry collection is already part of the logging path, the controller consumes summarized scalar signals instead of re-parsing raw traces. This keeps the controller aligned with its goal: protecting the foreground workload without adding another high-overhead component.
+
+\section{Controller design rationale}
+The pressure-score weights are deliberately coarse. GPU utilization and DRAM bandwidth receive the largest weights because local LLM decoding and rendering both stress the unified-memory path. Process GPU time helps distinguish pressure from the experimental process from background system noise. CPU utilization is included with a smaller weight because QoS demotion already directly targets CPU scheduling priority. The score is therefore used as a bottleneck hint, not as a precise FPS predictor.
+
+The temporal constants follow the same principle. Throttling after two consecutive deficit observations filters out single-frame noise while still reacting quickly. Requiring four healthy observations before recovery avoids removing constraints after a brief rebound. LIFO recovery releases the most recent constraint first, smoothly restoring LLM throughput while preserving older safety constraints added under heavier foreground pressure.
+
+
+\section{Per-run controller timeline}
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.98\linewidth]{figures/action_timeline_example.pdf}
+    \caption{Per-run timeline schematic used to inspect the closed-loop behavior of UbiClaw. The plot aligns foreground FPS, the foreground SLO, controller actions, and decode delay on a single time axis.}
+    \label{fig:timeline-template}
+\end{figure}
+
+\section{Additional technical schematics}
+\textcolor{white}{ }
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.98\linewidth]{figures/system_overview.pdf}
+    \caption{System overview of UbiClaw.}
+    \label{fig:appendix-system-overview}
+\end{figure}
+
+\section{Telemetry example across phases}
+
+This telemetry view provides a sanity check that LLM overlap increases system pressure beyond the foreground-only phase.
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/telemetry_phases.png}
+\caption{Example hardware telemetry across foreground-only, foreground+LLM, and recovery phases.}
+\label{fig:appendix-telemetry}
+\end{figure}
+
+
+\section{Prototype interface}
+The prototype UI makes each overlap run auditable by colocating foreground state, controller state, telemetry, and LLM output.
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/prototype_ui.png}
+\caption{UbiClaw prototype interface during an overlap run.}
+\label{fig:prototype-ui}
+\end{figure}

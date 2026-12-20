@@ -1,0 +1,476 @@
+
+\documentclass[sigconf]{acmart}
+\AtBeginDocument{%
+  \providecommand\BibTeX{{%
+    Bib\TeX}}}
+
+\usepackage{lipsum}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{multirow}
+\usepackage[table]{xcolor}
+\usepackage{subcaption}
+
+
+\setcopyright{acmlicensed}
+\copyrightyear{2025}
+\acmYear{2025}
+\acmDOI{XXXXXXX.XXXXXXX}
+\acmConference[CSE331 '25]{CSE331: Introduction to Algorithms}{May 2025}{UNIST, South Korea}
+
+% \acmISBN{978-1-4503-XXXX-X/2018/06}
+
+\begin{document}
+
+\title[Exact and Heuristic TSP Methods]{Exact and Heuristic Methods for the Traveling Salesman Problem}
+
+\author{\textcolor{blue}{Jeonghoon Park (20201118)}}
+\affiliation{%
+  \institution{UNIST}
+  \country{South Korea}
+}
+\email{hoonably@unist.ac.kr}
+
+% \renewcommand{\shortauthors}{\textcolor{blue}{Kim et al.}}
+
+
+
+\settopmatter{printacmref=false} % Removes citation block in the first page
+\renewcommand\footnotetextcopyrightpermission[1]{} % Removes footnote with conference info
+
+
+
+\maketitle
+\noindent\textbf{Project Page:} \url{https://jeonghoonpark.com/traveling-salesman/}
+
+\section{INTRODUCTION}
+
+The Traveling Salesman Problem (TSP) is a well-known NP-hard problem in combinatorial optimization. It seeks the shortest tour that visits each city exactly once and returns to the origin, with applications ranging from logistics to circuit design.
+
+To address its computational intractability, a wide range of heuristics and approximation algorithms have been developed. The MST-based 2-approximation algorithm provides theoretical guarantees under the triangle inequality, while greedy and local search methods such as 2-opt offer strong empirical performance despite lacking worst-case bounds.
+
+In this project, we implement several classical algorithms including Held-Karp dynamic programming, MST-based approximation, greedy heuristics, and 2-opt refinement, as well as a novel flow-based heuristic. This method leverages minimum-cost maximum-flow (MCMF) to generate cycle covers, which are then refined by 2-opt. We also apply $k$-nearest-neighbor sparsification to improve scalability.
+
+Although our method is generally slower than classical heuristics, its combination with 2-opt yields comparable tour quality. Sparsification significantly reduces runtime, making the approach more practical for larger instances.
+
+\section{PROBLEM STATEMENT}
+
+The Traveling Salesman Problem (TSP) asks: given a set of \( n \) cities and pairwise costs \( c_{ij} \), find the shortest possible tour that visits each city exactly once and returns to the starting point. Formally, for \( V = \{v_1, v_2, \dots, v_n\} \), the objective is:
+\[
+\min_{\pi \in S_n} \left( c_{\pi(n)\pi(1)} + \sum_{i=1}^{n-1} c_{\pi(i)\pi(i+1)} \right)
+\]
+where \( S_n \) is the set of all permutations of \( n \) elements.
+
+\subsection{Computational Complexity}
+
+TSP is a classic \textbf{NP-hard} problem. The decision version is \textbf{NP-complete}, and the optimization version is \textbf{NP-hard} but not known to be in NP. Since the number of feasible tours grows factorially, exact algorithms quickly become infeasible as \( n \) increases.
+
+\subsection{Approximation Motivation}
+
+Due to the problem’s intractability, various approximation algorithms have been proposed for the metric TSP. MST-based methods offer theoretical guarantees, while Greedy and 2-opt heuristics perform well in practice. Our method builds on these ideas by combining global flow structure with local refinement.
+
+
+\section{EXISTING ALGORITHMS}
+
+\subsection{Held-Karp (Dynamic Programming)}
+
+The Held-Karp algorithm~\cite{held-karp1962} computes the exact TSP solution via dynamic programming by storing the minimal cost \(C(S,j)\) of reaching city \(j\) through subset \(S\). It avoids enumerating all \(n!\) permutations by using the recurrence \(C(S, j) = \min_{k \in S \setminus \{j\}} [ C(S \setminus \{j\}, k) + c_{kj} ]\), with base case \(C(\{1, j\}, j) = c_{1j}\). Assuming city 1 is the start, the optimal tour cost is \(\min_{j \ne 1} [ C(\{1,\dots,n\}, j) + c_{j1} ]\).
+
+\begin{algorithm}[H]
+\caption{Held-Karp-TSP}
+\begin{algorithmic}[1]
+\For{$j = 2$ to $n$}
+  \State $C[\{1,j\}][j] \gets c_{1j}$
+\EndFor
+\For{$s = 3$ to $n$}
+  \For{each subset $S \subseteq \{1,\dots,n\}$ of size $s$ containing $1$}
+    \For{$j \in S \setminus \{1\}$}
+      \State $C[S][j] \gets \min_{k \in S \setminus \{j\}} \left( C[S \setminus \{j\}][k] + c_{kj} \right)$
+    \EndFor
+  \EndFor
+\EndFor
+\State Reconstruct tour $T$ by backtracking through $C$ \State \Return Hamiltonian tour $T$
+\end{algorithmic}
+\end{algorithm}
+
+\noindent\textbf{Time and Space Complexity.}
+\[
+\text{Time: } \mathcal{O}(n^2 \cdot 2^n), \quad \text{Space: } \mathcal{O}(n \cdot 2^n)
+\]
+
+\noindent\textbf{Advantages.}  
+It provides the exact optimal solution for small instances.
+
+\noindent\textbf{Limitations.}  
+Its exponential time and space complexity makes it infeasible beyond \(n > 30\), and it is generally superseded by solvers like Concorde.
+
+
+
+
+
+\subsection{MST-based 2-Approximation Algorithm}
+
+This classical algorithm~\cite{clrs3} constructs a tour with cost at most twice the optimal, assuming the triangle inequality. It builds a minimum spanning tree (MST), performs a preorder traversal to list the nodes, and shortcuts repeated visits to yield a Hamiltonian tour.
+
+\begin{algorithm}[H]
+\caption{MST-Based-TSP}
+\begin{algorithmic}[1]
+\State Choose start node $r$
+\State Compute MST $T$ rooted at $r$ (e.g., Prim’s algorithm)
+\State Perform preorder traversal on $T$ to obtain path $P$
+\State Shortcut repeated nodes in $P$ to construct Hamiltonian tour $T$
+\State \Return tour $T$
+\end{algorithmic}
+\end{algorithm}
+
+\noindent\textbf{Time and Space Complexity.}
+\[
+\text{Time: } \mathcal{O}(n^2), \quad \text{Space: } \mathcal{O}(n)
+\]
+
+\noindent\textbf{Approximation Guarantee.}
+
+Let \( H^* \) be the optimal tour and \( T \) the MST. Then:
+\begin{itemize}
+  \item \( c(T) \leq c(H^*) \), as removing one edge from \( H^* \) yields a spanning tree.
+  \item A DFS traversal visits each MST edge twice: \( c(W) = 2c(T) \leq 2c(H^*) \).
+  \item Shortcutting repeated nodes using triangle inequality yields tour \( H \) with:
+\[
+c(H) \leq c(W) \leq 2c(H^*)
+\]
+\end{itemize}
+Thus, the tour cost is at most twice optimal. This is a formal 2-approximation for metric TSP.
+
+\noindent\textbf{Advantages.}  
+It is simple to implement and offers a provable 2-approximation guarantee under the triangle inequality.
+
+\noindent\textbf{Limitations.}  
+It can produce tours nearly twice as long as optimal in the worst case, and the guarantee fails if the triangle inequality does not hold.
+
+
+
+
+\subsection{Greedy Nearest-Neighbor Heuristic}
+
+This heuristic, originally introduced by Flood~\cite{flood1956}, builds a tour by repeatedly visiting the closest unvisited city. Starting from an initial node, it adds the nearest neighbor to the tour until all cities are visited, then returns to the starting city to complete the tour.
+
+\begin{algorithm}[H]
+\caption{Greedy-TSP}
+\begin{algorithmic}[1]
+\State Initialize $tour \gets [v_0]$, $visited \gets \{v_0\}$
+\While{some cities remain unvisited}
+  \State Let $u$ be the nearest unvisited neighbor of last node in $tour$
+  \State Append $u$ to $tour$, mark $u$ as visited
+\EndWhile
+\State Append $v_0$ to close the tour
+\State \Return tour $T$
+\end{algorithmic}
+\end{algorithm}
+
+\noindent\textbf{Time and Space Complexity.}
+\[
+\text{Time: } \mathcal{O}(n^2), \quad \text{Space: } \mathcal{O}(n)
+\]
+
+\noindent\textbf{Approximation Behavior.}
+Despite its simplicity, Greedy offers no worst-case or approximation guarantee, and may produce tours arbitrarily worse than optimal. However, it performs well on Euclidean or clustered data and often performs better than MST-based tours in practice. Recent theoretical analysis by Frieze and Pegden~\cite{frieze2024} further supports this behavior, showing that the average-case performance of Greedy is significantly better than worst-case expectations.
+
+\noindent\textbf{Advantages.}  
+It is extremely fast, easy to implement, and performs well on Euclidean or spatially clustered inputs.
+
+\noindent\textbf{Limitations.}  
+It may still perform poorly in adversarial or non-metric instances due to the lack of global planning.
+
+
+
+
+
+\subsection{2-Opt Local Optimization}
+
+2-opt~\cite{croes1958} improves a tour by iteratively swapping two edges to reduce total cost. It is commonly used for post-processing heuristic tours.
+
+\begin{algorithm}[H]
+\caption{Two-Opt}
+\begin{algorithmic}[1]
+\While{any 2-swap improves cost}
+  \State Check all pairs of non-adjacent edges for cost-reducing swaps
+  \If{a swap improves the tour}
+    \State Apply the swap
+  \EndIf
+\EndWhile
+\State \Return improved tour $T$
+\end{algorithmic}
+\end{algorithm}
+
+\noindent\textbf{Time and Space Complexity.}
+\[
+\text{Time: } \mathcal{O}(k n^2), \quad \text{Space: } \mathcal{O}(n)
+\]
+Empirically, \(k = \mathcal{O}(1)\) for structured tours and \(\mathcal{O}(n)\) for random ones, yielding time between \(\mathcal{O}(n^2)\) and \(\mathcal{O}(n^3)\).
+
+\noindent\textbf{Advantages.}  
+It is an effective local search heuristic that consistently improves tour quality.
+
+\noindent\textbf{Limitations.}  
+It may converge to local optima and can be slow when applied to poorly constructed initial tours.
+
+
+
+
+
+
+
+
+
+\begin{table*}[h]
+\centering
+\caption{Comparison between base and +2opt variants across datasets.}
+\label{tab:all_result}
+\begin{tabular}{c|c||l|r|r|r||r|r|r|r}
+& & & \multicolumn{3}{c||}{\textbf{Base Tour}} & \multicolumn{4}{c}{\textbf{+2-opt Applied}} \\
+\hline
+\textbf{Dataset} & \textbf{Opt} & \textbf{Algorithm} & \textbf{Length} & \textbf{Approx} & \textbf{Time (s)} & \textbf{Length} & \textbf{Approx} & \textbf{Time (s)} & \textbf{2opt Iters} \\
+\hline
+\multirow{5}{*}{\textbf{a280}} & \multirow{5}{*}{2579}
+  & Random      & 33736 & 13.0741 & -       & 2774 & 1.0756 & 0.022929 & 1368 \\
+& & Greedy      & 3157  & \textbf{1.2244}  & 0.000144 & 2767 & 1.0729 & 0.002989 & 57 \\
+& & MST         & 3492  & 1.3540  & 0.000271 & 2908 & 1.1276 & 0.004490 & 80 \\
+& & \cellcolor{yellow!20}Flow        & \cellcolor{yellow!20}3417 & \cellcolor{yellow!20}1.3251 & \cellcolor{yellow!20}0.016223 & \cellcolor{yellow!20}2705 & \cellcolor{yellow!20}1.0489 & \cellcolor{yellow!20}0.019008 & \cellcolor{yellow!20}66 \\
+& & \cellcolor{yellow!20}Flow\_kNN   & \cellcolor{yellow!20}3348 & \cellcolor{yellow!20}1.2979 & \cellcolor{yellow!20}0.006696 & \cellcolor{yellow!20}2696 & \cellcolor{yellow!20}\textbf{1.0453} & \cellcolor{yellow!20}0.011764 & \cellcolor{yellow!20}82 \\
+\hline
+\multirow{5}{*}{\textbf{xql662}} & \multirow{5}{*}{2513}
+  & Random      & 53168 & 21.1507 & -       & 2762 & 1.0989 & 0.277021 & 3945 \\
+& & Greedy      & 3124  & \textbf{1.2430}  & 0.000812 & 2693 & \textbf{1.0716} & 0.031972 & 116 \\
+& & MST         & 3593  & 1.4299  & 0.001196 & 2763 & 1.0996 & 0.039341 & 237 \\
+& & \cellcolor{yellow!20}Flow        & \cellcolor{yellow!20}3862 & \cellcolor{yellow!20}1.5373 & \cellcolor{yellow!20}0.064118 & \cellcolor{yellow!20}2719 & \cellcolor{yellow!20}1.0819 & \cellcolor{yellow!20}0.093078 & \cellcolor{yellow!20}267 \\
+& & \cellcolor{yellow!20}Flow\_kNN   & \cellcolor{yellow!20}3931 & \cellcolor{yellow!20}1.5640 & \cellcolor{yellow!20}0.034103 & \cellcolor{yellow!20}2737 & \cellcolor{yellow!20}1.0893 & \cellcolor{yellow!20}0.069999 & \cellcolor{yellow!20}301 \\
+\hline
+\multirow{5}{*}{\textbf{kz9976}} & \multirow{5}{*}{1061882}
+  & Random      & 133724845 & 125.9204 & -       & 1154441 & 1.0868 & 3582.804296 & 119612 \\
+& & Greedy      & 1358249   & \textbf{1.2790}   & 0.061593 & 1141502 & 1.0752 & 146.796040  & 3340 \\
+& & MST         & 1456572   & 1.3719   & 0.127581 & 1162397 & 1.0947 & 171.800400  & 4638 \\
+& & \cellcolor{yellow!20}Flow        & \cellcolor{yellow!20}1707487 & \cellcolor{yellow!20}1.6081 & \cellcolor{yellow!20}210.406593 & \cellcolor{yellow!20}1138579 & \cellcolor{yellow!20}\textbf{1.0731} & \cellcolor{yellow!20}537.880652 & \cellcolor{yellow!20}5619 \\
+& & \cellcolor{yellow!20}Flow\_kNN   & \cellcolor{yellow!20}1719092 & \cellcolor{yellow!20}1.6193 & \cellcolor{yellow!20}21.786337  & \cellcolor{yellow!20}1146693 & \cellcolor{yellow!20}1.0799 & \cellcolor{yellow!20}318.389075 & \cellcolor{yellow!20}6231 \\
+\end{tabular}
+\end{table*}
+
+
+
+
+
+
+
+
+\section{PROPOSED ALGORITHM}
+
+Existing heuristics like Greedy and MST tend to focus on local optimization and may miss global structure. We adopt MCMF to better capture global cost patterns by generating a one-to-one matching across the entire set of cities. To compensate for potential loss of local structure, we enhance the solution with Greedy-like subtour merging and 2-opt refinement.
+
+
+\subsection{Flow-based Cycle Cover via MCMF}
+
+The core idea is to model the TSP as a cycle cover problem. We construct a bipartite flow graph with two copies of the city set and apply MCMF to find a minimum-cost one-to-one assignment between cities. This produces a set of disjoint cycles covering all nodes.
+
+We then iteratively merge cycles into a single tour by connecting the closest pair of endpoints across subtours.
+
+\begin{algorithm}[H]
+\caption{Flow-Cycle-Cover-TSP}
+\begin{algorithmic}[1]
+\State Construct bipartite graph with source \(s\), sink \(t\), and city sets \(L\), \(R\)
+\State Connect \(s \to L_i\) and \(R_j \to t\) with capacity 1 and cost 0
+\State Connect \(L_i \to R_j\) with capacity 1 and cost \(c_{ij}\) for all \(i \ne j\)
+\State Run MCMF from \(s\) to \(t\) to obtain flow-based matching
+\State Extract subtours from flow result
+\While{more than one subtour remains}
+    \State Merge the two closest subtours
+\EndWhile
+\State \Return merged tour \(T\)
+\end{algorithmic}
+\end{algorithm}
+
+\noindent\textbf{Time and Space Complexity.}
+Using SPFA~\cite{goldberg1993heuristic}, a queue-based heuristic improvement over Bellman-Ford, the total complexity becomes:
+\[
+\text{Time: } \mathcal{O}(n^3), \quad \text{Space: } \mathcal{O}(n^2)
+\]
+
+
+\subsection{kNN Sparsification for Scalability}
+
+To reduce computational cost, we construct a sparse version of the bipartite graph by retaining only the \(k\)-nearest neighbors per node. This preserves much of the MCMF structure while significantly improving scalability.
+
+\noindent\textbf{Time and Space Complexity.}
+\[
+\text{Time: } \mathcal{O}(kn^2), \quad \text{Space: } \mathcal{O}(kn)
+\]
+In our implementation, we set \(k = 20\) to balance sparsity and quality while preserving local structure for effective MCMF.
+
+\subsection{Refinement with 2-opt}
+
+The merged tour from MCMF often contains long or crossing edges after greedy merging. We refine it with 2-opt, a local search that removes crossings and shortens the tour. Appendix~\ref{app:flow-knn} illustrates the full pipeline.
+
+This combination of global structure from MCMF and local refinement from 2-opt achieves superior solution quality with moderate additional cost.
+
+
+
+
+
+
+
+
+\section{EXPERIMENTS}
+\subsection{Experimental Setup}
+
+All experiments were conducted on a MacMini (Apple M4, 16GB).  
+Compiled with \texttt{clang++} (\texttt{-std=c++17}, \texttt{-O2}).  
+Tested on five TSP datasets with EUC\_2D metric:
+\begin{itemize}
+    \item \textbf{weird20.tsp} (20 cities)
+    \item \textbf{a280.tsp} (280 cities)\footnote{\url{http://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/tsp/}}
+    \item \textbf{xql662.tsp} (662 cities)\footnote{\url{https://www.math.uwaterloo.ca/tsp/vlsi/index.html}}
+    \item \textbf{kz9976.tsp} (9,976 cities)\footnote{\url{https://www.math.uwaterloo.ca/tsp/world/countries.html}}
+    \item \textbf{mona\_lisa100K.tsp} (100,000 cities)\footnote{\url{https://www.math.uwaterloo.ca/tsp/data/ml/monalisa.html}}
+\end{itemize}
+
+
+
+\subsection{Runtime Comparison}
+\label{sec:runtime}
+
+As shown in Table~\ref{tab:all_result}, runtime mainly depends on the cost of initial tour construction and 2-opt refinement.
+
+\textbf{Greedy} is the fastest, completing in milliseconds due to its simple nearest-neighbor rule. \textbf{MST} is slightly slower but remains efficient. \textbf{Flow-based} methods are much more expensive; even with kNN sparsification, they require seconds to minutes depending on instance size due to the cost of solving a minimum-cost flow problem. Full Flow becomes impractical for large instances. The cost of \textbf{2-opt} varies by initialization: Greedy and MST need fewer refinements, while Flow-based methods often result in longer refinement time due to less structured outputs.
+
+
+
+
+
+\subsection{Solution Quality}
+
+Before refinement, \textbf{Greedy} consistently outperforms other structured heuristics, achieving the lowest approximation ratios among base tours. Despite lacking theoretical guarantees, it benefits from strong local coherence, especially in spatially clustered instances. \textbf{MST}, while offering a 2-approximation bound, often results in longer tours due to detours inherent in its tree-based construction. Although 2-opt improves it to some extent, suboptimal edges often remain. \textbf{Flow-based} methods show relatively poor performance before refinement, primarily due to short subtours with many repeated cycles. However, after applying 2-opt, both Flow and Flow\_kNN exhibit the largest improvements among all algorithms. Post-refinement, their solution performs better than MST and approaches that of Greedy. This large improvement is primarily due to the poor quality of their initial solutions, which leave more room for optimization.
+
+The initial solution produced by MCMF often contains many short subtours, particularly 2-node cycles. This fragmentation weakens the intended global matching effect, forcing the algorithm to rely heavily on 2-opt for recovery, which in turn increases iteration counts and overall runtime.
+
+
+
+
+\subsection{Ablation: Flow-based Cycle Cover Variants}
+
+Table~\ref{tab:all_result} highlights how $k$NN sparsification reduces the number of edges processed during MCMF, achieving a clear runtime benefit. As a result, \textbf{Flow\_kNN} scales better than the full Flow method, particularly on large datasets like \texttt{kz9976} and \texttt{mona\_lisa100K}.
+
+\begin{figure}[htbp]
+    \centering
+    \caption{Effect of 2-opt on the Flow solution for \texttt{a280}.}
+    \begin{subfigure}{0.49\linewidth}
+        \includegraphics[width=\linewidth]{figure/Flow-a280.png}
+        \caption{Flow - a280}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.49\linewidth}
+        \includegraphics[width=\linewidth]{figure/Flow(+2opt)-a280.png}
+        \caption{Flow (+2opt) - a280}
+    \end{subfigure}
+    \label{fig:tsp_compare}
+\end{figure}
+
+
+With Flow alone, the resulting tour may contain excessively long edges when connecting cities. In such cases, \textbf{2-opt} eliminates these long edges by swapping segments between cities, leading to a more efficient and compact route. 
+This improvement is clearly visible in Figure~\ref{fig:tsp_compare}, where the post-refinement tour for \texttt{a280} is significantly cleaner and shorter.
+
+Both \textbf{kNN sparsification} and \textbf{2-opt} operate in \(\mathcal{O}(n^2)\) time, so their combination offers strong solution quality without increasing overall complexity. We thus find that \textbf{Flow\_kNN + 2opt} is a practical and scalable hybrid approach.
+
+
+
+
+
+
+
+
+\subsection{Additional Results}
+\label{sec:additional}
+
+To evaluate performance at scale extremes, we include results for a small 20-city instance and a massive 100,000-city instance (Table~\ref{tab:extreme_cases}).
+
+\begin{table}[h]
+\centering
+\caption{Held-Karp and large-scale results.}
+\label{tab:extreme_cases}
+\begin{tabular}{l|l|r|r}
+\textbf{Dataset} & \textbf{Algorithm} & \textbf{Length} & \textbf{Time (s)} \\
+\hline
+weird20         & Held-Karp     & 439       & 43.25 \\
+\hline
+\multirow{4}{*}{mona\_lisa100K}
+& Best-known Result\footnotemark        & 5757191   & -        \\
+& Greedy                                & 6846598   & 16.99    \\
+& MST                                   & 8394831   & 32.03    \\
+& Flow\_kNN                              & 7276478   & 35205.36 \\
+\end{tabular}
+\end{table}
+
+\footnotetext{\url{https://www.math.uwaterloo.ca/tsp/data/ml/tour/monalisa_5757191.tour}}
+
+For \texttt{weird20}, we applied the Held-Karp dynamic programming algorithm, which guarantees the exact optimal tour. Although it becomes infeasible beyond 30 cities due to exponential runtime, it completes in 43 seconds for this case and serves as a reference for absolute optimality.
+
+On \texttt{mona\_lisa100K}, the best-known solution has length 5,757,191\footnotemark. Among our tested methods, \textbf{Greedy} finishes fastest (17s) with a reasonable result. \textbf{MST} requires slightly more time but yields the longest tour due to inefficient tree detours. \textbf{Flow\_kNN} offers improved quality over MST, though with significantly higher computational cost.
+
+
+\begin{figure}[htbp]
+    \centering
+    \caption{Visual comparison of Flow\_kNN and MST tours.}
+    \begin{subfigure}{0.49\linewidth}
+        \includegraphics[width=\linewidth]{figure/Flow_kNN-mona_lisa100K.png}
+        \caption{Flow\_kNN - mona\_lisa100K}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.49\linewidth}
+        \includegraphics[width=\linewidth]{figure/MST-mona_lisa100K.png}
+        \caption{MST - mona\_lisa100K}
+    \end{subfigure}
+    \label{fig:tsp_compare_large}
+\end{figure}
+
+Figure~\ref{fig:tsp_compare_large} illustrates these differences. Flow\_kNN produces a few long edges due to early subtour merging, but most connections are short and contribute to a lower total cost. MST shows more uniform spacing but suffers from accumulated detour. This is a reversal from smaller instances, where MST typically outperforms Flow. The results suggest that global initialization becomes more effective at scale, making Flow-based methods viable even without refinement.
+
+
+
+
+
+
+
+
+
+
+
+\section{CONCLUSION}
+
+\noindent\textbf{Summary of Findings.}  
+This report studied classical and heuristic algorithms for the symmetric TSP, including Held-Karp, MST-based 2-approximation, Greedy nearest-neighbor, and 2-opt local search. We also introduced a novel Flow-based Cycle Cover heuristic, leveraging Minimum-Cost Maximum-Flow (MCMF), enhanced with $k$-nearest-neighbor sparsification and 2-opt refinement.
+
+\noindent\textbf{Performance Analysis.}  
+Among traditional methods, Greedy achieved the best trade-off between runtime and solution quality, outperforming MST in most practical scenarios despite lacking theoretical guarantees. While the Flow-based method incorporates global structure through MCMF, its effectiveness is often diminished by the formation of short subtours, resulting in poor initial solutions and increased reliance on 2-opt refinement.
+
+\noindent\textbf{Limitation and Future Work.}
+The flow-based method fails to fully exploit the global optimality potential of MCMF due to the prevalence of short subtours, which degrade the initial solution quality and necessitate substantial local refinement.
+A promising direction is to recursively apply MCMF by treating each subtour as a supernode and constructing a higher-level tour among them. However, defining consistent inter-subtour distances is non-trivial, as naive metrics may introduce ambiguity in how cycles should be merged. Addressing this challenge could enable full tour construction purely through recursive MCMF, leading to a fully global, flow-based approximation of the TSP.
+
+
+\clearpage
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{reference}
+
+
+\appendix
+\section{Flow-kNN Pipeline}
+\label{app:flow-knn}
+\setcounter{figure}{0}
+\renewcommand{\thefigure}{\thesection.\arabic{figure}}
+\renewcommand{\theHfigure}{appendix.\thesection.\arabic{figure}}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\columnwidth]{figure/flow-knn-overview.pdf}
+    \caption{Flow-kNN retains nearby candidate edges, constructs and merges a cycle cover, and refines the resulting tour with 2-opt.}
+    \label{fig:flow-knn-overview}
+\end{figure}
+
+\end{document}

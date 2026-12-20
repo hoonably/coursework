@@ -1,0 +1,9 @@
+\section{Conclusion}
+\paragraph{Limitations.}
+The gains from DeltaAgents varied with the underlying LLM. Switching from group scoring to DeltaAgents improved the pair detection rate less with Qwen3-8B than with Sol.
+
+A test that exposes a change in mutant behavior gives the ranking agents a concrete example of what to look for next. We also keep a local count of tests run for each mutant, including tests that reveal no interaction. DeltaAgents uses this distinction to decide which observations enter the prompt and which remain local.
+
+Across 20 commits, selective feedback saved 91.7\% of history tokens and matched or exceeded the full-feedback pair detection rate on all 13 commits with known relevant pairs. In the main comparison, DeltaAgents with Sol improved recall by 54.24 percentage points and the pair detection rate by 35.12 percentage points over ReMT ordering at the same execution budget.
+
+The practical lesson is to keep the complete execution record locally and send the model the examples that reveal changed behavior.

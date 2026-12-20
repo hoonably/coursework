@@ -1,0 +1,25 @@
+%% Feature_Table.tex
+%% Loaded via \input from main.tex / sections/Features.tex.
+
+\begin{table}[t]
+  \centering
+  \caption{24 statistical features extracted from each
+           1-second window of pressure signals.}
+  \label{tab:features}
+  \small
+  \resizebox{\linewidth}{!}{
+  \begin{tabular}{l l}
+    \toprule
+    Category   & Features \\
+    \midrule
+    Time       & mean, std, var, min, max, range, RMS, IQR \\
+    Frequency  & dominant freq., spectral centroid,
+                 spectral entropy, top-3 FFT magnitudes \\
+    Shape      & skewness, kurtosis, zero-crossing rate,
+                 mean-crossing rate \\
+    Custom     & peak-to-peak, signal energy,
+                 5 quantiles \\
+    \bottomrule
+  \end{tabular}
+  }
+\end{table}

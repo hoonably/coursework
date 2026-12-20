@@ -1,0 +1,39 @@
+\section{Related Work}
+
+\paragraph{Regression Mutation Testing.}
+Mutation testing requires substantial execution time, making 
+it impractical for evolving software systems that require 
+frequent testing. To mitigate this cost, previous approaches 
+have sought to filter out redundant tests or mutants using 
+traditional techniques such as static analysis and machine 
+learning. For example, ReMT~\cite{zhang2012regression} employs static analysis to reuse
+previous mutation testing results and skip redundant test 
+executions, while MuDelta~\cite{ma2021mudelta} leverages traditional machine learning
+to filter out mutants that are less relevant to a given commit. 
+Although effective to some extent, these approaches have 
+limited capabilities in capturing the underlying semantics 
+of programs, potentially leading to suboptimal filtering 
+decisions. To overcome this limitation, we leverage LLMs 
+to identify and filter out redundant tests and mutants.
+
+\paragraph{LLM-based Mutation Testing.}
+Recent advances in large language models (LLMs) have opened 
+up promising opportunities in various software engineering 
+tasks, including mutation testing. For example, Contextual 
+Predictive Mutation Testing~\cite{Jain_2023} leverages LLMs to predict test
+outcomes without actual test execution, thereby improving 
+mutation testing efficiency. However, existing LLM-based 
+approaches struggle to adapt to unseen or evolving codebases, 
+limiting their applicability to regression mutation testing, 
+where the underlying codebase continuously evolves~\cite{Jain_2023}.
+
+A straightforward approach to addressing this limitation 
+is to incorporate additional contextual information into 
+LLM prompts to facilitate adaptation. However, incorporating 
+all the information necessary for effective filtering is 
+challenging due to limited context windows and the computational 
+overhead associated with processing extensive context.
+To address this challenge, we selectively incorporate 
+information from commit-relevant mutants into LLM prompts, 
+enabling effective adaptation to evolving codebases with 
+substantially less contextual information.

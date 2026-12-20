@@ -1,0 +1,535 @@
+\documentclass{article}
+
+\usepackage[final]{acl}
+
+% Standard package includes
+\usepackage{times}
+\usepackage{latexsym}
+
+% For proper rendering and hyphenation of words containing Latin characters (including in bib files)
+\usepackage[T1]{fontenc}
+% For Vietnamese characters
+% \usepackage[T5]{fontenc}
+% See https://www.latex-project.org/help/documentation/encguide.pdf for other character sets
+
+% This assumes your files are encoded as UTF8
+\usepackage[utf8]{inputenc}
+
+% This is not strictly necessary, and may be commented out,
+% but it will improve the layout of the manuscript,
+% and will typically save some space.
+\usepackage{microtype}
+
+% This is also not strictly necessary, and may be commented out.
+% However, it will improve the aesthetics of text in
+% the typewriter font.
+\usepackage{inconsolata}
+
+
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{graphicx}
+\usepackage{xspace}
+\usepackage{enumitem}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{float}
+
+\usepackage{colortbl}
+\definecolor{ourgray}{gray}{0.95}
+
+
+\newcommand{\ours}{\textsc{ConstraintRAG}\xspace}
+\newcommand{\direct}{\textsc{ConstraintRAG-Direct}\xspace}
+\newcommand{\firstcand}{\textsc{ConstraintRAG-FirstCandidate}\xspace}
+\newcommand{\candidates}{\textsc{ConstraintRAG-Candidates}\xspace}
+\newcommand{\recall}{\textsc{ConstraintRAG-Recall}\xspace}
+\newcommand{\noevidence}{\textsc{ConstraintRAG-NoEvidence}\xspace}
+\newcommand{\nq}{Natural Questions\xspace}
+\newcommand{\subspanem}{subspan exact match\xspace}
+
+\newcommand{\sours}{\textsc{CRAG}\xspace}
+\newcommand{\sdirect}{\textsc{CRAG-Direct}\xspace}
+\newcommand{\sfirstcand}{\textsc{CRAG-FirstCandidate}\xspace}
+\newcommand{\scandidates}{\textsc{CRAG-Candidates}\xspace}
+\newcommand{\srecall}{\textsc{CRAG-Recall}\xspace}
+\newcommand{\snoevidence}{\textsc{CRAG-NoEvidence}\xspace}
+
+\title{
+  \ours: Constraint-Violation Diagnostics\\for Hard-Negative Filtering in NQ RAG \\
+  \vspace{1em}
+  \small{\normalfont UNIST CSE402 Default Project}
+}
+
+\author{
+  Jeonghoon Park \\
+  Department of Computer Science \& Engineering \\
+  UNIST \\
+  \texttt{hoonably@unist.ac.kr} \\
+  % Examples of more authors
+%   \And
+%   Name \\
+%   Department of Computer Science \\
+%   Stanford University \\
+%   \texttt{name@stanford.edu} \\
+%   \And
+%   Name \\
+%   Department of Computer Science \\
+%   Stanford University \\
+%   \texttt{name@stanford.edu}
+}
+
+\begin{document}
+
+\maketitle
+
+% \begin{abstract}
+%   Required for final report
+% \end{abstract}
+
+
+% \note{This template is built on ACL* pub template template\footnote{\url{https://github.com/acl-org/acl-style-files?tab=readme-ov-file}} and provided for your convenience.}
+% \note{Please note that the content of this template follows the proposal template provided in the Stanford NLP course.}
+
+
+
+\begin{abstract}
+Retrieval-augmented generation (RAG) can fail when topically relevant passages do not satisfy the constraints in a question. This work studies this failure mode in open-domain QA and introduces \ours, a constraint-aware evidence selection method for Llama-3.2-1B-Instruct RAG. Given a question, \ours decomposes it into evidence checks, labels retrieved passages by whether they satisfy or violate those checks, and uses the labels for passage selection and answer-candidate generation. On 6,515 \nq examples under a shared generation budget, \ours does not dominate exact-match baselines, but reveals a trade-off between span coverage, answer alignment, and concise output quality. Direct is competitive with BM25 and scalar-relevance filtering while improving ROUGE-L, First-candidate obtains the strongest concise ROUGE-L, and Recall reaches 0.4562 \subspanem by preserving generated and evidence-derived candidates. The results suggest that constraint diagnostics are most useful as evidence-management and candidate-generation signals, especially when combined with a final answer verifier. The project page is available at: \url{https://jeonghoonpark.com/constraintrag/}.
+\end{abstract}
+
+\section{Introduction}
+Large language models store substantial factual knowledge in their parameters, but parameter updates are expensive and can damage previously learned behavior. Retrieval-augmented generation (RAG) addresses this limitation by retrieving external evidence and conditioning generation on that evidence \citep{lewis2020rag}. This study focuses on open-domain question answering on \nq \citep{kwiatkowski2019natural}, where a retriever supplies Wikipedia passages and a language model produces a short answer.
+
+A central difficulty is that retrieval relevance is not identical to answer support. A top-ranked passage can match the topic of a question while missing a crucial qualifier such as a date, role, location, or negation. Such passages are hard negatives: they look useful, but can push the model toward a nearby wrong answer. This issue is related to QUEST, where entity-seeking queries often require satisfying multiple implicit constraints rather than matching only a single entity mention \citep{malaviya2023quest}.
+
+This work asks whether a lightweight constraint-violation diagnostic stage can improve RAG answer quality beyond BM25 rank or scalar LLM relevance alone. The proposed method, \ours, inserts question decomposition and passage-level constraint diagnostics between retrieval and generation. Rather than training a new retriever or collecting new labels, it uses the instruction-following model itself to identify whether retrieved passages satisfy, miss, contradict, or ignore the constraints implied by the question. The diagnostic stage therefore acts as an evidence-management layer: BM25 provides broad lexical recall, while the added labels expose which passages satisfy the constraints needed to answer the question.
+
+The main finding is not a win on all metrics. After aligning generation and passage-selection budgets across Llama-based baselines, zero-shot Llama RAG obtains the highest concise \subspanem because it often emits full-sentence outputs containing the gold span. A two-example few-shot prompt improves lexical overlap over zero-shot but not exact-match accuracy, so it serves as a prompt-control baseline. In contrast, \ours variants expose a design space: Direct is competitive with passage-filtering baselines and improves ROUGE, First-candidate produces the strongest lexical alignment with gold answers, and Recall shows that constraint-guided candidate generation recovers many answer spans that single-answer decoding misses. The contribution is evidence management, not a replacement for retrieval scoring.
+
+\section{Related Work}
+\paragraph{Retrieval-augmented generation.}
+RAG combines parametric generation with non-parametric retrieval so that a model can answer knowledge-intensive questions using external evidence \citep{lewis2020rag}. The experiments here follow a decoder-only RAG setting with prompt-based generation, while the original RAG formulation used an encoder-decoder model. Retrieval is based on the DPR-derived NQ-open setting \citep{karpukhin2020dense} and Pyserini BM25 over a Wikipedia passage index \citep{lin2021pyserini,robertson2009probabilistic}.
+
+\paragraph{Open-domain question answering.}
+\nq contains real questions submitted to Google Search and annotated with short and long answers \citep{kwiatkowski2019natural}. The experiments use the DPR-preprocessed NQ-open version with 58,880 training examples, 6,515 development examples, and a Wikipedia corpus of about 21 million passages. Because retrieved contexts include positive, negative, and hard-negative evidence, the setting is well suited for studying failures caused by plausible but constraint-mismatched passages.
+
+\paragraph{Constraint-sensitive retrieval.}
+QUEST studies entity-seeking retrieval queries involving implicit set operations such as intersection, union, and difference \citep{malaviya2023quest}. A key lesson is that topical similarity can hide constraint failures: a passage may satisfy one condition while failing another. \ours transfers this idea to RAG evidence selection by prompting the generator to produce lightweight constraint diagnostics over retrieved passages, rather than training a new retriever or collecting new labels.
+
+\paragraph{Small Transformer implementation.}
+A small GPT-style model is also implemented as part of the complete experimental system. The model follows the Transformer decoder family \citep{vaswani2017attention} and includes grouped-query attention \citep{ainslie2023gqa}, rotary positional embeddings \citep{su2021roformer}, RMSNorm \citep{zhang2019rmsnorm}, feed-forward layers, causal masking, and task-specific heads. These components are not the novel contribution, but they provide the required small-model baselines and the pretrained-vs.-scratch comparison.
+
+\section{Method}
+\subsection{System Components}
+The small GPT model is a decoder-only Transformer with a GPT-2 tokenizer, hidden size 512, four layers, 16 attention heads, four key/value heads, head dimension 32, RoPE, RMSNorm, and a feed-forward hidden size of 2048. The model has approximately 64M trainable parameters. It is pretrained on 1,048,576 text blocks and evaluated on 8,096 held-out blocks before downstream finetuning.
+
+The RAG system uses BM25 to retrieve passages, formats the retrieved evidence into prompts, and generates answers with either the finetuned small model or Llama-3.2-1B-Instruct \citep{grattafiori2024llama}. The Llama-based experiments are the primary setting for evaluating the proposed evidence-selection mechanism because the small GPT-style model has very weak downstream QA performance.
+
+Figure~\ref{fig:overview} separates inference into inputs, passage diagnostics, and evidence selection with decoding.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.98\textwidth]{figures/ConstraintRAG_overview.pdf}
+\caption{\ours groups inference into three parts. BM25 retrieves five passages and Llama decomposes the question into evidence checks. The diagnostics panel labels each check and displays the hybrid passage score. Selection keeps the BM25 leader and adds two passages. Four output modes share this evidence. In this example, Direct returns the plausible distractor Mozart, while the candidate-oriented modes surface Jane Taylor.}
+\label{fig:overview}
+\end{figure*}
+
+
+\paragraph{Inference procedure.}
+The full inference-time procedure is intentionally simple and does not require training additional modules:
+\begin{enumerate}
+    \item retrieve the top five BM25 passages for the input question;
+    \item decompose the question into a small set of evidence checks;
+    \item label each retrieved passage as satisfying, missing, contradicting, or being unrelated to each check;
+    \item combine BM25 rank with the diagnostic labels to choose the final evidence set; and
+    \item decode the selected evidence using one of the output modes described below.
+\end{enumerate}
+This procedure separates two decisions that are often conflated in vanilla RAG: whether a passage is topically relevant, and whether it satisfies the particular constraints needed to answer the question.
+
+\subsection{Constraint Diagnostics}
+Let a question $q$ imply a set of evidence requirements $C(q)=\{c_1,\ldots,c_m\}$. A retrieved passage $p$ is useful only if it supports the requirements needed to answer $q$. \ours approximates this judgment with a prompted diagnostic stage. For each question, BM25 first retrieves the top $k=5$ passages. Llama-3.2-1B-Instruct then decomposes the question into at most three short checks, such as answer type, entity, relation, date, location, or role. For each retrieved passage, the model assigns one label per check:
+\begin{quote}
+\texttt{satisfied}, \texttt{missing}, \texttt{contradicted}, or \texttt{unrelated}.
+\end{quote}
+Robust parsers handle malformed lists, code fences, alternate key names, and label aliases.
+
+Given a passage diagnostic, the method counts the number of satisfied, missing, and contradicted checks as $S(p)$, $M(p)$, and $C(p)$. The diagnostic score is
+\begin{equation}
+    d(p)=\beta S(p)-\gamma M(p)-\delta C(p),
+\end{equation}
+and the final passage score combines the BM25 score $B(p)$ with the diagnostic score:
+\begin{equation}
+    s(p)=\alpha B(p)+d(p).
+\end{equation}
+The final configuration uses $\alpha=1.0$, $\beta=0.75$, $\gamma=0.15$, and $\delta=0.25$. The selector always preserves the top BM25 passage as a recall anchor, then fills the remaining selected slots with diagnostically strong passages and falls back to BM25 order when needed. Unless otherwise stated, the final selected-passage budget is $\texttt{final\_top\_k}=3$.
+
+This hybrid design reflects a trade-off between recall and constraint satisfaction. BM25 is reliable for broad recall but can rank plausible distractors highly, while diagnostic labels can demote passages that miss or contradict an implicit condition. Keeping the top BM25 passage as an anchor avoids discarding high-recall evidence entirely.
+
+
+\subsection{Output Variants}
+The diagnostic selector can be paired with several output formats. This distinction is important because the evaluation metric rewards different behaviors depending on output length.
+
+\paragraph{Direct.}
+This variant uses the diagnostic-selected passages but asks the generator for a direct short answer. It is the cleanest single-answer version of the method and is the most appropriate variant when a user-facing answer must be returned without an additional verifier.
+
+\paragraph{First candidate.}
+This variant prompts the model to produce a compact answer-candidate list and evaluates only the first generated candidate after post-processing. It often yields the most lexically aligned span, but it can lose exact-match accuracy when the first candidate is an alias, spelling variant, or near miss.
+
+\paragraph{Candidate-set variants.}
+The Candidates variant evaluates the generated candidate list rather than a single answer. The Recall variant preserves both generated candidates and evidence-derived candidates, such as dates and proper nouns extracted from selected passages. These variants are not concise final-answer systems; they estimate whether the diagnostic pipeline surfaces the gold answer somewhere in a candidate set. They are therefore useful for studying answer coverage and for motivating reranking or verification.
+
+Because these variants share the same retrieval setting and diagnostic cache when possible, the ablations mainly isolate output formatting and candidate preservation rather than changes in the underlying evidence pool.
+
+
+
+
+
+
+
+\section{Experimental Setup}
+\paragraph{Data.}
+All main RAG experiments use the full NQ development set of 6,515 examples. The small-model comparisons use the same task structure for pretrained and scratch checkpoints.
+
+\paragraph{Metrics.}
+Accuracy is normalized \subspanem: a prediction is correct if any normalized gold answer appears as a subspan of the normalized prediction. This rewards answer coverage and can favor verbose outputs. ROUGE-1, ROUGE-2, and ROUGE-L \citep{lin2004rouge} measure lexical overlap with the reference answer and penalize long candidate-list outputs.
+
+\paragraph{Fair generation budget.}
+All Llama-based concise RAG systems are evaluated with the same generation budget, $\texttt{max\_new\_tokens}=32$. Passage-filtering baselines and comparable \ours variants use $\texttt{final\_top\_k}=3$, avoiding a smaller or larger output budget than the baselines.
+
+\paragraph{Baselines.}
+The comparison includes five non-proposed systems. The finetuned small RAG baseline uses the implemented GPT-small model. Llama zero-shot RAG prompts Llama-3.2-1B-Instruct with retrieved evidence, while Llama few-shot RAG uses the same BM25 top-5 retrieval with two in-prompt QA examples. BM25FilteredRAG selects passages using only BM25 rank. RelevanceOnlyRAG uses Llama to assign scalar passage relevance, without constraint-wise diagnostics.
+
+\paragraph{Implementation details.}
+The final full-development Llama-based RAG evaluations were run on an NVIDIA H200 GPU. Runtime measurements are only approximate cost indicators because they vary with hardware, batching, and cache state.
+
+
+
+
+\begin{table*}[t]
+\centering
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrrrr}
+\toprule
+Method & Accuracy & ROUGE-1 & ROUGE-2 & ROUGE-L \\
+\midrule
+Finetuned small RAG & 0.0009 & 0.0001 & 0.0000 & 0.0001 \\
+Llama zero-shot RAG & 0.3727 & 0.1268 & 0.0650 & 0.1254 \\
+Llama few-shot RAG & 0.3191 & 0.1912 & 0.1027 & 0.1896 \\
+BM25FilteredRAG & 0.3288 & 0.2231 & 0.1259 & 0.2215 \\
+RelevanceOnlyRAG & 0.3225 & 0.2199 & 0.1215 & 0.2179 \\
+\rowcolor{ourgray}
+\direct & 0.3229 & 0.2333 & 0.1307 & 0.2321 \\
+\rowcolor{ourgray}
+\firstcand & 0.2809 & \textbf{0.3212} & \textbf{0.1846} & \textbf{0.3205} \\
+\rowcolor{ourgray}
+\candidates & 0.3863 & 0.1155 & 0.0472 & 0.1143 \\
+\rowcolor{ourgray}
+\recall & \textbf{0.4562} & 0.0296 & 0.0113 & 0.0289 \\
+\bottomrule
+\end{tabular}
+\caption{Main RAG results on the full NQ development set. The first seven rows evaluate concise or single-answer outputs, while the last two rows evaluate candidate-set outputs for answer coverage.}
+\label{tab:main-results}
+\end{table*}
+
+
+
+
+
+
+
+\section{Results}
+
+
+\subsection{Default Implementation Results}
+
+Figure~\ref{fig:pretraining} shows the GPT-small pretraining progress. Evaluation loss decreases and token accuracy improves throughout pretraining, indicating that the implementation learns a stable language-modeling objective. Table~\ref{tab:pretrain-scratch} then shows the small GPT-style downstream comparison. Pretraining gives small gains for classification and small-model RAG, but all downstream numbers are weak in absolute terms. These results support the decision to focus the proposed RAG extension on the Llama-based setting.
+
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig01_pretraining_progress.pdf}
+  \caption{GPT-small pretraining progress. Evaluation loss decreases during pretraining and saturates near 3.00, while token accuracy reaches approximately 0.449.}
+  \label{fig:pretraining}
+\end{figure}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lcc}
+\toprule
+Task & Pretrained & Scratch \\
+\midrule
+Summarization ROUGE-1 & 0.0009 & 0.0013 \\
+Classification accuracy & 0.0550 & 0.0471 \\
+Small RAG accuracy & 0.0009 & 0.0005 \\
+\bottomrule
+\end{tabular}
+\caption{Downstream comparison with and without GPT-small pretraining.}
+\label{tab:pretrain-scratch}
+\end{table}
+
+\subsection{Main RAG Comparison}
+Table~\ref{tab:main-results} and Figure~\ref{fig:main-rag} present the full-development RAG results under the fair generation budget. The strongest concise \subspanem is obtained by Llama zero-shot RAG (0.3727), which often emits full-sentence answers that contain the gold span. As a secondary prompt control, Llama few-shot RAG with two in-prompt QA examples reaches 0.3191 accuracy and improves ROUGE-L over zero-shot (0.1896 vs. 0.1254), but it does not close the exact-match gap. BM25FilteredRAG reaches 0.3288 accuracy, and RelevanceOnlyRAG reaches 0.3225.
+
+The proposed variants behave differently. Direct reaches 0.3229 accuracy, almost identical to RelevanceOnlyRAG and slightly below BM25FilteredRAG, while improving ROUGE-L over both filtering baselines (0.2321 vs. 0.2215 and 0.2179). First-candidate has lower accuracy (0.2809), but it achieves the highest concise ROUGE-L (0.3205). This indicates that the first candidate is often lexically close to the reference answer, even when it is not always the exact normalized span required by \subspanem.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig03_main_rag_comparison.pdf}
+  \caption{Main RAG comparison under the shared generation budget. Llama zero-shot RAG has the highest subspan exact-match accuracy, the two-shot prompt control improves ROUGE over zero-shot, and First-candidate has the strongest ROUGE among concise outputs.}
+  \label{fig:main-rag}
+\end{figure}
+
+The candidate-set variants show a separate behavior. Candidates reaches 0.3863 accuracy, and Recall reaches 0.4562 accuracy by preserving both generated and evidence-derived candidates. These scores should not be interpreted as clean short-answer performance because the outputs are longer candidate sets. Instead, they show that the diagnostic stage often surfaces the gold answer somewhere, even when the top candidate is not perfectly ranked.
+
+
+
+
+
+
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{9pt}
+\begin{tabular}{lcrrrr}
+\toprule
+Variant & Selected passages & Accuracy & ROUGE-1 & ROUGE-2 & ROUGE-L \\
+\midrule
+\rowcolor{ourgray}
+Direct & 3 & 0.3229 & 0.2333 & 0.1307 & 0.2321 \\
+Direct & 2 & 0.2887 & 0.2222 & 0.1267 & 0.2215 \\
+\addlinespace[2pt]
+\rowcolor{ourgray}
+First candidate & 3 & 0.2809 & 0.3212 & 0.1846 & 0.3205 \\
+First candidate & 2 & 0.2531 & 0.2933 & 0.1643 & 0.2924 \\
+\addlinespace[2pt]
+\rowcolor{ourgray}
+Candidates & 3 & 0.3863 & 0.1155 & 0.0472 & 0.1143 \\
+Candidates & 2 & 0.3437 & 0.1047 & 0.0405 & 0.1037 \\
+\addlinespace[2pt]
+\rowcolor{ourgray}
+Recall & 3 & 0.4562 & 0.0296 & 0.0113 & 0.0289 \\
+Recall & 2 & 0.4370 & 0.0285 & 0.0107 & 0.0278 \\
+Recall (w/o evidence) & 3 & 0.3908 & 0.1088 & 0.0440 & 0.1075 \\
+\bottomrule
+\end{tabular}
+\caption{Output-format and selected-passage controls for \ours. Shaded rows denote the default selected-passage budget, \texttt{final\_top\_k=3}. Direct and First-candidate produce concise answers, Candidates preserves generated answer candidates, and Recall additionally preserves evidence-derived candidates.}
+\label{tab:variants}
+\end{table*}
+
+
+
+
+\subsection{Output-Format Analysis}
+Table~\ref{tab:variants} isolates output-format and selected-passage effects. 
+Reducing the selected-passage budget from three to two lowers performance across the evaluated controls. 
+For Direct, accuracy drops from 0.3229 to 0.2887 and ROUGE-L drops from 0.2321 to 0.2215. 
+For First-candidate, accuracy drops from 0.2809 to 0.2531 and ROUGE-L drops from 0.3205 to 0.2924. 
+The same trend appears for Candidates and Recall, indicating that the diagnostic selector benefits from retaining three passages rather than two.
+
+The evidence-derived suffix is useful only when outputs are interpreted as candidate sets. Removing it from Recall lowers accuracy from 0.4562 to 0.3908, showing that extracted evidence candidates add coverage. Appendix~\ref{app:overlap} provides pairwise exact-match overlap among representative methods.
+
+
+
+
+\subsection{Why Accuracy and ROUGE Diverge}
+The main results are best understood through the difference between the evaluation metrics. The implemented accuracy metric is span-inclusive: if a long prediction contains a normalized gold answer anywhere, it is counted as correct. This benefits verbose outputs. For example, zero-shot Llama can generate full-sentence answers that include the correct span and therefore score well under \subspanem, even when the answer is not a minimal string. The few-shot prompt moves in the opposite direction: its examples improve ROUGE by encouraging more answer-like outputs, but the shorter generations lose some span-inclusive exact-match hits.
+
+ROUGE behaves differently. It rewards lexical overlap with the short gold answer and penalizes extra material. First-candidate often returns a compact answer string, which explains its strong ROUGE. However, the exact-match score can fall when the candidate is a semantically correct spelling variant, an alias, or a nearby date. For example, First-candidate may output ``St. Lawrence River'' while the gold string is ``the Saint Lawrence River''; a direct answer that contains the full spelling can be counted as exact even if it is less concise. Similarly, candidate generation may include the correct answer in a later slot while the first candidate is wrong. This explains why Recall is much higher than First-candidate in accuracy but much lower in ROUGE.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig04_output_tradeoff.pdf}
+  \caption{Trade-off between subspan exact-match accuracy and ROUGE-L across prompt baselines and output formats. Candidate-set outputs increase answer coverage, while First-candidate maximizes lexical alignment among concise outputs.}
+  \label{fig:output-tradeoff}
+\end{figure}
+
+
+\subsection{Robustness to Injected Retrieval Noise}
+
+\begin{table*}[t]
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+Method (HardNegative) & Accuracy & ROUGE-1 & ROUGE-2 & ROUGE-L \\
+\midrule
+BM25FilteredRAG & 0.2881 & 0.2016 & 0.1056 & 0.2002 \\
+RelevanceOnlyRAG & 0.3042 & 0.2139 & 0.1166 & 0.2125 \\
+\rowcolor{ourgray}
+\firstcand & 0.2407 & \textbf{0.2817} & \textbf{0.1534} & \textbf{0.2809} \\
+\rowcolor{ourgray}
+\direct & 0.2870 & 0.2180 & 0.1177 & 0.2170 \\
+\rowcolor{ourgray}
+\recall & \textbf{0.4284} & 0.0283 & 0.0106 & 0.0276 \\
+\bottomrule
+\end{tabular}
+\caption{RAG results under injected lower-ranked BM25 retrieval noise. \ours variants include two concise outputs and the recall-oriented candidate-set output.}
+\label{tab:hard-negative}
+\end{table*}
+
+Table~\ref{tab:hard-negative} evaluates robustness under injected lower-ranked BM25 hits. This is a retrieval-noise stress test rather than a DPR hard-negative evaluation. RelevanceOnlyRAG obtains the highest concise accuracy under noise (0.3042). The Direct variant is close to BM25FilteredRAG in accuracy (0.2870 vs. 0.2881) and has higher ROUGE-L (0.2170 vs. 0.2002). The First-candidate noisy variant has lower accuracy (0.2407) but the strongest ROUGE-L (0.2809). Recall remains high in subspan accuracy (0.4284), showing that candidate coverage persists even when the retrieved set is noisier.
+
+These results reinforce the same trade-off observed in the main setting. Diagnostics help preserve answer alignment and candidate coverage, but they do not guarantee that the first selected answer is the exact span preferred by the metric. A practical system should therefore combine constraint diagnostics with answer-level reranking or verification. Appendix~\ref{app:robustness} provides the corresponding robustness visualization.
+
+
+
+
+
+\section{Analysis}
+\subsection{When Constraint Diagnostics Help}
+Constraint diagnostics help most when a retrieved set contains several plausible entities, dates, or roles and the question requires selecting the one that satisfies a specific relation. Table~\ref{tab:examples} shows representative cases. For a temporal range question about piracy, the filtering baselines focus on a narrower range, while \ours variants recover the full gold range. For a misleading entity question about ``Twinkle, Twinkle, Little Star,'' scalar relevance is drawn toward Mozart, whereas candidate generation surfaces Jane Taylor. For the Super Bowl question, the retrieved set contains multiple football distractors, but diagnostic selection surfaces Denver Broncos. Appendix~\ref{app:diagnostic-labels} provides an aggregate diagnostic-label check, showing that selected passages contain more satisfied labels while rejected passages are dominated by missing checks.
+
+
+
+\subsection{Inference Cost}
+
+Constraint diagnostics add inference overhead because \ours performs question decomposition and passage-level diagnostic labeling before final answer generation. Table~\ref{tab:runtime} reports approximate wall-clock runtimes for the full 6,515-example NQ development evaluation on an NVIDIA H200 GPU. The filtering baselines finish in about 7.4--7.7 minutes, while the diagnostic variants take about 9.7--11.5 minutes depending on the output mode. This shows that the diagnostic stage adds measurable cost, but remains practical for offline evaluation when diagnostics and selected passages are cached.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lr}
+\toprule
+Method & Runtime (min.) \\
+\midrule
+BM25FilteredRAG & 7.4 \\
+RelevanceOnlyRAG & 7.7 \\
+\direct & 9.7 \\
+\ours candidate variants & 11.5 \\
+\bottomrule
+\end{tabular}
+\caption{Approximate wall-clock runtime for the full 6,515-example NQ development evaluation on an NVIDIA H200 GPU. The \ours candidate variants row includes First-candidate, Candidates, and Recall. Runtimes depend on hardware, batching, and cache state.}
+\label{tab:runtime}
+\end{table}
+
+
+
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{p{0.18\textwidth}p{0.21\textwidth}p{0.24\textwidth}p{0.30\textwidth}}
+\toprule
+Output source 
+& \textbf{Q1:} when did piracy hit its apex in the caribbean
+& \textbf{Q2:} who wrote variations on twinkle twinkle little star
+& \textbf{Q3:} who did seattle beat in the super bowl \\
+\midrule
+Gold answer 
+& 1660s to 1730s
+& Jane Taylor
+& Denver Broncos \\
+\midrule
+BM25FilteredRAG
+& 1715--1725
+& Mozart, Twelve Variations on ``Ah! vous dirai-je, maman''
+& the Pittsburgh Steelers\ldots Washington Redskins \ldots \\
+RelevanceOnlyRAG
+& between 1715 and 1725
+& Mozart
+& Denver Title: 2017 Philadelphia Eagles season \ldots \\
+\midrule
+\direct
+& 1660s to 1730s
+& Mozart, Twelve Variations on ``Ah! vous dirai-je, maman'' \ldots
+& Seattle beat the Denver Broncos \ldots \\
+\firstcand
+& 1660s to 1730s
+& Jane Taylor
+& Denver Broncos \\
+\bottomrule
+\end{tabular}
+\caption{Representative qualitative cases from the full development outputs. Long outputs are shortened with ellipses for readability while preserving the relevant answer spans. The examples illustrate three constraint-sensitive patterns: recovering the correct temporal range, separating an author entity from a plausible music distractor, and selecting the correct team from noisy football evidence.}
+\label{tab:examples}
+\end{table*}
+
+
+\subsection{Why the Best Accuracy Variant Is Not the Best Final Answer}
+The highest \subspanem among proposed variants comes from Recall, not from the direct or first-candidate outputs. This is expected: Recall is a candidate-set representation, so it has more opportunities to include the gold span. It is useful when the next stage is a verifier, reranker, or abstention mechanism. It is not a clean final response because its low ROUGE indicates substantial extra material.
+
+For user-facing short answers, Direct is the safest proposed variant because it produces a single answer and remains competitive with passage-filtering baselines. For applications where lexical exactness and concision matter more than span inclusion, First-candidate is attractive because it achieves the strongest ROUGE among concise outputs. For applications that prioritize not missing the gold answer before a downstream verifier, Recall is the appropriate variant.
+
+\subsection{Failure Modes}
+Three failure modes remain. First, the decomposition prompt can produce a generic answer-type check instead of the discriminative relation in the question. Second, passage diagnostics sometimes label partial evidence as sufficient when a passage contains a nearby entity or date. Third, candidate ranking is imperfect: the correct answer may appear in the generated or evidence-derived candidate set but not in the first position. A remaining example from the development outputs is the Fuller House release-date case, where the recall-oriented output contains the gold date but the concise variants select a nearby wrong date. These failures motivate replacing prompted diagnostics or candidate ordering with calibrated answer verification.
+
+\section{Limitations and Future Work}
+The first limitation is metric sensitivity. The provided project accuracy metric is normalized \subspanem, so it rewards outputs that contain the gold span even when they are verbose. This makes the metric useful for measuring answer coverage, but less reliable as a standalone measure of final-answer precision. ROUGE rewards lexical alignment with the short reference answer but can penalize candidate sets that are useful for recall. The method should therefore be evaluated with both concise-answer and candidate-coverage metrics.
+
+The second limitation is inference cost. As shown in Table~\ref{tab:runtime}, \ours requires additional LLM calls for decomposition and passage diagnostics, which add measurable overhead compared with filtering-only baselines. An interactive deployment would need either a cheaper verifier or a trained diagnostic scorer.
+
+The third limitation is the absence of supervised diagnostic calibration. The labels are generated by Llama and can be noisy, and the diagnostic weights in the passage score are fixed rather than learned or adapted per question. A natural next step is to train a lightweight answer verifier or reranker from cached diagnostics and retrieval-noise experiments, so that candidate-set outputs can improve coverage without being used directly as final answers. Another extension is targeted retrieval: when all retrieved passages miss the same constraint, the missing or contradicted checks could be used to formulate a second BM25 query.
+
+
+\section{Conclusion}
+\ours introduces constraint-violation diagnostics for RAG evidence selection on \nq. Under a fair shared generation budget, the method does not simply beat all baselines in concise exact-match accuracy. Instead, it exposes a meaningful trade-off. Direct is competitive with passage-filtering baselines and improves ROUGE, First-candidate yields the strongest concise ROUGE, and Recall shows that constraint-guided candidate generation substantially increases answer-span coverage. Hard-negative experiments show a similar pattern: relevance-only filtering is strongest in noisy exact-match accuracy, while \ours variants preserve lexical alignment or candidate coverage. These results suggest that constraint diagnostics are most valuable as structured evidence-management signals, especially when paired with a downstream answer verifier.
+
+
+
+% \bibliographystyle{acl_natbib}
+\bibliography{references}
+
+\appendix
+
+
+\section{Diagnostic Label Distribution}
+\label{app:diagnostic-labels}
+
+Figure~\ref{fig:diagnostic_label_distribution} compares diagnostic-label shares between selected and rejected passages. Selected passages contain more satisfied checks, while rejected passages are dominated by missing checks. This supports the intended behavior of the selector, although the remaining missing and contradicted labels show that the diagnostic stage is not a perfect support verifier.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figures/diagnostic_label_distribution.pdf}
+\caption{Diagnostic-label distribution for selected and rejected passages.}
+\label{fig:diagnostic_label_distribution}
+\end{figure}
+
+
+
+
+
+\section{Pairwise Exact-Match Overlap}
+\label{app:overlap}
+
+Aggregate scores hide whether methods answer the same questions. Figure~\ref{fig:pairwise} visualizes representative pairwise exact-match overlap patterns. The direct and recall variants are compared with Llama zero-shot, Llama few-shot, BM25, and scalar-relevance baselines. Direct is the main single-answer version of \ours, while Recall represents candidate-set coverage. The additional few-shot rows do not change the qualitative pattern: Direct has a more balanced profile against concise baselines, whereas Recall recovers many additional answer spans that baselines miss.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figures/fig05_pairwise_overlap.pdf}
+\caption{Representative pairwise exact-match overlap, including the two-shot Llama prompt control. The direct variant represents the single-answer setting, while the recall variant represents candidate-set coverage. C-only denotes examples correct only under the \ours variant, and B-only denotes examples correct only under the baseline.}
+\label{fig:pairwise}
+\end{figure}
+
+% \section{Selected-Passage Budget}
+% \label{app:topk}
+
+% To complement the output-format ablation in the main text, Figure~\ref{fig:topk} visualizes the effect of changing the selected-passage budget. The consistent gap between $\texttt{final\_top\_k}=2$ and $\texttt{final\_top\_k}=3$ suggests that the diagnostic selector benefits from retaining one additional evidence passage.
+
+% \begin{figure}[h]
+% \centering
+% \includegraphics[width=\linewidth]{figures/fig07_topk_ablation.pdf}
+% \caption{Effect of the number of selected passages. Increasing the selected-passage budget from two to three improves all evaluated \ours output variants, with the strongest effects on candidate-preserving outputs.}
+% \label{fig:topk}
+% \end{figure}
+
+
+\section{Robustness Visualization}
+\label{app:robustness}
+
+Figure~\ref{fig:hard-negative} visualizes the robustness results from Table~\ref{tab:hard-negative}. Relevance-only filtering has the highest noisy exact-match accuracy, while \ours variants retain stronger ROUGE or candidate coverage.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figures/fig06_hard_negative_robustness.pdf}
+\caption{Robustness to injected lower-ranked BM25 hits.}
+\label{fig:hard-negative}
+\end{figure}
+
+
+
+
+
+
+\end{document}

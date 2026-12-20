@@ -1,0 +1,32 @@
+\section{Conclusion}
+
+Applying motion-guided schedule selection to
+Cosmos Policy reduces denoiser evaluations
+from 224 to 96, yielding a $1.81\times$ speedup
+with a small observed difference in aggregate
+task success.
+
+\revised{
+Our results show that computational efficiency
+depends on both the allocation and placement of
+denoiser evaluations.
+Numerical analysis demonstrates that individual
+predictions can be approximated with fewer calls,
+but prediction accuracy and initial motion
+agreement do not fully characterize planning
+behavior.
+}
+
+During closed-loop execution, small score
+margins are associated with ranking disagreement,
+and individual action replacements can change
+task outcomes in either direction.
+
+\revised{
+These findings motivate evaluating computation
+reduction according to its effects on action
+selection and task execution.
+Future work should investigate whether selective
+computation improves task success at a matched
+computational budget.
+}

@@ -1,0 +1,225 @@
+\section{Approach}
+
+\subsection{Best-of-$N$ planning}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig01-stagewise-schedule}
+\caption{Motion-guided schedule search in RoboCasa.
+(a) One checkpoint generates action proposals, predicts
+their outcomes, and scores them.
+(b) Paired replay measures path deviations relative to
+the full planner's variability.
+(c) Selected denoising schedules.
+Call placements are schematic.}
+\label{fig:method}
+\end{figure*}
+
+We use the released Cosmos Policy checkpoints
+\citep{kim2026cosmos} based on Cosmos-Predict2-2B
+\citep{nvidia2025predict2}, with Wan2.1 visual tokens
+and T5-XXL instruction embeddings
+\citep{wan2025video,raffel2020t5}.
+
+The planner generates $N$ candidate action chunks,
+predicts possible future outcomes for each candidate,
+and executes the action with the highest estimated value.
+In RoboCasa, a single checkpoint performs all three
+stages (Figure~\ref{fig:method}a).
+Each denoiser call operates on the full latent sequence,
+from which the slots corresponding to the current
+prediction target are extracted.
+
+Given an observation and task instruction $o$,
+the sequential planning process is expressed as
+\begin{align}
+ a_i &= \mathcal{D}_{s_A}(o;\epsilon_i), \\
+ f_{ij} &= \mathcal{D}_{s_{F,j}}
+           (o,a_i;\epsilon_{ij}), \\
+ q_{ijk} &= \mathcal{D}_{s_{V,jk}}
+           (o,a_i,f_{ij};\epsilon_{ijk}),
+\end{align}
+where $\mathcal{D}_s$ denotes the generation process
+under denoising schedule $s$, and $\epsilon$ denotes
+the corresponding initial noise.
+Here, $a_i$, $f_{ij}$, and $q_{ijk}$ represent
+an action proposal, a predicted future, and a scalar
+value estimate, respectively.
+
+For each action proposal, we generate three future predictions
+and five scalar value estimates per future. The aggregated score
+is the mean of the values above 0.05 if at least eight of the
+fifteen estimates exceed this threshold, and zero otherwise.
+We express the aggregation and action selection as
+\begin{align}
+ S_i &= G(\{q_{ijk}\}_{j,k}), \\
+ a^* &= a_{\arg\max_i S_i},
+\end{align}
+where $G$ denotes the majority-mean aggregation rule.
+The first proposal among those with the highest score is
+selected in case of a tie.
+
+To isolate the effects of denoising schedule reduction,
+we vary only the number and placement of denoiser evaluations,
+keeping the model weights, sample counts, and action selection
+procedure unchanged.
+
+
+\subsection{Denoising schedule parameterization}
+
+We count one forward evaluation of the denoiser
+as one call.
+
+Each generation process starts at the highest noise
+level of its reference grid.
+A shortened schedule retains this initial level and
+a subset of the remaining noise levels.
+
+The deployed RoboCasa denoiser uses rectified-flow
+preconditioning with the noise parameterization
+$t=\sigma/(1+\sigma)$.
+The corresponding denoising dynamics are described
+in Appendix~\ref{app:sensitivity}.
+
+The deterministic 2AB sampler integrates between
+retained levels and returns the clean estimate at
+the last one \citep{karras2022edm,zhang2023res}.
+A single retained call returns the first clean estimate.
+
+A schedule $s$ specifies a grid $s_A$ for action
+generation, $s_{F,j}$ for future $j$, and $s_{V,jk}$
+for value draw $k$ under that future.
+The same schedule applies to all proposals.
+The call budget per proposal is
+\begin{equation}
+ b(s) = |s_A|
+       + \sum_{j=1}^{3}|s_{F,j}|
+       + \sum_{j=1}^{3}\sum_{k=1}^{5}|s_{V,jk}|.
+\end{equation}
+
+Under the full schedule, the three future draws
+use $(1,3,5)$ calls, and the five value draws per
+future use $(1,1,3,4,5)$ calls.
+With five action calls, each RoboCasa proposal
+requires $5+9+3\cdot14=56$ calls.
+At $N=4$, the full planner uses 224 calls across
+four parallel workers.
+ALOHA uses ten action calls per proposal,
+resulting in 244 calls in total.
+
+
+\subsection{Motion-guided offline calibration}
+
+\paragraph{Paired replay.}
+We pair each replay with a full-schedule run at the
+same observation, matching noise by proposal and
+draw index \citep{glasserman1992crn}.
+
+For Action-only reduction, we compare corresponding
+action proposals before ranking.
+For reductions involving Future or Value, we compare
+the selected actions after ranking.
+This distinction accounts for changes in both the
+generated trajectories and the selection of candidates.
+
+For each comparison $o$, motion deviation is defined as
+\begin{equation}
+ d_o(s) =
+ \frac{1}{T}\sum_{t=1}^{T}
+ \left\|
+ \mathbf{p}_{o,t}^{s}
+ -
+ \mathbf{p}_{o,t}^{\mathrm{full}}
+ \right\|_2,
+\end{equation}
+where $\mathbf{p}_{o,t}^{s}$ and
+$\mathbf{p}_{o,t}^{\mathrm{full}}$ denote the
+end-effector positions under the shortened and
+full schedules, respectively.
+
+On ALOHA, we average the deviation over both wrists.
+
+
+\paragraph{Reference variability.}
+We adapt CliffStop's replay tolerance and stopping
+rule \citep{fan2026cliffstop}.
+
+For each comparison $o$, we estimate the variability
+of the full planner using noise redraws and a refined
+denoising grid with the original noise.
+
+The motion tolerance is defined as
+\begin{equation}
+ \tau_o =
+ \max\left(
+ \bar{d}_o^{\mathrm{redraw}},
+ d_o^{\mathrm{refine}}
+ \right),
+\end{equation}
+where $\bar{d}_o^{\mathrm{redraw}}$ is the mean
+deviation across noise redraws and
+$d_o^{\mathrm{refine}}$ is the deviation under
+the refined grid.
+
+For proposal comparisons, we vary action generation.
+For selected-action comparisons, we keep the full
+proposals fixed and vary prediction and scoring.
+The tolerances are computed once before schedule search.
+
+
+\paragraph{Schedule search.}
+In RoboCasa, we search schedules for individual stages,
+pairs of stages, and all three stages jointly.
+Stages outside the search retain their full grids,
+while each draw within the search can use a different
+grid.
+
+The joint space contains $2^{37}$ schedules,
+but most share intermediate predictions.
+Given a generated action, we compute each future
+variant once and cache its corresponding value
+estimates.
+We recombine these cached predictions to evaluate
+candidate schedules without further model calls
+(Appendix~\ref{app:schedules}).
+
+
+\input{sections/robocasa_table}
+
+
+\paragraph{Budget selection.}
+Each observation contributes $N$ proposal pairs to
+the calibration set $\mathcal C$ for Action-only
+and one selected-action pair otherwise.
+
+At budget $B$ per proposal, the minimum fraction
+of comparisons exceeding their motion tolerance is
+\begin{equation}
+ p_B =
+ \min_{s:\,b(s)=B}
+ \frac{1}{|\mathcal C|}
+ \sum_{o\in\mathcal C}
+ \mathbf{1}\!\left[d_o(s)>\tau_o\right].
+\end{equation}
+
+We break ties by mean deviation.
+
+
+We select the smallest budget $B$ satisfying
+\begin{equation}
+ p_B \leq \alpha,
+ \qquad
+ p_B-p_{B+1}\leq\delta,
+\end{equation}
+with $\alpha=0.10$ and $\delta=0.05$
+(Figure~\ref{fig:method}b).
+The first condition limits motion deviation,
+while the second limits the improvement obtained
+by retaining one additional call per proposal.
+
+For near ties in cached scores, we use the worst
+plausible deviation at $B$ and the best at $B+1$
+(Appendix~\ref{app:schedules}).
+If no budget qualifies, we retain the full grid.
+The selected schedules are verified with the native
+scorer and remain fixed throughout evaluation.

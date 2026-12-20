@@ -58,7 +58,7 @@
 <section id="method" aria-labelledby="method-title">
 <h2 id="method-title">Method</h2>
 <p>UbiClaw profiles the foreground workload alone to set a frame-rate target and establish its CPU, GPU, and memory pressure. During overlap, it responds to frame-rate shortfall by adding delay at token boundaries or lowering the LLM worker’s scheduling priority. It restores throughput as headroom returns. The benchmark records a foreground-only reference, an overlap run, and standalone LLM throughput. Overlap traces mark the lead-in, concurrent inference, and recovery phases.</p>
-<figure><div class="plate"><a href="assets/report.pdf#page=4"><img alt="UbiClaw profiles a foreground workload, then uses measured pressure to control background inference." decoding="async" height="563" loading="lazy" src="assets/control-overview.webp" width="1376"/></a></div><figcaption><em>The controller profiles the app first, then raises or lowers throttling as the foreground workload’s headroom changes.</em></figcaption></figure>
+<figure><div class="plate"><a href="assets/report.pdf#page=4"><img src="assets/control-overview.webp" width="1846" height="533" alt="Foreground-only profiling sets the FPS target and initial QoS. A closed loop monitors the app and updates delay and QoS for background inference." loading="lazy" decoding="async"></a></div><figcaption>The foreground-only lead-in establishes the target. Under overlap, the controller paces decoding, changes priority and releases throttles when headroom returns.</figcaption></figure>
 </section>
 <section id="results" aria-labelledby="results-title">
 <h2 id="results-title">Results</h2>
