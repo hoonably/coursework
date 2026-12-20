@@ -8,4 +8,4 @@ Operating-system concepts and kernel implementation in Pintos.
 | Notes | [Pintos design summaries](pintos_summary/) | Design documents from the kernel projects |
 | Notes | [Midterm summary](midterm_summary.pdf) | Core operating-system concepts |
 | Notes | [Final summary](final_summary.pdf) | Advanced operating-system concepts |
-| Project | [Pintos](https://github.com/hoonably/pintos) | Threads, user programs, virtual memory, and file systems |
+| Project | [Pintos](https://jeonghoonpark.com/pintos/) ([Code](https://github.com/hoonably/pintos)) | Threads, user programs, virtual memory, and file systems |
