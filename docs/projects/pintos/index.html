@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://jeonghoonpark.com/pintos/">
+  <title>Pintos · UNIST</title>
+  <meta name="description" content="Threads, User Programs, Virtual Memory, and File Systems">
+  <link rel="stylesheet" href="../project.css">
+  <script src="../citation.js" defer></script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="frame">
+    <p class="project-name">Pintos</p>
+    <nav aria-label="On this page">
+      <a href="#implementation">Implementation</a>
+      <a href="#design-documents">Design Documents</a>
+      <a href="#citation">Citation</a>
+    </nav>
+  </div>
+</header>
+<main class="frame" id="main">
+  <header class="intro">
+    <h1>Pintos</h1>
+    <p class="subtitle">Threads, User Programs, Virtual Memory, and File Systems</p>
+    <ul class="authors" aria-label="Authors"><li>Jeonghoon Park</li><li>Deokhyeon Kim</li></ul>
+    <div class="actions">
+<a class="action primary" href="https://hoonably.github.io/coursework/pintos-project1-design-document.pdf" title="Project PDF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg>PDF</a>
+<a class="action" href="https://github.com/hoonably/pintos" title="Project source on GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-.95-2.7-.95-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.81.06 1.23.82 1.23.82.71 1.22 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.13 0 0 .67-.21 2.2.82A7.7 7.7 0 0 1 8 3.85c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.13.51.56.82 1.28.82 2.15 0 3.07-1.87 3.74-3.65 3.94.29.25.54.73.54 1.48v2.21c0 .21.14.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>GitHub</a>
+    </div>
+  </header>
+  <section class="highlight" aria-labelledby="highlight-title">
+    <div class="highlight-copy">
+      <h2 id="highlight-title">Four subsystems in a teaching operating system</h2>
+      <p>The CSE311 project extends Stanford Pintos from kernel threads and scheduling through user programs, virtual memory, and persistent files.</p>
+    </div>
+  </section>
+  <div class="article">
+    <section id="implementation" aria-labelledby="implementation-title">
+      <h2 id="implementation-title">Implementation</h2>
+      <ul>
+        <li><strong>Threads.</strong> Scheduling, synchronization, and waking sleeping threads.</li>
+        <li><strong>User programs.</strong> Argument passing, process lifecycle, and the system call interface.</li>
+        <li><strong>Virtual memory.</strong> Track pages and physical frames, handle page faults, and evict pages under memory pressure.</li>
+        <li><strong>File systems.</strong> Extend the on-disk file system with directories and file growth.</li>
+      </ul>
+    </section>
+    <section id="design-documents" aria-labelledby="documents-title">
+      <h2 id="documents-title">Design Documents</h2>
+      <div class="table-scroll" role="region" aria-label="Pintos design documents" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Project</th><th scope="col">Subsystem</th><th scope="col">Design</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1</th><td>Threads</td><td><a href="https://hoonably.github.io/coursework/pintos-project1-design-document.pdf">PDF</a></td></tr>
+            <tr><th scope="row">2-1</th><td>User programs, part 1</td><td><a href="https://hoonably.github.io/coursework/pintos-project2-1-design-document.pdf">PDF</a></td></tr>
+            <tr><th scope="row">2-2</th><td>User programs, part 2</td><td><a href="https://hoonably.github.io/coursework/pintos-project2-2-design-document.pdf">PDF</a></td></tr>
+            <tr><th scope="row">3</th><td>Virtual memory</td><td><a href="https://hoonably.github.io/coursework/pintos-project3-design-document.pdf">PDF</a></td></tr>
+            <tr><th scope="row">4</th><td>File systems</td><td><a href="https://hoonably.github.io/coursework/pintos-project4-design-document.pdf">PDF</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+<section id="citation" aria-labelledby="citation-title">
+<h2 id="citation-title">Citation</h2>
+<div class="citation-box">
+  <div class="citation-toolbar">
+    <span class="citation-format">BibTeX</span>
+    <button class="citation-copy" type="button" hidden>
+      <svg class="copy-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+      <svg class="copy-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+      <span class="copy-label">Copy</span>
+    </button>
+  </div>
+<pre class="bibtex" tabindex="0" aria-label="BibTeX citation"><code>@misc{park2025pintos,
+  title        = {Pintos Project},
+  author       = {Park, Jeonghoon and Kim, Deokhyeon},
+  year         = {2025},
+  howpublished = {UNIST CSE311 course project},
+  url          = {https://jeonghoonpark.com/pintos/}
+}</code></pre>
+  <span class="citation-status" role="status"></span>
+</div>
+</section>
+  </div>
+</main>
+<footer class="frame page-end">
+  <span>Pintos</span>
+  <a href="#top">Back to top ↑</a>
+</footer>
+</body>
+</html>
