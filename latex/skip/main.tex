@@ -1,0 +1,1249 @@
+\documentclass{article}
+
+% if you need to pass options to natbib, use, e.g.:
+%     \PassOptionsToPackage{numbers, compress}{natbib}
+% before loading neurips_2024
+\usepackage{graphicx} 
+
+% ready for submission
+
+\usepackage[final]{neurips_2024}
+
+\makeatletter
+\renewcommand{\@notice}{}
+\makeatother
+
+% to compile a preprint version, e.g., for submission to arXiv, add add the
+% [preprint] option:
+%     \usepackage[preprint]{neurips_2024}
+
+
+% to compile a camera-ready version, add the [final] option, e.g.:
+%     \usepackage[final]{neurips_2024}
+
+
+% to avoid loading the natbib package, add option nonatbib:
+%    \usepackage[nonatbib]{neurips_2024}
+
+
+\usepackage[utf8]{inputenc} % allow utf-8 input
+\usepackage[T1]{fontenc}    % use 8-bit T1 fonts
+\usepackage{url}            % simple URL typesetting
+\usepackage{booktabs}       % professional-quality tables
+\usepackage{amsfonts}       % blackboard math symbols
+\usepackage{nicefrac}       % compact symbols for 1/2, etc.
+\usepackage{microtype}      % microtypography
+\usepackage{xcolor}         % colors
+\usepackage{amsmath} 
+\usepackage{enumitem} 
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage{wrapfig}
+\usepackage{subcaption}
+\setcitestyle{numbers,square}
+
+\usepackage[ruled,vlined]{algorithm2e}
+\usepackage{float}
+\usepackage{amsthm}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\usepackage[colorlinks=true, linkcolor=blue]{hyperref}
+
+
+
+\title{SKiP: SVM weighted by K-Nearest-Neighbors and class Probability for weakening outliers}
+
+
+% The \author macro works with any number of authors. There are two commands
+% used to separate the names and addresses of multiple authors: \And and \AND.
+%
+% Using \And between authors leaves it to LaTeX to determine where to break the
+% lines. Using \AND forces a line break at that point. So, if LaTeX puts 3 of 4
+% authors names on the first line, and the last on the second line, try using
+% \AND instead of \And before the third author name.
+
+
+\author{%
+Jeonghoon Park \quad
+  Kangjun Lee \quad 
+  Jaemin Kim \quad
+  Doyeol Oh\\
+  Department of Computer Science \& Engineering, UNIST \\
+  \texttt{\{hoonably, suri7897, jm611, ohdoyoel\}@unist.ac.kr}
+  \thanks{Code: \url{https://github.com/hoonably/SKiP}. \href{https://jeonghoonpark.com/skip/}{Project page}.}
+  % examples of more authors
+  % \And
+  % Coauthor \\
+  % Affiliation \\
+  % Address \\
+  % \texttt{email} \\
+  % \AND
+  % Coauthor \\
+  % Affiliation \\
+  % Address \\
+  % \texttt{email} \\
+  % \And
+  % Coauthor \\
+  % Affiliation \\
+  % Address \\
+  % \texttt{email} \\
+  % \And
+  % Coauthor \\
+  % Affiliation \\
+  % Address \\
+  % \texttt{email} \\
+}
+
+
+\begin{document}
+
+
+\maketitle
+
+% \begin{abstract}
+% Outliers, categorized into feature and label outliers, significantly degrade SVM performance. We propose three weighted SVM models to address this: \textbf{Prob-SVM}, which utilizes Gaussian-based probabilities to weaken feature outliers, and \textbf{KNN-SVM}, which employs neighbor consistency to suppress label outliers. To jointly handle both noise types and overcome the individual limitations of these models, we propose \textbf{SKiP}. SKiP combines the weighting mechanisms of Prob-SVM $p_i$ and KNN-SVM $n_i$ via a stable additive scheme. Experimental results demonstrate that SKiP achieves superior robustness against both outlier types, maintaining high performance even on non-Gaussian datasets where the Gaussian assumption typically falters.
+% \end{abstract}
+
+\section{Introduction}
+
+Outliers are a major concern in machine learning, as they can significantly degrade model performance. They can be broadly divided into two types: (1) well-labeled samples that lie far from the main data distribution (Feature outliers), and (2) mis-labeled samples caused by incorrect or incomplete labeling (Label outliers). Both types can distort the decision boundary, especially in Support Vector Machines (SVM)~\cite{SVM}, which treat all samples equally in the loss term.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{figure/Outlier1.png}
+    \includegraphics[width=0.35\linewidth]{figure/Outlier2.png}
+    \caption{Two types of outliers: (Left) a correctly labeled sample far from the main distribution (Feature outliers), and (Right) a mislabeled sample near the decision boundary (Label outliers).}
+    \label{fig:Outlier}
+\end{figure}
+
+Traditional soft-SVM minimizes both the margin width and total hinge loss,
+
+
+\begin{equation}
+\min_{w,b} \frac{1}{2}\|w\|^2 + C\sum_i \xi_i,
+\label{eq:soft-svm-baseline}
+\end{equation}
+subject to
+$y_i(w^\top x_i + b) \ge 1 - \xi_i,\qquad \xi_i \ge 0$,
+
+
+but the penalty term \(C \sum_i \xi_i\) does not differentiate between highly reliable samples and noise samples. Consequently, even a small number of outliers can significantly distort the separating hyperplane, as illustrated in Fig.~\ref{fig:Outlier}, where both distant but correctly labeled samples and mislabeled boundary samples affect the decision boundary in undesirable ways.
+
+To make SVM more robust against these two types of errors, we introduce SKiP, SVM weighted by K-Nearest-Neighbors and
+class Probability for weakening outliers. The core idea is to incorporate two complementary reliability measures into the slack penalty: a class-conditional probability \(p_i\) describing how well a sample aligns with the global distribution of its class, and a KNN-based label consistency measure \(n_i\) capturing how well its label agrees with that of its local neighbors. Whereas \(p_i\) is effective for identifying Feature outliers that lie far from the distribution, \(n_i\) provides sensitivity to labeling errors that occur near the margin.
+
+Instead of multiplying these two terms, we adopt a stable additive design and define the sample-dependent penalty coefficient as
+\[
+C_i = C \cdot \frac{p_i + n_i}{2}.
+\]
+
+This formulation encourages the SVM to assign lower influence to samples that are globally unlikely or locally inconsistent, thereby jointly addressing both distributional outliers and mislabeled boundary points. By combining global probability informatn with local label consistency in a balanced manner, SKiP offers a robust and unified extension of soft-SVM capable of mitigating both label and feature outliers effectively.
+
+
+
+\section{Related Work}
+
+There have been several attempts to adapt the constant $C$ in SVMs by assigning sample-dependent weights to the slack penalties. One representative line of work is the Fuzzy SVM (FSVM)~\cite{fuzzy_svm} by Lin Wang, where each sample is assigned a fuzzy membership that reflects its reliability. While FSVM reduces the influence of noisy samples, its membership values are typically determined heuristically or through global distance-based criteria, and thus it does not explicitly incorporate local label consistency.
+
+For another approach, Platt introduced the probability-weighted SVM~\cite{prob_svm}, which modifies the slack coefficient using class-conditional probabilities typically obtained through sigmoid-based probability calibration (e.g., Platt scaling). Such probability estimates, however, rely solely on global probability calibration and do not incorporate information about local label reliability, making them potentially sensitive to miscalibrated outputs.
+
+Cost-sensitive SVM~\cite{cost_sensitive_svm} is also introduced by Masnadi-Shirazi et al.. This line of work reformulates the SVM objective to incorporate class-dependent misclassification costs, enabling the classifier to adjust the decision boundary according to asymmetric error penalties. Such methods are particularly useful in imbalanced or risk-sensitive settings where one type of error is more costly than another. However, cost-sensitive SVMs operate at the class level and do not account for instance-wise reliability. As a result, they are unable to adapt to sample-specific noise or label uncertainty, limiting their effectiveness in scenarios where reliability varies within the same class.
+
+For the KNN-based SVM, Zhang et al. proposed SVM-KNN~\cite{1641014}, which integrates local neighborhood information into the SVM decision function. Their method first applies KNN to identify a sample’s local neighborhood and then uses this local structure to adjust the classification decision, effectively leveraging local class distributions to refine the SVM boundary. The core idea is to combine the global margin-maximizing property of SVM with locally adaptive decision rules derived from KNN. However, the method primarily focuses on modifying the decision rule rather than incorporating neighborhood reliability into the optimization process itself, and thus does not provide instance-specific weighting within the SVM loss formulation.
+
+\section{Method}
+
+Real-world datasets commonly suffer from two types of corruption: 
+\emph{feature outliers}, where samples lie far from the class distribution, 
+and \emph{label outliers}, where samples are assigned incorrect labels. 
+Each type of noise affects the SVM optimization in different ways. 
+To handle these outliers, we proposed three SVM models. The probability-weighted SVM (Prob-SVM) addresses feature outliers by introducing probabilistic term, $p_i$ .
+However, Prob-SVM remains vulnerable to mislabeled samples because it does not consider local label consistency. 
+Conversely, the KNN-based SVM (KNN-SVM) reduces the influence of label outliers by assigning knn-based term, $n_i$.
+but it does not account for feature-level deviations from the class distribution.
+
+To jointly handle both types of noise, we introduce SKiP, which combines probabilistic reliability with KNN-based local consistency, 
+leveraging the complementary strengths of both approaches.
+
+\subsection{Prob-SVM}
+The Naive-SVM minimizes Eq.~\eqref{eq:soft-svm-baseline},
+where all samples are penalized equally, making the model sensitive to outliers.
+To address this, we introduce a class-conditional probability weight
+$p_i = p(y_i)p(x_i \mid y_i)$, which scales each sample’s penalty by its posterior likelihood.
+The modified objective function is:
+\begingroup
+\setlength{\abovedisplayskip}{0pt}
+\setlength{\belowdisplayskip}{0pt}
+\begin{equation}
+\min_{w,b} 
+\frac{1}{2}\|w\|^2 + 
+\sum_i C\, p_i\, \xi_i.
+\label{eq:prob-svm}
+\end{equation}
+\endgroup
+
+Here, inspired by LDA~\cite{LDA}, the class-conditional likelihood $p(x_i \mid y_i)$ is estimated under a Gaussian assumption.
+\begin{equation*}
+p(x_i|y_i) \sim \mathcal{N}(x_i \mid \mu_{y_i}, \Sigma_{y_i}).
+\end{equation*}
+
+However, for categorical features, outliers are unlikely to occur because their values are restricted to a fixed set of categories. Therefore, we set $p_{ij} = p(x_{ij} | y_i) = 1$ for categorical feature. This setting was applied to the Titanic dataset.
+
+
+% Taking the Lagrangian of Eq.~\eqref{eq:prob-svm},
+% we obtain the dual formulation:
+
+% \begin{equation}
+% \max_{\alpha_i} 
+% \sum_i \alpha_i - \frac{1}{2}\sum_{i,j} \alpha_i\alpha_jy_iy_jx_i^\top x_j
+% \label{eq:prob-svm-max}
+% \end{equation}
+
+% subject to $\sum_i \alpha_i y_i = 0, \quad 0 \le \alpha_i \le C\, p_i.$
+
+\subsection{KNN-SVM}
+Although probability-weighted naive SVM improves robustness against feature outliers, it still relies solely on the reliability estimated from the probabilistic model. 
+To additionally handle label outliers, we consider a simple KNN~\cite{KNN}-based variant, 
+\textbf{KNN-SVM}, in which the instance-specific penalty is determined by the KNN consistency term $n_i$. 
+The optimization problem becomes
+\begin{equation}
+\min_{w,b} 
+\frac{1}{2}\|w\|^2 
++ \sum_i C\, n_i \, \xi_i,
+\label{eq:knnsvm}
+\end{equation}
+subject to
+\[
+y_i (w^\top x_i + b) \ge 1 - \xi_i, 
+\qquad 
+\xi_i \ge 0.
+\]
+
+here, 
+\begin{equation*}
+n_i = \frac{1}{K} \sum_{x_k \in \mathcal{N}_K(x_i)} \mathbb{I}(y_k = y_i),
+\end{equation*}
+where $\mathcal{N}_K(x_i)$ denotes the $K$ nearest neighbors of $x_i$, and $\mathbb{I}(\cdot)$ is the indicator function.
+Samples surrounded by inconsistent labels receive lower weights, making the classifier less sensitive to local label outliers.
+
+
+
+\subsection{SKiP}
+To address both feature outliers and label outliers, we propose SKiP, a model that integrates a KNN-based local consistency term with a probability-based reliability term.
+
+\begin{equation}
+\min_{w,b} 
+\frac{1}{2}\|w\|^2 + 
+\sum_i C\, (\frac{p_i + n_i}{2}) \xi_i
+\label{eq:SKiP}
+\end{equation}
+subject to $y_i(w^\top x_i + b) \ge 1 - \xi_i, 
+\quad \xi_i \ge 0,$
+\
+
+where $p_i$ represents the class-conditional probability weight, and $n_i$ is the KNN-based label consistency term.
+
+
+The motivation of adopting an additive combination of $p_i$ and  rather than a multiplicative form is to enhance robustness against unreliable reliability estimates. Since 
+$p_i$ and $n_i$ each capture different aspects of samples, an inaccurate assumption in either term can adversely affect the final weight. If the two were multiplied, such errors would be amplified and could lead to excessive down-weighting of samples. By using an additive formulation, the two measures can complement each other, preventing performance degradation caused by noise in only one of them and yielding a more stable and reliable weighting scheme. 
+
+To further support this design choice, we provide additional experiments in the Appendix~\ref{app:appendix_c}
+that compare alternative strategies for combining $p_i$ and $n_i$. 
+Specifically, we examine both additive and multiplicative formulations. 
+Also, we examined rescaled $p_i$ and $n_i$ using min--max normalization 
+to the range $[0,1]$ before aggregation.
+
+% This term $n_i$ measures label consistency, assigning lower weights to samples with inconsistent neighboring labels.
+
+% Taking the Lagrangian of Eq.~\eqref{eq:SKiP},
+% we obtain the dual formulation:
+% \begin{equation}
+% \max_{\alpha_i} 
+% \sum_i \alpha_i 
+% - \frac{1}{2}\sum_{i,j} \alpha_i \alpha_j y_i y_j x_i^\top x_j,
+% \label{eq:skip-dual}
+% \end{equation}
+% subject to $\sum_i \alpha_i y_i = 0, 
+% \quad 0 \le \alpha_i \le C\, (\frac{p_i + n_i}{2}).$
+
+% \section{Datasets}
+
+% \paragraph{Overview.} 
+% To evaluate the robustness and generalization performance of the SKiP algorithm, we employ two benchmark datasets: \textbf{Wine} and \textbf{Titanic}.
+% These datasets were selected to validate the algorithm’s Gaussian assumption and to systematically examine its behavior under different outlier conditions.
+
+% \paragraph{Wine.} 
+
+% The Wine dataset~\footnote{\url{https://www.kaggle.com/datasets/tawfikelmetwally/wine-dataset}}(~\cite{Aeberhard1994}) contains chemical analysis results of wines grown in the same region of Italy but derived from three different cultivars.
+% Each feature represents a continuous numeric measurement, and the overall distribution of features within each class approximately follows a multivariate Gaussian distribution. : Task Type: 3-class classification of wine; Number of Samples: 178; Number of Features: 13 continuous attributes;
+
+
+% \paragraph{Titanic.}
+% The Titanic dataset~\footnote{\url{https://www.kaggle.com/competitions/titanic/data}}(~\cite{Dawson1995}) consists of demographic and ticket information of passengers aboard the Titanic.
+% Unlike Wine, its features are heterogeneous—a mixture of numerical and categorical variables—and therefore do not follow a Gaussian distribution. : Task Type: Binary classification (Survived vs. Not); Number of Samples: 891; Number of Features: 5 continuous and ordinal attributes and 5 categorical attributes;
+
+
+% \paragraph{Motivation for Dataset Selection.}
+% We selected these two datasets for the following reasons:
+% \begin{enumerate}
+% \item Validation of Gaussian Assumption
+
+% The core of SKiP lies in the probability weighting term $p_i = p(y_i)\, p(x_i \mid y_i)$, where $p(x_i \mid y_i)$ is assumed to follow a Gaussian distribution.
+% By comparing a Gaussian-like dataset (Wine) with a non-Gaussian dataset (Titanic), we aim to empirically analyze the validity and limitations of this assumption in real-world data.
+
+% \item Controlled Outlier Injection
+
+% Both datasets contain relatively few intrinsic outliers, which allows for a controlled experimental setting.
+% Since the SKiP model is explicitly designed to weaken the impact of outliers, we artificially introduce outliers in a proportion-controlled manner (0\%, 5\%, and 10\%), ensuring a fair evaluation of robustness.
+
+% \end{enumerate}
+
+% \paragraph{Outlier Injection Strategy.}
+% To systematically analyze the effect of different outlier types described in Background, we synthetically generate two categories of outliers:
+
+% \begin{enumerate}
+% \item Distant Outliers
+
+% A well-labeled sample located far from the class centroid is defined as \textbf{distant outlier}. Formally, for each class $y$, we calculate the class mean vector $\mu_y$ and covariance matrix $\Sigma_y$. Then, we adds new points $x'$ that satisfy:
+
+% \begin{equation*}
+% (x'-\mu_y)^\top\Sigma^{-1}_y(x'-\mu_y)>\tau,
+% \end{equation*}
+
+% where $\tau$ is a Mahalanobis distance threshold corresponding to a high quantile (e.g., 99th percentile).
+% These samples retain the same label $y$ but lie far from the typical data distribution, thereby acting as distant, well-labeled outliers.
+
+% \item Mislabeled Samples
+
+% A mis-labeled outlier occurs when a sample’s true class label is incorrectly assigned.
+% To simulate this, we randomly flip the labels of a small proportion (e.g., 5\% or 10\%) of the dataset.
+% This introduces label outlier near the decision boundary, directly testing SKiP’s ability to handle label inconsistency.
+
+% \end{enumerate}
+
+\section{Experiments}
+
+\subsection{Datasets}
+
+In this experiment, we use three base datasets: the Wine~\cite{Aeberhard1994}, Iris~\cite{LDA}, and Titanic datasets~\cite{Titanic}. 
+The motivation for selecting these datasets is as follows: two of them (Wine, and Iris) exhibit moderately Gaussian-like feature distributions, 
+whereas the Titanic dataset does not follow a Gaussian distribution and additionally contains categorical features. 
+
+In addition, computing the probabilistic term in our model requires estimating class means and variances for all features, 
+which incurs a computational cost proportional to the number of features. 
+Since the training complexity of a linear SVM scales as $O(nd)$, where $n$ is the number of samples and $d$ is the feature dimension, 
+reducing the dimensionality is beneficial for both probability estimation and SVM optimization. 
+Therefore, to obtain a consistent and efficient low-dimensional representation across datasets, 
+we apply Principal Component Analysis (PCA) and retain components that explain 95\% of the total variance. 
+With these preprocessing steps and dataset configurations, we obtain a total of eight datasets used in our experiments.
+
+\subsection{Noise Injection}
+
+To systematically define noise within the data, we utilized the Mahalanobis distance relative to the normal distribution of each cluster. Specifically, we investigated the robustness of the SVM by introducing noise where $k\%$ of the original dataset is created to cross the decision boundary. We employed an arbitrary classifier, denoted as the \texttt{base\_model}, to establish this decision boundary.
+
+Consequently, we defined \textbf{Feature outliers} as data points that satisfy two simultaneous conditions:
+\begin{enumerate}
+    \item The point's Mahalanobis distance exceeds the $99^{th}$ ($=\tau$) percentile of the cluster's distribution.
+    \item The point crosses the decision boundary of the \texttt{base\_model}.
+\end{enumerate}
+This definition ensures that the injected noise represents statistically significant outliers that also disrupt the classification boundary.
+
+Initially, we attempted to generate outliers using a naive rejection sampling strategy, where candidate points were iteratively generated and retained only if they exceeded the distance threshold. However, this approach proved computationally prohibitive due to the low acceptance probability of valid noise samples. 
+
+To mitigate this high computational cost, we introduced a \textbf{Cholesky-decomposed outlier injection} method. Unlike the iterative approach, this method directly constructs samples satisfying the distributional constraints, resulting in an approximate 100 times ($=\frac{1}{1-\tau}$) speedup. Detailed implementation and mathematical derivations are provided in Appendix~\ref{app:appendix_a}.
+
+For \textbf{Label outliers}, we aimed to simulate label contamination within the dataset. To generate this noise, we randomly sampled $k\%$ subset of existing data points and flipped their class labels. Subsequently, we applied slight perturbations to these feature vectors to introduce marginal spatial deviations from the original instances.
+
+
+\subsection{Experiments}
+
+To evaluate the effectiveness of the proposed method, we conduct comparative experiments using four SVM variants: 
+(1) the baseline naive SVM, 
+(2) the probability-weighted SVM, 
+(3) the KNN-weighted SVM, and
+(4) the proposed SKiP model, which incorporates both probabilistic and KNN-based weighting schemes.
+
+We conducted experiments on three datasets (Iris, Wine, Titanic) with PCA, injecting noise levels ranging from 0\% to 20\% into both the labels and the feature space to simulate label corruption and feature outliers. Model performance was assessed by comparing the classification accuracy under these varying noise conditions. For all models, the regularization parameter $C$ was selected from $\{0.1, 1, 10, 100, 1000, 10000\}$. For $k$-based methods such as KNN-SVM and SKiP-SVM, we additionally tuned $k \in \{3, 5, 7, 10, 15\}$. Among all configurations, we report the performance achieved with the best-performing hyperparameter setting.
+
+All experiments were conducted on a single server equipped with 2~$\times$~AMD EPYC~9354 CPUs (32~cores / 64~threads each; 64~cores / 128~threads in total). 
+With parallel computing enabled, the full experimental pipeline required approximately two hours to complete.
+
+
+\subsection{SVM Evaluation at Gaussian distribution (Iris, Wine Dataset)}
+
+\begin{table}[h]
+  \centering
+  \caption{Classification accuracy under label and feature outliers on Iris and Wine datasets.}
+  \label{tab:table1}
+  \begin{tabular}{lcccccc}
+\toprule
+\multirow{2.5}{*}{Dataset} 
+  & \multicolumn{2}{c}{Outlier (\%)} 
+  & \multicolumn{4}{c}{Accuracy (\%)} \\
+\cmidrule(lr){2-3} \cmidrule(l){4-7}
+  & Label & Feature 
+  & Naive-SVM & Prob-SVM & KNN-SVM & SKiP \\
+\midrule
+
+% ------------------ Iris ---------------------
+\multirow{10}{*}{Iris}
+  & \multirow{3}{*}{0} 
+    & 0  & 86.7 & 86.7 & 90.0 & \textbf{93.3} \\
+  &   & 10 & \textbf{87.9} & 75.8 & 81.8 & 84.8 \\
+  &   & 20 & 80.6 & 86.1 & \textbf{91.7} & 88.9 \\
+\cmidrule(l){2-7}
+  & \multirow{3}{*}{10} 
+    & 0  & 80.0 & 80.0 & \textbf{83.3} & \textbf{83.3} \\
+  &   & 10 & 78.8 & 69.7 & 81.8 & \textbf{87.9} \\
+  &   & 20 & 75.0 & 66.7 & 81.8 & \textbf{83.3} \\
+\cmidrule(l){2-7}
+  & \multirow{3}{*}{20} 
+    & 0  & 63.3 & \textbf{70.0} & \textbf{70.0} & \textbf{70.0} \\
+  &   & 10 & 69.7 & 66.7 & 72.7 & \textbf{75.0} \\
+  &   & 20 & 63.9 & 66.7 & 72.7 & \textbf{75.0} \\
+
+\midrule
+
+% ------------------ Wine ---------------------
+\multirow{10}{*}{Wine}
+  & \multirow{3}{*}{0} 
+    & 0  & \textbf{100.0} & \textbf{100.0} & \textbf{100.0} & \textbf{100.0} \\
+  &   & 10 & \textbf{97.4} & 89.7 & 94.9 & \textbf{97.4} \\
+  &   & 20 & \textbf{93.0} & 88.4 & 90.7 & \textbf{93.0} \\
+\cmidrule(l){2-7}
+  & \multirow{3}{*}{10} 
+    & 0  & 83.3 & 83.3 & \textbf{86.1} & 83.3 \\
+  &   & 10 & 92.3 & 84.6 & 86.0 & \textbf{94.9} \\
+  &   & 20 & \textbf{93.0} & 86.0 & 89.7 & \textbf{93.0} \\
+\cmidrule(l){2-7}
+  & \multirow{3}{*}{20} 
+    & 0  & 83.3 & 80.6 & \textbf{86.1} & \textbf{86.1} \\
+  &   & 10 & \textbf{79.5} & 70.5 & 74.4 & \textbf{79.5} \\
+  &   & 20 & \textbf{74.4} & 72.1 & 72.1 & \textbf{74.4} \\
+
+
+\bottomrule
+  \end{tabular}
+\end{table}
+
+
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.8\linewidth]{figure/iris_wine_pca_difference.pdf}
+    \caption{Accuracy difference (SKiP $-$ Naive-SVM) under varying label and feature outlier levels on the \textit{Iris } (left) and \textit{Wine } (right) datasets.}
+    \label{fig:figure2}
+\end{figure}
+
+As shown in Table~\ref{tab:table1}, for both the Iris and Wine datasets, our SKiP model achieves the best performance across nearly all outlier configurations. Furthermore, as illustrated in Fig.~\ref{fig:figure2}, the SKiP model consistently outperforms the naive SVM across almost all batches.
+
+In contrast to the naive SVM, both KNN-SVM and the SKiP variants exhibit a much smaller degradation in accuracy as noise levels increase. Although Prob-SVM often shows competitive performance, it suffers from sharp drops at certain noise combinations. This vulnerability, however, is largely dismissed in SKiP, since our formulation uses an additive weighting scheme rather than the multiplicative form used in Prob-SVM. As a result, SKiP is less sensitive to the cases where Prob-SVM experiences substantial performance loss.
+
+Furthermore, in several regions---for example, the $(10\%, 10\%)$ noise setting in the Iris dataset---both KNN-SVM and Prob-SVM show noticeable degradation, yet SKiP still achieves comparatively higher accuracy. This improvement arises from the fact that SKiP integrates the two complementary weights (local decision reliability and instance similarity) through addition, allowing it to retain robustness even when one of the individual components becomes unreliable. In such cases, the two weighting terms effectively compensate for each other, producing a synergistic effect that leads to more stable and resilient predictions under noise.
+
+
+\subsection{SVM Evaluation at Non-Gaussian distribution (Titanic Dataset)}
+
+\begin{table}[h]
+  \centering
+  \caption{Classification accuracy under label and feature outliers on Titanic datasets.}
+  \label{tab:table2}
+  \begin{tabular}{lcccccc}
+\toprule
+\multirow{2.5}{*}{Dataset} 
+  & \multicolumn{2}{c}{Outlier (\%)} 
+  & \multicolumn{4}{c}{Accuracy (\%)} \\
+\cmidrule(lr){2-3} \cmidrule(l){4-7}
+  & Label & Feature 
+  & Naive-SVM & Prob-SVM & KNN-SVM & SKiP \\
+\midrule
+
+% ------------------ TITANIC ---------------------
+\multirow{10}{*}{Titanic}
+  & \multirow{3}{*}{0} 
+    & 0  & 77.7 & 77.7 & 79.3 & \textbf{79.9} \\
+  &   & 10 & 74.0 & 73.5 & \textbf{74.5} & \textbf{74.5} \\
+  &   & 20 & 72.9 & 72.0 & 72.9 & \textbf{73.4} \\
+\cmidrule(l){2-7}
+  & \multirow{3}{*}{10} 
+    & 0  & 72.1 & 72.1 & 72.6 & \textbf{73.2} \\
+  &   & 10 & \textbf{68.4} & 63.8 & \textbf{68.4} & \textbf{68.4} \\
+  &   & 20 & 59.8 & 57.5 & \textbf{67.8} & \textbf{67.8} \\
+\cmidrule(l){2-7}
+  & \multirow{3}{*}{20} 
+    & 0  & 65.9 & 65.9 & \textbf{69.3} & 68.2 \\
+  &   & 10 & 63.8 & 60.7 & \textbf{65.8} & 64.8 \\
+  &   & 20 & 55.1 & 55.1 & \textbf{66.4} & \textbf{66.4} \\
+
+\bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{wrapfigure}{r}{0.4\linewidth}
+    \vspace{-0.3cm}
+    \centering
+    \includegraphics[width=\linewidth]{figure/titanic_pca_difference.pdf}
+    \caption{Accuracy difference (SKiP $-$ Naive-SVM) under varying label and feature outlier levels on the \textit{titanic}.}
+    \label{fig:figure3}
+    \vspace{-0.3cm}
+\end{wrapfigure}
+
+% \begin{figure}[h]
+%     \centering
+%     \includegraphics[width=0.5\linewidth]{figure/titanic_pca_difference.pdf}
+%     \caption{Accuracy difference (SKiP $-$ Naive-SVM) under varying label and feature outlier levels on the \textit{titanic}.}
+%     \label{fig:figure3}
+% \end{figure}
+
+Interestingly, as shown in Table~\ref{tab:table2}, despite the fact that the Titanic dataset deviates substantially from a Gaussian distribution, SKiP still exhibits stable and competitive performance. In contrast, Prob-SVM---whose probabilistic weighting scheme implicitly relies on Gaussian-like assumptions---shows notable degradation on this non-Gaussian dataset, particularly due to the presence of categorical features. One might therefore expect SKiP to inherit similar limitations, given that it incorporates the probabilistic reliability term from Prob-SVM. However, SKiP’s formulation is further reinforced by the KNN-based similarity component, which performs reliably on this dataset.
+
+The robustness of SKiP becomes even more evident when examining the accuracy differences in Fig.~\ref{fig:figure3}. Across a wide range of label–feature noise combinations, SKiP consistently outperforms the naive SVM, often by a substantial margin—particularly in high-noise scenarios such as the $(20\%, 20\%)$ setting. These improvements demonstrate that the two weighting mechanisms in SKiP operate in a complementary manner, enabling the model to maintain strong predictive accuracy despite significant distributional mismatch.
+
+\subsection{Stochastic Gradient Descent-based SKiP}
+\label{subsec:sgdskip}
+Standard soft-margin SVMs inherently struggle with large-scale datasets due to their high computational complexity. To address this issue, Shalev-Shwartz et al. introduced a stochastic gradient-based(SGD) optimization algorithm for training SVMs called Pegasos~\cite{pegasos}. 
+
+Motivated by this, we conduct additional experiment to investigate whether the SKiP weighting mechanism can maintain its robustness and efficacy when integrated into this SGD framework for large-scale tasks. 
+
+Consistent with our previous experiments, we compared four SVM variants on the CIFAR-10 dataset~\cite{cifar10}. In this experiment, due to the prohibitive computational cost of KNN on large-scale datasets, we adopted Approximate Nearest Neighbors (ANN). Consequently, the KNNSVM-SGD model was replaced by the ANNSVM-SGD model. The detailed mathematical formulations and experimental configurations are provided in Appendix~\ref{app:skip_sgd_method}.
+
+\begin{table}[h]
+  \centering
+  \small
+  \caption{Classification accuracy under label and feature outliers on CIFAR-10 dataset.}
+  \label{tab:table_cifar10_gd}
+  \begin{tabular}{lcccccc}
+\toprule
+\multirow{2.5}{*}{Dataset} 
+  & \multicolumn{2}{c}{Outlier (\%)} 
+  & \multicolumn{4}{c}{Accuracy (\%)} \\
+\cmidrule(lr){2-3} \cmidrule(l){4-7}
+  & Label & Feature 
+  & NaiveSVM-SGD & ProbSVM-SGD & ANNSVM-SGD & SKiP-SGD \\
+\midrule
+
+% ------------------ CIFAR-10 ---------------------
+\multirow{10}{*}{CIFAR-10}
+  & \multirow{3}{*}{0} 
+    & 0  & 36.7 & 36.7 & 33.9 & \textbf{37.6} \\
+  &   & 10 & 36.7 & 36.6 & 33.6 & \textbf{37.2} \\
+  &   & 20 & 36.0 & 36.0 & 33.4 & \textbf{37.1} \\
+\cmidrule(l){2-7}
+  & \multirow{3}{*}{10} 
+    & 0  & 36.2 & 36.7 & 34.0 & \textbf{37.4} \\
+  &   & 10 & 36.8 & 37.1 & 34.6 & \textbf{37.6} \\
+  &   & 20 & 36.7 & 36.9 & 34.0 & \textbf{37.9} \\
+\cmidrule(l){2-7}
+  & \multirow{3}{*}{20} 
+    & 0  & 36.9 & 37.1 & 34.2 & \textbf{37.2} \\
+  &   & 10 & 36.2 & 36.7 & 35.0 & \textbf{37.5} \\
+  &   & 20 & 36.5 & 36.8 & 34.8 & \textbf{37.7} \\
+
+\bottomrule
+  \end{tabular}
+\end{table}
+
+As illustrated in Table~\ref{tab:table_cifar10_gd}, while the ANNSVM-SGD model suffers from significant performance degradation, the SKiP-SGD model demonstrates superior classification accuracy across all combinations of label and feature outliers on the CIFAR-10 dataset. A detailed analysis of why SKiP succeeds while ANNSVM-SGD fails on CIFAR-10 dataset is provided in Appendix~\ref{app:whyannsvm}. Furthermore, SKiP maintains a clear and consistent performance advantage over the Naive SVM-SGD. In conclusion, this confirms that SKiP can be successfully scaled to large-scale datasets via the SGD approach without losing its inherent robustness against noise.
+
+
+
+
+% \subsection{Support Vector Analysis}
+
+% \begin{figure}[h]
+%     \centering
+%     \includegraphics[width=1\linewidth]{figure/support_vector_comparison.pdf}
+%     \caption{Comparison of the number of Support Vectors (SVs) across varying noise levels on Iris and Titanic datasets.}
+%     \label{fig:sv_comparison}
+% \end{figure}
+
+% We analyzed the model complexity and robustness by monitoring the number of Support Vectors (SVs) utilized by each algorithm under varying noise injection levels (0\% to 20\%). As illustrated in Figure \ref{fig:sv_comparison}, a clear divergence in behavior is observed between NaiveSVM and the proposed SKiP method.
+
+% \textbf{Sensitivity to Noise in NaiveSVM}
+% For the NaiveSVM, the number of SVs increases strictly monotonically and rapidly as the outlier level rises. For instance, in the Breast Cancer dataset, the SV count surges from 194 (at 0\%) to 1006 (at 20\% feature/label noise). This phenomenon indicates that NaiveSVM attempts to fit the injected \textit{Feature Outliers} (which cross the decision boundary) and \textit{Label Outliers} by incorporating them as support vectors. Consequently, the standard SVM decision boundary becomes increasingly complex and convoluted to accommodate these anomalies, leading to overfitting on the noise.
+
+% \textbf{Sparsity and Robustness of SKiP}
+% In contrast, the SKiP algorithm exhibits a significantly slower rate of growth in SV usage. Under the most severe noise condition (20\%/20\%), SKiP utilizes approximately 23\% fewer SVs (774 vs. 1006) in the Breast Cancer dataset and 10\% fewer SVs (1288 vs. 1436) in the Titanic dataset compared to NaiveSVM. 
+
+% This reduction suggests that SKiP effectively identifies and down-weights the influence of the injected outliers. Instead of adjusting the decision boundary to classify these "hard" noise samples correctly—which would require designating them as SVs—SKiP treats them as probabilistic anomalies. By maintaining a sparser set of support vectors, SKiP preserves a simpler, more generalized decision boundary, thereby achieving greater robustness against data contamination and reducing the computational cost during the inference phase.
+
+
+\section{Conclusion}
+In this work, we introduced SKiP, a weighted SVM framework that integrates a probabilistic reliability term with a KNN-based local consistency measure to jointly address feature outliers and label corruption. Across Gaussian and non-Gaussian datasets, SKiP achieved consistently stable performance compared to Naive-SVM, Prob-SVM, and KNN-SVM, demonstrating the advantages of its additive weighting design. Also, further analysis of support vector structures detailed in Appendix~\ref{app:supportvector}. showed that SKiP forms a balanced decision boundary without excessive sparsity or instability. Moreover, our experiments demonstrated that the SGD-based implementation of SKiP also yields meaningful performance improvements on large-scale datasets. Overall, SKiP provides a practical and robust extension of soft-margin SVM under diverse noise conditions.
+
+
+\paragraph{Limitations}
+
+Although SKiP demonstrates improved robustness across diverse noise conditions, several limitations remain. 
+
+First, the probabilistic component of SKiP is derived under a Gaussian assumption when estimating class-conditional likelihoods. Consequently, in datasets that deviate significantly from Gaussian behavior or contain substantial categorical structure, the reliability estimates may become less informative. While the additive integration with the KNN-based term alleviates this issue, SKiP still inherits a degree of sensitivity from its probabilistic foundation. 
+
+Second, the use of KNN-based (ANN-based) local similarity requires additional neighborhood computations during training. This process increases the overall computational burden compared to standard soft-margin SVM. 
+
+Nevertheless, despite these limitations, the design of SKiP allows it to retain strong robustness under label corruption and feature perturbations. This dual-weight structure enables SKiP to outperform conventional SVM variants in noisy or irregular settings, highlighting its effectiveness as a practical and resilient extension of soft-margin SVM.
+
+
+
+
+
+% \paragraph{Future work}
+
+%  Shalev-Shwartz et al. introduced a stochastic gradient--based optimization algorithm for training SVMs called \textbf{Pegasos}~\cite{pegasos} . 
+% At each iteration $t$, Pegasos selects a training sample $(x_t, y_t)$ and performs a stochastic subgradient update with learning rate $\eta_t = 1/(\lambda t)$:
+% \begin{equation*}
+%     w_{t+1} =
+%     \begin{cases}
+%         (1 - \eta_t \lambda)\, w_t + \eta_t\, y_t\, x_t, & 
+%         \text{if } y_t (w_t^\top x_t) < 1, \\[4pt]
+%         (1 - \eta_t \lambda)\, w_t, & \text{otherwise}.
+%     \end{cases}
+% \end{equation*}
+
+% A promising extension is to integrate our SKiP weighting mechanism into the Pegasos framework.  
+% Let $p_t$ denote the probabilistic reliability weight (as in Prob-SVM) and $n_t$ denote the KNN-based similarity weight.  
+% SKiP combines these two components additively, so we define
+% \begin{equation*}
+%     \alpha_t = \frac{p_t + n_t}{2}.
+% \end{equation*}
+% By incorporating $\alpha_t$ into the update, the Pegasos step becomes
+% \begin{equation*}
+%     w_{t+1} =
+%     \begin{cases}
+%         (1 - \eta_t \lambda)\, w_t + \eta_t\, \alpha_t\, y_t\, x_t, &
+%         \text{if } y_t (w_t^\top x_t) < 1, \\[4pt]
+%         (1 - \eta_t \lambda)\, w_t, & \text{otherwise}.
+%     \end{cases}
+% \end{equation*}
+
+% This modification allows SKiP to be trained using gradient-based updates while keeping its dual weighting structure. Since Pegasos enables fast and efficient training even on large-scale datasets, integrating the reliability and similarity terms into the Pegasos update can produce a more fast trainable version of SKiP on large-scale datasets. We believe this direction offers a promising path for future work.
+
+% Furthermore, the computational overhead introduced by the KNN-based similarity term suggests another promising direction for future improvement. Incorporating approximate nearest neighbor (ANN) search algorithms, such as HNSW~\cite{HSWP}, could substantially accelerate neighborhood queries while preserving high-quality locality information. Exploring ANN-based formulations may therefore enhance the scalability of SKiP, particularly in high-dimensional or large-scale settings.
+
+
+
+\newpage 
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+
+\newpage
+\appendix
+
+\section*{Appendix}
+
+\section{Cholesky-decomposed outlier injection} \label{app:appendix_a}
+
+\begin{algorithm}[H]
+  \caption{Generation of Feature Outliers.}
+  \label{alg:type1_outliers}
+  \DontPrintSemicolon
+  \KwIn{Training data $(X_{\text{train}}, y_{\text{train}})$; feature–noise rate $k$}
+  \KwOut{Augmented dataset $(\tilde X, \tilde y)$}
+  \BlankLine
+
+  Estimate, for each class $c$, the mean $\mu_c$ and covariance matrix $\Sigma_c$.\;
+  For each class $c$, compute a Cholesky factor $\Sigma_c = L_c L_c^\top$.\;
+
+  $N_{\text{noise}} \leftarrow k \cdot |X|$\;
+
+\For{$i=1$ \KwTo $N_{\text{noise}}$}{
+      Select a class $c$ uniformly at random.\;
+      Sample latent vector $z \sim \mathcal{N}(0, I_d)$.\;
+      Sample excess distance $E \sim \text{Exp}(2/\tau_c)$.\;
+      Compute target squared distance $\gamma^2 \leftarrow \tau_c + E$.\;
+      Calculate scaling factor $\alpha \leftarrow \sqrt{\frac{\gamma^2}{\|z\|_2^2}}$.\;
+      Construct outlying point $x_{\text{new}} \leftarrow \mu_c + L_c (\alpha \cdot z)$.\;
+      (if it crosses decision boundary)
+      Append $(x_{\text{new}}, c)$ to $(\tilde X, \tilde y)$.\;
+ }
+
+  \Return{$(\tilde X, \tilde y)$}\;
+\end{algorithm}
+
+Here, we use the decision boundary produced by the scikit-learn SVM implementation as our baseline.
+
+The primary motivation for this transformation is to enable precise and efficient control over the outlier generation process. In the original feature space, directly modifying $x$ to satisfy a specific Mahalanobis distance is non-trivial due to the covariance structure. However, the proposed transformation maps the complex Mahalanobis distance to the simple Euclidean norm in the latent space ($\|z\|^2$). This equivalence allows us to generate a random seed $z$, deterministically scale its magnitude to meet the outlier threshold, and transform it back to $x$, thereby guaranteeing the desired distance without iterative checking.
+
+For the validity of the proposed noise injection algorithm, we must demonstrate that if a latent vector $z$ is sampled from a standard normal distribution $\mathcal{N}(0, I)$, the transformation $x = \mu + Lz$ yields a random vector $x$ that strictly follows the target distribution $\mathcal{N}(\mu, \Sigma)$.
+
+Formally, we proved the following theorem:
+\\
+
+\begin{theorem}
+Let $\Sigma \in \mathbb{R}^{d \times d}$ be a positive definite covariance matrix with Cholesky decomposition 
+$\Sigma = LL^T$, where $L \in \mathbb{R}^{d \times d}$ is a lower triangular matrix. 
+If $z \in \mathbb{R}^{d}$ is a random vector following a standard normal distribution, 
+$z \sim \mathcal{N}(0, I_d)$ where $I_d \in \mathbb{R}^{d \times d}$ is the identity matrix, 
+and we define $x = \mu + Lz$ with $\mu \in \mathbb{R}^{d}$, 
+then $x \in \mathbb{R}^{d}$ follows a multivariate normal distribution $\mathcal{N}(\mu, \Sigma)$.
+\label{thm1}
+\end{theorem}
+
+\begin{proof}
+Let the probability density function (PDF) of the $d$-dimensional standard normal vector $z$ be given by:
+\[
+f_z(z) = \frac{1}{(2\pi)^{d/2}} \exp\left(-\frac{1}{2} z^T z\right)
+\]
+We define the affine transformation $x = \mu + Lz$. Since $\Sigma$ is positive definite, $L$ is invertible. Thus, we can express $z$ as a function of $x$:
+\[
+z = L^{-1}(x - \mu)
+\]
+By the change of variables formula, the PDF of $x$, denoted as $f_x(x)$, is related to $f_z(z)$ by the Jacobian determinant of the inverse transformation:
+\[
+f_x(x) = f_z(L^{-1}(x - \mu)) \left| \det\left(\frac{\partial z}{\partial x}\right) \right|
+\]
+The Jacobian matrix of the transformation $z = L^{-1}(x - \mu)$ with respect to $x$ is $L^{-1}$. Therefore, the Jacobian determinant term is:
+\[
+\left| \det\left(\frac{\partial z}{\partial x}\right) \right| = |\det(L^{-1})| = \frac{1}{|\det(L)|}
+\]
+From the property of determinants, $\det(\Sigma) = \det(LL^T) = \det(L)\det(L^T) = (\det(L))^2$. Consequently, $|\det(L)| = |\Sigma|^{1/2}$. Substituting this back into the equation:
+\[
+\left| \det\left(\frac{\partial z}{\partial x}\right) \right| = \frac{1}{|\Sigma|^{1/2}}
+\]
+Now, substituting $z = L^{-1}(x - \mu)$ into the exponential term of $f_z(z)$:
+\[
+z^T z = (L^{-1}(x - \mu))^T (L^{-1}(x - \mu)) = (x - \mu)^T (L^{-1})^T L^{-1} (x - \mu)
+\]
+Since $(L^{-1})^T L^{-1} = (L^T)^{-1} L^{-1} = (LL^T)^{-1} = \Sigma^{-1}$, the exponent simplifies to:
+\[
+z^T z = (x - \mu)^T \Sigma^{-1} (x - \mu)
+\]
+Finally, combining all terms, we obtain the PDF for $x$:
+\[
+f_x(x) = \frac{1}{(2\pi)^{d/2} |\Sigma|^{1/2}} \exp\left(-\frac{1}{2} (x - \mu)^T \Sigma^{-1} (x - \mu) \right)
+\]
+This is effectively the probability density function of the multivariate normal distribution $\mathcal{N}(\mu, \Sigma)$.
+\end{proof}
+
+With Thm.\eqref{thm1}, we can convert input data $x$ into latent vector $z$, which follows normal distribution. Then, we can proceed to determine the scaling factor $\alpha$ required to project the latent vector $z$ into the outlier region. By definition, a point is classified as Feature outliers if its squared Mahalanobis distance strictly exceeds the threshold $\tau$ (corresponding to the $99^{th}$ percentile). For the transformed vector $z' = \alpha z$, this condition implies:
+\begin{equation*}
+    \|z'\|^2 = \|\alpha z\|^2 = \alpha^2 \|z\|^2 > \tau \quad \implies \quad \alpha > \sqrt{\frac{\tau}{\|z\|^2}}.
+\end{equation*}
+
+A naive approach to satisfy this inequality is to apply a minimal deterministic scaling, such as $\alpha = \sqrt{1.05 \tau / \|z\|^2}$. However, this method forces the generated noise to concentrate excessively near boundary defined by the $99^{th}$ percentile, failing to capture the diversity of outliers likely to be encountered in real-world scenarios.
+
+To mitigate this issue and ensure a broader coverage of the feature space, we introduce a stochastic excess term $E$. We define the target squared distance $\gamma^2$ as the threshold $\tau$ augmented by $E$, where $E \sim \text{Exp}\left(\lambda\right)$ . We calibrated the rate parameter $\lambda$ of the exponential distribution so that the expected squared distance of the noise becomes $\frac{3}{2}\tau$. Deriving $\lambda$ from this expectation constraint:
+\begin{equation*}
+    \mathbb{E}[\gamma^2] = \tau + \mathbb{E}[E] = \tau + \frac{1}{\lambda} = \frac{3}{2}\tau \quad \implies \quad \lambda = \frac{2}{\tau}.
+\end{equation*}
+Substituting this back, we obtain the final formulation for the robust scaling factor $\alpha$:
+\begin{equation*}
+    \alpha = \sqrt{\frac{\tau + E}{\|z\|^2}}, \quad \text{where } E \sim \text{Exp}\left(\frac{2}{\tau}\right).
+\end{equation*}
+
+\section{Can feature outliers Improve SVM Performance?} \label{app:appendix_b}
+
+Contrary to the common intuition that noise invariably degrades model performance, we empirically observed that injecting feature outliers occasionally resulted in higher classification accuracy compared to the baseline. We hypothesize that this improvement stems from a data-driven regularization effect, where the expanded variance of the training data leads to a more robust decision boundary. In this section, we provide a theoretical justification for this phenomenon.
+
+\subsection{Proof of Covariance Inflation via Noise Sampling} 
+
+First, we demonstrate that the covariance of the injected feature outliers is strictly "larger" (in the positive definite sense) than the covariance of the original distribution.
+
+Let the original data follow a distribution with mean $\mu$ and covariance $\Sigma$. The squared Mahalanobis distance is defined as $D^2 = (x - \mu)^T \Sigma^{-1} (x - \mu)$. The feature outliers are generated from the region where $D^2 > \tau$, with $\tau$ being a high threshold (e.g., the $99^{th}$ percentile). To analyze the covariance structure, we apply a whitening transformation:
+\begin{equation*}
+    z = \Sigma^{-1/2}(x - \mu) \quad \sim \quad \mathcal{N}(0, I_d).
+\end{equation*}
+Under this transformation, the condition $D^2 > \tau$ is equivalent to $\|z\|^2 > \tau$.
+
+Now, consider the covariance of the noise, denoted as $\text{Cov}(X \mid D^2 > \tau)$. Using the linearity of the covariance operator under affine transformations:
+\begin{equation*}
+    \text{Cov}(X \mid D^2 > \tau) = \Sigma^{1/2} \text{Cov}(z \mid \|z\|^2 > \tau) \Sigma^{1/2}.
+\end{equation*}
+Due to the spherical symmetry of the standard normal distribution, the off-diagonal elements of $\text{Cov}(z \mid \|z\|^2 > \tau)$ are zero. The diagonal elements are identical and can be derived from the expected squared norm. Since $\|z\|^2 = \sum_{i=1}^d z_i^2$, by symmetry:
+\begin{equation*}
+    \text{Var}(z_i \mid \|z\|^2 > \tau) = \mathbb{E}[z_i^2 \mid \|z\|^2 > \tau] = \frac{1}{d} \mathbb{E}[\|z\|^2 \mid \|z\|^2 > \tau].
+\end{equation*}
+For a standard normal distribution, the unconditional expectation is $\mathbb{E}[\|z\|^2] = d$. However, when conditioned on the tail region $\|z\|^2 > \tau$, the expected squared norm is strictly greater than the global mean:
+\begin{equation*}
+    \mathbb{E}[\|z\|^2 \mid \|z\|^2 > \tau] > \mathbb{E}[\|z\|^2] = d.
+\end{equation*}
+Consequently, the variance of the whitened noise components exceeds 1:
+\begin{equation*}
+    \text{Cov}(z \mid \|z\|^2 > \tau) = \beta I_d, \quad \text{where } \beta = \frac{1}{d} \mathbb{E}[\|z\|^2 \mid \|z\|^2 > \tau] > 1.
+\end{equation*}
+Mapping back to the original feature space, we obtain:
+\begin{equation*}
+    \text{Cov}(X \mid D^2 > \tau) = \beta \Sigma^{1/2} I_d \Sigma^{1/2} = \beta \Sigma \succ \Sigma.
+\end{equation*}
+This proves that the covariance of the injected noise is a scalar multiple of the original covariance, scaled by a factor $\beta > 1$, thereby strictly increasing the overall variance of the augmented dataset.
+
+\subsection{Connection to Margin and Generalization}
+
+The inflation of covariance directly impacts the Support Vector Machine (SVM) optimization. Consider the variance of the decision function projection for a weight vector $w$:
+\begin{equation*}
+    \text{Var}(w^T x) = w^T \Sigma w.
+\end{equation*}
+With the injection of Feature outliers, the effective covariance becomes $\tilde{\Sigma} \approx (1-\rho)\Sigma + \rho(\beta\Sigma)$, which satisfies $\tilde{\Sigma} \succ \Sigma$, where $\rho$ implies percentage of noise. This implies:
+\begin{equation*}
+    w^T \tilde{\Sigma} w > w^T \Sigma w.
+\end{equation*}
+
+Therefore, the causal chain of the performance improvement can be summarized as follows:
+\begin{equation*}
+    \Sigma \uparrow \quad \longrightarrow \quad \text{Var}(w^T x) \uparrow \quad \longrightarrow \quad \text{Margin} \uparrow \quad \longrightarrow \quad \text{Generalization} \uparrow.
+\end{equation*}
+
+In conclusion, the injection of Feature outliers acts as a robust mechanism for variance inflation, potentially preventing overfitting to the dense core of the distribution. However, it is crucial to note that this improvement is observed only in specific cases where the noise intensity is moderate.
+
+The benefit of noise injection relies on a delicate balance. While moderate noise effectively expands the feature space and encourages a more generalized boundary, excessive noise can be detrimental. If the injected outliers are sufficiently aggressive to drastically alter the set of \textbf{Support Vectors (SVs)}, they may distort the optimal hyperplane rather than stabilizing it. Thus, feature outliers serves as a regularizer only when it inflates the data variance without fundamentally corrupting the structural integrity of the original support vectors.
+
+
+
+
+
+
+
+
+\section{Ablation on SKiP Weight Aggregation Strategies}  \label{app:appendix_c}
+
+\subsection{Experiments}
+
+For comparing SKiP model, we further implement four variants to examine different strategies for combining the probabilistic term $p_i$ and the KNN-based term $n_i$. 
+Specifically, we consider both multiplicative and arithmetic-mean formulations to investigate how the two weighting components interact. 
+In addition, to ensure that the two terms have comparable influence, we also apply min--max normalization (scaling each term to the range $[0,1]$), resulting in four SKiP variants.
+
+\subsection{Results}
+
+\begin{figure}[h]
+    \centering
+
+    \begin{subfigure}{\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/noise_heatmap_iris_pca_linear.pdf}
+        \caption{Iris}
+    \end{subfigure}
+
+    \begin{subfigure}{\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/noise_heatmap_wine_pca_linear.pdf}
+        \caption{Wine}
+    \end{subfigure}
+
+    \begin{subfigure}{\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/noise_heatmap_titanic_pca_linear.pdf}
+        \caption{Titanic}
+    \end{subfigure}
+
+    \caption{Evaluation of multiplicative, averaged, and min--max–normalized SKiP weighting schemes under label and feature perturbations across three datasets}
+
+    \label{fig:iris_skip_ablation}
+\end{figure}
+
+\begin{itemize}[leftmargin=*]
+    \item \textbf{SKiP--Multiply}: 
+    This variant directly uses the multiplicative form
+    \[
+        C_i = C \, p_i n_i,
+    \]
+    where the instance weight is defined as the product of the probability- and KNN-derived terms.
+
+    \item \textbf{SKiP--MinMax--Multiply}: 
+    In this variant, both $p_i$ and $n_i$ are first scaled into the range $[0,1]$ using min--max normalization, i.e.,
+    $\tilde{p}_i = \mathrm{MinMax}(p_i)$ and $\tilde{n}_i = \mathrm{MinMax}(n_i)$.
+    The instance weight is then computed via
+    \[
+        C_i = C \, \tilde{p}_i \tilde{n}_i.
+    \]
+
+    \item \textbf{SKiP--Average(baseline)}: 
+    This variant employs the arithmetic mean of the two terms:
+    \[
+        C_i = C \, \frac{p_i + n_i}{2}.
+    \]
+
+    \item \textbf{SKiP--MinMax--Average}: 
+    Here, the min--max normalized terms $\tilde{p}_i$ and $\tilde{n}_i$, each rescaled to the interval $[0,1]$, are averaged to obtain
+    \[
+        C_i = C \, \frac{\tilde{p}_i + \tilde{n}_i}{2}.
+    \]
+\end{itemize}
+
+In Figure~\ref{fig:iris_skip_ablation}, we can observe that the multiply formulation tends to be unstable: because the final weight is defined as the product of the probabilistic reliability and the KNN-based similarity, poor performance in either component substantially degrades the combined weight. As a result, when the probabilistic term becomes unreliable—for example, in non-Gaussian datasets such as Titanic—the multiply scheme fails to leverage the stronger KNN term, leading to inconsistent performance across noise levels.
+
+In contrast, the average formulation shows noticeably more robust and stable performance across all datasets. Since the two components contribute additively, this scheme avoids the “weakest link” issue inherent in the multiplicative design and allows one component to compensate when the other becomes unreliable.
+
+The min–max variants exhibit only marginal differences from their unnormalized counterparts. While min–max normalization adjusts the scale of each weighting component, it does not meaningfully alter relative sample ordering, which explains the minimal performance change. Nevertheless, the use of min–max normalization introduces a potential concern, and its practical implications should be interpreted with caution.
+
+
+\subsection{Potential Issues with Min–Max Scaling}
+
+In SKiP, the weight $p_i$ is defined as a Gaussian-based probability assigned to each data point. 
+Since it is a probability induced by the normal model, it necessarily satisfies
+\[
+0 < p_i < 1.
+\]
+Our concern is not the boundedness of $p_i$ itself, but what happens when min--max scaling is applied to these values. 
+Min--max normalization uses the empirical extrema of the dataset,
+\[
+\tilde{p}_i = \frac{p_i - p_{\min}}{p_{\max}-p_{\min}},
+\qquad 
+p_{\min}=\min_j p_j,\quad p_{\max}=\max_j p_j,
+\]
+and forces the smallest observed Gaussian probability to become exactly zero:
+\[
+p_i = p_{\min} \quad\Rightarrow\quad \tilde{p}_i = 0.
+\]
+
+This implies that if a new point $x_j$ is drawn such that it lies farther from the class mean than the most extreme sample in the training set, then its Gaussian-based probability can become smaller than the empirical minimum. 
+Consequently,
+\[
+p_j < p_{\min}
+\quad\Rightarrow\quad
+\tilde{p}_j < 0
+\quad\Rightarrow\quad
+\tilde{p}_j = 0 = \tilde{p}_i,
+\]
+
+So, as a result, using min--max scaling can disrupt the assumption that $p_i$ is drawn from a Gaussian-based probability distribution.
+Even when we adopt a practical safeguard by imposing a numerical floor,
+\[
+p_i < 10^{-6} \ \Rightarrow\  p_i = 10^{-6},
+\]
+this does not fully resolve the issue. 
+Such clipping merely prevents extremely small probabilities from becoming numerically indistinguishable from zero, 
+but it cannot restore the original Gaussian-derived semantics once the min--max transformation anchors the empirical minimum at $\tilde{p}=0$ and makes the scale dataset-dependent. 
+Therefore, the resulting weights should still be interpreted as relative scores rather than model-consistent probabilities.
+
+
+
+
+\newpage
+
+
+
+
+
+
+% \begin{table}[H]
+%   \centering
+%   \caption{Performance comparison of baseline models and SVM variants under noise perturbations.}
+%   \label{tab:noise_results}
+%   \begin{tabular}{lcccccc}
+% \toprule
+% \multirow{2.5}{*}{Dataset} 
+%   & \multicolumn{2}{c}{Outlier (\%)} 
+%   & \multicolumn{4}{c}{Accuracy (\%)} \\
+% \cmidrule(lr){2-3} \cmidrule(l){4-7}
+%   & Label & Feature 
+%   & KNN & Decision Tree & Logistic Regression & SKiP \\
+% \midrule
+
+% % ------------------ IRIS ---------------------
+% \multirow{10}{*}{Iris}
+%   & \multirow{3}{*}{0}  
+%     & 0  & \textbf{96.7} & 86.7 & 81.8 & 93.3 \\
+%   &                     & 10 & 84.8 & 81.8 & \textbf{87.9} & 84.8 \\
+%   &                     & 20 & 83.3 & \textbf{88.9} & 66.7 & \textbf{88.9} \\
+% \cmidrule(l){2-7}
+%   & \multirow{3}{*}{10} 
+%     & 0  & 83.3 & \textbf{86.7} & 81.8 & 83.3 \\
+%   &                     & 10 & 81.8 & 84.8 & 81.8 & \textbf{87.9} \\
+%   &                     & 20 & 80.6 & \textbf{83.3} & 66.7 & \textbf{83.3} \\
+% \cmidrule(l){2-7}
+%   & \multirow{3}{*}{20} 
+%     & 0  & 66.7 & \textbf{70.0} & 66.7 & \textbf{70.0} \\
+%   &                     & 10 & 66.7 & \textbf{75.8} & 66.7 & 72.7 \\
+%   &                     & 20 & 69.4 & 72.2 & 66.7 & \textbf{75.0} \\
+% \midrule
+
+% % ------------------ WINE ---------------------
+% \multirow{10}{*}{Wine}
+%   & \multirow{3}{*}{0}  
+%     & 0  & 97.2 & 94.4 & \textbf{100.0} & \textbf{100.0} \\
+%   &                     & 10 & \textbf{97.4} & 79.5 & 81.8 & \textbf{97.4} \\
+%   &                     & 20 & \textbf{93.0} & 83.7 & 66.7 & \textbf{93.0} \\
+% \cmidrule(l){2-7}
+%   & \multirow{3}{*}{10} 
+%     & 0  & 80.6 & 80.6 & 81.8 & \textbf{83.3} \\
+%   &                     & 10 & 89.7 & 79.5 & 81.8 & \textbf{94.9} \\
+%   &                     & 20 & 86.0 & 74.4 & 66.7 & \textbf{93.0} \\
+% \cmidrule(l){2-7}
+%   & \multirow{3}{*}{20} 
+%     & 0  & 80.6 & 80.6 & 66.7 & \textbf{86.1} \\
+%   &                     & 10 & 74.4 & 74.4 & 66.7 & \textbf{79.5} \\
+%   &                     & 20 & 72.1 & 65.1 & 66.7 & \textbf{74.4} \\
+% \midrule
+
+% % ------------------ TITANIC ---------------------
+% \multirow{10}{*}{Titanic}
+%   & \multirow{3}{*}{0}  
+%     & 0  & \textbf{83.8} & 81.0 & 80.1 & 79.9 \\
+%   &                     & 10 & \textbf{81.1} & 80.1 & 77.5 & 74.5 \\
+%   &                     & 20 & \textbf{79.9} & 76.6 & 71.0 & 73.4 \\
+% \cmidrule(l){2-7}
+%   & \multirow{3}{*}{10} 
+%     & 0  & \textbf{76.0} & \textbf{76.0} & 73.5 & 73.2 \\
+%   &                     & 10 & \textbf{74.5} & 73.5 & 64.4 & 68.4 \\
+%   &                     & 20 & 72.9 & \textbf{74.3} & 65.0 & 67.8 \\
+% \cmidrule(l){2-7}
+%   & \multirow{3}{*}{20} 
+%     & 0  & 64.8 & 65.4 & 63.8 & \textbf{68.2} \\
+%   &                     & 10 & \textbf{67.3} & \textbf{67.3} & 60.7 & 64.8 \\
+%   &                     & 20 & \textbf{71.5} & 69.6 & 57.7 & 66.4 \\
+% \bottomrule
+%   \end{tabular}
+% \end{table}
+
+\section{Support Vector Analysis}
+\label{app:supportvector}
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=1\linewidth]{figure/support_vector_comparison.pdf}
+    \caption{Comparison of the number of Support Vectors (SVs) across varying noise levels on Iris and Titanic datasets.}
+    \label{fig:sv_comparison}
+\end{figure}
+
+To further understand the structural differences among the weighting schemes, we analyze the
+number of support vectors (SVs) produced by each method. In the dual formulation of soft-margin
+SVMs, each sample satisfies the box constraint
+\begin{equation}
+    0 \le \alpha_i \le C_i,
+\end{equation}
+and becomes a support vector whenever $\alpha_i > 0$. Points with $0 < \alpha_i < C_i$ lie on the
+margin, whereas $\alpha_i = C_i$ indicates a point inside the margin or a misclassified sample. 
+Thus, the per-sample upper bound $C_i$ has a direct structural influence on SV formation: reducing
+$C_i$ restricts the feasible range of $\alpha_i$, and if the unconstrained optimum would exceed
+the reduced bound, the constraint becomes active and the sample becomes an SV. Furthermore, due to
+the dual feasibility condition
+\begin{equation}
+    \sum_i \alpha_i y_i = 0,
+\end{equation}
+adjusting $C_i$ for one sample reshapes the optimal distribution of $\alpha_j$ across other
+samples, so the number of SVs does not change monotonically with $C_i$ and may increase or
+decrease depending on the data geometry.
+
+From this viewpoint, the observed differences among methods can be interpreted through their
+weighting structures. The KNN-based weighting $n_i$ exhibits a \emph{discrete-like} behavior:
+samples whose local neighborhoods disagree with their labels often yield $n_i$ values that are very
+close to zero. Since each method enforces the constraint $\alpha_i \le C n_i$, the probability that
+$C_i = C n_i$ becomes extremely small is relatively high. Consequently, many ambiguous or noisy
+points are effectively suppressed, contributing little to the decision boundary and resulting in
+the smallest number of SVs among the compared methods.
+
+In contrast, the probabilistic weighting $p_i$ is derived from Gaussian class-conditional
+likelihoods. Because Gaussian densities are continuous and rarely collapse to exactly zero—even in
+high-dimensional settings—the resulting weights satisfy $p_i > 0$ almost surely after
+normalization. Thus, the effective bounds $C_i = C p_i$ seldom become extremely small. Combined
+with the dual coupling constraints, this continuous structure often leads to a larger number of
+active constraints and therefore to a larger number of SVs, sometimes even exceeding the Naive-SVM
+despite the fact that $C_i \le C$ for all samples.
+
+The SKiP method occupies an intermediate position. When using the averaging rule
+\begin{equation}
+    C_i^{\text{SKiP}} = C \cdot \frac{p_i + n_i}{2},
+\end{equation}
+samples strongly suppressed by KNN-SVM (i.e., $n_i \approx 0$) receive partially restored weights
+through the influence of the continuous probabilistic term $p_i$, while highly representative
+samples with both large $p_i$ and $n_i$ retain large effective bounds. This mixture prevents the
+extreme sparsification characteristic of KNN-SVM, yet avoids the broad activation pattern of
+Prob-SVM. As a result, the number of SVs produced by SKiP consistently lies between those of the
+KNN-based and probabilistic models.
+
+Overall, the SV statistics reflect fundamental differences in how each weighting scheme manages
+noisy or ambiguous samples and constructs the resulting decision boundary. These patterns highlight
+that SV analysis provides a meaningful lens through which to interpret the behavior of weighted
+SVM formulations.
+
+
+\section{Stochastic Gradient Descent-based SKiP} 
+
+\subsection{Method and Experimental Settings}
+\label{app:skip_sgd_method}
+Shalev-Shwartz et al. introduced a stochastic gradient--based optimization algorithm for training SVMs called \textbf{Pegasos}~\cite{pegasos}. 
+At each iteration $t$, Pegasos selects a training sample $(x_t, y_t)$ and performs a stochastic subgradient update with learning rate $\eta_t = 1/(\lambda t)$:
+\begin{equation*}
+    w_{t+1} =
+    \begin{cases}
+        (1 - \eta_t \lambda)\, w_t + \eta_t\, y_t\, x_t, & 
+        \text{if } y_t (w_t^\top x_t) < 1, \\[4pt]
+        (1 - \eta_t \lambda)\, w_t, & \text{otherwise}.
+    \end{cases}
+\end{equation*}
+
+As a practical extension for large-scale applications, we integrated our SKiP weighting mechanism into the Pegasos framework.  
+Let $p_t$ denote the probabilistic reliability weight (as in Prob-SVM) and $n_t$ denote the KNN-based similarity weight.  
+SKiP combines these two components additively, so we define coefficient $\alpha_t$:
+\begin{equation*}
+    \alpha_t = \frac{p_t + n_t}{2}.
+\end{equation*}
+By incorporating $\alpha_t$ into the update, the Pegasos step becomes
+\begin{equation*}
+    w_{t+1} =
+    \begin{cases}
+        (1 - \eta_t \lambda)\, w_t + \eta_t\, \alpha_t\, y_t\, x_t, &
+        \text{if } y_t (w_t^\top x_t) < 1, \\[4pt]
+        (1 - \eta_t \lambda)\, w_t, & \text{otherwise}.
+    \end{cases}
+\end{equation*}
+
+\paragraph{Datasets}
+
+For this experiment, we utilized the CIFAR-10 dataset, a 10-class image classification benchmark consisting of 50,000 training and 10,000 test samples. Given its high dimensionality as an image dataset (32 × 32 × 3), we applied Principal Component Analysis (PCA) and retained 256 components, following the same preprocessing approach as in our previous experiments. Furthermore, the noise injection for the CIFAR-10 dataset was conducted using Algorithm~\ref{alg:type1_outliers} in Appendix~\ref{app:appendix_a}. It should be noted, however, that due to the lower baseline accuracy of CIFAR-10 compared to previous datasets, using the base model for noise generation became unreliable. Therefore, we omitted base model's boundary-crossing requirement (Condition 2) in generation of feature outliers for CIFAR-10 dataset. Consequently, feature outliers for CIFAR-10 were generated based solely on the Mahalanobis distance criterion.
+
+\paragraph{Experiment Settings}
+
+To prevent multivariate Gaussian probabilities from vanishing in high dimensions, the weight $p_t$ was computed using only the top $p$ principal components from PCA. In this experiment, we set $p = 32$. Also, regarding the KNN-based similarity weight $n_t$, computing exact k-nearest neighbors becomes computationally prohibitive for the CIFAR-10 dataset due to its large scale of 50,000 training samples. To mitigate this excessive computational overhead, we employed an \textbf{Approximate Nearest Neighbor (ANN)} technique for calculating $n_t$, enabling efficient and scalable neighborhood search without severely compromising accuracy. For this experiment, we used \textbf{HNSW}~\cite{HNSW} algorithm.
+
+To evaluate the effectiveness of the proposed method, we conduct comparative experiments using four SGD-based SVM variants: (1) the baseline naive SVM (NaiveSVM-SGD), (2) the probability-weighted SVM (ProbSVM-SGD), (3) the ANN-weighted SVM (ANNSVM-SGD), and (4) the proposed SKiP model (SKiP-SGD), which incorporates both probabilistic and KNN-based weighting schemes.
+
+Due to computational constraints, a random subsample of 10,000 training samples was drawn for each experiment. Noise was injected at levels ranging from 0\% to 20\% across both Feature outlier and Label outlier noise, with fractions drawn from \{0\%, 10\%, 20\%\}, yielding a $3 \times 3$ grid of 9 noise conditions. Model performance was assessed by comparing test classification accuracy under these varying noise conditions.
+
+All models were trained using mini-batch stochastic gradient descent with a linear kernel, regularization parameter $C = 1.0$ ($\lambda = 1/C = 1.0$), learning rate $\eta_t = 1/\lambda t$, 50 training epochs, and a mini-batch size of 256. For ANN-based methods (ANNSVM-SGD and SKiP-SGD), approximate nearest neighbor search was performed using a HNSW index with $k = 10$.
+
+\subsection{Why Does ANNSVM-SGD Underperform on the CIFAR-10 Dataset?}
+\label{app:whyannsvm}
+
+As shown in Table~\ref{tab:table_cifar10_gd} of Section~\ref{subsec:sgdskip}, ANNSVM-SGD underperforms compared to other models. In this section, we further investigate this issue.
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.45\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/cifar10_ann_analysis.png}
+        \caption{CIFAR-10}
+        \label{fig:cifar10_ann}
+    \end{subfigure}
+    \begin{subfigure}[b]{0.45\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/iris_ann_analysis.png}
+        \caption{Iris}
+        \label{fig:iris_ann}
+    \end{subfigure}
+    \caption{Data representation in the top-2 principal components (PCA) space of CIFAR-10, Iris dataset. Yellow points represent data with ANN-based weights lower than 0.3. ($n_i < 0.3$)}
+    \label{fig:ann_analysis}
+\end{figure}
+
+To investigate this issue from the perspective of dataset characteristics, we projected the data onto a PCA space and evaluated the ANN-based weights ($n_i$). Figure~\ref{fig:ann_analysis} shows that the cause of the ANNSVM-SGD model's underperformance on CIFAR-10 lies in the severe class overlap within the feature space, which prevents the data from being linearly separated.
+
+\begin{table}[h]
+\centering
+\small
+\caption{Comparison of constraint weight between the Iris and CIFAR-10 datasets.}
+\label{tab:constraint_analysis}
+\begin{tabular}{lr rrr rrr rr}
+\toprule
+& & \multicolumn{2}{c}{\textbf{$n_i$}} & \multicolumn{2}{c}{\textbf{$p_i$}} & \multicolumn{2}{c}{\textbf{$(n_i+p_i)/2$}} \\
+\cmidrule(lr){3-4} \cmidrule(lr){5-6} \cmidrule(lr){7-8}
+\textbf{Class} & \textbf{$N$} & \textbf{$\leq 0.01$ } & \textbf{Mean} & \textbf{$\leq 0.01$} & \textbf{Mean} & \textbf{$\leq 0.01$} & \textbf{Mean} \\
+\midrule
+\multicolumn{8}{l}{\textbf{Iris Dataset}} \\
+setosa     & 50  & 0.0\% & 1.000 & 0.0\% & 0.999 & 0.0\% & 0.999 \\
+versicolor & 50  & 0.0\% & 0.918 & 0.0\% & 0.998 & 0.0\% & 0.958 \\
+virginica  & 50  & 0.0\% & 0.915 & 0.0\% & 0.997 & 0.0\% & 0.956 \\
+\midrule
+\textbf{ALL (Iris)} & \textbf{150} & \textbf{0.0\%} & \textbf{0.944} & \textbf{0.0\%} & \textbf{0.998} & \textbf{0.0\%} & \textbf{0.971} \\
+\midrule
+\multicolumn{8}{l}{\textbf{CIFAR-10 Dataset (PCA-256)}} \\
+airplane   & 5,000 & 11.3\% & 0.406 & 0.0\% & 0.994 & 0.0\% & 0.700 \\
+automobile & 5,000 & 40.0\% & 0.174 & 0.0\% & 0.996 & 0.0\% & 0.585 \\
+bird       & 5,000 & 8.4\% & 0.321 & 0.0\% & 0.994 & 0.0\% & 0.657 \\
+cat        & 5,000 & 25.3\% & 0.173 & 0.0\% & 0.996 & 0.0\% & 0.584 \\
+deer       & 5,000 & 7.6\% & 0.400 & 0.0\% & 0.995 & 0.0\% & 0.698 \\
+dog        & 5,000 & 27.5\% & 0.201 & 0.0\% & 0.995 & 0.0\% & 0.598 \\
+frog       & 5,000 & 10.9\% & 0.321 & 0.0\% & 0.995 & 0.0\% & 0.658 \\
+horse      & 5,000 & 30.8\% & 0.221 & 0.0\% & 0.995 & 0.0\% & 0.608 \\
+ship       & 5,000 & 7.0\% & 0.544 & 0.0\% & 0.995 & 0.0\% & 0.769 \\
+truck      & 5,000 & 39.7\% & 0.160 & 0.0\% & 0.996 & 0.0\% & 0.578 \\
+\midrule
+\textbf{ALL (CIFAR-10)} & \textbf{50,000} & \textbf{20.9\%} & \textbf{0.292} & \textbf{0.0\%} & \textbf{0.995} & \textbf{0.0\%} & \textbf{0.644} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+Unlike the Iris dataset, this complex and non-linear distribution in CIFAR-10 leads to a drastic degradation in $n_i$. The yellow points in the left panel of Figure~\ref{fig:ann_analysis} clearly show a massive concentration of original data with low weights ($n_i < 0.3$). Furthermore, Table~\ref{tab:constraint_analysis} demonstrates that the overall mean of $n_i$ for the CIFAR-10 dataset is extremely low at 0.292, with 20.9\% of the CIFAR-10 instances receiving near-zero weights ($n_i \le 0.01$). In the standard ANNSVM-SGD model, these near-zero values practically vanish and fail to act as meaningful constraints during the SVM margin optimization. Consequently, the model lacks the necessary constraint information to construct an accurate decision boundary, leading to significant performance degradation.
+
+In contrast, our proposed SKiP method successfully mitigates this vulnerability by utilizing an additive operation, $(n_i + p_i)/2$, to formulate the final constraint weights. As shown in Table~\ref{tab:constraint_analysis}, while the $n_i$ values collapse, the SKiP method restores the overall mean weight to 0.644. This enables the model to retain challenging samples that would be discarded due to near-zero $n_i$ values in the ANNSVM-SGD model, allowing $n_i$ to act as a valid contribution to the final constraint weight.
+
+Therefore, proposed SKiP formulation prevents unintended sample exclusion and enables robust classification even in highly non-linear domains.
+
+
+\section{Other Model Comparision} 
+
+In this section, we compare SKiP with several classical classifiers, including KNN, decision trees,
+and logistic regression, using an RBF–kernel SVM setup.
+As shown in Table~\ref{tab:noise_results}, adopting the RBF kernel enables the SVM-based models 
+to operate with expressive capacity comparable to nonlinear baselines such as KNN and decision trees, 
+providing a fair evaluation across heterogeneous model classes.
+This setting further verifies that the SKiP framework is naturally compatible with kernelized SVMs 
+and consistently retains its performance advantages beyond the linear case.
+
+
+\begin{table}[H]
+  \centering
+  
+  \caption{Performance comparison of baseline models and SVM variants under noise perturbations.}
+  \label{tab:noise_results}
+  
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lcccccc}
+\toprule
+\multirow{2.5}{*}{Dataset} 
+  & \multicolumn{2}{c}{Outlier (\%)} 
+  & \multicolumn{4}{c}{Accuracy (\%)} \\
+\cmidrule(lr){2-3} \cmidrule(l){4-7}
+  & Label & Feature 
+  & ~~~~~~~~KNN~~~~~~~~ & ~~~Decision Tree~~~ & Logistic Regression & ~~~~~~~SKiP~~~~~~~  \\
+\midrule
+
+% ------------------ IRIS (RBF) ---------------------
+\multirow{10}{*}{Iris}
+  & \multirow{3}{*}{0}  
+    & 0  & \textbf{96.7} & 86.7 & 93.3 & 93.3 \\
+  &                     & 10 & \textbf{84.8} & 81.8 & 81.8 & \textbf{84.8} \\
+  &                     & 20 & 83.3 & \textbf{88.9} & \textbf{88.9} & 86.1 \\
+\cmidrule(l){2-7}
+  & \multirow{3}{*}{10} 
+    & 0  & 83.3 & \textbf{86.7} & \textbf{86.7} & \textbf{86.7} \\
+  &                     & 10 & 81.8 & \textbf{84.8} & 81.8 & \textbf{84.8} \\
+  &                     & 20 & 80.6 & \textbf{83.3} & \textbf{83.3} & 80.6 \\
+\cmidrule(l){2-7}
+  & \multirow{3}{*}{20} 
+    & 0  & 66.7 & \textbf{70.0} & 66.7 & \textbf{70.0} \\
+  &                     & 10 & 66.7 & \textbf{75.8} & 66.7 & 66.7 \\
+  &                     & 20 & 69.4 & 72.2 & \textbf{75.0} & 69.4 \\
+\midrule
+
+% ------------------ WINE (RBF) ---------------------
+\multirow{10}{*}{Wine}
+  & \multirow{3}{*}{0}  
+    & 0  & 97.2 & 94.4 & \textbf{100.0} & \textbf{100.0} \\
+  &                     & 10 & 97.4 & 79.5 & 97.4 & \textbf{100.0} \\
+  &                     & 20 & 93.0 & 83.7 & \textbf{95.3} & 93.0 \\
+\cmidrule(l){2-7}
+  & \multirow{3}{*}{10} 
+    & 0  & 80.6 & 80.6 & \textbf{83.3} & \textbf{83.3} \\
+  &                     & 10 & 89.7 & 79.5 & 92.3 & \textbf{94.9} \\
+  &                     & 20 & 86.0 & 74.4 & \textbf{90.7} & \textbf{90.7} \\
+\cmidrule(l){2-7}
+  & \multirow{3}{*}{20} 
+    & 0  & 80.6 & 80.6 & \textbf{83.3} & \textbf{83.3} \\
+  &                     & 10 & 74.4 & 74.4 & 79.5 & \textbf{84.6} \\
+  &                     & 20 & 72.1 & 65.1 & 69.8 & \textbf{76.7} \\
+\midrule
+
+% ------------------ TITANIC (RBF, SKiP-average) ---------------------
+\multirow{10}{*}{Titanic}
+  & \multirow{3}{*}{0}  
+    & 0  & \textbf{83.8} & 81.0 & 81.6 & 82.7 \\
+  &                     & 10 & 81.1 & 80.1 & 74.5 & \textbf{82.7} \\
+  &                     & 20 & 79.9 & 76.6 & 68.2 & \textbf{81.8} \\
+\cmidrule(l){2-7}
+  & \multirow{3}{*}{10} 
+    & 0  & \textbf{76.0} & \textbf{76.0} & 72.1 & 73.2 \\
+  &                     & 10 & \textbf{74.5} & 73.5 & 65.8 & \textbf{74.5} \\
+  &                     & 20 & 72.9 & \textbf{74.3} & 62.6 & 72.0 \\
+\cmidrule(l){2-7}
+  & \multirow{3}{*}{20} 
+    & 0  & 64.8 & 65.4 & 67.0 & \textbf{69.3} \\
+  &                     & 10 & 67.3 & 67.3 & 66.3 & \textbf{71.4} \\
+  &                     & 20 & \textbf{71.5} & 69.6 & 56.1 & 71.0 \\
+\bottomrule
+  \end{tabular}
+}
+\end{table}
+
+
+\end{document}

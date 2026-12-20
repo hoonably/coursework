@@ -9,4 +9,4 @@ Course archive spanning regression, classical classifiers, ensemble methods, neu
 | Assignment | [Assignment 2](assignment2/) | Naive Bayes, k-nearest neighbors, and evaluation metrics |
 | Assignment | [Assignment 3](assignment3/) | Ensembles, dimensionality reduction, and neural networks |
 | Assignment | [Assignment 4](assignment4/) | Convolutional and recurrent networks, k-means, and Gaussian mixtures |
-| Project | [SKiP](https://github.com/hoonably/SKiP) | Separate machine-learning project |
+| Project | [SKiP](https://jeonghoonpark.com/skip/) ([Code](https://github.com/hoonably/SKiP)) | Outlier-robust SVM with KNN and probabilistic weighting |

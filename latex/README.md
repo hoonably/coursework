@@ -12,6 +12,7 @@
 | `dynalite` | `final.tex` | pdfLaTeX | 2026 |
 | `gradient-optimizer` | `main.tex` | pdfLaTeX | 2025 |
 | `harmony` | `main.tex` | pdfLaTeX | 2025 |
+| `skip` | `main.tex` | pdfLaTeX | 2025 |
 | `sorting-algorithm` | `main.tex` | pdfLaTeX | 2024 |
 | `traveling-salesman` | `sample-sigconf.tex` | pdfLaTeX | 2024 |
 | `ubiclaw` | `main.tex` | pdfLaTeX | 2025 |
