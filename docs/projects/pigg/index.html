@@ -58,7 +58,7 @@
 <li>Per-user LoRA starts from the global checkpoint and uses three-fold cross-validation on users 1–10.</li>
 <li>Evaluation reports click accuracy and Euclidean localization error.</li>
 </ul>
-<figure><div class="plate"><img alt="PIGG training pipeline. Qwen3-VL-8B-Instruct is fine-tuned on users 11–83 to create a global checkpoint. The checkpoint initializes rank-8 LoRA for each of users 1–10, evaluated with three-fold cross-validation." decoding="async" height="887" loading="lazy" src="assets/training-pipeline.webp" width="1774"/></div><figcaption><em>Stage one learns a shared model from users 11–83. Stage two starts from that checkpoint and trains a rank-8 LoRA adapter for each target user.</em></figcaption></figure>
+<figure><div class="plate"><img src="assets/training-pipeline.webp" width="1680" height="714" alt="Global fine-tuning uses users 11–83. Separate rank-8 adapters for users 1–10 reuse the global checkpoint and rotate each user’s three validation folds." loading="lazy" decoding="async"></div><figcaption>Shared training and per-user adaptation use disjoint user sets. The three-fold evaluation holds out one fold from the same target user in each run.</figcaption></figure>
 </section>
 <section id="results" aria-labelledby="results-title">
 <h2 id="results-title">Results</h2>

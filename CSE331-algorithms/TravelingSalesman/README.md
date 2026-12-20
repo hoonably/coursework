@@ -6,7 +6,7 @@
 **Jeonghoon Park**<br>
 UNIST · CSE331
 
-[![Report (PDF)](https://img.shields.io/badge/Report-PDF-285E59?style=flat-square)](docs/report.pdf)
+<a href="https://jeonghoonpark.com/traveling-salesman/"><img src="../../docs/projects/project-page-button.png" width="176" height="42" alt="Project Page"></a>
 
 [Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
 
@@ -22,6 +22,10 @@ UNIST · CSE331
 *Mona Lisa, 100,000 cities. Greedy nearest neighbor (left) and minimum-spanning-tree traversal (right) produce two different tours through the same points.*
 
 ## Method
+
+![Flow-kNN restricts candidate edges, solves a minimum-cost assignment, merges the resulting cycles and then applies 2-opt.](docs/figures/method-overview.png)
+
+*The schematic traces the Flow-kNN route from candidate edges to local search. The a280 figures below show the archived before-and-after tours.*
 
 1. **Build candidate edges.** In Flow-kNN, restrict candidate assignment edges to each city’s nearest neighbors.
 2. **Solve and merge.** Solve a minimum-cost assignment, interpret its cycles as subtours, and greedily join them into one Hamiltonian cycle.

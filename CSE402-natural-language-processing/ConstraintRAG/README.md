@@ -6,7 +6,7 @@
 **Jeonghoon Park**<br>
 UNIST · CSE402
 
-[![Report (PDF)](https://img.shields.io/badge/Report-PDF-285E59?style=flat-square)](docs/report.pdf) [![Slides (Google Slides)](https://img.shields.io/badge/Slides-Online-385C85?style=flat-square)](https://docs.google.com/presentation/d/e/2PACX-1vSLSFQ0fReS9BSODJQUtbjxCkEi10rgTAPbJH8y66i7zBusm-1w7GsCDnio2UHMPg/pub?start=false)
+<a href="https://jeonghoonpark.com/constraintrag/"><img src="../../docs/projects/project-page-button.png" width="176" height="42" alt="Project Page"></a>
 
 [Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
 
@@ -20,15 +20,13 @@ UNIST · CSE402
 
 ## Method
 
-[![ConstraintRAG Figure 1. BM25 retrieval, question decomposition, passage-level constraint diagnostics, constraint-aware selection, and four output variants.](docs/figures/constraint-rag-pipeline.png)](docs/report.pdf#page=3)
+[![ConstraintRAG groups BM25 retrieval and question checks, passage diagnostics, and evidence selection with four output modes.](docs/figures/constraint-rag-pipeline.png)](docs/report.pdf#page=3)
 
-*Figure 1 from the report. For the question about “Twinkle, Twinkle, Little Star,” the diagnostic selector keeps evidence for the correct relation while flagging plausible passages that miss or contradict it.*
+*Figure 1. The Natural Questions example shows how the same three passages can yield a plausible distractor in Direct and surface the gold span in candidate-oriented modes.*
 
-1. Retrieve top-ranked passages with BM25 and Pyserini.
-2. Decompose each question into answer-relevant constraints.
-3. Diagnose retrieved passages against those constraints.
-4. Keep the top BM25 passage as a recall anchor and use the diagnostic signals to select the remaining evidence.
-5. Generate a direct answer or a ranked candidate set.
+1. **Retrieval + checks.** BM25 retrieves five passages. Llama decomposes the question into answer-relevant checks.
+2. **Passage diagnostics.** Label each check for each passage. Combine the diagnostic counts with the BM25 score.
+3. **Select + decode.** Keep the BM25 leader as a recall anchor and select two more passages. Decode the same evidence in four modes: Direct, First candidate, Candidates, and Recall.
 
 ## Results
 

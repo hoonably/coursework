@@ -6,7 +6,7 @@
 **Jeonghoon Park** · **Seungmin Cho**<br>
 UNIST · CSE403
 
-[![Slides (Google Slides)](https://img.shields.io/badge/Slides-Online-385C85?style=flat-square)](https://docs.google.com/presentation/d/e/2PACX-1vQYBVi2tksulYIl3md-KFr21JECV8q4AXN1Gm8CWcmTEWtq4eKTPJDPCu4Zpybsrg/pub?start=false)
+<a href="https://jeonghoonpark.com/pigg/"><img src="../../docs/projects/project-page-button.png" width="176" height="42" alt="Project Page"></a>
 
 [Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
 

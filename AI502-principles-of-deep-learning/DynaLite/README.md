@@ -6,7 +6,7 @@
 **Jihye Kim** · **Jeonghoon Park**<br>
 Ulsan National Institute of Science and Technology (UNIST) · AI502 · 2026
 
-[![Paper (PDF)](https://img.shields.io/badge/Paper-PDF-285E59?style=flat-square)](docs/report.pdf) [![Slides (PDF)](https://img.shields.io/badge/Slides-PDF-385C85?style=flat-square)](docs/slides.pdf)
+<a href="https://jeonghoonpark.com/dynalite/"><img src="../../docs/projects/project-page-button.png" width="176" height="42" alt="Project Page"></a>
 
 [Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
 

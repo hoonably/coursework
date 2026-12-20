@@ -6,7 +6,7 @@
 **Jeonghoon Park**<br>
 UNIST · CSE303
 
-[![Report (PDF)](https://img.shields.io/badge/Report-PDF-285E59?style=flat-square)](docs/report.pdf)
+<a href="https://jeonghoonpark.com/gradient-optimizer/"><img src="../../docs/projects/project-page-button.png" width="176" height="42" alt="Project Page"></a>
 
 [Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
 
@@ -22,6 +22,10 @@ UNIST · CSE303
 *Ill-conditioned curvature (left) and the Rosenbrock valley (right). Each trace follows one optimizer across the same landscape.*
 
 ## Method
+
+![The optimizer study matches starting points, compares Momentum, RMSProp, Adam and AdamW, and measures both time to loss targets and endpoint quality.](docs/figures/method-overview.png)
+
+*The comparison uses shared starting seeds and landscapes to separate optimizer behavior from initialization.*
 
 The four optimizers start from the same points on each landscape. **Momentum** accumulates a velocity from recent gradients. **RMSProp** scales the step in each coordinate by recent squared gradients. **Adam** combines first- and second-moment estimates, and **AdamW** applies weight decay separately from the gradient update.
 

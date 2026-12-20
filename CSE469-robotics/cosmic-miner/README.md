@@ -6,7 +6,7 @@
 **Wooyoung Song** · **Seong-Ji Yang** · **Jeonghoon Park**<br>
 UNIST · CSE469
 
-[![Report (PDF)](https://img.shields.io/badge/Report-PDF-285E59?style=flat-square)](docs/project-3-report.pdf)
+<a href="https://jeonghoonpark.com/cosmic-miner/"><img src="../../docs/projects/project-page-button.png" width="176" height="42" alt="Project Page"></a>
 
 [Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
 

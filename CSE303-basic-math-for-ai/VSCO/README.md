@@ -6,7 +6,7 @@
 **Jeonghoon Park**<br>
 UNIST · CSE303
 
-[![Report (PDF)](https://img.shields.io/badge/Report-PDF-285E59?style=flat-square)](docs/report.pdf)
+<a href="https://jeonghoonpark.com/vsco/"><img src="../../docs/projects/project-page-button.png" width="176" height="42" alt="Project Page"></a>
 
 [Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
 
@@ -19,6 +19,10 @@ UNIST · CSE303
 *Five public bandit environments. Lower cumulative regret means fewer pulls spent on suboptimal arms.*
 
 ## Method
+
+![VSCO warms up each arm, estimates variance-scaled confidence, and only scores the leader and other arms whose upper bounds overlap the leader’s lower bound.](docs/figures/method-overview.png)
+
+*A walkthrough of one decision after warm-up. Overlap is checked again after the next observation.*
 
 - Scale exploration bonuses with empirical arm variance.
 - Remove arms whose confidence intervals no longer overlap the leading arm.

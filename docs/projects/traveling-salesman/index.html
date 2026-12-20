@@ -42,6 +42,7 @@
   <div class="article">
 <section id="method" aria-labelledby="method-title">
 <h2 id="method-title">Method</h2>
+<figure><div class="plate"><img src="assets/method-overview.webp" width="1680" height="680" alt="Flow-kNN restricts candidate edges, solves a minimum-cost assignment, merges the resulting cycles and then applies 2-opt." loading="lazy" decoding="async"></div><figcaption>The schematic traces the Flow-kNN route from candidate edges to local search. The a280 figures below show the archived before-and-after tours.</figcaption></figure>
 <ol type="1">
 <li><strong>Build candidate edges.</strong> In Flow-kNN, restrict candidate assignment edges to each city’s nearest neighbors.</li>
 <li><strong>Solve and merge.</strong> Solve a minimum-cost assignment, interpret its cycles as subtours, and greedily join them into one Hamiltonian cycle.</li>

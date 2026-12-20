@@ -6,7 +6,7 @@
 **Mingyu Kim** · **Jeonghoon Park**<br>
 UNIST · CSE524 · Fall 2026
 
-[![Report (PDF)](https://img.shields.io/badge/Report-PDF-285E59?style=flat-square)](docs/report.pdf) [![Slides (PDF)](https://img.shields.io/badge/Slides-PDF-385C85?style=flat-square)](docs/slides.pdf) [![Offline demo (HTML)](https://img.shields.io/badge/Offline%20demo-HTML-625078?style=flat-square)](docs/demo/index.html)
+<a href="https://jeonghoonpark.com/delta-agents/"><img src="../../docs/projects/project-page-button.png" width="176" height="42" alt="Project Page"></a>
 
 [Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
 

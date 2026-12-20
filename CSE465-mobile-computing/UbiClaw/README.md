@@ -6,7 +6,7 @@
 **Jeonghoon Park** · **Jaemin Kim** · **Seongwoon Jo** · **Jongwon Lee**<br>
 UNIST · CSE465
 
-[![Report (PDF)](https://img.shields.io/badge/Report-PDF-285E59?style=flat-square)](docs/report.pdf) [![Slides (Google Slides)](https://img.shields.io/badge/Slides-Online-385C85?style=flat-square)](https://docs.google.com/presentation/d/e/2PACX-1vSAO-N-gveVLR_gMnv4WLcAizFNVs1CONNIiPV7jL9MpsSgX6Yh6jMqfAMZFSIUEQ/pub?start=false)
+<a href="https://jeonghoonpark.com/ubiclaw/"><img src="../../docs/projects/project-page-button.png" width="176" height="42" alt="Project Page"></a>
 
 [Method](#method) · [Results](#results) · [Reproduce](#reproduce-the-results) · [Citation](#citation)
 

@@ -48,6 +48,7 @@
   <div class="article">
 <section id="method" aria-labelledby="method-title">
 <h2 id="method-title">Method</h2>
+<figure><div class="plate"><img src="assets/method-overview.webp" width="1680" height="691" alt="The optimizer study matches starting points, compares Momentum, RMSProp, Adam and AdamW, and measures both time to loss targets and endpoint quality." loading="lazy" decoding="async"></div><figcaption>The comparison uses shared starting seeds and landscapes to separate optimizer behavior from initialization.</figcaption></figure>
 <p>The four optimizers start from the same points on each landscape. <strong>Momentum</strong> accumulates a velocity from recent gradients. <strong>RMSProp</strong> scales the step in each coordinate by recent squared gradients. <strong>Adam</strong> combines first- and second-moment estimates, and <strong>AdamW</strong> applies weight decay separately from the gradient update.</p>
 <p>We selected one setting per optimizer after testing candidate hyperparameters across the four public environments. We compare iterations to reach three loss thresholds and use final loss and distance to the minimum to check whether fast runs also finish close to the target. <a href="assets/report.pdf#page=2">Experiment design</a></p>
 </section>
