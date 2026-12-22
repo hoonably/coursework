@@ -67,6 +67,6 @@ python src/visualize.py
   author       = {Park, Jeonghoon},
   institution  = {Ulsan National Institute of Science and Technology},
   year         = {2026},
-  url          = {https://github.com/hoonably/coursework/blob/main/CSE303-basic-math-for-ai/gradient-optimizer/docs/report.pdf}
+  url          = {https://jeonghoonpark.com/gradient-optimizer/assets/report.pdf}
 }
 ```

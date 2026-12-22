@@ -80,6 +80,6 @@ python3 src/benchmarks/numeric-types/_generate_pivot_table.py
   institution  = {Ulsan National Institute of Science and Technology},
   year         = {2025},
   note         = {CSE331 Assignment 1},
-  url          = {https://github.com/hoonably/coursework/blob/main/CSE331-algorithms/SortingAlgorithm/docs/report.pdf}
+  url          = {https://jeonghoonpark.com/sorting-algorithm/assets/report.pdf}
 }
 ```

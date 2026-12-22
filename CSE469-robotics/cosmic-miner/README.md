@@ -49,14 +49,3 @@ Create a Unity project with the .NET Framework scripting runtime, then import th
 | Check the Unity setup | [New project](docs/figures/unity-1.png) · [Runtime setting](docs/figures/unity-2.png) |
 
 Built on the [CosmicMiner starter framework](https://github.com/nshbae/CosmicMiner) and distributed under the [MIT License](LICENSE).
-
-## Citation
-
-```bibtex
-@misc{songyangparkcosmicminer,
-  title        = {{CosmicMiner Robotics}: From Manual Control to Cooperative Exploration in {Unity}},
-  author       = {Song, Wooyoung and Yang, Seong-Ji and Park, Jeonghoon},
-  howpublished = {Ulsan National Institute of Science and Technology CSE469 course project archive},
-  url          = {https://github.com/hoonably/coursework/tree/main/CSE469-robotics/cosmic-miner}
-}
-```

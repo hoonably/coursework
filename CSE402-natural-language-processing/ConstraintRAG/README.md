@@ -72,6 +72,6 @@ Select the training, baseline, ConstraintRAG, or ablation run in the notebook’
   author       = {Park, Jeonghoon},
   institution  = {Ulsan National Institute of Science and Technology},
   year         = {2026},
-  url          = {https://github.com/hoonably/coursework/blob/main/CSE402-natural-language-processing/ConstraintRAG/docs/report.pdf}
+  url          = {https://jeonghoonpark.com/constraintrag/assets/report.pdf}
 }
 ```

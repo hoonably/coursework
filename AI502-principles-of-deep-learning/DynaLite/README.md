@@ -82,7 +82,7 @@ The GPU launcher covers the initial 150 RoboCasa starts used for the interventio
   author       = {Kim, Jihye and Park, Jeonghoon},
   institution  = {Ulsan National Institute of Science and Technology},
   year         = {2026},
-  url          = {https://github.com/hoonably/coursework/blob/main/AI502-principles-of-deep-learning/DynaLite/docs/report.pdf}
+  url          = {https://jeonghoonpark.com/dynalite/assets/report.pdf}
 }
 ```
 

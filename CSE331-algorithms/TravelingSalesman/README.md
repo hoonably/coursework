@@ -82,6 +82,6 @@ python3 src/_visualize_tsp_paths.py
   institution  = {Ulsan National Institute of Science and Technology},
   year         = {2025},
   note         = {CSE331 Assignment 2},
-  url          = {https://github.com/hoonably/coursework/blob/main/CSE331-algorithms/TravelingSalesman/docs/report.pdf}
+  url          = {https://jeonghoonpark.com/traveling-salesman/assets/report.pdf}
 }
 ```

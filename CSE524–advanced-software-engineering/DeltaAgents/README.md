@@ -60,6 +60,6 @@ Download the [self-contained demo HTML](docs/demo/index.html) and open it in a b
   author       = {Kim, Mingyu and Park, Jeonghoon},
   institution  = {Ulsan National Institute of Science and Technology},
   year         = {2026},
-  url          = {https://github.com/hoonably/coursework/blob/main/CSE524%E2%80%93advanced-software-engineering/DeltaAgents/docs/report.pdf}
+  url          = {https://jeonghoonpark.com/delta-agents/assets/report.pdf}
 }
 ```
