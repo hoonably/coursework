@@ -1,0 +1,92 @@
+{
+ "PolicyQA/4B/FedAvg": {
+  "move_gain": 0.012184185120376246
+ },
+ "PolicyQA/4B/FedProx": {
+  "move_gain": 0.010877850405540634
+ },
+ "PolicyQA/4B/FedAvgM": {
+  "move_gain": 0.01638780012560593
+ },
+ "PolicyQA/4B/FedAdam": {
+  "move_gain": 0.016430926470573468
+ },
+ "PolicyQA/4B/Fed3R": {
+  "move_gain": 0.0247419097899608
+ },
+ "PolicyQA/32B/FedAvg": {
+  "move_gain": 0.005298623910810336
+ },
+ "PolicyQA/32B/FedProx": {
+  "move_gain": 0.005984947953638147
+ },
+ "PolicyQA/32B/FedAvgM": {
+  "move_gain": 0.007406670249584822
+ },
+ "PolicyQA/32B/FedAdam": {
+  "move_gain": 0.005779985285054793
+ },
+ "PolicyQA/32B/Fed3R": {
+  "move_gain": 0.004780659971860197
+ },
+ "external/4B/FedAvg": {
+  "move_gain": 0.009956224577447487,
+  "ratio": 2.179950698438784,
+  "max_error": 8.279485002783956e-16,
+  "full_diff": 0
+ },
+ "external/4B/FedProx": {
+  "move_gain": 0.0098105124666334,
+  "ratio": 2.303832116788321,
+  "max_error": 6.476793121822812e-16,
+  "full_diff": 0
+ },
+ "external/4B/FedAvgM": {
+  "move_gain": 0.01094530345315678,
+  "ratio": 2.2041755130927108,
+  "max_error": 3.798347163507278e-15,
+  "full_diff": 0
+ },
+ "external/4B/FedAdam": {
+  "move_gain": 0.011474627889606764,
+  "ratio": 2.1914988814317673,
+  "max_error": 1.9525808031808656e-15,
+  "full_diff": 0
+ },
+ "external/4B/Fed3R": {
+  "move_gain": 0.014302419473086058,
+  "ratio": 2.4281759458628116,
+  "max_error": 6.97749160960248e-13,
+  "full_diff": 0
+ },
+ "external/32B/FedAvg": {
+  "move_gain": 0.00516926839222361,
+  "ratio": 2.2351375332741794,
+  "max_error": 8.689977374186245e-16,
+  "full_diff": 0
+ },
+ "external/32B/FedProx": {
+  "move_gain": 0.00542773315905871,
+  "ratio": 2.2843511450381677,
+  "max_error": 9.720660499390971e-16,
+  "full_diff": 0
+ },
+ "external/32B/FedAvgM": {
+  "move_gain": 0.006366784036596615,
+  "ratio": 2.100668778599085,
+  "max_error": 4.280770516906946e-15,
+  "full_diff": 0
+ },
+ "external/32B/FedAdam": {
+  "move_gain": 0.004988640913759519,
+  "ratio": 2.147526100771675,
+  "max_error": 2.1647058213947652e-15,
+  "full_diff": 0
+ },
+ "external/32B/Fed3R": {
+  "move_gain": 0.009177898473713073,
+  "ratio": 2.2092422502870264,
+  "max_error": 5.200402433984007e-13,
+  "full_diff": 0
+ }
+}

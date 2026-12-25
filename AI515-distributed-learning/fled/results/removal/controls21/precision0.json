@@ -1,0 +1,1160 @@
+{
+ "model": "0.6B",
+ "dtype": "torch.bfloat16",
+ "torch": "2.11.0+cu130",
+ "tf32": false,
+ "rows": [
+  {
+   "site": 0,
+   "request": 64,
+   "n": 26,
+   "ids": 11,
+   "features": 26,
+   "l1": 0.5717163977410847,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 65,
+   "n": 26,
+   "ids": 13,
+   "features": 26,
+   "l1": 0.6087650765603818,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 66,
+   "n": 34,
+   "ids": 14,
+   "features": 34,
+   "l1": 0.4580644654847999,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 67,
+   "n": 37,
+   "ids": 20,
+   "features": 37,
+   "l1": 0.8855184249327299,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 68,
+   "n": 34,
+   "ids": 20,
+   "features": 34,
+   "l1": 0.6618532211993751,
+   "argmax": 1
+  },
+  {
+   "site": 0,
+   "request": 69,
+   "n": 17,
+   "ids": 5,
+   "features": 14,
+   "l1": 0.36610344722131183,
+   "argmax": 1
+  },
+  {
+   "site": 0,
+   "request": 70,
+   "n": 30,
+   "ids": 13,
+   "features": 30,
+   "l1": 0.6488041310646429,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 71,
+   "n": 11,
+   "ids": 5,
+   "features": 11,
+   "l1": 0.09695996692764532,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 72,
+   "n": 38,
+   "ids": 15,
+   "features": 36,
+   "l1": 0.35211175831251934,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 73,
+   "n": 28,
+   "ids": 16,
+   "features": 28,
+   "l1": 0.4260230779188883,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 74,
+   "n": 19,
+   "ids": 9,
+   "features": 19,
+   "l1": 0.3894441230332742,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 75,
+   "n": 40,
+   "ids": 22,
+   "features": 39,
+   "l1": 0.768806178021856,
+   "argmax": 1
+  },
+  {
+   "site": 0,
+   "request": 76,
+   "n": 34,
+   "ids": 19,
+   "features": 34,
+   "l1": 0.9323490031765618,
+   "argmax": 1
+  },
+  {
+   "site": 0,
+   "request": 77,
+   "n": 30,
+   "ids": 17,
+   "features": 30,
+   "l1": 0.7912910742036815,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 78,
+   "n": 19,
+   "ids": 8,
+   "features": 19,
+   "l1": 0.5081610775514089,
+   "argmax": 1
+  },
+  {
+   "site": 0,
+   "request": 79,
+   "n": 26,
+   "ids": 13,
+   "features": 26,
+   "l1": 0.7024264200603414,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 64,
+   "n": 14,
+   "ids": 6,
+   "features": 14,
+   "l1": 0.3243975731770619,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 65,
+   "n": 18,
+   "ids": 9,
+   "features": 18,
+   "l1": 0.2834183049668789,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 66,
+   "n": 21,
+   "ids": 6,
+   "features": 20,
+   "l1": 0.28194349133026125,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 67,
+   "n": 61,
+   "ids": 27,
+   "features": 60,
+   "l1": 1.6862256814628254,
+   "argmax": 3
+  },
+  {
+   "site": 1,
+   "request": 68,
+   "n": 21,
+   "ids": 11,
+   "features": 21,
+   "l1": 0.24485001577725132,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 69,
+   "n": 47,
+   "ids": 18,
+   "features": 47,
+   "l1": 1.1373003322907327,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 70,
+   "n": 28,
+   "ids": 14,
+   "features": 28,
+   "l1": 0.549791288650951,
+   "argmax": 1
+  },
+  {
+   "site": 1,
+   "request": 71,
+   "n": 32,
+   "ids": 18,
+   "features": 32,
+   "l1": 0.7691956587875662,
+   "argmax": 2
+  },
+  {
+   "site": 1,
+   "request": 72,
+   "n": 18,
+   "ids": 9,
+   "features": 18,
+   "l1": 0.2224087507142907,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 73,
+   "n": 20,
+   "ids": 13,
+   "features": 20,
+   "l1": 0.3042297701367647,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 74,
+   "n": 22,
+   "ids": 10,
+   "features": 22,
+   "l1": 0.4581136963903278,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 75,
+   "n": 38,
+   "ids": 16,
+   "features": 37,
+   "l1": 0.8074468487270084,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 76,
+   "n": 32,
+   "ids": 12,
+   "features": 32,
+   "l1": 0.7617832174021067,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 77,
+   "n": 35,
+   "ids": 13,
+   "features": 35,
+   "l1": 0.9473985212000903,
+   "argmax": 1
+  },
+  {
+   "site": 1,
+   "request": 78,
+   "n": 21,
+   "ids": 9,
+   "features": 21,
+   "l1": 0.3545401659891306,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 79,
+   "n": 26,
+   "ids": 15,
+   "features": 25,
+   "l1": 0.48467859647752476,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 64,
+   "n": 23,
+   "ids": 12,
+   "features": 23,
+   "l1": 0.6443336353749661,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 65,
+   "n": 27,
+   "ids": 10,
+   "features": 27,
+   "l1": 0.42662644966605,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 66,
+   "n": 36,
+   "ids": 20,
+   "features": 36,
+   "l1": 0.7574112145438113,
+   "argmax": 1
+  },
+  {
+   "site": 2,
+   "request": 67,
+   "n": 14,
+   "ids": 10,
+   "features": 14,
+   "l1": 0.04582503380980379,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 68,
+   "n": 26,
+   "ids": 7,
+   "features": 26,
+   "l1": 0.41079031995615933,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 69,
+   "n": 19,
+   "ids": 8,
+   "features": 17,
+   "l1": 0.5544415609745299,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 70,
+   "n": 14,
+   "ids": 6,
+   "features": 14,
+   "l1": 0.13465962964347994,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 71,
+   "n": 14,
+   "ids": 8,
+   "features": 14,
+   "l1": 0.17160403399321383,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 72,
+   "n": 35,
+   "ids": 17,
+   "features": 34,
+   "l1": 0.5872190342894072,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 73,
+   "n": 32,
+   "ids": 17,
+   "features": 32,
+   "l1": 1.1377609797063701,
+   "argmax": 2
+  },
+  {
+   "site": 2,
+   "request": 74,
+   "n": 15,
+   "ids": 4,
+   "features": 11,
+   "l1": 0.07787968418916218,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 75,
+   "n": 22,
+   "ids": 4,
+   "features": 22,
+   "l1": 0.3526058507287425,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 76,
+   "n": 42,
+   "ids": 21,
+   "features": 42,
+   "l1": 0.9232449810889913,
+   "argmax": 1
+  },
+  {
+   "site": 2,
+   "request": 77,
+   "n": 30,
+   "ids": 14,
+   "features": 30,
+   "l1": 0.6551535081738944,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 78,
+   "n": 27,
+   "ids": 12,
+   "features": 27,
+   "l1": 0.6882978685427775,
+   "argmax": 1
+  },
+  {
+   "site": 2,
+   "request": 79,
+   "n": 29,
+   "ids": 17,
+   "features": 29,
+   "l1": 0.6523530472136473,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 64,
+   "n": 33,
+   "ids": 15,
+   "features": 32,
+   "l1": 0.8083257560574298,
+   "argmax": 1
+  },
+  {
+   "site": 3,
+   "request": 65,
+   "n": 26,
+   "ids": 10,
+   "features": 25,
+   "l1": 0.40701860777165444,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 66,
+   "n": 14,
+   "ids": 7,
+   "features": 14,
+   "l1": 0.2418771771624159,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 67,
+   "n": 26,
+   "ids": 11,
+   "features": 25,
+   "l1": 0.645814803040498,
+   "argmax": 1
+  },
+  {
+   "site": 3,
+   "request": 68,
+   "n": 37,
+   "ids": 19,
+   "features": 37,
+   "l1": 0.5300568529540721,
+   "argmax": 1
+  },
+  {
+   "site": 3,
+   "request": 69,
+   "n": 23,
+   "ids": 9,
+   "features": 22,
+   "l1": 0.6147054347964463,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 70,
+   "n": 34,
+   "ids": 15,
+   "features": 34,
+   "l1": 0.7217497649138029,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 71,
+   "n": 25,
+   "ids": 11,
+   "features": 25,
+   "l1": 0.4593695042878494,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 72,
+   "n": 20,
+   "ids": 8,
+   "features": 20,
+   "l1": 0.3454531464753578,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 73,
+   "n": 39,
+   "ids": 21,
+   "features": 39,
+   "l1": 0.8482761942588508,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 74,
+   "n": 18,
+   "ids": 9,
+   "features": 18,
+   "l1": 0.2858527521203205,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 75,
+   "n": 26,
+   "ids": 12,
+   "features": 26,
+   "l1": 0.6492980775627459,
+   "argmax": 1
+  },
+  {
+   "site": 3,
+   "request": 76,
+   "n": 14,
+   "ids": 6,
+   "features": 14,
+   "l1": 0.04988728936005259,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 77,
+   "n": 20,
+   "ids": 11,
+   "features": 18,
+   "l1": 0.25102110102580977,
+   "argmax": 1
+  },
+  {
+   "site": 3,
+   "request": 78,
+   "n": 26,
+   "ids": 10,
+   "features": 26,
+   "l1": 0.6136918482732489,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 79,
+   "n": 23,
+   "ids": 12,
+   "features": 23,
+   "l1": 0.39782156869625557,
+   "argmax": 1
+  },
+  {
+   "site": 4,
+   "request": 64,
+   "n": 39,
+   "ids": 19,
+   "features": 39,
+   "l1": 1.183747779070902,
+   "argmax": 1
+  },
+  {
+   "site": 4,
+   "request": 65,
+   "n": 32,
+   "ids": 11,
+   "features": 31,
+   "l1": 0.5110388966551553,
+   "argmax": 0
+  },
+  {
+   "site": 4,
+   "request": 66,
+   "n": 34,
+   "ids": 12,
+   "features": 34,
+   "l1": 1.0079021461295221,
+   "argmax": 0
+  },
+  {
+   "site": 4,
+   "request": 67,
+   "n": 31,
+   "ids": 17,
+   "features": 31,
+   "l1": 0.7230125883840032,
+   "argmax": 1
+  },
+  {
+   "site": 4,
+   "request": 68,
+   "n": 17,
+   "ids": 9,
+   "features": 17,
+   "l1": 0.3451607453468509,
+   "argmax": 0
+  },
+  {
+   "site": 4,
+   "request": 69,
+   "n": 21,
+   "ids": 12,
+   "features": 21,
+   "l1": 0.4848917819473027,
+   "argmax": 0
+  },
+  {
+   "site": 4,
+   "request": 70,
+   "n": 19,
+   "ids": 5,
+   "features": 19,
+   "l1": 0.39791491120295364,
+   "argmax": 0
+  },
+  {
+   "site": 4,
+   "request": 71,
+   "n": 25,
+   "ids": 14,
+   "features": 25,
+   "l1": 0.9322475648712943,
+   "argmax": 2
+  },
+  {
+   "site": 4,
+   "request": 72,
+   "n": 27,
+   "ids": 13,
+   "features": 26,
+   "l1": 0.9728301126096961,
+   "argmax": 1
+  },
+  {
+   "site": 4,
+   "request": 73,
+   "n": 31,
+   "ids": 18,
+   "features": 31,
+   "l1": 0.7693801742440177,
+   "argmax": 1
+  },
+  {
+   "site": 4,
+   "request": 74,
+   "n": 14,
+   "ids": 12,
+   "features": 14,
+   "l1": 0.38854088596428826,
+   "argmax": 1
+  },
+  {
+   "site": 4,
+   "request": 75,
+   "n": 38,
+   "ids": 20,
+   "features": 38,
+   "l1": 0.9374697586148129,
+   "argmax": 1
+  },
+  {
+   "site": 4,
+   "request": 76,
+   "n": 16,
+   "ids": 7,
+   "features": 14,
+   "l1": 0.3416718277278588,
+   "argmax": 0
+  },
+  {
+   "site": 4,
+   "request": 77,
+   "n": 35,
+   "ids": 17,
+   "features": 35,
+   "l1": 0.6548246071523594,
+   "argmax": 0
+  },
+  {
+   "site": 4,
+   "request": 78,
+   "n": 29,
+   "ids": 9,
+   "features": 29,
+   "l1": 0.7610511733479695,
+   "argmax": 1
+  },
+  {
+   "site": 4,
+   "request": 79,
+   "n": 15,
+   "ids": 8,
+   "features": 15,
+   "l1": 0.23010019012930294,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 64,
+   "n": 23,
+   "ids": 10,
+   "features": 21,
+   "l1": 0.6052679060939476,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 65,
+   "n": 11,
+   "ids": 6,
+   "features": 11,
+   "l1": 0.40013139403324877,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 66,
+   "n": 30,
+   "ids": 10,
+   "features": 30,
+   "l1": 0.40282890889445455,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 67,
+   "n": 18,
+   "ids": 4,
+   "features": 18,
+   "l1": 0.320076411387441,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 68,
+   "n": 53,
+   "ids": 27,
+   "features": 53,
+   "l1": 0.9135079264530642,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 69,
+   "n": 17,
+   "ids": 4,
+   "features": 17,
+   "l1": 0.42819188633809774,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 70,
+   "n": 14,
+   "ids": 7,
+   "features": 13,
+   "l1": 0.021021325921553324,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 71,
+   "n": 26,
+   "ids": 13,
+   "features": 26,
+   "l1": 0.5851807917705454,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 72,
+   "n": 17,
+   "ids": 8,
+   "features": 17,
+   "l1": 0.19818053691362342,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 73,
+   "n": 21,
+   "ids": 14,
+   "features": 21,
+   "l1": 0.6932229501642742,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 74,
+   "n": 39,
+   "ids": 13,
+   "features": 39,
+   "l1": 1.2967042724158573,
+   "argmax": 1
+  },
+  {
+   "site": 5,
+   "request": 75,
+   "n": 17,
+   "ids": 10,
+   "features": 17,
+   "l1": 0.4647730248065368,
+   "argmax": 1
+  },
+  {
+   "site": 5,
+   "request": 76,
+   "n": 25,
+   "ids": 12,
+   "features": 25,
+   "l1": 0.6247945077342171,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 77,
+   "n": 40,
+   "ids": 18,
+   "features": 40,
+   "l1": 0.7410193744130854,
+   "argmax": 1
+  },
+  {
+   "site": 5,
+   "request": 78,
+   "n": 28,
+   "ids": 12,
+   "features": 28,
+   "l1": 0.405263115254347,
+   "argmax": 1
+  },
+  {
+   "site": 5,
+   "request": 79,
+   "n": 37,
+   "ids": 19,
+   "features": 37,
+   "l1": 0.5072303035008523,
+   "argmax": 1
+  },
+  {
+   "site": 6,
+   "request": 64,
+   "n": 14,
+   "ids": 7,
+   "features": 14,
+   "l1": 0.0689753848126745,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 65,
+   "n": 34,
+   "ids": 17,
+   "features": 33,
+   "l1": 0.7163347752890946,
+   "argmax": 1
+  },
+  {
+   "site": 6,
+   "request": 66,
+   "n": 18,
+   "ids": 11,
+   "features": 18,
+   "l1": 0.5380497997850813,
+   "argmax": 1
+  },
+  {
+   "site": 6,
+   "request": 67,
+   "n": 32,
+   "ids": 15,
+   "features": 32,
+   "l1": 0.3993553235822731,
+   "argmax": 1
+  },
+  {
+   "site": 6,
+   "request": 68,
+   "n": 24,
+   "ids": 12,
+   "features": 24,
+   "l1": 0.3402668212030277,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 69,
+   "n": 39,
+   "ids": 16,
+   "features": 38,
+   "l1": 0.28209676729703365,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 70,
+   "n": 14,
+   "ids": 8,
+   "features": 12,
+   "l1": 0.03745370071581018,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 71,
+   "n": 30,
+   "ids": 15,
+   "features": 28,
+   "l1": 0.9080964415501609,
+   "argmax": 2
+  },
+  {
+   "site": 6,
+   "request": 72,
+   "n": 35,
+   "ids": 12,
+   "features": 33,
+   "l1": 0.9759140378304684,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 73,
+   "n": 32,
+   "ids": 15,
+   "features": 32,
+   "l1": 0.10984132932763367,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 74,
+   "n": 18,
+   "ids": 6,
+   "features": 16,
+   "l1": 0.20400010203367858,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 75,
+   "n": 13,
+   "ids": 7,
+   "features": 13,
+   "l1": 0.16907547449475563,
+   "argmax": 1
+  },
+  {
+   "site": 6,
+   "request": 76,
+   "n": 29,
+   "ids": 18,
+   "features": 29,
+   "l1": 0.6969246890944196,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 77,
+   "n": 31,
+   "ids": 10,
+   "features": 31,
+   "l1": 0.5688772603988687,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 78,
+   "n": 28,
+   "ids": 14,
+   "features": 28,
+   "l1": 0.28572557076525723,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 79,
+   "n": 18,
+   "ids": 11,
+   "features": 18,
+   "l1": 0.22657183389819882,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 64,
+   "n": 15,
+   "ids": 7,
+   "features": 15,
+   "l1": 0.4587728971618064,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 65,
+   "n": 40,
+   "ids": 22,
+   "features": 40,
+   "l1": 0.9695458421431078,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 66,
+   "n": 22,
+   "ids": 9,
+   "features": 22,
+   "l1": 0.5380243530361696,
+   "argmax": 1
+  },
+  {
+   "site": 7,
+   "request": 67,
+   "n": 40,
+   "ids": 16,
+   "features": 40,
+   "l1": 0.9082124900202422,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 68,
+   "n": 37,
+   "ids": 12,
+   "features": 37,
+   "l1": 0.6149211705174128,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 69,
+   "n": 16,
+   "ids": 5,
+   "features": 16,
+   "l1": 0.22997375705108286,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 70,
+   "n": 27,
+   "ids": 11,
+   "features": 27,
+   "l1": 0.6343914504862667,
+   "argmax": 1
+  },
+  {
+   "site": 7,
+   "request": 71,
+   "n": 3,
+   "ids": 0,
+   "features": 3,
+   "l1": 0.0010121651537882824,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 72,
+   "n": 16,
+   "ids": 6,
+   "features": 16,
+   "l1": 0.06743951333624278,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 73,
+   "n": 37,
+   "ids": 21,
+   "features": 37,
+   "l1": 0.7033099343488768,
+   "argmax": 1
+  },
+  {
+   "site": 7,
+   "request": 74,
+   "n": 30,
+   "ids": 18,
+   "features": 30,
+   "l1": 0.7053716068456468,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 75,
+   "n": 36,
+   "ids": 10,
+   "features": 33,
+   "l1": 0.5147845928481803,
+   "argmax": 1
+  },
+  {
+   "site": 7,
+   "request": 76,
+   "n": 27,
+   "ids": 14,
+   "features": 27,
+   "l1": 0.5880073557250846,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 77,
+   "n": 30,
+   "ids": 13,
+   "features": 30,
+   "l1": 0.9205443768572558,
+   "argmax": 1
+  },
+  {
+   "site": 7,
+   "request": 78,
+   "n": 35,
+   "ids": 16,
+   "features": 35,
+   "l1": 1.1959687133335617,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 79,
+   "n": 34,
+   "ids": 16,
+   "features": 33,
+   "l1": 0.5139719647447314,
+   "argmax": 0
+  }
+ ]
+}

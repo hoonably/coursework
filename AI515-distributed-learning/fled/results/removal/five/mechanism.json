@@ -1,0 +1,450 @@
+{
+  "PolicyQA/4B": {
+    "FedAvg": {
+      "unseen": {
+        "n": 245,
+        "call_diff": 166,
+        "pairs": 27440
+      },
+      "seen_changed": {
+        "n": 24,
+        "call_diff": 9,
+        "pairs": 2688
+      },
+      "weights_only": {
+        "n": 11,
+        "call_diff": 0,
+        "pairs": 1232
+      },
+      "identical": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      }
+    },
+    "FedProx": {
+      "unseen": {
+        "n": 239,
+        "call_diff": 148,
+        "pairs": 26768
+      },
+      "seen_changed": {
+        "n": 32,
+        "call_diff": 15,
+        "pairs": 3584
+      },
+      "weights_only": {
+        "n": 9,
+        "call_diff": 0,
+        "pairs": 1008
+      },
+      "identical": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      }
+    },
+    "FedAvgM": {
+      "unseen": {
+        "n": 275,
+        "call_diff": 462,
+        "pairs": 30800
+      },
+      "seen_changed": {
+        "n": 4,
+        "call_diff": 3,
+        "pairs": 448
+      },
+      "weights_only": {
+        "n": 1,
+        "call_diff": 0,
+        "pairs": 112
+      },
+      "identical": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      }
+    },
+    "FedAdam": {
+      "unseen": {
+        "n": 271,
+        "call_diff": 382,
+        "pairs": 30352
+      },
+      "seen_changed": {
+        "n": 9,
+        "call_diff": 2,
+        "pairs": 1008
+      },
+      "weights_only": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      },
+      "identical": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      }
+    },
+    "Fed3R": {
+      "unseen": {
+        "n": 280,
+        "call_diff": 657,
+        "pairs": 31360
+      },
+      "seen_changed": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      },
+      "weights_only": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      },
+      "identical": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      }
+    }
+  },
+  "external/4B": {
+    "FedAvg": {
+      "unseen": {
+        "n": 733,
+        "call_diff": 471,
+        "pairs": 82096
+      },
+      "seen_changed": {
+        "n": 33,
+        "call_diff": 13,
+        "pairs": 3696
+      },
+      "weights_only": {
+        "n": 2,
+        "call_diff": 1,
+        "pairs": 224
+      },
+      "identical": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      }
+    },
+    "FedProx": {
+      "unseen": {
+        "n": 728,
+        "call_diff": 433,
+        "pairs": 81536
+      },
+      "seen_changed": {
+        "n": 37,
+        "call_diff": 8,
+        "pairs": 4144
+      },
+      "weights_only": {
+        "n": 3,
+        "call_diff": 0,
+        "pairs": 336
+      },
+      "identical": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      }
+    },
+    "FedAvgM": {
+      "unseen": {
+        "n": 766,
+        "call_diff": 1326,
+        "pairs": 85792
+      },
+      "seen_changed": {
+        "n": 2,
+        "call_diff": 3,
+        "pairs": 224
+      },
+      "weights_only": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      },
+      "identical": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      }
+    },
+    "FedAdam": {
+      "unseen": {
+        "n": 767,
+        "call_diff": 1065,
+        "pairs": 85904
+      },
+      "seen_changed": {
+        "n": 1,
+        "call_diff": 0,
+        "pairs": 112
+      },
+      "weights_only": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      },
+      "identical": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      }
+    },
+    "Fed3R": {
+      "unseen": {
+        "n": 767,
+        "call_diff": 1468,
+        "pairs": 85904
+      },
+      "seen_changed": {
+        "n": 1,
+        "call_diff": 1,
+        "pairs": 112
+      },
+      "weights_only": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      },
+      "identical": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      }
+    }
+  },
+  "PolicyQA/32B": {
+    "FedAvg": {
+      "unseen": {
+        "n": 236,
+        "call_diff": 121,
+        "pairs": 26432
+      },
+      "seen_changed": {
+        "n": 31,
+        "call_diff": 9,
+        "pairs": 3472
+      },
+      "weights_only": {
+        "n": 13,
+        "call_diff": 1,
+        "pairs": 1456
+      },
+      "identical": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      }
+    },
+    "FedProx": {
+      "unseen": {
+        "n": 247,
+        "call_diff": 155,
+        "pairs": 27664
+      },
+      "seen_changed": {
+        "n": 25,
+        "call_diff": 5,
+        "pairs": 2800
+      },
+      "weights_only": {
+        "n": 8,
+        "call_diff": 2,
+        "pairs": 896
+      },
+      "identical": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      }
+    },
+    "FedAvgM": {
+      "unseen": {
+        "n": 276,
+        "call_diff": 520,
+        "pairs": 30912
+      },
+      "seen_changed": {
+        "n": 4,
+        "call_diff": 6,
+        "pairs": 448
+      },
+      "weights_only": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      },
+      "identical": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      }
+    },
+    "FedAdam": {
+      "unseen": {
+        "n": 263,
+        "call_diff": 389,
+        "pairs": 29456
+      },
+      "seen_changed": {
+        "n": 15,
+        "call_diff": 14,
+        "pairs": 1680
+      },
+      "weights_only": {
+        "n": 2,
+        "call_diff": 0,
+        "pairs": 224
+      },
+      "identical": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      }
+    },
+    "Fed3R": {
+      "unseen": {
+        "n": 280,
+        "call_diff": 622,
+        "pairs": 31360
+      },
+      "seen_changed": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      },
+      "weights_only": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      },
+      "identical": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      }
+    }
+  },
+  "external/32B": {
+    "FedAvg": {
+      "unseen": {
+        "n": 711,
+        "call_diff": 451,
+        "pairs": 79632
+      },
+      "seen_changed": {
+        "n": 50,
+        "call_diff": 13,
+        "pairs": 5600
+      },
+      "weights_only": {
+        "n": 7,
+        "call_diff": 1,
+        "pairs": 784
+      },
+      "identical": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      }
+    },
+    "FedProx": {
+      "unseen": {
+        "n": 717,
+        "call_diff": 423,
+        "pairs": 80304
+      },
+      "seen_changed": {
+        "n": 44,
+        "call_diff": 12,
+        "pairs": 4928
+      },
+      "weights_only": {
+        "n": 7,
+        "call_diff": 0,
+        "pairs": 784
+      },
+      "identical": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      }
+    },
+    "FedAvgM": {
+      "unseen": {
+        "n": 767,
+        "call_diff": 1328,
+        "pairs": 85904
+      },
+      "seen_changed": {
+        "n": 1,
+        "call_diff": 1,
+        "pairs": 112
+      },
+      "weights_only": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      },
+      "identical": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      }
+    },
+    "FedAdam": {
+      "unseen": {
+        "n": 762,
+        "call_diff": 1035,
+        "pairs": 85344
+      },
+      "seen_changed": {
+        "n": 6,
+        "call_diff": 1,
+        "pairs": 672
+      },
+      "weights_only": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      },
+      "identical": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      }
+    },
+    "Fed3R": {
+      "unseen": {
+        "n": 767,
+        "call_diff": 1485,
+        "pairs": 85904
+      },
+      "seen_changed": {
+        "n": 1,
+        "call_diff": 0,
+        "pairs": 112
+      },
+      "weights_only": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      },
+      "identical": {
+        "n": 0,
+        "call_diff": 0,
+        "pairs": 0
+      }
+    }
+  }
+}

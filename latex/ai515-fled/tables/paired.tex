@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{tabularx}{\textwidth}{lXlrrrrrrrrrrr}
+\toprule
+\tallhead{Policy} & \tallhead{Removal} & \tallhead{Update} & \tallhead{Exact heads $\uparrow$} &\multicolumn{10}{c}{Queries with a different verification call count (\%) $\downarrow$}\\
+\cmidrule(lr){5-14}
+&&&&\multicolumn{5}{c}{Qwen3-4B}&\multicolumn{5}{c}{Qwen3-32B}\\
+\cmidrule(lr){5-9}\cmidrule(lr){10-14}
+&&& & Main & Repl. & S64 & Mixed & S256 & Main & Repl. & S64 & Mixed & S256\\
+\midrule
+\tablerows{paired-rows}
+\bottomrule
+\end{tabularx}
+\caption{\textbf{Head recovery and verifier call disagreement.}
+Each update has \perupdate{} removal tests per policy, including all nontrivial removal subsets on PolicyQA and S256 and single departures on S64 and Mixed. Each shaded result holds separately for all five updates (\perpolicy{} tests per policy). Call disagreement compares survivor queries with retraining after single departures only. With fixed prefix predictions, exact heads necessarily give identical call counts. Main and Repl.\ are the two PolicyQA cohorts.}
+\label{tab:paired}
+\end{table*}

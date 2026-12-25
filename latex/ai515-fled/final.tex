@@ -1,0 +1,62 @@
+% AI51501 & AI51502, Distributed Learning. See ../../course/README.md.
+% The course specifies content and file names. ACL is a local layout choice.
+\documentclass[11pt]{article}
+\usepackage[preprint]{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype,multicol}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
+\usepackage{subcaption}
+\captionsetup[subfigure]{font=small,labelfont=normalfont,skip=2pt,justification=centering}
+\usepackage{xcolor}
+\usepackage{colortbl,tabularx,multirow}
+% Include the intervening booktabs rule and its padding in each span.
+\newcommand{\spanhead}[1]{\multirow{2.5}{*}{#1}}
+\newcommand{\tallhead}[1]{\multirow{3.9}{*}{#1}}
+\definecolor{fledDesign}{HTML}{E4F4EF}
+\definecolor{fledReplay}{HTML}{E6F0FB}
+\definecolor{todoblue}{HTML}{004CDD}
+\DeclareRobustCommand{\researchtodo}[1]{%
+  \par\noindent\parbox{\linewidth}{\raggedright\color{todoblue}[TODO: #1]}\par}
+\graphicspath{{figures/}}
+
+\title{FLED: Counterfactual Replay for Client Removal\\in Federated Speculative Decoding}
+\author{Jeonghoon Park \quad (20265541)\\
+  Ulsan National Institute of Science and Technology}
+\InputIfFileExists{author.local.tex}{}{}
+
+\makeatletter
+\newcommand{\tablerows}[1]{\@@input tables/#1.tex }
+\makeatother
+\input{tables/values}
+\input{tables/counts}
+\begin{document}
+\maketitle
+\input{sections/abstract}
+\input{sections/introduction}
+\input{sections/related_work}
+\input{sections/problem}
+\input{sections/method}
+\input{sections/design}
+\input{sections/setup}
+\input{sections/results}
+\input{sections/analysis}
+\input{sections/conclusion}
+\onecolumn
+\begin{multicols}{2}
+\small
+\bibliography{references}
+\end{multicols}
+\clearpage
+\appendix
+\small
+\input{sections/controls}
+\clearpage
+\input{sections/robustness}
+\input{sections/token}
+\clearpage
+\input{sections/prior}
+
+\end{document}

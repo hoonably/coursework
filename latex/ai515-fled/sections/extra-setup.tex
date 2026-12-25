@@ -1,0 +1,5 @@
+\paragraph{Topic clients.}
+For SQuAD 1.1 \citep{rajpurkar-etal-2016-squad}, we exclude passages over 1,650 characters and split training passages by hash. We use 64 topics (S64) and reserve a further 256 (S256) for replication with the same protocol. Questions and passages are disjoint across splits. Swapping the last four clients between each of the first four PolicyQA and S64 groups gives eight mixed groups. In total 376 clients supply 24,064 training and 6,016 evaluation requests. No question string crosses splits. On PolicyQA, 550 passages appear in both.
+
+\paragraph{Removal tests.}
+We use three request orders per eight-client group and ten for PolicyQA replication. For each verifier, update and policy we test all $2^8-2=254$ nontrivial departures for each group and order in PolicyQA and S256. S64 and Mixed contribute only single departures. This gives $(35+96)\times254+2\times192=33{,}658$ tests per verifier, update and policy. We time removal on PolicyQA. Tests on the same clients share data.

@@ -1,0 +1,650 @@
+{
+  "PolicyQA/4B": {
+    "FedAvg": {
+      "observed_uniform": {
+        "n": 280,
+        "missing": 251,
+        "changed": 278
+      },
+      "observed_frozen": {
+        "n": 280,
+        "missing": 245,
+        "changed": 269
+      },
+      "observed_live": {
+        "n": 280,
+        "missing": 236,
+        "changed": 280
+      },
+      "safe_uniform": {
+        "n": 280,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_frozen": {
+        "n": 280,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_live": {
+        "n": 280,
+        "missing": 0,
+        "changed": 279
+      }
+    },
+    "FedProx": {
+      "observed_uniform": {
+        "n": 280,
+        "missing": 251,
+        "changed": 276
+      },
+      "observed_frozen": {
+        "n": 280,
+        "missing": 239,
+        "changed": 271
+      },
+      "observed_live": {
+        "n": 280,
+        "missing": 242,
+        "changed": 280
+      },
+      "safe_uniform": {
+        "n": 280,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_frozen": {
+        "n": 280,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_live": {
+        "n": 280,
+        "missing": 0,
+        "changed": 280
+      }
+    },
+    "FedAvgM": {
+      "observed_uniform": {
+        "n": 280,
+        "missing": 276,
+        "changed": 280
+      },
+      "observed_frozen": {
+        "n": 280,
+        "missing": 275,
+        "changed": 279
+      },
+      "observed_live": {
+        "n": 280,
+        "missing": 277,
+        "changed": 280
+      },
+      "safe_uniform": {
+        "n": 280,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_frozen": {
+        "n": 280,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_live": {
+        "n": 280,
+        "missing": 0,
+        "changed": 280
+      }
+    },
+    "FedAdam": {
+      "observed_uniform": {
+        "n": 280,
+        "missing": 277,
+        "changed": 280
+      },
+      "observed_frozen": {
+        "n": 280,
+        "missing": 271,
+        "changed": 280
+      },
+      "observed_live": {
+        "n": 280,
+        "missing": 276,
+        "changed": 280
+      },
+      "safe_uniform": {
+        "n": 280,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_frozen": {
+        "n": 280,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_live": {
+        "n": 280,
+        "missing": 0,
+        "changed": 280
+      }
+    },
+    "Fed3R": {
+      "observed_uniform": {
+        "n": 280,
+        "missing": 280,
+        "changed": 280
+      },
+      "observed_frozen": {
+        "n": 280,
+        "missing": 280,
+        "changed": 280
+      },
+      "observed_live": {
+        "n": 280,
+        "missing": 280,
+        "changed": 280
+      },
+      "safe_uniform": {
+        "n": 280,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_frozen": {
+        "n": 280,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_live": {
+        "n": 280,
+        "missing": 0,
+        "changed": 280
+      }
+    }
+  },
+  "external/4B": {
+    "FedAvg": {
+      "observed_uniform": {
+        "n": 768,
+        "missing": 747,
+        "changed": 767
+      },
+      "observed_frozen": {
+        "n": 768,
+        "missing": 733,
+        "changed": 766
+      },
+      "observed_live": {
+        "n": 768,
+        "missing": 735,
+        "changed": 768
+      },
+      "safe_uniform": {
+        "n": 768,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_frozen": {
+        "n": 768,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_live": {
+        "n": 768,
+        "missing": 0,
+        "changed": 768
+      }
+    },
+    "FedProx": {
+      "observed_uniform": {
+        "n": 768,
+        "missing": 733,
+        "changed": 764
+      },
+      "observed_frozen": {
+        "n": 768,
+        "missing": 728,
+        "changed": 765
+      },
+      "observed_live": {
+        "n": 768,
+        "missing": 733,
+        "changed": 768
+      },
+      "safe_uniform": {
+        "n": 768,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_frozen": {
+        "n": 768,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_live": {
+        "n": 768,
+        "missing": 0,
+        "changed": 768
+      }
+    },
+    "FedAvgM": {
+      "observed_uniform": {
+        "n": 768,
+        "missing": 764,
+        "changed": 768
+      },
+      "observed_frozen": {
+        "n": 768,
+        "missing": 766,
+        "changed": 768
+      },
+      "observed_live": {
+        "n": 768,
+        "missing": 767,
+        "changed": 768
+      },
+      "safe_uniform": {
+        "n": 768,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_frozen": {
+        "n": 768,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_live": {
+        "n": 768,
+        "missing": 0,
+        "changed": 768
+      }
+    },
+    "FedAdam": {
+      "observed_uniform": {
+        "n": 768,
+        "missing": 766,
+        "changed": 768
+      },
+      "observed_frozen": {
+        "n": 768,
+        "missing": 767,
+        "changed": 768
+      },
+      "observed_live": {
+        "n": 768,
+        "missing": 764,
+        "changed": 768
+      },
+      "safe_uniform": {
+        "n": 768,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_frozen": {
+        "n": 768,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_live": {
+        "n": 768,
+        "missing": 0,
+        "changed": 768
+      }
+    },
+    "Fed3R": {
+      "observed_uniform": {
+        "n": 768,
+        "missing": 768,
+        "changed": 768
+      },
+      "observed_frozen": {
+        "n": 768,
+        "missing": 767,
+        "changed": 768
+      },
+      "observed_live": {
+        "n": 768,
+        "missing": 768,
+        "changed": 768
+      },
+      "safe_uniform": {
+        "n": 768,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_frozen": {
+        "n": 768,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_live": {
+        "n": 768,
+        "missing": 0,
+        "changed": 768
+      }
+    }
+  },
+  "PolicyQA/32B": {
+    "FedAvg": {
+      "observed_uniform": {
+        "n": 280,
+        "missing": 270,
+        "changed": 280
+      },
+      "observed_frozen": {
+        "n": 280,
+        "missing": 236,
+        "changed": 267
+      },
+      "observed_live": {
+        "n": 280,
+        "missing": 247,
+        "changed": 280
+      },
+      "safe_uniform": {
+        "n": 280,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_frozen": {
+        "n": 280,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_live": {
+        "n": 280,
+        "missing": 0,
+        "changed": 280
+      }
+    },
+    "FedProx": {
+      "observed_uniform": {
+        "n": 280,
+        "missing": 260,
+        "changed": 275
+      },
+      "observed_frozen": {
+        "n": 280,
+        "missing": 247,
+        "changed": 272
+      },
+      "observed_live": {
+        "n": 280,
+        "missing": 252,
+        "changed": 280
+      },
+      "safe_uniform": {
+        "n": 280,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_frozen": {
+        "n": 280,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_live": {
+        "n": 280,
+        "missing": 0,
+        "changed": 280
+      }
+    },
+    "FedAvgM": {
+      "observed_uniform": {
+        "n": 280,
+        "missing": 279,
+        "changed": 280
+      },
+      "observed_frozen": {
+        "n": 280,
+        "missing": 276,
+        "changed": 280
+      },
+      "observed_live": {
+        "n": 280,
+        "missing": 276,
+        "changed": 280
+      },
+      "safe_uniform": {
+        "n": 280,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_frozen": {
+        "n": 280,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_live": {
+        "n": 280,
+        "missing": 0,
+        "changed": 280
+      }
+    },
+    "FedAdam": {
+      "observed_uniform": {
+        "n": 280,
+        "missing": 276,
+        "changed": 280
+      },
+      "observed_frozen": {
+        "n": 280,
+        "missing": 263,
+        "changed": 278
+      },
+      "observed_live": {
+        "n": 280,
+        "missing": 275,
+        "changed": 280
+      },
+      "safe_uniform": {
+        "n": 280,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_frozen": {
+        "n": 280,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_live": {
+        "n": 280,
+        "missing": 0,
+        "changed": 280
+      }
+    },
+    "Fed3R": {
+      "observed_uniform": {
+        "n": 280,
+        "missing": 279,
+        "changed": 280
+      },
+      "observed_frozen": {
+        "n": 280,
+        "missing": 280,
+        "changed": 280
+      },
+      "observed_live": {
+        "n": 280,
+        "missing": 280,
+        "changed": 280
+      },
+      "safe_uniform": {
+        "n": 280,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_frozen": {
+        "n": 280,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_live": {
+        "n": 280,
+        "missing": 0,
+        "changed": 280
+      }
+    }
+  },
+  "external/32B": {
+    "FedAvg": {
+      "observed_uniform": {
+        "n": 768,
+        "missing": 731,
+        "changed": 759
+      },
+      "observed_frozen": {
+        "n": 768,
+        "missing": 711,
+        "changed": 761
+      },
+      "observed_live": {
+        "n": 768,
+        "missing": 709,
+        "changed": 768
+      },
+      "safe_uniform": {
+        "n": 768,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_frozen": {
+        "n": 768,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_live": {
+        "n": 768,
+        "missing": 0,
+        "changed": 768
+      }
+    },
+    "FedProx": {
+      "observed_uniform": {
+        "n": 768,
+        "missing": 729,
+        "changed": 757
+      },
+      "observed_frozen": {
+        "n": 768,
+        "missing": 717,
+        "changed": 761
+      },
+      "observed_live": {
+        "n": 768,
+        "missing": 713,
+        "changed": 768
+      },
+      "safe_uniform": {
+        "n": 768,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_frozen": {
+        "n": 768,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_live": {
+        "n": 768,
+        "missing": 0,
+        "changed": 768
+      }
+    },
+    "FedAvgM": {
+      "observed_uniform": {
+        "n": 768,
+        "missing": 765,
+        "changed": 768
+      },
+      "observed_frozen": {
+        "n": 768,
+        "missing": 767,
+        "changed": 768
+      },
+      "observed_live": {
+        "n": 768,
+        "missing": 767,
+        "changed": 768
+      },
+      "safe_uniform": {
+        "n": 768,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_frozen": {
+        "n": 768,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_live": {
+        "n": 768,
+        "missing": 0,
+        "changed": 768
+      }
+    },
+    "FedAdam": {
+      "observed_uniform": {
+        "n": 768,
+        "missing": 762,
+        "changed": 768
+      },
+      "observed_frozen": {
+        "n": 768,
+        "missing": 762,
+        "changed": 768
+      },
+      "observed_live": {
+        "n": 768,
+        "missing": 762,
+        "changed": 768
+      },
+      "safe_uniform": {
+        "n": 768,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_frozen": {
+        "n": 768,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_live": {
+        "n": 768,
+        "missing": 0,
+        "changed": 768
+      }
+    },
+    "Fed3R": {
+      "observed_uniform": {
+        "n": 768,
+        "missing": 768,
+        "changed": 768
+      },
+      "observed_frozen": {
+        "n": 768,
+        "missing": 767,
+        "changed": 768
+      },
+      "observed_live": {
+        "n": 768,
+        "missing": 767,
+        "changed": 768
+      },
+      "safe_uniform": {
+        "n": 768,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_frozen": {
+        "n": 768,
+        "missing": 0,
+        "changed": 0
+      },
+      "safe_live": {
+        "n": 768,
+        "missing": 0,
+        "changed": 768
+      }
+    }
+  }
+}

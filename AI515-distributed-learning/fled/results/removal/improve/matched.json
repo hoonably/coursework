@@ -1,0 +1,528 @@
+{
+ "main/4B": {
+  "ref": "base/hard/shared",
+  "means": {
+   "base/hard/local": {
+    "tpc": 2.803765147475067,
+    "losses": 63.6,
+    "repairs": 63.86666666666667,
+    "changes": 197.66666666666666
+   },
+   "base/hard/shared": {
+    "tpc": 2.829916410231888,
+    "losses": 31.733333333333334,
+    "repairs": 45.666666666666664,
+    "changes": 118.93333333333334
+   },
+   "base/0.5/local": {
+    "tpc": 2.804954321045652,
+    "losses": 63.86666666666667,
+    "repairs": 64.66666666666667,
+    "changes": 198.86666666666667
+   },
+   "base/0.5/shared": {
+    "tpc": 2.8302121899382464,
+    "losses": 32.733333333333334,
+    "repairs": 46.93333333333333,
+    "changes": 121.0
+   },
+   "spread/hard/local": {
+    "tpc": 2.815626928975889,
+    "losses": 64.2,
+    "repairs": 68.26666666666667,
+    "changes": 205.6
+   },
+   "spread/hard/shared": {
+    "tpc": 2.8322572597316453,
+    "losses": 33.06666666666667,
+    "repairs": 48.2,
+    "changes": 126.0
+   },
+   "early/0.5/local": {
+    "tpc": 2.813344005754998,
+    "losses": 65.93333333333334,
+    "repairs": 69.2,
+    "changes": 210.2
+   },
+   "early/0.5/shared": {
+    "tpc": 2.833375593996367,
+    "losses": 32.8,
+    "repairs": 48.86666666666667,
+    "changes": 126.93333333333334
+   }
+  },
+  "fallback_rate": 0.012429325732442409
+ },
+ "replication/4B": {
+  "ref": "base/hard/shared",
+  "means": {
+   "base/hard/local": {
+    "tpc": 2.83108950020992,
+    "losses": 58.5,
+    "repairs": 66.6,
+    "changes": 199.05
+   },
+   "base/hard/shared": {
+    "tpc": 2.843491009052509,
+    "losses": 27.4,
+    "repairs": 45.65,
+    "changes": 118.15
+   },
+   "base/0.5/local": {
+    "tpc": 2.8325350790819566,
+    "losses": 57.8,
+    "repairs": 66.35,
+    "changes": 197.65
+   },
+   "base/0.5/shared": {
+    "tpc": 2.8438463348695935,
+    "losses": 27.9,
+    "repairs": 46.6,
+    "changes": 119.65
+   },
+   "spread/hard/local": {
+    "tpc": 2.8359131649014073,
+    "losses": 61.45,
+    "repairs": 70.9,
+    "changes": 211.8
+   },
+   "spread/hard/shared": {
+    "tpc": 2.839494961294183,
+    "losses": 28.85,
+    "repairs": 45.25,
+    "changes": 118.85
+   },
+   "early/0.5/local": {
+    "tpc": 2.832778146507275,
+    "losses": 63.5,
+    "repairs": 71.75,
+    "changes": 214.1
+   },
+   "early/0.5/shared": {
+    "tpc": 2.8388738922567915,
+    "losses": 28.8,
+    "repairs": 47.75,
+    "changes": 123.75
+   }
+  },
+  "fallback_rate": 0.011792533680710295
+ },
+ "external/4B": {
+  "ref": "base/hard/shared",
+  "means": {
+   "base/hard/local": {
+    "tpc": 3.1731592126527937,
+    "losses": 81.82291666666667,
+    "repairs": 102.20833333333333,
+    "changes": 289.2291666666667
+   },
+   "base/hard/shared": {
+    "tpc": 3.182193526986375,
+    "losses": 36.614583333333336,
+    "repairs": 67.90625,
+    "changes": 153.8125
+   },
+   "base/0.5/local": {
+    "tpc": 3.173820683424001,
+    "losses": 81.35416666666667,
+    "repairs": 102.58333333333333,
+    "changes": 288.75
+   },
+   "base/0.5/shared": {
+    "tpc": 3.1824260710324634,
+    "losses": 36.75,
+    "repairs": 68.3125,
+    "changes": 154.39583333333334
+   },
+   "spread/hard/local": {
+    "tpc": 3.1778439046351283,
+    "losses": 92.92708333333333,
+    "repairs": 117.41666666666667,
+    "changes": 332.3125
+   },
+   "spread/hard/shared": {
+    "tpc": 3.1864052558753464,
+    "losses": 44.28125,
+    "repairs": 79.55208333333333,
+    "changes": 190.125
+   },
+   "early/0.5/local": {
+    "tpc": 3.168644716991197,
+    "losses": 94.14583333333333,
+    "repairs": 109.89583333333333,
+    "changes": 324.3958333333333
+   },
+   "early/0.5/shared": {
+    "tpc": 3.1771075857910964,
+    "losses": 39.760416666666664,
+    "repairs": 66.27083333333333,
+    "changes": 162.625
+   }
+  },
+  "per1000": {
+   "base/hard/shared_vs_local": {
+    "mean": 9.03431433358087,
+    "ci95": [
+     5.699670771851445,
+     12.265237085231417
+    ],
+    "positive": 27,
+    "negative": 5
+   },
+   "base/0.5/shared_vs_local": {
+    "mean": 8.605387608462832,
+    "ci95": [
+     5.32374757430551,
+     11.797275461564126
+    ],
+    "positive": 27,
+    "negative": 5
+   },
+   "spread/hard/shared_vs_local": {
+    "mean": 8.561351240217753,
+    "ci95": [
+     4.567726159576186,
+     12.452135405053424
+    ],
+    "positive": 24,
+    "negative": 8
+   },
+   "early/0.5/shared_vs_local": {
+    "mean": 8.462868799899343,
+    "ci95": [
+     4.845794627337159,
+     12.184724320710762
+    ],
+    "positive": 24,
+    "negative": 8
+   },
+   "base/hard/local": {
+    "mean": -9.03431433358087,
+    "ci95": [
+     -12.26523708523142,
+     -5.699670771851446
+    ],
+    "positive": 5,
+    "negative": 27
+   },
+   "base/0.5/local": {
+    "mean": -8.372843562374008,
+    "ci95": [
+     -11.53702752752104,
+     -5.1386667246807285
+    ],
+    "positive": 6,
+    "negative": 26
+   },
+   "base/0.5/shared": {
+    "mean": 0.23254404608882379,
+    "ci95": [
+     -0.27968551438329836,
+     0.7476019120921288
+    ],
+    "positive": 18,
+    "negative": 14
+   },
+   "spread/hard/local": {
+    "mean": -4.349622351246317,
+    "ci95": [
+     -8.885366642729732,
+     0.16896227028085845
+    ],
+    "positive": 14,
+    "negative": 18
+   },
+   "spread/hard/shared": {
+    "mean": 4.211728888971436,
+    "ci95": [
+     1.463645414195323,
+     6.947130672618457
+    ],
+    "positive": 23,
+    "negative": 9
+   },
+   "early/0.5/local": {
+    "mean": -13.548809995177708,
+    "ci95": [
+     -16.980322685476562,
+     -9.91612101897645
+    ],
+    "positive": 4,
+    "negative": 28
+   },
+   "early/0.5/shared": {
+    "mean": -5.085941195278364,
+    "ci95": [
+     -7.05793956178698,
+     -3.0698548048083314
+    ],
+    "positive": 7,
+    "negative": 25
+   }
+  },
+  "fallback_rate": 0.011029262204518124
+ },
+ "main/32B": {
+  "ref": "base/hard/shared",
+  "means": {
+   "base/hard/local": {
+    "tpc": 2.6259930096816144,
+    "losses": 65.6,
+    "repairs": 67.46666666666667,
+    "changes": 214.73333333333332
+   },
+   "base/hard/shared": {
+    "tpc": 2.6416833913086295,
+    "losses": 35.733333333333334,
+    "repairs": 47.266666666666666,
+    "changes": 142.33333333333334
+   },
+   "base/0.5/local": {
+    "tpc": 2.6284460949554576,
+    "losses": 64.13333333333334,
+    "repairs": 67.26666666666667,
+    "changes": 212.0
+   },
+   "base/0.5/shared": {
+    "tpc": 2.642603596870407,
+    "losses": 35.46666666666667,
+    "repairs": 47.86666666666667,
+    "changes": 141.66666666666666
+   },
+   "spread/hard/local": {
+    "tpc": 2.626698337410225,
+    "losses": 70.46666666666667,
+    "repairs": 69.13333333333334,
+    "changes": 224.13333333333333
+   },
+   "spread/hard/shared": {
+    "tpc": 2.642206315445817,
+    "losses": 37.93333333333333,
+    "repairs": 49.0,
+    "changes": 146.46666666666667
+   },
+   "early/0.5/local": {
+    "tpc": 2.623849297181737,
+    "losses": 71.26666666666667,
+    "repairs": 69.4,
+    "changes": 226.2
+   },
+   "early/0.5/shared": {
+    "tpc": 2.644752438309402,
+    "losses": 36.06666666666667,
+    "repairs": 49.93333333333333,
+    "changes": 146.26666666666668
+   }
+  },
+  "fallback_rate": 0.009546739244216477
+ },
+ "replication/32B": {
+  "ref": "base/hard/shared",
+  "means": {
+   "base/hard/local": {
+    "tpc": 2.6725471686661484,
+    "losses": 51.7,
+    "repairs": 58.1,
+    "changes": 175.65
+   },
+   "base/hard/shared": {
+    "tpc": 2.6818270569704152,
+    "losses": 20.85,
+    "repairs": 35.25,
+    "changes": 88.4
+   },
+   "base/0.5/local": {
+    "tpc": 2.673483599599694,
+    "losses": 50.55,
+    "repairs": 57.5,
+    "changes": 173.4
+   },
+   "base/0.5/shared": {
+    "tpc": 2.6813567309181696,
+    "losses": 20.6,
+    "repairs": 34.55,
+    "changes": 86.8
+   },
+   "spread/hard/local": {
+    "tpc": 2.6787826899133647,
+    "losses": 52.5,
+    "repairs": 62.7,
+    "changes": 187.25
+   },
+   "spread/hard/shared": {
+    "tpc": 2.6834439621746675,
+    "losses": 23.3,
+    "repairs": 37.95,
+    "changes": 96.55
+   },
+   "early/0.5/local": {
+    "tpc": 2.675830287218291,
+    "losses": 52.3,
+    "repairs": 63.2,
+    "changes": 186.75
+   },
+   "early/0.5/shared": {
+    "tpc": 2.688890570721667,
+    "losses": 21.15,
+    "repairs": 39.55,
+    "changes": 96.15
+   }
+  },
+  "fallback_rate": 0.00968342644320298
+ },
+ "external/32B": {
+  "ref": "base/hard/shared",
+  "means": {
+   "base/hard/local": {
+    "tpc": 3.0793970575615446,
+    "losses": 80.33333333333333,
+    "repairs": 86.89583333333333,
+    "changes": 276.5104166666667
+   },
+   "base/hard/shared": {
+    "tpc": 3.0870405348878323,
+    "losses": 33.822916666666664,
+    "repairs": 48.84375,
+    "changes": 127.83333333333333
+   },
+   "base/0.5/local": {
+    "tpc": 3.0798336784485176,
+    "losses": 79.29166666666667,
+    "repairs": 85.94791666666667,
+    "changes": 274.3333333333333
+   },
+   "base/0.5/shared": {
+    "tpc": 3.087240276650883,
+    "losses": 33.90625,
+    "repairs": 49.135416666666664,
+    "changes": 127.97916666666667
+   },
+   "spread/hard/local": {
+    "tpc": 3.082772578213484,
+    "losses": 89.42708333333333,
+    "repairs": 97.51041666666667,
+    "changes": 310.5729166666667
+   },
+   "spread/hard/shared": {
+    "tpc": 3.089355332984026,
+    "losses": 39.03125,
+    "repairs": 55.427083333333336,
+    "changes": 151.64583333333334
+   },
+   "early/0.5/local": {
+    "tpc": 3.0763059825522547,
+    "losses": 89.84375,
+    "repairs": 92.45833333333333,
+    "changes": 304.90625
+   },
+   "early/0.5/shared": {
+    "tpc": 3.0829015810599127,
+    "losses": 36.0625,
+    "repairs": 46.40625,
+    "changes": 131.92708333333334
+   }
+  },
+  "per1000": {
+   "base/hard/shared_vs_local": {
+    "mean": 7.643477326288321,
+    "ci95": [
+     5.628379173262008,
+     9.712482273698326
+    ],
+    "positive": 27,
+    "negative": 5
+   },
+   "base/0.5/shared_vs_local": {
+    "mean": 7.406598202365528,
+    "ci95": [
+     5.411809923532057,
+     9.420415718068538
+    ],
+    "positive": 29,
+    "negative": 3
+   },
+   "spread/hard/shared_vs_local": {
+    "mean": 6.582754770541895,
+    "ci95": [
+     4.336525554932508,
+     8.857461931371217
+    ],
+    "positive": 24,
+    "negative": 8
+   },
+   "early/0.5/shared_vs_local": {
+    "mean": 6.595598507657822,
+    "ci95": [
+     4.157466992288959,
+     9.107129786724956
+    ],
+    "positive": 26,
+    "negative": 6
+   },
+   "base/hard/local": {
+    "mean": -7.643477326288321,
+    "ci95": [
+     -9.712482273698326,
+     -5.628379173262008
+    ],
+    "positive": 5,
+    "negative": 27
+   },
+   "base/0.5/local": {
+    "mean": -7.206856439314809,
+    "ci95": [
+     -9.325436248372073,
+     -5.154544198944195
+    ],
+    "positive": 4,
+    "negative": 28
+   },
+   "base/0.5/shared": {
+    "mean": 0.19974176305071845,
+    "ci95": [
+     -0.39849466157529057,
+     0.8315161993085033
+    ],
+    "positive": 17,
+    "negative": 15
+   },
+   "spread/hard/local": {
+    "mean": -4.2679566743481185,
+    "ci95": [
+     -7.695052282170542,
+     -1.002911563978169
+    ],
+    "positive": 11,
+    "negative": 21
+   },
+   "spread/hard/shared": {
+    "mean": 2.314798096193778,
+    "ci95": [
+     -0.1840839825481098,
+     5.022221193161827
+    ],
+    "positive": 20,
+    "negative": 12
+   },
+   "early/0.5/local": {
+    "mean": -10.73455233557764,
+    "ci95": [
+     -13.46440844433761,
+     -8.023926419962006
+    ],
+    "positive": 4,
+    "negative": 28
+   },
+   "early/0.5/shared": {
+    "mean": -4.138953827919817,
+    "ci95": [
+     -5.590554524029779,
+     -2.639899064051373
+    ],
+    "positive": 8,
+    "negative": 23
+   }
+  },
+  "fallback_rate": 0.010634845885424554
+ }
+}

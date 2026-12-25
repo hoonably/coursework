@@ -1,0 +1,1126 @@
+{
+ "main/Fed3R": {
+  "common": {
+   "eligible": 207333,
+   "pool": 172606,
+   "stored": 56726,
+   "archive": 62034102
+  },
+  "groups": 5,
+  "seeds": 3,
+  "Uniform": {
+   "errors": 39797,
+   "captured": 9828,
+   "all_rejected": 43064,
+   "selected": 42802,
+   "tokens": 52707,
+   "calls": 18653,
+   "changed": 0,
+   "exact": 3810,
+   "ordered_exact": 3810,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "missing": 0,
+   "diff": 0,
+   "pairs": 13440,
+   "after_calls": 130583,
+   "after_tokens": 368949,
+   "sub_error": 7.938649737582182e-13,
+   "shared": {
+    "n": 39835,
+    "novel": 1808,
+    "captured": 9879,
+    "novel_captured": 447
+   },
+   "pre": 2.82575449812902,
+   "pre_live_minus_arm": [
+    0.0007480448336485424,
+    -0.00918944917009501,
+    0.0015286570937077155,
+    0.007333185926407341,
+    0.005376000524524471
+   ],
+   "post": 2.825465434976964,
+   "post_live_minus_arm": [
+    -0.0022960369171004893,
+    -0.0018552130870919115,
+    1.6133098357980675e-05,
+    0.008464310130484284,
+    0.002964050754610111
+   ]
+  },
+  "Frozen": {
+   "errors": 39850,
+   "captured": 20589,
+   "all_rejected": 43106,
+   "selected": 42802,
+   "tokens": 52707,
+   "calls": 18625,
+   "changed": 0,
+   "exact": 3810,
+   "ordered_exact": 3810,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "missing": 0,
+   "diff": 0,
+   "pairs": 13440,
+   "after_calls": 130397,
+   "after_tokens": 368949,
+   "sub_error": 6.314393452555578e-13,
+   "shared": {
+    "n": 39835,
+    "novel": 1808,
+    "captured": 20628,
+    "novel_captured": 291
+   },
+   "pre": 2.829916410231888,
+   "pre_live_minus_arm": [
+    -0.0015330728020429933,
+    -0.0076622108732400385,
+    -0.001521360611903481,
+    -0.005061244607554342,
+    0.0007647675885912678
+   ],
+   "post": 2.829416292862484,
+   "post_live_minus_arm": [
+    -0.0016387567246699912,
+    -0.003513130178136888,
+    -0.0003108396414314522,
+    -0.004243604143986168,
+    -0.0027547147601178303
+   ]
+  },
+  "Live": {
+   "errors": 39835,
+   "captured": 21415,
+   "all_rejected": 43112,
+   "selected": 42802,
+   "tokens": 52707,
+   "calls": 18645,
+   "changed": 3810,
+   "exact": 3810,
+   "ordered_exact": 3810,
+   "single": 120,
+   "single_changed": 120,
+   "fixed_head_diff": 120,
+   "missing": 120,
+   "diff": 611,
+   "pairs": 13440,
+   "after_calls": 130513,
+   "after_tokens": 368949,
+   "sub_error": 0.0,
+   "shared": {
+    "n": 39835,
+    "novel": 1808,
+    "captured": 21415,
+    "novel_captured": 965
+   },
+   "pre": 2.826913785970658,
+   "pre_live_minus_arm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "post": 2.826924083772816,
+   "post_live_minus_arm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "main/FedAvg": {
+  "common": {
+   "eligible": 207333,
+   "pool": 172606,
+   "stored": 56726,
+   "archive": 62034102
+  },
+  "groups": 5,
+  "seeds": 3,
+  "Uniform": {
+   "errors": 39935,
+   "captured": 9901,
+   "all_rejected": 43172,
+   "selected": 42802,
+   "tokens": 52707,
+   "calls": 18701,
+   "changed": 0,
+   "exact": 120,
+   "ordered_exact": 120,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "missing": 0,
+   "diff": 0,
+   "pairs": 13440,
+   "after_calls": 130905,
+   "after_tokens": 368949,
+   "sub_error": 0.0,
+   "shared": {
+    "n": 39927,
+    "novel": 1643,
+    "captured": 9923,
+    "novel_captured": 408
+   },
+   "pre": 2.8184304907288418,
+   "pre_live_minus_arm": [
+    0.0030034152123879685,
+    0.004574452185004259,
+    -0.007531636511148558,
+    0.005064619884693459,
+    0.00538096370455617
+   ],
+   "post": 2.8184628217737453,
+   "post_live_minus_arm": [
+    0.0030263221873041424,
+    0.006100377685991809,
+    -0.007857308388528494,
+    0.0052827567534602755,
+    0.003409443294381346
+   ]
+  },
+  "Frozen": {
+   "errors": 39925,
+   "captured": 20771,
+   "all_rejected": 43158,
+   "selected": 42802,
+   "tokens": 52707,
+   "calls": 18665,
+   "changed": 0,
+   "exact": 120,
+   "ordered_exact": 120,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "missing": 0,
+   "diff": 0,
+   "pairs": 13440,
+   "after_calls": 130725,
+   "after_tokens": 368949,
+   "sub_error": 0.0,
+   "shared": {
+    "n": 39927,
+    "novel": 1643,
+    "captured": 20774,
+    "novel_captured": 273
+   },
+   "pre": 2.8238783918313177,
+   "pre_live_minus_arm": [
+    -0.003077296766818153,
+    -0.0030509063215487706,
+    -0.004513213579737514,
+    -0.0007364211776422399,
+    -0.005369853191140361
+   ],
+   "post": 2.82235209534056,
+   "post_live_minus_arm": [
+    -0.00252519421397146,
+    0.00010900334495674475,
+    -0.003003200788036805,
+    0.0003115950156550677,
+    -0.0043769796600650794
+   ]
+  },
+  "Live": {
+   "errors": 39927,
+   "captured": 21415,
+   "all_rejected": 43150,
+   "selected": 42802,
+   "tokens": 52707,
+   "calls": 18687,
+   "changed": 120,
+   "exact": 120,
+   "ordered_exact": 120,
+   "single": 120,
+   "single_changed": 120,
+   "fixed_head_diff": 120,
+   "missing": 120,
+   "diff": 216,
+   "pairs": 13440,
+   "after_calls": 130812,
+   "after_tokens": 368949,
+   "sub_error": 0.0,
+   "shared": {
+    "n": 39927,
+    "novel": 1643,
+    "captured": 21415,
+    "novel_captured": 886
+   },
+   "pre": 2.820528853623941,
+   "pre_live_minus_arm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "post": 2.8204551400802678,
+   "post_live_minus_arm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "replication/Fed3R": {
+  "common": {
+   "eligible": 278620,
+   "pool": 235320,
+   "stored": 76679,
+   "archive": 83850431
+  },
+  "groups": 2,
+  "seeds": 10,
+  "Uniform": {
+   "errors": 55704,
+   "captured": 13674,
+   "all_rejected": 59764,
+   "selected": 58342,
+   "tokens": 70090,
+   "calls": 24701,
+   "changed": 0,
+   "exact": 5080,
+   "ordered_exact": 5080,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "missing": 0,
+   "diff": 0,
+   "pairs": 17920,
+   "after_calls": 172961,
+   "after_tokens": 490630,
+   "sub_error": 6.636358129696873e-13,
+   "shared": {
+    "n": 55714,
+    "novel": 2369,
+    "captured": 13616,
+    "novel_captured": 570
+   },
+   "pre": 2.838900044073697,
+   "pre_live_minus_arm": [
+    -0.0036195394322181772,
+    0.0067935908459894724
+   ],
+   "post": 2.837939098712968,
+   "post_live_minus_arm": [
+    -0.00039951514904119635,
+    0.005974293585761048
+   ]
+  },
+  "Frozen": {
+   "errors": 55689,
+   "captured": 28071,
+   "all_rejected": 59759,
+   "selected": 58342,
+   "tokens": 70090,
+   "calls": 24659,
+   "changed": 0,
+   "exact": 5080,
+   "ordered_exact": 5080,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "missing": 0,
+   "diff": 0,
+   "pairs": 17920,
+   "after_calls": 172770,
+   "after_tokens": 490630,
+   "sub_error": 6.299405441723138e-13,
+   "shared": {
+    "n": 55714,
+    "novel": 2369,
+    "captured": 28099,
+    "novel_captured": 379
+   },
+   "pre": 2.843491009052509,
+   "pre_live_minus_arm": [
+    -0.0031343378563816414,
+    -0.002873540687471099
+   ],
+   "post": 2.840925203324928,
+   "post_live_minus_arm": [
+    -0.00010262290553391118,
+    -0.0002948078816669142
+   ]
+  },
+  "Live": {
+   "errors": 55714,
+   "captured": 29162,
+   "all_rejected": 59785,
+   "selected": 58342,
+   "tokens": 70090,
+   "calls": 24685,
+   "changed": 5080,
+   "exact": 5080,
+   "ordered_exact": 5080,
+   "single": 160,
+   "single_changed": 160,
+   "fixed_head_diff": 160,
+   "missing": 160,
+   "diff": 761,
+   "pairs": 17920,
+   "after_calls": 172782,
+   "after_tokens": 490630,
+   "sub_error": 0.0,
+   "shared": {
+    "n": 55714,
+    "novel": 2369,
+    "captured": 29162,
+    "novel_captured": 1226
+   },
+   "pre": 2.8404870697805826,
+   "pre_live_minus_arm": [
+    0.0,
+    0.0
+   ],
+   "post": 2.840726487931328,
+   "post_live_minus_arm": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "replication/FedAvg": {
+  "common": {
+   "eligible": 278620,
+   "pool": 235320,
+   "stored": 76679,
+   "archive": 83850431
+  },
+  "groups": 2,
+  "seeds": 10,
+  "Uniform": {
+   "errors": 55920,
+   "captured": 13755,
+   "all_rejected": 60043,
+   "selected": 58342,
+   "tokens": 70090,
+   "calls": 24803,
+   "changed": 0,
+   "exact": 160,
+   "ordered_exact": 160,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "missing": 0,
+   "diff": 0,
+   "pairs": 17920,
+   "after_calls": 173597,
+   "after_tokens": 490630,
+   "sub_error": 0.0,
+   "shared": {
+    "n": 55979,
+    "novel": 2294,
+    "captured": 13755,
+    "novel_captured": 570
+   },
+   "pre": 2.827077291285403,
+   "pre_live_minus_arm": [
+    -0.00023777159686679816,
+    0.00021203532234164156
+   ],
+   "post": 2.8273771021788754,
+   "post_live_minus_arm": [
+    0.0009557623394091496,
+    -0.0020269937958289574
+   ]
+  },
+  "Frozen": {
+   "errors": 55946,
+   "captured": 28313,
+   "all_rejected": 60059,
+   "selected": 58342,
+   "tokens": 70090,
+   "calls": 24802,
+   "changed": 0,
+   "exact": 160,
+   "ordered_exact": 160,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "missing": 0,
+   "diff": 0,
+   "pairs": 17920,
+   "after_calls": 173602,
+   "after_tokens": 490630,
+   "sub_error": 0.0,
+   "shared": {
+    "n": 55979,
+    "novel": 2294,
+    "captured": 28309,
+    "novel_captured": 386
+   },
+   "pre": 2.827182468078147,
+   "pre_live_minus_arm": [
+    -0.0002401482744776029,
+    4.058414464758187e-06
+   ],
+   "post": 2.8273531118351607,
+   "post_live_minus_arm": [
+    -0.00033990637607379527,
+    -0.000683344392916041
+   ]
+  },
+  "Live": {
+   "errors": 55979,
+   "captured": 29165,
+   "all_rejected": 60095,
+   "selected": 58342,
+   "tokens": 70090,
+   "calls": 24803,
+   "changed": 160,
+   "exact": 160,
+   "ordered_exact": 160,
+   "single": 160,
+   "single_changed": 160,
+   "fixed_head_diff": 160,
+   "missing": 160,
+   "diff": 225,
+   "pairs": 17920,
+   "after_calls": 173634,
+   "after_tokens": 490630,
+   "sub_error": 0.0,
+   "shared": {
+    "n": 55979,
+    "novel": 2294,
+    "captured": 29165,
+    "novel_captured": 1200
+   },
+   "pre": 2.827064423148141,
+   "pre_live_minus_arm": [
+    0.0,
+    0.0
+   ],
+   "post": 2.8268414864506655,
+   "post_live_minus_arm": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "4B/Fed3R": {
+  "common": {
+   "eligible": 778881,
+   "pool": 612164,
+   "stored": 191579,
+   "archive": 209273451
+  },
+  "groups": 8,
+  "seeds": 3,
+  "Uniform": {
+   "errors": 109917,
+   "captured": 27000,
+   "all_rejected": 122351,
+   "selected": 152455,
+   "tokens": 200406,
+   "calls": 63010,
+   "changed": 0,
+   "exact": 192,
+   "ordered_exact": 192,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "missing": 0,
+   "diff": 0,
+   "pairs": 21504,
+   "after_calls": 441110,
+   "after_tokens": 1402842,
+   "sub_error": 6.873945856966657e-13,
+   "shared": {
+    "n": 109754,
+    "novel": 3170,
+    "captured": 26970,
+    "novel_captured": 809
+   },
+   "pre": 3.181298558332505,
+   "pre_live_minus_arm": [
+    0.001146831485552428,
+    0.0020467804983444657,
+    0.0011725959723873913,
+    0.006073996453938395,
+    0.0016577140308280391,
+    0.0034432614756698676,
+    -0.004484160846552824,
+    0.0012713590049293622
+   ],
+   "post": 3.181015455386405,
+   "post_live_minus_arm": [
+    0.0010338770271989262,
+    0.0011643473815844037,
+    0.0023994004435722673,
+    0.004927262290750356,
+    0.001593525748194639,
+    0.0035203171952259047,
+    -0.004547995201083251,
+    0.003097058555823503
+   ]
+  },
+  "Frozen": {
+   "errors": 109776,
+   "captured": 73267,
+   "all_rejected": 122185,
+   "selected": 152455,
+   "tokens": 200406,
+   "calls": 62984,
+   "changed": 0,
+   "exact": 192,
+   "ordered_exact": 192,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "missing": 0,
+   "diff": 0,
+   "pairs": 21504,
+   "after_calls": 440860,
+   "after_tokens": 1402842,
+   "sub_error": 8.179013022413528e-13,
+   "shared": {
+    "n": 109754,
+    "novel": 3170,
+    "captured": 73306,
+    "novel_captured": 508
+   },
+   "pre": 3.182652917737142,
+   "pre_live_minus_arm": [
+    0.001534575652413957,
+    0.0008143830491313212,
+    0.004687760748284475,
+    0.0003846029435115028,
+    -0.0012314143046990484,
+    -0.0004380423386449728,
+    0.00041951597614930947,
+    -0.004677878888151336
+   ],
+   "post": 3.182863581776353,
+   "post_live_minus_arm": [
+    0.0009837176733015578,
+    -0.0007024832483923937,
+    0.002511126836129751,
+    0.0011918296342014283,
+    -0.001882550447184439,
+    0.00018128269215707724,
+    -0.00029245359113557373,
+    -0.0035876872274004747
+   ]
+  },
+  "Live": {
+   "errors": 109754,
+   "captured": 76106,
+   "all_rejected": 122178,
+   "selected": 152455,
+   "tokens": 200406,
+   "calls": 62979,
+   "changed": 192,
+   "exact": 192,
+   "ordered_exact": 192,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "missing": 192,
+   "diff": 811,
+   "pairs": 21504,
+   "after_calls": 440880,
+   "after_tokens": 1402842,
+   "sub_error": 0.0,
+   "shared": {
+    "n": 109754,
+    "novel": 3170,
+    "captured": 76106,
+    "novel_captured": 2229
+   },
+   "pre": 3.182839605591892,
+   "pre_live_minus_arm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "post": 3.1826639295665626,
+   "post_live_minus_arm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "4B/FedAvg": {
+  "common": {
+   "eligible": 778881,
+   "pool": 612164,
+   "stored": 191579,
+   "archive": 209273451
+  },
+  "groups": 8,
+  "seeds": 3,
+  "Uniform": {
+   "errors": 110866,
+   "captured": 27206,
+   "all_rejected": 123507,
+   "selected": 152455,
+   "tokens": 200406,
+   "calls": 63300,
+   "changed": 0,
+   "exact": 192,
+   "ordered_exact": 192,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "missing": 0,
+   "diff": 0,
+   "pairs": 21504,
+   "after_calls": 443084,
+   "after_tokens": 1402842,
+   "sub_error": 0.0,
+   "shared": {
+    "n": 110818,
+    "novel": 4222,
+    "captured": 27184,
+    "novel_captured": 1058
+   },
+   "pre": 3.1669832094073818,
+   "pre_live_minus_arm": [
+    0.0011300639193083661,
+    -0.003216672023505692,
+    -0.0019387752888350522,
+    -0.001875076425969624,
+    1.5864537967757997e-06,
+    0.0012788713010668158,
+    -0.001207210007291959,
+    -0.0008526791512946849
+   ],
+   "post": 3.1671276021693058,
+   "post_live_minus_arm": [
+    -5.530478675241923e-05,
+    -0.0014381563273369775,
+    -0.0012193660790071152,
+    0.00026088087578957087,
+    0.0021633142069041136,
+    0.0006138486149076527,
+    0.0009215970772246488,
+    0.0003549056639795545
+   ]
+  },
+  "Frozen": {
+   "errors": 110819,
+   "captured": 73448,
+   "all_rejected": 123445,
+   "selected": 152455,
+   "tokens": 200406,
+   "calls": 63294,
+   "changed": 0,
+   "exact": 192,
+   "ordered_exact": 192,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "missing": 0,
+   "diff": 0,
+   "pairs": 21504,
+   "after_calls": 443011,
+   "after_tokens": 1402842,
+   "sub_error": 0.0,
+   "shared": {
+    "n": 110818,
+    "novel": 4222,
+    "captured": 73450,
+    "novel_captured": 661
+   },
+   "pre": 3.1673072096603865,
+   "pre_live_minus_arm": [
+    0.0003755962271905962,
+    -0.001202580271073413,
+    -0.002715595256792399,
+    -0.0007473369746997527,
+    0.00040518324467327577,
+    -0.0017323453141286176,
+    -0.003226115203664707,
+    -0.00042869969826557036
+   ],
+   "post": 3.1676636517773176,
+   "post_live_minus_arm": [
+    -0.0011318710056603305,
+    -0.0006303653168869457,
+    -0.002047662155004145,
+    0.0014953934881597835,
+    0.00227798674120964,
+    -0.0010527223478251635,
+    -0.0020169293171682,
+    0.0004194922947903616
+   ]
+  },
+  "Live": {
+   "errors": 110818,
+   "captured": 76122,
+   "all_rejected": 123455,
+   "selected": 152455,
+   "tokens": 200406,
+   "calls": 63317,
+   "changed": 192,
+   "exact": 192,
+   "ordered_exact": 192,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "missing": 192,
+   "diff": 295,
+   "pairs": 21504,
+   "after_calls": 443058,
+   "after_tokens": 1402842,
+   "sub_error": 0.0,
+   "shared": {
+    "n": 110818,
+    "novel": 4222,
+    "captured": 76122,
+    "novel_captured": 2911
+   },
+   "pre": 3.166148223004542,
+   "pre_live_minus_arm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "post": 3.1673278170750194,
+   "post_live_minus_arm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "32B/Fed3R": {
+  "common": {
+   "eligible": 742944,
+   "pool": 599413,
+   "stored": 184950,
+   "archive": 202039542
+  },
+  "groups": 8,
+  "seeds": 3,
+  "Uniform": {
+   "errors": 110449,
+   "captured": 27494,
+   "all_rejected": 120175,
+   "selected": 149270,
+   "tokens": 193887,
+   "calls": 62788,
+   "changed": 0,
+   "exact": 192,
+   "ordered_exact": 192,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "missing": 0,
+   "diff": 0,
+   "pairs": 21504,
+   "after_calls": 439569,
+   "after_tokens": 1357209,
+   "sub_error": 6.712408406883696e-13,
+   "shared": {
+    "n": 110412,
+    "novel": 3355,
+    "captured": 27465,
+    "novel_captured": 826
+   },
+   "pre": 3.0898665501323475,
+   "pre_live_minus_arm": [
+    0.005043159461244044,
+    -0.0020271425669999843,
+    -0.004535723577659449,
+    0.001799284936409536,
+    0.005674788201260661,
+    -0.006563608433009478,
+    -0.0037498293788781703,
+    -0.00429566412679927
+   ],
+   "post": 3.0894305025640763,
+   "post_live_minus_arm": [
+    0.005710428028119126,
+    0.0011496797718818879,
+    -0.004752032812823585,
+    -0.0005000137689797531,
+    0.0013909130502606597,
+    -0.0026948773805182866,
+    -0.0010276061006959658,
+    -0.0019629966670960584
+   ]
+  },
+  "Frozen": {
+   "errors": 110459,
+   "captured": 72119,
+   "all_rejected": 120183,
+   "selected": 149270,
+   "tokens": 193887,
+   "calls": 62790,
+   "changed": 0,
+   "exact": 192,
+   "ordered_exact": 192,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "missing": 0,
+   "diff": 0,
+   "pairs": 21504,
+   "after_calls": 439521,
+   "after_tokens": 1357209,
+   "sub_error": 7.083222897108499e-13,
+   "shared": {
+    "n": 110412,
+    "novel": 3355,
+    "captured": 72093,
+    "novel_captured": 517
+   },
+   "pre": 3.0895769341184818,
+   "pre_live_minus_arm": [
+    -0.00433456786322554,
+    0.0016213923297575168,
+    -0.0015122756489009959,
+    -0.0010605789468084066,
+    0.008508510556874219,
+    -0.003276570069012793,
+    -0.004568703672694981,
+    -0.0017150140595001417
+   ],
+   "post": 3.0897492536006363,
+   "post_live_minus_arm": [
+    0.00020631334903435197,
+    0.0005202004557383807,
+    -0.0018355343477017467,
+    0.0008710054401097622,
+    0.0011595825176790402,
+    -0.00046887545658647056,
+    -0.0023132077670093842,
+    -0.0033759983635889648
+   ]
+  },
+  "Live": {
+   "errors": 110412,
+   "captured": 74518,
+   "all_rejected": 120120,
+   "selected": 149270,
+   "tokens": 193887,
+   "calls": 62807,
+   "changed": 192,
+   "exact": 192,
+   "ordered_exact": 192,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "missing": 192,
+   "diff": 866,
+   "pairs": 21504,
+   "after_calls": 439607,
+   "after_tokens": 1357209,
+   "sub_error": 0.0,
+   "shared": {
+    "n": 110412,
+    "novel": 3355,
+    "captured": 74518,
+    "novel_captured": 2270
+   },
+   "pre": 3.0887847081967927,
+   "pre_live_minus_arm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "post": 3.089094689329096,
+   "post_live_minus_arm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "32B/FedAvg": {
+  "common": {
+   "eligible": 742944,
+   "pool": 599413,
+   "stored": 184950,
+   "archive": 202039542
+  },
+  "groups": 8,
+  "seeds": 3,
+  "Uniform": {
+   "errors": 111204,
+   "captured": 27669,
+   "all_rejected": 121026,
+   "selected": 149270,
+   "tokens": 193887,
+   "calls": 63010,
+   "changed": 0,
+   "exact": 192,
+   "ordered_exact": 192,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "missing": 0,
+   "diff": 0,
+   "pairs": 21504,
+   "after_calls": 440978,
+   "after_tokens": 1357209,
+   "sub_error": 0.0,
+   "shared": {
+    "n": 111177,
+    "novel": 4485,
+    "captured": 27635,
+    "novel_captured": 1109
+   },
+   "pre": 3.0791785039838095,
+   "pre_live_minus_arm": [
+    0.0024920663823565135,
+    -0.0032300777728922667,
+    -0.0018654514637163426,
+    -0.001778027838320373,
+    -0.0004025167054314179,
+    0.0024619988195202502,
+    0.0049764987550987945,
+    -0.0017093681690263374
+   ],
+   "post": 3.079773670263848,
+   "post_live_minus_arm": [
+    -0.001626322672021896,
+    -0.0030498068911336182,
+    -0.0010120233812589419,
+    -0.0030277012644080634,
+    -0.0008623919073391662,
+    0.0001755197698696994,
+    0.004029143037262243,
+    -0.0007343745512550607
+   ]
+  },
+  "Frozen": {
+   "errors": 111190,
+   "captured": 72018,
+   "all_rejected": 121033,
+   "selected": 149270,
+   "tokens": 193887,
+   "calls": 63006,
+   "changed": 0,
+   "exact": 192,
+   "ordered_exact": 192,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "missing": 0,
+   "diff": 0,
+   "pairs": 21504,
+   "after_calls": 441072,
+   "after_tokens": 1357209,
+   "sub_error": 0.0,
+   "shared": {
+    "n": 111177,
+    "novel": 4485,
+    "captured": 72019,
+    "novel_captured": 679
+   },
+   "pre": 3.07944644137094,
+   "pre_live_minus_arm": [
+    0.00320383331039246,
+    6.303801212877621e-07,
+    -0.0003701547664696214,
+    -0.0007183643247642794,
+    -0.0012078443966219155,
+    -0.0008217584133232888,
+    0.00041628367723885634,
+    -0.0017010025560278603
+   ],
+   "post": 3.0791903105697727,
+   "post_live_minus_arm": [
+    -0.0003047613453734203,
+    -0.000632157854002724,
+    0.0010743811168918427,
+    -0.0005093082214332098,
+    -0.0010913503547489434,
+    -0.0008208617915628954,
+    0.00029701977246491634,
+    0.0005459583700784995
+   ]
+  },
+  "Live": {
+   "errors": 111177,
+   "captured": 74526,
+   "all_rejected": 121026,
+   "selected": 149270,
+   "tokens": 193887,
+   "calls": 63008,
+   "changed": 192,
+   "exact": 192,
+   "ordered_exact": 192,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "missing": 192,
+   "diff": 313,
+   "pairs": 21504,
+   "after_calls": 441098,
+   "after_tokens": 1357209,
+   "sub_error": 0.0,
+   "shared": {
+    "n": 111177,
+    "novel": 4485,
+    "captured": 74526,
+    "novel_captured": 2962
+   },
+   "pre": 3.079296644234758,
+   "pre_live_minus_arm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "post": 3.0790101755313124,
+   "post_live_minus_arm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ }
+}

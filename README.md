@@ -8,6 +8,7 @@ Notes, assignments, and projects from my undergraduate and graduate coursework a
 
 | Project | Course | Focus |
 | --- | --- | --- |
+| [FLED](AI515-distributed-learning/fled/) | AI515 | Counterfactual replay for client removal in federated speculative decoding |
 | [DynaLite](AI502-principles-of-deep-learning/DynaLite/) | AI502 | Reduced median Cosmos Policy planning time from 2.80 s to 1.55 s across 500 matched RoboCasa starts |
 | [DeltaAgents](CSE524%E2%80%93advanced-software-engineering/DeltaAgents/) | CSE524 | Used test outcomes to prioritize mutant–test pairs, detecting 40 of 59 commit-relevant mutants across 20 commits |
 | [ConstraintRAG](CSE402-natural-language-processing/ConstraintRAG/) | CSE402 | Reranking retrieved passages by the constraints they satisfy |
@@ -28,7 +29,7 @@ Notes, assignments, and projects from my undergraduate and graduate coursework a
 | Course | Subject | Materials |
 | --- | --- | --- |
 | [AI502](AI502-principles-of-deep-learning/) | Principles of Deep Learning | DynaLite experiments, results, and final report |
-| [AI515](AI515-distributed-learning/) | Distributed Learning | Lecture materials |
+| [AI515](AI515-distributed-learning/) | Distributed Learning | Federated learning assignments and the FLED final project |
 | [CSE524](CSE524%E2%80%93advanced-software-engineering/) | Advanced Software Engineering | DeltaAgents implementation, evaluation, and reproduction guide |
 
 ### Undergraduate courses

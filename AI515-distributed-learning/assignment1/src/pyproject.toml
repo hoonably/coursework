@@ -1,0 +1,5 @@
+[project]
+name = "ai515-assignment1"
+version = "0.1.0"
+requires-python = ">=3.11,<3.13"
+dependencies = ["matplotlib<4", "numpy<3", "torch>=2.5,<3", "torchvision>=0.20,<1"]

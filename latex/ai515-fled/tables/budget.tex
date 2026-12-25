@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabularx}{\columnwidth}{r*{6}{>{\raggedleft\arraybackslash}X}}
+\toprule
+\spanhead{Draw \%} &\multicolumn{3}{c}{Qwen3-4B}&\multicolumn{3}{c}{Qwen3-32B}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+ & MB & TPC & Diff.\ & MB & TPC & Diff.\\
+\midrule
+\tablerows{budget-rows}
+\bottomrule
+\end{tabularx}
+\caption{\textbf{Sampling budget on S256.} We vary the fraction drawn from guaranteed proposals under Live Fed3R. MB measures the Replay archive and TPC precedes removal. Diff.\ is the percentage of queries with different call counts under fixed logs versus recollection. Shading marks the default.}
+\label{tab:budget}
+\end{table}

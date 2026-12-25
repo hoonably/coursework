@@ -1,0 +1,1098 @@
+{
+ "signed": {
+  "PolicyQA/32B/Fed3R": {
+   "more": 584,
+   "less": 564,
+   "pairs": 31360,
+   "absolute": 1161,
+   "reference": 349576,
+   "net": 23,
+   "stage1": 0,
+   "stage2": 1289,
+   "stage3": 1082,
+   "stage4": 1060,
+   "stage5": 969,
+   "stage6": 931,
+   "stage7": 783,
+   "stage8": 662,
+   "n": 280
+  },
+  "PolicyQA/32B/FedAdam": {
+   "more": 421,
+   "less": 409,
+   "pairs": 31360,
+   "absolute": 834,
+   "reference": 349794,
+   "net": 10,
+   "stage1": 0,
+   "stage2": 437,
+   "stage3": 640,
+   "stage4": 791,
+   "stage5": 750,
+   "stage6": 694,
+   "stage7": 660,
+   "stage8": 655,
+   "n": 280
+  },
+  "PolicyQA/32B/FedAvg": {
+   "more": 209,
+   "less": 192,
+   "pairs": 31360,
+   "absolute": 404,
+   "reference": 349687,
+   "net": 16,
+   "stage1": 0,
+   "stage2": 338,
+   "stage3": 423,
+   "stage4": 429,
+   "stage5": 426,
+   "stage6": 465,
+   "stage7": 400,
+   "stage8": 388,
+   "n": 280
+  },
+  "PolicyQA/32B/FedAvgM": {
+   "more": 491,
+   "less": 481,
+   "pairs": 31360,
+   "absolute": 982,
+   "reference": 349586,
+   "net": 14,
+   "stage1": 0,
+   "stage2": 593,
+   "stage3": 832,
+   "stage4": 822,
+   "stage5": 847,
+   "stage6": 878,
+   "stage7": 734,
+   "stage8": 666,
+   "n": 280
+  },
+  "PolicyQA/32B/FedProx": {
+   "more": 200,
+   "less": 207,
+   "pairs": 31360,
+   "absolute": 410,
+   "reference": 349721,
+   "net": -8,
+   "stage1": 0,
+   "stage2": 336,
+   "stage3": 438,
+   "stage4": 435,
+   "stage5": 420,
+   "stage6": 453,
+   "stage7": 389,
+   "stage8": 390,
+   "n": 280
+  },
+  "PolicyQA/4B/Fed3R": {
+   "more": 692,
+   "less": 680,
+   "pairs": 31360,
+   "absolute": 1393,
+   "reference": 303295,
+   "net": 15,
+   "stage1": 0,
+   "stage2": 1356,
+   "stage3": 1222,
+   "stage4": 1124,
+   "stage5": 1063,
+   "stage6": 940,
+   "stage7": 908,
+   "stage8": 795,
+   "n": 280
+  },
+  "PolicyQA/4B/FedAdam": {
+   "more": 431,
+   "less": 428,
+   "pairs": 31360,
+   "absolute": 868,
+   "reference": 303831,
+   "net": 6,
+   "stage1": 0,
+   "stage2": 432,
+   "stage3": 727,
+   "stage4": 763,
+   "stage5": 761,
+   "stage6": 687,
+   "stage7": 698,
+   "stage8": 594,
+   "n": 280
+  },
+  "PolicyQA/4B/FedAvg": {
+   "more": 234,
+   "less": 207,
+   "pairs": 31360,
+   "absolute": 445,
+   "reference": 304446,
+   "net": 23,
+   "stage1": 0,
+   "stage2": 259,
+   "stage3": 412,
+   "stage4": 403,
+   "stage5": 490,
+   "stage6": 459,
+   "stage7": 458,
+   "stage8": 449,
+   "n": 280
+  },
+  "PolicyQA/4B/FedAvgM": {
+   "more": 542,
+   "less": 559,
+   "pairs": 31360,
+   "absolute": 1120,
+   "reference": 303822,
+   "net": -12,
+   "stage1": 0,
+   "stage2": 569,
+   "stage3": 938,
+   "stage4": 837,
+   "stage5": 850,
+   "stage6": 863,
+   "stage7": 811,
+   "stage8": 690,
+   "n": 280
+  },
+  "PolicyQA/4B/FedProx": {
+   "more": 231,
+   "less": 221,
+   "pairs": 31360,
+   "absolute": 456,
+   "reference": 304469,
+   "net": 8,
+   "stage1": 0,
+   "stage2": 253,
+   "stage3": 378,
+   "stage4": 390,
+   "stage5": 466,
+   "stage6": 444,
+   "stage7": 429,
+   "stage8": 435,
+   "n": 280
+  },
+  "mixed/32B/Fed3R": {
+   "more": 639,
+   "less": 555,
+   "pairs": 21504,
+   "absolute": 1212,
+   "reference": 353013,
+   "net": 88,
+   "stage1": 0,
+   "stage2": 1200,
+   "stage3": 1087,
+   "stage4": 933,
+   "stage5": 1001,
+   "stage6": 995,
+   "stage7": 792,
+   "stage8": 788,
+   "n": 192
+  },
+  "mixed/32B/FedAdam": {
+   "more": 320,
+   "less": 292,
+   "pairs": 21504,
+   "absolute": 618,
+   "reference": 353933,
+   "net": 30,
+   "stage1": 0,
+   "stage2": 383,
+   "stage3": 589,
+   "stage4": 677,
+   "stage5": 676,
+   "stage6": 636,
+   "stage7": 590,
+   "stage8": 631,
+   "n": 192
+  },
+  "mixed/32B/FedAvg": {
+   "more": 137,
+   "less": 137,
+   "pairs": 21504,
+   "absolute": 277,
+   "reference": 354110,
+   "net": -1,
+   "stage1": 0,
+   "stage2": 308,
+   "stage3": 311,
+   "stage4": 364,
+   "stage5": 413,
+   "stage6": 437,
+   "stage7": 388,
+   "stage8": 399,
+   "n": 192
+  },
+  "mixed/32B/FedAvgM": {
+   "more": 386,
+   "less": 412,
+   "pairs": 21504,
+   "absolute": 807,
+   "reference": 353642,
+   "net": -25,
+   "stage1": 0,
+   "stage2": 528,
+   "stage3": 783,
+   "stage4": 734,
+   "stage5": 816,
+   "stage6": 837,
+   "stage7": 609,
+   "stage8": 669,
+   "n": 192
+  },
+  "mixed/32B/FedProx": {
+   "more": 134,
+   "less": 143,
+   "pairs": 21504,
+   "absolute": 278,
+   "reference": 354140,
+   "net": -8,
+   "stage1": 0,
+   "stage2": 301,
+   "stage3": 304,
+   "stage4": 343,
+   "stage5": 405,
+   "stage6": 418,
+   "stage7": 405,
+   "stage8": 378,
+   "n": 192
+  },
+  "mixed/4B/Fed3R": {
+   "more": 544,
+   "less": 567,
+   "pairs": 21504,
+   "absolute": 1130,
+   "reference": 332379,
+   "net": -32,
+   "stage1": 0,
+   "stage2": 1208,
+   "stage3": 1016,
+   "stage4": 1000,
+   "stage5": 958,
+   "stage6": 838,
+   "stage7": 764,
+   "stage8": 744,
+   "n": 192
+  },
+  "mixed/4B/FedAdam": {
+   "more": 350,
+   "less": 301,
+   "pairs": 21504,
+   "absolute": 655,
+   "reference": 333207,
+   "net": 53,
+   "stage1": 0,
+   "stage2": 387,
+   "stage3": 654,
+   "stage4": 637,
+   "stage5": 655,
+   "stage6": 575,
+   "stage7": 685,
+   "stage8": 663,
+   "n": 192
+  },
+  "mixed/4B/FedAvg": {
+   "more": 147,
+   "less": 146,
+   "pairs": 21504,
+   "absolute": 293,
+   "reference": 333799,
+   "net": 1,
+   "stage1": 0,
+   "stage2": 312,
+   "stage3": 375,
+   "stage4": 437,
+   "stage5": 424,
+   "stage6": 381,
+   "stage7": 415,
+   "stage8": 436,
+   "n": 192
+  },
+  "mixed/4B/FedAvgM": {
+   "more": 374,
+   "less": 385,
+   "pairs": 21504,
+   "absolute": 767,
+   "reference": 333005,
+   "net": -13,
+   "stage1": 0,
+   "stage2": 520,
+   "stage3": 801,
+   "stage4": 743,
+   "stage5": 802,
+   "stage6": 814,
+   "stage7": 737,
+   "stage8": 688,
+   "n": 192
+  },
+  "mixed/4B/FedProx": {
+   "more": 126,
+   "less": 142,
+   "pairs": 21504,
+   "absolute": 273,
+   "reference": 333822,
+   "net": -15,
+   "stage1": 0,
+   "stage2": 263,
+   "stage3": 380,
+   "stage4": 396,
+   "stage5": 407,
+   "stage6": 383,
+   "stage7": 415,
+   "stage8": 428,
+   "n": 192
+  },
+  "topics/32B/Fed3R": {
+   "more": 444,
+   "less": 422,
+   "pairs": 21504,
+   "absolute": 875,
+   "reference": 439607,
+   "net": 19,
+   "stage1": 0,
+   "stage2": 1310,
+   "stage3": 1157,
+   "stage4": 898,
+   "stage5": 953,
+   "stage6": 880,
+   "stage7": 754,
+   "stage8": 773,
+   "n": 192
+  },
+  "topics/32B/FedAdam": {
+   "more": 264,
+   "less": 270,
+   "pairs": 21504,
+   "absolute": 541,
+   "reference": 440435,
+   "net": -9,
+   "stage1": 0,
+   "stage2": 413,
+   "stage3": 612,
+   "stage4": 737,
+   "stage5": 636,
+   "stage6": 666,
+   "stage7": 683,
+   "stage8": 741,
+   "n": 192
+  },
+  "topics/32B/FedAvg": {
+   "more": 146,
+   "less": 167,
+   "pairs": 21504,
+   "absolute": 318,
+   "reference": 441098,
+   "net": -22,
+   "stage1": 0,
+   "stage2": 313,
+   "stage3": 355,
+   "stage4": 475,
+   "stage5": 491,
+   "stage6": 476,
+   "stage7": 450,
+   "stage8": 448,
+   "n": 192
+  },
+  "topics/32B/FedAvgM": {
+   "more": 308,
+   "less": 338,
+   "pairs": 21504,
+   "absolute": 650,
+   "reference": 440043,
+   "net": -30,
+   "stage1": 0,
+   "stage2": 653,
+   "stage3": 856,
+   "stage4": 749,
+   "stage5": 827,
+   "stage6": 807,
+   "stage7": 665,
+   "stage8": 702,
+   "n": 192
+  },
+  "topics/32B/FedProx": {
+   "more": 124,
+   "less": 141,
+   "pairs": 21504,
+   "absolute": 265,
+   "reference": 441129,
+   "net": -17,
+   "stage1": 0,
+   "stage2": 271,
+   "stage3": 337,
+   "stage4": 445,
+   "stage5": 491,
+   "stage6": 478,
+   "stage7": 422,
+   "stage8": 462,
+   "n": 192
+  },
+  "topics/4B/Fed3R": {
+   "more": 380,
+   "less": 431,
+   "pairs": 21504,
+   "absolute": 826,
+   "reference": 440880,
+   "net": -54,
+   "stage1": 0,
+   "stage2": 1468,
+   "stage3": 1158,
+   "stage4": 1020,
+   "stage5": 902,
+   "stage6": 737,
+   "stage7": 651,
+   "stage8": 653,
+   "n": 192
+  },
+  "topics/4B/FedAdam": {
+   "more": 265,
+   "less": 250,
+   "pairs": 21504,
+   "absolute": 519,
+   "reference": 442103,
+   "net": 13,
+   "stage1": 0,
+   "stage2": 469,
+   "stage3": 695,
+   "stage4": 739,
+   "stage5": 747,
+   "stage6": 634,
+   "stage7": 671,
+   "stage8": 719,
+   "n": 192
+  },
+  "topics/4B/FedAvg": {
+   "more": 151,
+   "less": 144,
+   "pairs": 21504,
+   "absolute": 298,
+   "reference": 443058,
+   "net": 4,
+   "stage1": 0,
+   "stage2": 299,
+   "stage3": 416,
+   "stage4": 396,
+   "stage5": 492,
+   "stage6": 428,
+   "stage7": 447,
+   "stage8": 486,
+   "n": 192
+  },
+  "topics/4B/FedAvgM": {
+   "more": 377,
+   "less": 347,
+   "pairs": 21504,
+   "absolute": 740,
+   "reference": 441576,
+   "net": 32,
+   "stage1": 0,
+   "stage2": 722,
+   "stage3": 989,
+   "stage4": 808,
+   "stage5": 858,
+   "stage6": 876,
+   "stage7": 661,
+   "stage8": 625,
+   "n": 192
+  },
+  "topics/4B/FedProx": {
+   "more": 166,
+   "less": 153,
+   "pairs": 21504,
+   "absolute": 319,
+   "reference": 443101,
+   "net": 13,
+   "stage1": 0,
+   "stage2": 291,
+   "stage3": 383,
+   "stage4": 396,
+   "stage5": 453,
+   "stage6": 449,
+   "stage7": 448,
+   "stage8": 478,
+   "n": 192
+  },
+  "external/32B/Fed3R": {
+   "more": 1684,
+   "less": 1800,
+   "pairs": 86016,
+   "absolute": 3538,
+   "reference": 1743278,
+   "net": -122,
+   "stage1": 0,
+   "stage2": 5560,
+   "stage3": 4709,
+   "stage4": 4052,
+   "stage5": 3991,
+   "stage6": 3418,
+   "stage7": 3116,
+   "stage8": 3021,
+   "n": 768
+  },
+  "external/32B/FedAdam": {
+   "more": 1069,
+   "less": 1134,
+   "pairs": 86016,
+   "absolute": 2240,
+   "reference": 1746540,
+   "net": -62,
+   "stage1": 0,
+   "stage2": 1848,
+   "stage3": 2583,
+   "stage4": 3030,
+   "stage5": 2905,
+   "stage6": 2676,
+   "stage7": 2914,
+   "stage8": 3025,
+   "n": 768
+  },
+  "external/32B/FedAvg": {
+   "more": 531,
+   "less": 596,
+   "pairs": 86016,
+   "absolute": 1130,
+   "reference": 1748969,
+   "net": -62,
+   "stage1": 0,
+   "stage2": 1306,
+   "stage3": 1762,
+   "stage4": 1734,
+   "stage5": 1646,
+   "stage6": 1758,
+   "stage7": 1745,
+   "stage8": 1799,
+   "n": 768
+  },
+  "external/32B/FedAvgM": {
+   "more": 1439,
+   "less": 1402,
+   "pairs": 86016,
+   "absolute": 2872,
+   "reference": 1745618,
+   "net": 36,
+   "stage1": 0,
+   "stage2": 2562,
+   "stage3": 3496,
+   "stage4": 3208,
+   "stage5": 3512,
+   "stage6": 3519,
+   "stage7": 2869,
+   "stage8": 2968,
+   "n": 768
+  },
+  "external/32B/FedProx": {
+   "more": 495,
+   "less": 553,
+   "pairs": 86016,
+   "absolute": 1050,
+   "reference": 1749127,
+   "net": -58,
+   "stage1": 0,
+   "stage2": 1135,
+   "stage3": 1645,
+   "stage4": 1685,
+   "stage5": 1619,
+   "stage6": 1729,
+   "stage7": 1695,
+   "stage8": 1772,
+   "n": 768
+  },
+  "external/4B/Fed3R": {
+   "more": 1645,
+   "less": 1606,
+   "pairs": 86016,
+   "absolute": 3293,
+   "reference": 1756274,
+   "net": 45,
+   "stage1": 0,
+   "stage2": 5491,
+   "stage3": 4863,
+   "stage4": 4161,
+   "stage5": 3692,
+   "stage6": 3343,
+   "stage7": 3245,
+   "stage8": 2858,
+   "n": 768
+  },
+  "external/4B/FedAdam": {
+   "more": 1107,
+   "less": 1128,
+   "pairs": 86016,
+   "absolute": 2249,
+   "reference": 1759313,
+   "net": -13,
+   "stage1": 0,
+   "stage2": 1962,
+   "stage3": 2900,
+   "stage4": 2982,
+   "stage5": 2919,
+   "stage6": 2764,
+   "stage7": 2850,
+   "stage8": 2833,
+   "n": 768
+  },
+  "external/4B/FedAvg": {
+   "more": 614,
+   "less": 603,
+   "pairs": 86016,
+   "absolute": 1224,
+   "reference": 1762613,
+   "net": 12,
+   "stage1": 0,
+   "stage2": 1261,
+   "stage3": 1706,
+   "stage4": 1791,
+   "stage5": 1950,
+   "stage6": 1962,
+   "stage7": 1843,
+   "stage8": 1790,
+   "n": 768
+  },
+  "external/4B/FedAvgM": {
+   "more": 1390,
+   "less": 1436,
+   "pairs": 86016,
+   "absolute": 2865,
+   "reference": 1758370,
+   "net": -43,
+   "stage1": 0,
+   "stage2": 2791,
+   "stage3": 3582,
+   "stage4": 3276,
+   "stage5": 3411,
+   "stage6": 3422,
+   "stage7": 2949,
+   "stage8": 3066,
+   "n": 768
+  },
+  "external/4B/FedProx": {
+   "more": 564,
+   "less": 532,
+   "pairs": 86016,
+   "absolute": 1101,
+   "reference": 1762837,
+   "net": 29,
+   "stage1": 0,
+   "stage2": 1095,
+   "stage3": 1593,
+   "stage4": 1773,
+   "stage5": 1847,
+   "stage6": 1890,
+   "stage7": 1789,
+   "stage8": 1743,
+   "n": 768
+  }
+ },
+ "position": {
+  "PolicyQA/32B": {
+   "draws": 69842,
+   "prefix_errors": 17486,
+   "prefix_late": 0,
+   "move_errors": 17486,
+   "move_late": 58582,
+   "design_errors": 35270,
+   "design_late": 59001,
+   "Fed3R": {
+    "prefix": 2.6565913937973913,
+    "move": 2.6613720537692513,
+    "design": 2.667729400000551,
+    "early": {
+     "count": 17920,
+     "prefix": 13046,
+     "move": 13001,
+     "design": 13035
+    },
+    "late": {
+     "count": 115117,
+     "prefix": 82179,
+     "move": 82418,
+     "design": 82542
+    }
+   },
+   "FedAvg": {
+    "prefix": 2.655872183238079,
+    "move": 2.6611708071488898,
+    "design": 2.6652710755658884,
+    "early": {
+     "count": 17920,
+     "prefix": 12987,
+     "move": 13022,
+     "design": 13049
+    },
+    "late": {
+     "count": 115117,
+     "prefix": 82223,
+     "move": 82400,
+     "design": 82454
+    }
+   },
+   "margin": {
+    "0.0": {
+     "eligible": 13738.542857142857,
+     "features": 3533.8571428571427,
+     "mutable": 122.97142857142858,
+     "mb": 3.866442200000001,
+     "full_mb": 14.979344942857143,
+     "tpc": 2.6571987918447064
+    },
+    "0.05": {
+     "eligible": 13673.457142857143,
+     "features": 3620.542857142857,
+     "mutable": 225.71428571428572,
+     "mb": 3.960842942857143,
+     "full_mb": 14.908466599999997,
+     "tpc": 2.657357284637436
+    },
+    "0.1": {
+     "eligible": 13448.0,
+     "features": 3820.285714285714,
+     "mutable": 482.22857142857146,
+     "mb": 4.178362914285714,
+     "full_mb": 14.662943771428571,
+     "tpc": 2.6626425483521654
+    },
+    "0.2": {
+     "eligible": 12918.828571428572,
+     "features": 4187.942857142857,
+     "mutable": 982.0857142857143,
+     "mb": 4.578741542857144,
+     "full_mb": 14.086676085714286,
+     "tpc": 2.6649231213417535
+    },
+    "0.4": {
+     "eligible": 11219.685714285713,
+     "features": 4557.228571428572,
+     "mutable": 1775.9142857142858,
+     "mb": 4.980893685714285,
+     "full_mb": 12.236309514285713,
+     "tpc": 2.6676758658810678
+    }
+   }
+  },
+  "PolicyQA/4B": {
+   "draws": 70586,
+   "prefix_errors": 17552,
+   "prefix_late": 0,
+   "move_errors": 17552,
+   "move_late": 57724,
+   "design_errors": 35619,
+   "design_late": 57778,
+   "Fed3R": {
+    "prefix": 2.80855394770988,
+    "move": 2.8332958574998406,
+    "design": 2.8333772839075415,
+    "early": {
+     "count": 17920,
+     "prefix": 13443,
+     "move": 13441,
+     "design": 13438
+    },
+    "late": {
+     "count": 104877,
+     "prefix": 78572,
+     "move": 79116,
+     "design": 79106
+    }
+   },
+   "FedAvg": {
+    "prefix": 2.816326309640896,
+    "move": 2.8285104947612725,
+    "design": 2.825295327991851,
+    "early": {
+     "count": 17920,
+     "prefix": 13415,
+     "move": 13419,
+     "design": 13409
+    },
+    "late": {
+     "count": 104877,
+     "prefix": 78688,
+     "move": 79048,
+     "design": 79024
+    }
+   },
+   "margin": {
+    "0.0": {
+     "eligible": 12490.971428571429,
+     "features": 3220.8,
+     "mutable": 121.8,
+     "mb": 3.5247794285714287,
+     "full_mb": 13.619996114285714,
+     "tpc": 2.8196350692279113
+    },
+    "0.05": {
+     "eligible": 12415.742857142857,
+     "features": 3302.6,
+     "mutable": 222.9142857142857,
+     "mb": 3.613859628571429,
+     "full_mb": 13.5380722,
+     "tpc": 2.8214241454976965
+    },
+    "0.1": {
+     "eligible": 12227.142857142857,
+     "features": 3481.6,
+     "mutable": 448.0571428571429,
+     "mb": 3.8087906285714284,
+     "full_mb": 13.3326868,
+     "tpc": 2.8287837606581583
+    },
+    "0.2": {
+     "eligible": 11655.028571428571,
+     "features": 3811.5714285714284,
+     "mutable": 921.7428571428571,
+     "mb": 4.168129514285715,
+     "full_mb": 12.709654342857144,
+     "tpc": 2.834669948147758
+    },
+    "0.4": {
+     "eligible": 9947.485714285714,
+     "features": 4055.2,
+     "mutable": 1592.5142857142857,
+     "mb": 4.433441028571429,
+     "full_mb": 10.850140171428572,
+     "tpc": 2.833903531448573
+    }
+   }
+  },
+  "external/32B": {
+   "draws": 193815,
+   "prefix_errors": 26925,
+   "prefix_late": 0,
+   "move_errors": 26925,
+   "move_late": 177300,
+   "design_errors": 97763,
+   "design_late": 179358,
+   "Fed3R": {
+    "prefix": 3.0728536730290696,
+    "move": 3.082031571502783,
+    "design": 3.0846758487798716,
+    "early": {
+     "count": 49152,
+     "prefix": 41736,
+     "move": 41714,
+     "design": 41702
+    },
+    "late": {
+     "count": 719100,
+     "prefix": 563913,
+     "move": 564995,
+     "design": 565584
+    },
+    "move_gain": {
+     "mean": 0.009177898473713073,
+     "ci95": [
+      0.006176206830567727,
+      0.012312138092849593
+     ],
+     "positive": 29,
+     "groups": 32
+    },
+    "design_gain": {
+     "mean": 0.011822175750801944,
+     "ci95": [
+      0.008501477004300227,
+      0.015281074009625886
+     ],
+     "positive": 29,
+     "groups": 32
+    }
+   },
+   "FedAvg": {
+    "prefix": 3.073907824380136,
+    "move": 3.079077092772359,
+    "design": 3.075484722046799,
+    "early": {
+     "count": 49152,
+     "prefix": 41690,
+     "move": 41701,
+     "design": 41642
+    },
+    "late": {
+     "count": 719100,
+     "prefix": 564096,
+     "move": 564735,
+     "design": 564620
+    },
+    "move_gain": {
+     "mean": 0.005169268392223611,
+     "ci95": [
+      0.002655745631753352,
+      0.007676039547009555
+     ],
+     "positive": 26,
+     "groups": 32
+    },
+    "design_gain": {
+     "mean": 0.0015768976666639218,
+     "ci95": [
+      -0.0011823446684871464,
+      0.004199387302796251
+     ],
+     "positive": 21,
+     "groups": 32
+    }
+   },
+   "margin": {
+    "0.0": {
+     "eligible": 27126.458333333332,
+     "features": 6954.635416666667,
+     "mutable": 196.79166666666666,
+     "mb": 7.599895843750001,
+     "full_mb": 29.567010999999997,
+     "tpc": 3.0774544225231253
+    },
+    "0.05": {
+     "eligible": 26971.5625,
+     "features": 7087.125,
+     "mutable": 368.2916666666667,
+     "mb": 7.7441770000000005,
+     "full_mb": 29.398329437500006,
+     "tpc": 3.078950620017361
+    },
+    "0.1": {
+     "eligible": 26508.072916666668,
+     "features": 7372.260416666667,
+     "mutable": 769.2916666666666,
+     "mb": 8.05468946875,
+     "full_mb": 28.89358928125,
+     "tpc": 3.08324276458687
+    },
+    "0.2": {
+     "eligible": 25135.25,
+     "features": 7802.635416666667,
+     "mutable": 1542.75,
+     "mb": 8.52336784375,
+     "full_mb": 27.398585125,
+     "tpc": 3.0868454972329857
+    },
+    "0.4": {
+     "eligible": 20729.229166666668,
+     "features": 7660.625,
+     "mutable": 2502.2083333333335,
+     "mb": 8.3687185,
+     "full_mb": 22.6004284375,
+     "tpc": 3.089458128063851
+    }
+   }
+  },
+  "external/4B": {
+   "draws": 194265,
+   "prefix_errors": 27360,
+   "prefix_late": 0,
+   "move_errors": 27360,
+   "move_late": 178051,
+   "design_errors": 97869,
+   "design_late": 180205,
+   "Fed3R": {
+    "prefix": 3.1584102692593876,
+    "move": 3.172712688732473,
+    "design": 3.1802345788326662,
+    "early": {
+     "count": 49152,
+     "prefix": 41709,
+     "move": 41747,
+     "design": 41746
+    },
+    "late": {
+     "count": 749118,
+     "prefix": 597120,
+     "move": 598697,
+     "design": 599780
+    },
+    "move_gain": {
+     "mean": 0.014302419473086058,
+     "ci95": [
+      0.009874488006044003,
+      0.018540480574011753
+     ],
+     "positive": 27,
+     "groups": 32
+    },
+    "design_gain": {
+     "mean": 0.021824309573279195,
+     "ci95": [
+      0.017170341111375644,
+      0.026517991184925503
+     ],
+     "positive": 31,
+     "groups": 32
+    }
+   },
+   "FedAvg": {
+    "prefix": 3.156692568997132,
+    "move": 3.16664879357458,
+    "design": 3.1699230140225105,
+    "early": {
+     "count": 49152,
+     "prefix": 41712,
+     "move": 41742,
+     "design": 41741
+    },
+    "late": {
+     "count": 749118,
+     "prefix": 597038,
+     "move": 598048,
+     "design": 598938
+    },
+    "move_gain": {
+     "mean": 0.009956224577447489,
+     "ci95": [
+      0.007062086567652797,
+      0.012662242172422985
+     ],
+     "positive": 27,
+     "groups": 32
+    },
+    "design_gain": {
+     "mean": 0.013230445025378202,
+     "ci95": [
+      0.010681402211543357,
+      0.01583877779289111
+     ],
+     "positive": 32,
+     "groups": 32
+    }
+   },
+   "margin": {
+    "0.0": {
+     "eligible": 28214.729166666668,
+     "features": 7249.447916666667,
+     "mutable": 219.625,
+     "mb": 7.92149615625,
+     "full_mb": 30.7526874375,
+     "tpc": 3.163885855559387
+    },
+    "0.05": {
+     "eligible": 28032.072916666668,
+     "features": 7395.9375,
+     "mutable": 411.71875,
+     "mb": 8.0810233125,
+     "full_mb": 30.55377478125,
+     "tpc": 3.165968364642262
+    },
+    "0.1": {
+     "eligible": 27444.270833333332,
+     "features": 7692.90625,
+     "mutable": 855.5625,
+     "mb": 8.40442228125,
+     "full_mb": 29.9136583125,
+     "tpc": 3.1734198061691
+    },
+    "0.2": {
+     "eligible": 25702.979166666668,
+     "features": 8071.427083333333,
+     "mutable": 1669.8958333333333,
+     "mb": 8.816631468749998,
+     "full_mb": 28.017391687499998,
+     "tpc": 3.183102522176238
+    },
+    "0.4": {
+     "eligible": 20624.71875,
+     "features": 7684.395833333333,
+     "mutable": 2552.1979166666665,
+     "mb": 8.3951544375,
+     "full_mb": 22.487166093749995,
+     "tpc": 3.1859282226250385
+    }
+   }
+  }
+ }
+}

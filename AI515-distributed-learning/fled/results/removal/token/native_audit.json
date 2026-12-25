@@ -1,0 +1,314 @@
+{
+ "main/frozen/standard": [
+  {
+   "drop": 0,
+   "tokens": 3068,
+   "requests": 112,
+   "fresh_calls": 1077,
+   "replay": {
+    "exact": false,
+    "changed_predictions": 35,
+    "changed_calls": 13,
+    "net": 1
+   },
+   "fixed": {
+    "exact": false,
+    "changed_predictions": 35,
+    "changed_calls": 13,
+    "net": 1
+   },
+   "aligned_changed_training_outputs": 100
+  },
+  {
+   "drop": 7,
+   "tokens": 3072,
+   "requests": 112,
+   "fresh_calls": 1079,
+   "replay": {
+    "exact": false,
+    "changed_predictions": 26,
+    "changed_calls": 16,
+    "net": -2
+   },
+   "fixed": {
+    "exact": false,
+    "changed_predictions": 26,
+    "changed_calls": 16,
+    "net": -2
+   },
+   "aligned_changed_training_outputs": 91
+  }
+ ],
+ "main/frozen/aligned": [
+  {
+   "drop": 0,
+   "tokens": 3068,
+   "requests": 112,
+   "fresh_calls": 1067,
+   "replay": {
+    "exact": true,
+    "changed_predictions": 0,
+    "changed_calls": 0,
+    "net": 0
+   },
+   "fixed": {
+    "exact": true,
+    "changed_predictions": 0,
+    "changed_calls": 0,
+    "net": 0
+   }
+  },
+  {
+   "drop": 7,
+   "tokens": 3072,
+   "requests": 112,
+   "fresh_calls": 1073,
+   "replay": {
+    "exact": true,
+    "changed_predictions": 0,
+    "changed_calls": 0,
+    "net": 0
+   },
+   "fixed": {
+    "exact": true,
+    "changed_predictions": 0,
+    "changed_calls": 0,
+    "net": 0
+   }
+  }
+ ],
+ "main/live/standard": [
+  {
+   "drop": 0,
+   "tokens": 3068,
+   "requests": 112,
+   "fresh_calls": 1063,
+   "replay": {
+    "exact": false,
+    "changed_predictions": 38,
+    "changed_calls": 16,
+    "net": 8
+   },
+   "fixed": {
+    "exact": false,
+    "changed_predictions": 42,
+    "changed_calls": 17,
+    "net": 9
+   },
+   "aligned_changed_training_outputs": 100
+  },
+  {
+   "drop": 7,
+   "tokens": 3072,
+   "requests": 112,
+   "fresh_calls": 1072,
+   "replay": {
+    "exact": false,
+    "changed_predictions": 46,
+    "changed_calls": 18,
+    "net": -4
+   },
+   "fixed": {
+    "exact": false,
+    "changed_predictions": 60,
+    "changed_calls": 20,
+    "net": 3
+   },
+   "aligned_changed_training_outputs": 94
+  }
+ ],
+ "main/live/aligned": [
+  {
+   "drop": 0,
+   "tokens": 3068,
+   "requests": 112,
+   "fresh_calls": 1070,
+   "replay": {
+    "exact": true,
+    "changed_predictions": 0,
+    "changed_calls": 0,
+    "net": 0
+   },
+   "fixed": {
+    "exact": false,
+    "changed_predictions": 25,
+    "changed_calls": 14,
+    "net": -4
+   }
+  },
+  {
+   "drop": 7,
+   "tokens": 3072,
+   "requests": 112,
+   "fresh_calls": 1075,
+   "replay": {
+    "exact": true,
+    "changed_predictions": 0,
+    "changed_calls": 0,
+    "net": 0
+   },
+   "fixed": {
+    "exact": false,
+    "changed_predictions": 17,
+    "changed_calls": 5,
+    "net": -1
+   }
+  }
+ ],
+ "external/frozen/standard": [
+  {
+   "drop": 0,
+   "tokens": 7585,
+   "requests": 112,
+   "fresh_calls": 2293,
+   "replay": {
+    "exact": false,
+    "changed_predictions": 74,
+    "changed_calls": 21,
+    "net": -6
+   },
+   "fixed": {
+    "exact": false,
+    "changed_predictions": 74,
+    "changed_calls": 21,
+    "net": -6
+   },
+   "aligned_changed_training_outputs": 160
+  },
+  {
+   "drop": 7,
+   "tokens": 7427,
+   "requests": 112,
+   "fresh_calls": 2174,
+   "replay": {
+    "exact": false,
+    "changed_predictions": 62,
+    "changed_calls": 21,
+    "net": 1
+   },
+   "fixed": {
+    "exact": false,
+    "changed_predictions": 62,
+    "changed_calls": 21,
+    "net": 1
+   },
+   "aligned_changed_training_outputs": 148
+  }
+ ],
+ "external/frozen/aligned": [
+  {
+   "drop": 0,
+   "tokens": 7585,
+   "requests": 112,
+   "fresh_calls": 2279,
+   "replay": {
+    "exact": true,
+    "changed_predictions": 0,
+    "changed_calls": 0,
+    "net": 0
+   },
+   "fixed": {
+    "exact": true,
+    "changed_predictions": 0,
+    "changed_calls": 0,
+    "net": 0
+   }
+  },
+  {
+   "drop": 7,
+   "tokens": 7427,
+   "requests": 112,
+   "fresh_calls": 2178,
+   "replay": {
+    "exact": true,
+    "changed_predictions": 0,
+    "changed_calls": 0,
+    "net": 0
+   },
+   "fixed": {
+    "exact": true,
+    "changed_predictions": 0,
+    "changed_calls": 0,
+    "net": 0
+   }
+  }
+ ],
+ "external/live/standard": [
+  {
+   "drop": 0,
+   "tokens": 7585,
+   "requests": 112,
+   "fresh_calls": 2288,
+   "replay": {
+    "exact": false,
+    "changed_predictions": 93,
+    "changed_calls": 32,
+    "net": 2
+   },
+   "fixed": {
+    "exact": false,
+    "changed_predictions": 102,
+    "changed_calls": 32,
+    "net": 2
+   },
+   "aligned_changed_training_outputs": 158
+  },
+  {
+   "drop": 7,
+   "tokens": 7427,
+   "requests": 112,
+   "fresh_calls": 2185,
+   "replay": {
+    "exact": false,
+    "changed_predictions": 64,
+    "changed_calls": 31,
+    "net": -8
+   },
+   "fixed": {
+    "exact": false,
+    "changed_predictions": 57,
+    "changed_calls": 26,
+    "net": -3
+   },
+   "aligned_changed_training_outputs": 147
+  }
+ ],
+ "external/live/aligned": [
+  {
+   "drop": 0,
+   "tokens": 7585,
+   "requests": 112,
+   "fresh_calls": 2285,
+   "replay": {
+    "exact": true,
+    "changed_predictions": 0,
+    "changed_calls": 0,
+    "net": 0
+   },
+   "fixed": {
+    "exact": false,
+    "changed_predictions": 41,
+    "changed_calls": 17,
+    "net": -4
+   }
+  },
+  {
+   "drop": 7,
+   "tokens": 7427,
+   "requests": 112,
+   "fresh_calls": 2175,
+   "replay": {
+    "exact": true,
+    "changed_predictions": 0,
+    "changed_calls": 0,
+    "net": 0
+   },
+   "fixed": {
+    "exact": false,
+    "changed_predictions": 20,
+    "changed_calls": 7,
+    "net": 1
+   }
+  }
+ ]
+}

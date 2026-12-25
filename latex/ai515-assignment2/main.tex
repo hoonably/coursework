@@ -1,0 +1,186 @@
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,graphicx,microtype,url}
+\usepackage[hidelinks]{hyperref}
+\usepackage[preprint]{icml2026}
+\graphicspath{{images/}}
+\urlstyle{same}
+\hyphenation{FedAvg FedBABU}
+\hypersetup{pdftitle={Personalized Federated Learning under Label Skew: FedAvg, FedBABU, and Per-FedAvg on CIFAR-10},pdfauthor={Jeonghoon Park (20265541)},pdfsubject={AI51501 Distributed Learning, UNIST, 2026}}
+\icmltitlerunning{Personalized Federated Learning under Label Skew}
+\makeatletter
+\renewcommand{\Notice@String}{AI51501 Distributed Learning, UNIST, 2026}
+\makeatother
+
+\begin{document}
+\raggedbottom
+\twocolumn[
+\icmltitle{Personalized Federated Learning under Label Skew:\texorpdfstring{\\}{ }FedAvg, FedBABU, and Per-FedAvg on CIFAR-10}
+\begin{icmlauthorlist}
+\icmlauthor{Jeonghoon Park (20265541)}{unist}
+\end{icmlauthorlist}
+\icmlaffiliation{unist}{UNIST, Ulsan, South Korea}
+\icmlcorrespondingauthor{Jeonghoon Park}{hoonably@unist.ac.kr}
+\icmlkeywords{Federated learning, Non-IID data, FedBABU, Per-FedAvg}
+\vskip 0.3in
+]
+\printAffiliationsAndNotice{}
+
+\begin{abstract}
+We compare FedAvg, FedBABU, and Hessian-Free Per-FedAvg on CIFAR-10 over thirty rounds with twenty clients. FedAvg leads in final global accuracy (68.63\%). After five local adaptation steps, FedBABU gives the highest mean held-out client accuracy (77.71\%), while Per-FedAvg improves the most from its initial client score (+12.47 percentage points). The rankings reflect three different outcomes under the same Non-IID partition and participation schedule.
+\end{abstract}
+
+\section{Introduction}
+Under label skew, a global model encounters different class mixtures on different clients. FedAvg learns a shared model through local SGD and model averaging~\cite{fedavg}. FedBABU learns shared features with a fixed classifier~\cite{fedbabu}. Per-FedAvg optimizes an initialization for subsequent adaptation~\cite{perfedavg}. This report compares the three on global accuracy over communication rounds and mean client accuracy before and after a fixed local adaptation budget.
+
+\section{Algorithms}
+Let $S_t$ denote the selected clients in round $t$, $n_i$ the training size of client $i$, and $N_t=\sum_{i\in S_t}n_i$. Write $L_i(w;B)$ for the mean cross-entropy loss on local minibatch $B$. Each selected client starts at the round's common global model.
+
+\noindent\textbf{FedAvg.}
+Each client updates all parameters using $w\leftarrow w-\eta\nabla L_i(w;B)$. Let $w_i^{\mathrm{out}}$ be the model after local training. The server renormalizes the sample-count weights over selected clients~\cite{fedavg}:
+\begin{equation}
+w^{t+1}=\sum_{i\in S_t}\frac{n_i}{N_t}w_i^{\mathrm{out}}.
+\label{eq:fedavg}
+\end{equation}
+For evaluation, clients personalize copies of the final model using full-model SGD on their own training data.
+
+\noindent\textbf{FedBABU.}
+Write the model as $(b,h)$, where $b$ is the feature extractor (body) and $h$ the linear classifier (head). The head starts at $h^0$ with orthogonal weights and zero bias. Every local model uses $h^0$ throughout federation. The head produces logits and passes gradients to the body, while SGD updates only $b$. The server averages only the returned bodies, preserving $h^0$ in the next round~\cite{fedbabu}.
+\begin{align}
+b &\leftarrow b-\eta\nabla_b L_i((b,h^0);B),\\
+b^{t+1}&=\sum_{i\in S_t}\frac{n_i}{N_t}b_i^{\mathrm{out}},
+\qquad h^{t+1}=h^0.
+\label{eq:bodyagg}
+\end{align}
+The fixed classifier gives all clients the same class-to-logit mapping during feature learning. At personalization, client $i$ freezes $b^T$ and adapts a copy $h_i$ of $h^0$:
+\begin{equation}
+h_i\leftarrow h_i-\eta_p\nabla_{h_i}L_i((b^T,h_i);B).
+\label{eq:headadapt}
+\end{equation}
+This head-only choice follows the assignment and is evaluated in Table~4a of \citet{fedbabu}. Their main comparison uses full-model fine-tuning for FedBABU.
+
+\noindent\textbf{Per-FedAvg (HF).}
+Let $f_i$ be the expected local loss and $\alpha$ the inner step size. Per-FedAvg minimizes the mean of $F_i(w)=f_i(w-\alpha\nabla f_i(w))$ over clients. The chain rule gives the factor $I-\alpha\nabla^2 f_i(w)$ in the meta-gradient~\cite{perfedavg}. One local meta-step uses support, query, and curvature minibatches $B_s$, $B_q$, and $B_h$:
+\begin{align}
+\widetilde w &= w-\alpha\nabla L_i(w;B_s),\\
+g_q&=\nabla L_i(\widetilde w;B_q),\\
+g_\pm&=\nabla L_i(w\pm\delta g_q;B_h),\\
+w^+&=w-\beta\left(g_q-\alpha\frac{g_+-g_-}{2\delta}\right).
+\label{eq:hf}
+\end{align}
+Here $\beta$ is the meta step size. Both perturbations use the same $B_h$ and are centered at the pre-adaptation iterate $w$. After calculating $g_+$ and $g_-$, the code restores $w$ and applies Eq.~\eqref{eq:hf}. The central difference is the Hessian-vector estimate in Appendix~H, Eqs.~(120)--(121) of \citet{perfedavg}. The assignment loader supplies successive shuffled minibatches. The error bound in Appendix~H assumes independent batches.
+
+The server averages the returned full models using $w^{t+1}=|S_t|^{-1}\sum_{i\in S_t}w_i^{\mathrm{out}}$. Each selected client receives equal aggregation weight. At evaluation, each client starts from the learned initialization and updates all parameters with five local SGD steps. The paper's test-time experiments use one local step~\cite{perfedavg}.
+
+\noindent\textbf{Comparison.}
+FedAvg trains and averages all parameters, while FedBABU applies the same sample weighting to the body alone and reserves head training for personalization. Per-FedAvg trains all parameters against the post-adaptation objective and averages by client. With unequal client sizes, the two aggregation rules give different relative weights. FedAvg and FedBABU use one gradient evaluation per local step. HF uses four, so the curves compare accuracy at the same communication budget.
+
+\section{Experimental Protocol}
+CIFAR-10 provides 50,000 training images and a separate, class-balanced test set of 10,000 images~\cite{cifar}. The supplied CNN has two convolution/pooling blocks (32 and 64 channels), a 512-unit ReLU feature layer, and ten outputs. Inputs are normalized with channel mean and standard deviation 0.5.
+
+For each class, a symmetric Dirichlet vector with concentration 0.5 allocates its training images across twenty clients. A random 20\% holdout within each client leaves 40,001 examples for training and 9,999 for local evaluation after rounding. Client training sizes range from 689 to 5,862. This partition varies both label composition and sample counts.
+
+All three methods use the same partition, initial weights, and selection schedule with seed 42. Each run selects eight of twenty clients per round for thirty rounds, with two local epochs and training batch size 32. FedAvg and FedBABU use $\eta=0.1$. Per-FedAvg uses $\alpha=0.02$, $\beta=0.05$, and $\delta=0.01$.
+
+At the end of each round, the server model is evaluated on the official test set. After round thirty, all twenty clients evaluate their own held-out sets before and after five SGD minibatch updates with $\eta_p=0.02$ on their training split. The reported local score is the arithmetic mean of the twenty client accuracies. A small client and a large client therefore receive the same weight in this metric.
+
+\section{Results and Analysis}
+\subsection{Global Accuracy}
+FedAvg leads in 27 of 30 communication rounds (Figure~\ref{fig:global}). It finishes at 68.63\%, ahead of FedBABU by 0.98 percentage points (pp) and Per-FedAvg (HF) by 4.26 pp. The curves peak at 69.07\% in round 24 for FedAvg, 67.75\% in round 29 for FedBABU, and 65.26\% in round 29 for Per-FedAvg. Table~\ref{tab:final} uses the final round for all methods.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\columnwidth]{colab_global_accuracy.pdf}
+\caption{Global test accuracy for the saved Colab run. Each curve shows all thirty communication rounds.}
+\label{fig:global}
+\end{figure}
+
+FedBABU stays close to FedAvg even though its shared head is frozen. This is consistent with the body learning features that work with the fixed classifier. The lower unadapted score of Per-FedAvg is compatible with its post-adaptation objective. Its aggregation rule and learning rates also differ from FedAvg's, so the observed gap describes the full training protocols.
+
+\begin{table}[!htbp]
+\caption{Final Colab results under Non-IID data, seed 42. Accuracies are percentages. Gains are calculated from the unrounded client means and reported in percentage points.}
+\label{tab:final}
+\centering
+\small
+\setlength{\tabcolsep}{3.3pt}
+\begin{tabular}{lrrrr}
+\toprule
+Method & Global & Before & After & Gain\\
+\midrule
+FedAvg & \textbf{68.63} & 69.04 & 76.91 & $+7.88$\\
+FedBABU & 67.65 & 67.99 & \textbf{77.71} & $+9.72$\\
+Per-FedAvg (HF) & 64.37 & 63.72 & 76.19 & $\mathbf{+12.47}$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Client Personalization}
+Figure~\ref{fig:personal} compares the same client held-out sets before and after adaptation. FedBABU starts 1.05 pp behind FedAvg and finishes 0.80 pp ahead with only the head updated. The reversal is consistent with each client adapting its decision boundary using the shared body.
+
+Per-FedAvg (HF) starts at 63.72\%, the lowest of the three, and gains 12.47 pp, 4.59 pp more than FedAvg. Its final client mean of 76.19\% trails FedAvg by 0.72 pp and FedBABU by 1.52 pp. The spread in mean local accuracy across methods narrows from 5.32 pp before adaptation to 1.52 pp after five steps. The official test set and client holdouts measure different populations, so the gain compares before and after on the same held-out sets. Appendix~\ref{app:clients} shows when those gains appear and how broadly they occur across clients.
+
+\smallskip
+\noindent\begin{minipage}{\columnwidth}
+\centering
+\includegraphics[width=\columnwidth]{colab_personalization.pdf}
+\captionof{figure}{Mean held-out client accuracy before and after five local SGD steps from the final global model.}
+\label{fig:personal}
+\end{minipage}
+\par\smallskip
+
+\section{Conclusion}
+On this partition, FedAvg produces the strongest global model, FedBABU reaches the highest mean client accuracy after five steps, and Per-FedAvg gives the largest increase from its initial client score. Choosing a method by global accuracy would rank the methods differently from choosing by their adapted client accuracy. The step-wise evaluation in Appendix~\ref{app:clients} shows that Per-FedAvg gains the most after one local update and FedBABU has the highest mean accuracy at each of steps one through five. These results describe one seed and one Non-IID partition.
+
+\newpage
+\bibliography{references}
+\bibliographystyle{icml2026}
+
+
+\clearpage
+\appendix
+\onecolumn
+\section{Client Partition and Adaptation}
+\label{app:clients}
+
+\noindent\textbf{Client data.}
+Figure~\ref{fig:client_split} shows the exact seed-42 training partition at Dirichlet concentration 0.5. Client sizes range from 689 to 5,862 images. The largest class within each client accounts for 22.2\% to 54.1\% of its training images, with a median of 36.0\%. Both the class mixture and the training sample count vary across clients.
+
+\begin{center}
+\includegraphics[width=.71\textwidth]{partition_heatmap.pdf}
+\captionof{figure}{Training label proportions and sample counts for the same twenty clients. Each heatmap row sums to one. The right panel shows the size of the training split for that row's client.}
+\label{fig:client_split}
+\end{center}
+
+\noindent\textbf{Adaptation trajectory.}
+A matched Colab analysis run used the same split, initialization seed, client schedule, and thirty communication rounds. It reproduced all ninety logged global accuracies and the six before/after client means at the reported precision. Each curve uses the same held-out split at every step and the same adaptation minibatch order across methods for a given client.
+
+\medskip
+\noindent\begin{minipage}[t]{.52\textwidth}
+\vspace{0pt}
+\centering
+\includegraphics[width=\linewidth]{personalization_curve.pdf}
+\captionof{figure}{Mean held-out accuracy over the twenty clients, with equal weight per client. Step zero is the unadapted model.}
+\label{fig:adapt_steps}
+\end{minipage}\hfill
+\begin{minipage}[t]{.44\textwidth}
+\vspace{0pt}
+\captionof{table}{Mean gain after one step and median client gain after five steps, in percentage points. Improved counts clients with a positive five-step gain.}
+\label{tab:client_gains}
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrr}
+\toprule
+Method & Step 1 & Median & Improved\\
+\midrule
+FedAvg & $+3.67$ & $+7.41$ & 20/20\\
+FedBABU & $+7.11$ & $+8.99$ & 20/20\\
+Per-FedAvg (HF) & $+9.01$ & $+11.11$ & 20/20\\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\par\medskip
+
+Per-FedAvg (HF) gains 9.01 pp in the first step, about 72\% of its five-step gain. FedBABU reaches 75.10\% after one step and has the highest mean at each step from one through five (Figure~\ref{fig:adapt_steps}). Every client improves by step five with each method. FedBABU finishes above FedAvg for 12 clients, ties for 1, and finishes below it for 7. The higher FedBABU mean therefore coexists with variation in the paired client results.
+
+\end{document}

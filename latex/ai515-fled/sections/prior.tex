@@ -1,0 +1,43 @@
+\section{Additional Removal and Sampling Experiments}
+\label{sec:prior}
+\paragraph{Removal baselines.}
+FedEraser scales each recalibrated displacement to its historical norm even with five local steps, then averages by current mass. FATS-CU draws eight clients with replacement per round and averages equally. Each draw takes five steps on uniform batches of eight rows without replacement, using normalized weights and a fixed ridge gradient coefficient $4/2048$. Retraining keeps unaffected draws and redraws the suffix on survivors with fresh batch seeds. Replay rebuilds earlier samples from saved incoming heads and uses the new heads thereafter.
+
+
+\noindent
+\begin{minipage}[t]{.52\linewidth}
+\vspace{0pt}\centering\footnotesize
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\columnwidth}{Xrrrr}
+\toprule
+\spanhead{Removal} & \multicolumn{2}{c}{Frozen} & \multicolumn{2}{c}{Live}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+ & Head & Calls & Head & Calls\\
+\midrule
+\tablerows{prior-rows}
+\bottomrule
+\end{tabularx}
+\captionof{table}{\textbf{Removal baselines on PolicyQA.} Median relative head error (\%) and fraction of queries with different call counts (\%) over 560 departures and 62,720 survivor queries per row. References are FedAvg (top) and FATS (bottom) with fresh collection. FLED uses Design for Frozen and Replay for Live. Parentheses give retention interval and calibration steps.}
+\label{tab:prior}
+\end{minipage}\hfill
+\begin{minipage}[t]{.45\linewidth}
+\vspace{0pt}\centering\footnotesize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+Clients & Verifier & Prefix & Move & Design\\
+\midrule
+\tablerows{position-rows}
+\bottomrule
+\end{tabular*}
+\captionof{table}{\textbf{Position ablation with Fed3R.} TPC at the same number of draws per client stage. Move preserves the prefix sample's hit and error counts and weights. Design recomputes the quotas and weights at this reduced budget.}
+\label{tab:position}
+\end{minipage}
+
+\paragraph{Position control.}
+The first four tokens are always proposed, but restricting collection to these positions leaves 4,460 of 4,480 PolicyQA client stages below budget. We replace these draws with the highest-priority guaranteed rows in the same stratum, preserving the prefix weights. On 4B PolicyQA, this recovers 544 correct predictions after position four at a cost of two earlier hits.
+
+\paragraph{Federation size.}
+We regroup the 256 SQuAD topics into federations of 8, 16, 32 and 64 clients. From 8 to 64 clients, Fed3R single-departure disagreement under fixed Live logs fell from 3.60\% to 0.39\% (4B) and 3.91\% to 0.34\% (32B). Design and Replay stayed exact for every singleton and 16 random quarter removals per group in one order (Figure~\ref{fig:size}).
+
+\input{figures/size}

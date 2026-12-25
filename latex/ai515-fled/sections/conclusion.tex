@@ -1,0 +1,8 @@
+\section{Conclusion}
+\paragraph{Limitations and future work.}
+Both strategies require reproducible prefix predictions. Aligning BF16 execution restored agreement within the revised protocol but changed outputs and raised latency. Preserving standard decoding behavior at lower cost remains open.
+
+\paragraph{Choosing a removal strategy.}
+We favor Design when clients can fix selection in advance. Live sampling found more new errors but barely changed TPC on S256. When clients need current errors, Replay restores the sample with 67.4\% less storage than full replay on PolicyQA.
+
+FLED identifies when one Fed3R solve suffices for removal. The server must preserve or reconstruct the records survivors would have produced independently.

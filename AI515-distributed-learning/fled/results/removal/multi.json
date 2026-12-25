@@ -1,0 +1,342 @@
+{
+ "main/4B/FedAvg": {
+  "Uniform": {
+   "exact": 3810,
+   "changed": 0,
+   "stale_exact": 3810
+  },
+  "Frozen": {
+   "exact": 3810,
+   "changed": 0,
+   "stale_exact": 3810
+  },
+  "Live": {
+   "exact": 3810,
+   "changed": 3810,
+   "stale_exact": 0
+  }
+ },
+ "main/4B/FedProx": {
+  "Uniform": {
+   "exact": 3810,
+   "changed": 0,
+   "stale_exact": 3810
+  },
+  "Frozen": {
+   "exact": 3810,
+   "changed": 0,
+   "stale_exact": 3810
+  },
+  "Live": {
+   "exact": 3810,
+   "changed": 3810,
+   "stale_exact": 0
+  }
+ },
+ "main/4B/FedAvgM": {
+  "Uniform": {
+   "exact": 3810,
+   "changed": 0,
+   "stale_exact": 3810
+  },
+  "Frozen": {
+   "exact": 3810,
+   "changed": 0,
+   "stale_exact": 3810
+  },
+  "Live": {
+   "exact": 3810,
+   "changed": 3810,
+   "stale_exact": 0
+  }
+ },
+ "main/4B/FedAdam": {
+  "Uniform": {
+   "exact": 3810,
+   "changed": 0,
+   "stale_exact": 3810
+  },
+  "Frozen": {
+   "exact": 3810,
+   "changed": 0,
+   "stale_exact": 3810
+  },
+  "Live": {
+   "exact": 3810,
+   "changed": 3810,
+   "stale_exact": 0
+  }
+ },
+ "main/4B/Fed3R": {
+  "Uniform": {
+   "exact": 3810,
+   "changed": 0,
+   "stale_exact": 3810
+  },
+  "Frozen": {
+   "exact": 3810,
+   "changed": 0,
+   "stale_exact": 3810
+  },
+  "Live": {
+   "exact": 3810,
+   "changed": 3810,
+   "stale_exact": 0
+  }
+ },
+ "main/32B/FedAvg": {
+  "Uniform": {
+   "exact": 3810,
+   "changed": 0,
+   "stale_exact": 3810
+  },
+  "Frozen": {
+   "exact": 3810,
+   "changed": 0,
+   "stale_exact": 3810
+  },
+  "Live": {
+   "exact": 3810,
+   "changed": 3810,
+   "stale_exact": 0
+  }
+ },
+ "main/32B/FedProx": {
+  "Uniform": {
+   "exact": 3810,
+   "changed": 0,
+   "stale_exact": 3810
+  },
+  "Frozen": {
+   "exact": 3810,
+   "changed": 0,
+   "stale_exact": 3810
+  },
+  "Live": {
+   "exact": 3810,
+   "changed": 3810,
+   "stale_exact": 0
+  }
+ },
+ "main/32B/FedAvgM": {
+  "Uniform": {
+   "exact": 3810,
+   "changed": 0,
+   "stale_exact": 3810
+  },
+  "Frozen": {
+   "exact": 3810,
+   "changed": 0,
+   "stale_exact": 3810
+  },
+  "Live": {
+   "exact": 3810,
+   "changed": 3810,
+   "stale_exact": 0
+  }
+ },
+ "main/32B/FedAdam": {
+  "Uniform": {
+   "exact": 3810,
+   "changed": 0,
+   "stale_exact": 3810
+  },
+  "Frozen": {
+   "exact": 3810,
+   "changed": 0,
+   "stale_exact": 3810
+  },
+  "Live": {
+   "exact": 3810,
+   "changed": 3810,
+   "stale_exact": 0
+  }
+ },
+ "main/32B/Fed3R": {
+  "Uniform": {
+   "exact": 3810,
+   "changed": 0,
+   "stale_exact": 3810
+  },
+  "Frozen": {
+   "exact": 3810,
+   "changed": 0,
+   "stale_exact": 3810
+  },
+  "Live": {
+   "exact": 3810,
+   "changed": 3810,
+   "stale_exact": 0
+  }
+ },
+ "replication/4B/FedAvg": {
+  "Uniform": {
+   "exact": 5080,
+   "changed": 0,
+   "stale_exact": 5080
+  },
+  "Frozen": {
+   "exact": 5080,
+   "changed": 0,
+   "stale_exact": 5080
+  },
+  "Live": {
+   "exact": 5080,
+   "changed": 5080,
+   "stale_exact": 0
+  }
+ },
+ "replication/4B/FedProx": {
+  "Uniform": {
+   "exact": 5080,
+   "changed": 0,
+   "stale_exact": 5080
+  },
+  "Frozen": {
+   "exact": 5080,
+   "changed": 0,
+   "stale_exact": 5080
+  },
+  "Live": {
+   "exact": 5080,
+   "changed": 5080,
+   "stale_exact": 0
+  }
+ },
+ "replication/4B/FedAvgM": {
+  "Uniform": {
+   "exact": 5080,
+   "changed": 0,
+   "stale_exact": 5080
+  },
+  "Frozen": {
+   "exact": 5080,
+   "changed": 0,
+   "stale_exact": 5080
+  },
+  "Live": {
+   "exact": 5080,
+   "changed": 5080,
+   "stale_exact": 0
+  }
+ },
+ "replication/4B/FedAdam": {
+  "Uniform": {
+   "exact": 5080,
+   "changed": 0,
+   "stale_exact": 5080
+  },
+  "Frozen": {
+   "exact": 5080,
+   "changed": 0,
+   "stale_exact": 5080
+  },
+  "Live": {
+   "exact": 5080,
+   "changed": 5080,
+   "stale_exact": 0
+  }
+ },
+ "replication/4B/Fed3R": {
+  "Uniform": {
+   "exact": 5080,
+   "changed": 0,
+   "stale_exact": 5080
+  },
+  "Frozen": {
+   "exact": 5080,
+   "changed": 0,
+   "stale_exact": 5080
+  },
+  "Live": {
+   "exact": 5080,
+   "changed": 5080,
+   "stale_exact": 0
+  }
+ },
+ "replication/32B/FedAvg": {
+  "Uniform": {
+   "exact": 5080,
+   "changed": 0,
+   "stale_exact": 5080
+  },
+  "Frozen": {
+   "exact": 5080,
+   "changed": 0,
+   "stale_exact": 5080
+  },
+  "Live": {
+   "exact": 5080,
+   "changed": 5080,
+   "stale_exact": 0
+  }
+ },
+ "replication/32B/FedProx": {
+  "Uniform": {
+   "exact": 5080,
+   "changed": 0,
+   "stale_exact": 5080
+  },
+  "Frozen": {
+   "exact": 5080,
+   "changed": 0,
+   "stale_exact": 5080
+  },
+  "Live": {
+   "exact": 5080,
+   "changed": 5080,
+   "stale_exact": 0
+  }
+ },
+ "replication/32B/FedAvgM": {
+  "Uniform": {
+   "exact": 5080,
+   "changed": 0,
+   "stale_exact": 5080
+  },
+  "Frozen": {
+   "exact": 5080,
+   "changed": 0,
+   "stale_exact": 5080
+  },
+  "Live": {
+   "exact": 5080,
+   "changed": 5080,
+   "stale_exact": 0
+  }
+ },
+ "replication/32B/FedAdam": {
+  "Uniform": {
+   "exact": 5080,
+   "changed": 0,
+   "stale_exact": 5080
+  },
+  "Frozen": {
+   "exact": 5080,
+   "changed": 0,
+   "stale_exact": 5080
+  },
+  "Live": {
+   "exact": 5080,
+   "changed": 5080,
+   "stale_exact": 0
+  }
+ },
+ "replication/32B/Fed3R": {
+  "Uniform": {
+   "exact": 5080,
+   "changed": 0,
+   "stale_exact": 5080
+  },
+  "Frozen": {
+   "exact": 5080,
+   "changed": 0,
+   "stale_exact": 5080
+  },
+  "Live": {
+   "exact": 5080,
+   "changed": 5080,
+   "stale_exact": 0
+  }
+ }
+}

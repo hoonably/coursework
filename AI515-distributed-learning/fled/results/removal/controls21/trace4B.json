@@ -1,0 +1,114 @@
+{
+ "4B/main/standard/0": {
+  "fixed": {
+   "shared": 2427,
+   "union": 2661,
+   "weight_diff": 1300,
+   "relative": 0.1971800479481872
+  },
+  "replay": {
+   "shared": 2440,
+   "union": 2648,
+   "weight_diff": 885,
+   "relative": 0.19185393946757465
+  }
+ },
+ "4B/main/standard/7": {
+  "fixed": {
+   "shared": 2443,
+   "union": 2653,
+   "weight_diff": 1158,
+   "relative": 0.2206552776551381
+  },
+  "replay": {
+   "shared": 2453,
+   "union": 2643,
+   "weight_diff": 776,
+   "relative": 0.20469897200168957
+  }
+ },
+ "4B/main/aligned/0": {
+  "fixed": {
+   "shared": 2517,
+   "union": 2567,
+   "weight_diff": 1154,
+   "relative": 0.12388393939914241
+  },
+  "replay": {
+   "shared": 2542,
+   "union": 2542,
+   "weight_diff": 0,
+   "relative": 0.0
+  }
+ },
+ "4B/main/aligned/7": {
+  "fixed": {
+   "shared": 2512,
+   "union": 2558,
+   "weight_diff": 1086,
+   "relative": 0.1119686710833658
+  },
+  "replay": {
+   "shared": 2535,
+   "union": 2535,
+   "weight_diff": 0,
+   "relative": 0.0
+  }
+ },
+ "4B/external/standard/0": {
+  "fixed": {
+   "shared": 5090,
+   "union": 6279,
+   "weight_diff": 3193,
+   "relative": 0.3376313810482202
+  },
+  "replay": {
+   "shared": 5108,
+   "union": 6261,
+   "weight_diff": 2795,
+   "relative": 0.3331836100009964
+  }
+ },
+ "4B/external/standard/7": {
+  "fixed": {
+   "shared": 5043,
+   "union": 5933,
+   "weight_diff": 2790,
+   "relative": 0.2897014925427052
+  },
+  "replay": {
+   "shared": 5069,
+   "union": 5907,
+   "weight_diff": 1669,
+   "relative": 0.2765991535065292
+  }
+ },
+ "4B/external/aligned/0": {
+  "fixed": {
+   "shared": 5658,
+   "union": 5728,
+   "weight_diff": 3087,
+   "relative": 0.1029893286668985
+  },
+  "replay": {
+   "shared": 5693,
+   "union": 5693,
+   "weight_diff": 0,
+   "relative": 0.0
+  }
+ },
+ "4B/external/aligned/7": {
+  "fixed": {
+   "shared": 5460,
+   "union": 5534,
+   "weight_diff": 2707,
+   "relative": 0.09698886138989067
+  },
+  "replay": {
+   "shared": 5497,
+   "union": 5497,
+   "weight_diff": 0,
+   "relative": 0.0
+  }
+ }
+}

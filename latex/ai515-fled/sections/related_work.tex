@@ -1,0 +1,7 @@
+\section{Related Work}
+\label{sec:related}
+\paragraph{Federated learning and removal.}
+Fed3R permits direct refitting from fixed statistics \citep{pmlr-v235-fani-24a,quan2026ridge}. FedEraser recalibrates stored updates \citep{liu2020federated}, while FATS targets equality in distribution with retraining \citep{Tao_2024}. We study what happens when the training records themselves depend on earlier updates.
+
+\paragraph{Data selection.}
+\citet{jayraj2026curation} show that deletion can admit previously excluded examples under a fixed similarity rule. In greedy speculative decoding \citep{pmlr-v202-leviathan23a}, even a fixed verifier sequence can yield different proposals and samples as the shared draft evolves. FLED bounds both sources of variation before any client leaves.

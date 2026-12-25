@@ -1,0 +1,11 @@
+\section{Introduction}
+\label{sec:introduction}
+Clients serving different topics encounter different errors from the same speculative draft. A small draft proposes tokens and a larger model verifies them in parallel \citep{pmlr-v202-leviathan23a}. Our earlier work studied how query scaling changes acceptance without training \citep{park2026sharpdraft}. Online Speculative Decoding instead learns from verification feedback \citep{pmlr-v235-liu24y}. We study how clients can pool such feedback to train a shared correction head while retaining the ability to remove a participant.
+
+FedAvg alternates local optimization and model averaging \citep{pmlr-v54-mcmahan17a}. With frozen features, Fed3R offers a useful alternative for heterogeneous clients. Summing local sufficient statistics recovers the pooled ridge solution directly \citep{pmlr-v235-fani-24a}. If the records are fixed, removing a client requires only subtracting its statistics and solving again \citep{quan2026ridge}.
+
+\textbf{When does this advantage survive feedback from the shared model?} Suppose client A's update helps B match four consecutive tokens. The verifier now supplies token five as a bonus. Without A, B might have missed token four and proposed token five itself. A draw from B's proposals could then select a row that B never observed. Even among observed rows, a change in which predictions are errors can change the sample.
+
+\input{figures/routes}
+
+FLED (Federated Learning with Endogenous Data) separates these two dependencies (Figure~\ref{fig:routes}). \textbf{Removal by Design} fixes both proposal availability and selection so that survivor records remain valid. \textbf{Removal by Replay} preserves enough alternatives to reconstruct selection when clients target current errors. We compare Fed3R and FedAvg on matched records to isolate optimization effects, then test when fresh generation breaks the assumptions behind both strategies.

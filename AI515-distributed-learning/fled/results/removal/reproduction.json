@@ -1,0 +1,487 @@
+{
+  "block_0_4B_rows_excluding_times": {
+    "visibility": 24,
+    "local": 24,
+    "grid": 24,
+    "fit": 24,
+    "sensitivity": 24,
+    "questions": 24,
+    "errors": 24,
+    "matrix_rows": 120,
+    "routes": 120,
+    "control_rows": 120,
+    "prior_rows": 24,
+    "multi_rows": 120
+  },
+  "members_sha256": {
+    "Final_20265541.py": "ae631e50e4a1050c52db63a1c4a6be606218b5fc5719a2a64e0fb024a6ce20ce",
+    "Final_20265541.pdf": "6395e8f12f5c61afdcb03cf193b6c806ce37150adfa55846f4389a2042cfd3d2"
+  },
+  "scope": "Four split manifests, one 64-client 4B CPU replication including all subsets, and aggregation of all four blocks from saved traces. Timings excluded from independent refits.",
+  "standalone_checks": [
+    "selftest",
+    "quick order 0 from isolated ZIP"
+  ],
+  "previous_package": {
+    "block_0_4B_rows_excluding_times": {
+      "visibility": 24,
+      "local": 24,
+      "grid": 24,
+      "fit": 24,
+      "sensitivity": 24,
+      "questions": 24,
+      "errors": 24,
+      "matrix_rows": 120,
+      "routes": 120,
+      "control_rows": 120,
+      "prior_rows": 24,
+      "multi_rows": 120
+    },
+    "members_sha256": {
+      "Final_20265541.py": "79dab6bf77256972b7beecfc5af35d7e6b0cddc398ae44c3b98c32a1ae8abff6",
+      "Final_20265541.pdf": "b182b69e1daefb46608730e868d11ea8ab8b51866bbeecb3b691feb417065a4b"
+    },
+    "scope": "Four split manifests, one 64-client 4B CPU replication including all subsets, and aggregation of all four blocks from saved traces. Timings excluded from independent refits.",
+    "previous_package": {
+      "members_sha256": {
+        "Final_20265541.py": "d06f7c6fde95298f06d719032feba39b72316ff612098da1ea75961e57901038",
+        "Final_20265541.pdf": "b47f6fffb23b6b67b8333006be10adac98d0b0edfd31cbae6bfcc2ac8426d994"
+      },
+      "control_rows": 350,
+      "prior_rows": 70,
+      "scope": "Isolated replay of controls and prior on saved 4B and 32B traces. All 420 raw files and both summaries matched except timings. Selftest and quick order 0 passed. Original suite from previous package retained separately.",
+      "previous_package": {
+        "members_sha256": {
+          "Final_20265541.py": "b061549c6df6f12ac5c97c0c334fae2004ba1585a756723b4c66b7b22c2477c4",
+          "Final_20265541.pdf": "2269e2981c7093e027cba933131134926cfe1b61e10d30e1cc7c41b136be88d2"
+        },
+        "equal_site_traces": {
+          "4B_qa": 45,
+          "replication/4B_qa": 16,
+          "4B_topic": 64,
+          "32B_topic": 64,
+          "32B_qa": 40,
+          "replication/32B_qa": 16
+        },
+        "equal_results": [
+          "policy/results/metrics.json",
+          "comparison/matched.json",
+          "comparison/fixed.json",
+          "comparison/matrix.json",
+          "comparison/multi.json",
+          "comparison/composition.json",
+          "comparison/sensitivity.json",
+          "comparison/questions.json",
+          "comparison/clients.json",
+          "comparison/grid.json",
+          "comparison/groups.json",
+          "comparison/frozen_fit.json",
+          "topics/transfer.json"
+        ],
+        "matrix_rows": 830,
+        "multi_rows": 350,
+        "ordered_per_policy": {
+          "main/Fed3R": 3810,
+          "main/FedAvg": 120,
+          "replication/Fed3R": 5080,
+          "replication/FedAvg": 160,
+          "4B/Fed3R": 192,
+          "4B/FedAvg": 192,
+          "32B/Fed3R": 192,
+          "32B/FedAvg": 192
+        },
+        "native": "Recomputed from stored BF16 traces",
+        "wide_cases": 42,
+        "offline": "M1, 3 orders x 2 optimizers x 3 policies. All result fields matched.",
+        "routes_repeat": {
+          "FedAvg": {
+            "observed": {
+              "n": 560,
+              "mb": 3.3534036142857144,
+              "pack_ms": 3.537001,
+              "exact": 0,
+              "diff": 306,
+              "pairs": 62720,
+              "ms": 22.819006
+            },
+            "design": {
+              "n": 560,
+              "mb": 3.3534036142857144,
+              "pack_ms": 3.5457194999999997,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 22.8023285
+            },
+            "stale": {
+              "n": 560,
+              "mb": 3.3534036142857144,
+              "pack_ms": 3.5517075,
+              "exact": 0,
+              "diff": 842,
+              "pairs": 62720,
+              "ms": 22.797646
+            },
+            "full": {
+              "n": 560,
+              "mb": 13.398165214285715,
+              "pack_ms": 10.362854500000001,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 40.5558975
+            },
+            "compact": {
+              "n": 560,
+              "mb": 4.373435528571429,
+              "pack_ms": 10.643087000000001,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 31.396197
+            },
+            "simple": {
+              "n": 560,
+              "mb": 4.024146557142857,
+              "pack_ms": 4.4389375,
+              "complete": 3,
+              "missing": 3118
+            },
+            "live_ref": {
+              "n": 560,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 25.1739305
+            },
+            "frozen_ref": {
+              "n": 560,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 25.117706499999997
+            }
+          },
+          "FedProx": {
+            "observed": {
+              "n": 560,
+              "mb": 3.3534036142857144,
+              "pack_ms": 3.54938,
+              "exact": 0,
+              "diff": 325,
+              "pairs": 62720,
+              "ms": 25.9352065
+            },
+            "design": {
+              "n": 560,
+              "mb": 3.3534036142857144,
+              "pack_ms": 3.5130305,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 25.924851500000003
+            },
+            "stale": {
+              "n": 560,
+              "mb": 3.3534036142857144,
+              "pack_ms": 3.5381125,
+              "exact": 0,
+              "diff": 859,
+              "pairs": 62720,
+              "ms": 25.9169245
+            },
+            "full": {
+              "n": 560,
+              "mb": 13.398165214285715,
+              "pack_ms": 10.4249745,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 43.6202655
+            },
+            "compact": {
+              "n": 560,
+              "mb": 4.373435528571429,
+              "pack_ms": 10.595219,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 34.597151999999994
+            },
+            "simple": {
+              "n": 560,
+              "mb": 4.023990985714286,
+              "pack_ms": 4.4349505,
+              "complete": 0,
+              "missing": 3094
+            },
+            "live_ref": {
+              "n": 560,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 28.4075315
+            },
+            "frozen_ref": {
+              "n": 560,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 28.351073999999997
+            }
+          },
+          "FedAvgM": {
+            "observed": {
+              "n": 560,
+              "mb": 3.3534036142857144,
+              "pack_ms": 3.4980890000000002,
+              "exact": 0,
+              "diff": 991,
+              "pairs": 62720,
+              "ms": 22.889078
+            },
+            "design": {
+              "n": 560,
+              "mb": 3.3534036142857144,
+              "pack_ms": 3.4862335,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 22.916292499999997
+            },
+            "stale": {
+              "n": 560,
+              "mb": 3.3534036142857144,
+              "pack_ms": 3.471883,
+              "exact": 0,
+              "diff": 2073,
+              "pairs": 62720,
+              "ms": 22.912775
+            },
+            "full": {
+              "n": 560,
+              "mb": 13.398165214285715,
+              "pack_ms": 10.285691,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 40.4899115
+            },
+            "compact": {
+              "n": 560,
+              "mb": 4.373435528571429,
+              "pack_ms": 10.5265365,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 31.5856325
+            },
+            "simple": {
+              "n": 560,
+              "mb": 4.026122314285714,
+              "pack_ms": 4.3574435000000005,
+              "complete": 0,
+              "missing": 5788
+            },
+            "live_ref": {
+              "n": 560,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 25.330424
+            },
+            "frozen_ref": {
+              "n": 560,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 25.299567
+            }
+          },
+          "FedAdam": {
+            "observed": {
+              "n": 560,
+              "mb": 3.3534036142857144,
+              "pack_ms": 3.5038964999999997,
+              "exact": 0,
+              "diff": 787,
+              "pairs": 62720,
+              "ms": 23.2981865
+            },
+            "design": {
+              "n": 560,
+              "mb": 3.3534036142857144,
+              "pack_ms": 3.4959559999999996,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 23.27027
+            },
+            "stale": {
+              "n": 560,
+              "mb": 3.3534036142857144,
+              "pack_ms": 3.5415400000000004,
+              "exact": 0,
+              "diff": 1689,
+              "pairs": 62720,
+              "ms": 23.295759500000003
+            },
+            "full": {
+              "n": 560,
+              "mb": 13.398165214285715,
+              "pack_ms": 10.406473,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 40.972586
+            },
+            "compact": {
+              "n": 560,
+              "mb": 4.373435528571429,
+              "pack_ms": 10.559756,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 31.955799
+            },
+            "simple": {
+              "n": 560,
+              "mb": 4.025624485714285,
+              "pack_ms": 4.418124499999999,
+              "complete": 1,
+              "missing": 4956
+            },
+            "live_ref": {
+              "n": 560,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 25.8025125
+            },
+            "frozen_ref": {
+              "n": 560,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 25.747042
+            }
+          },
+          "Fed3R": {
+            "observed": {
+              "n": 560,
+              "mb": 1.118032,
+              "pack_ms": 0.9713505,
+              "exact": 0,
+              "diff": 1279,
+              "pairs": 62720,
+              "ms": 1.7925475
+            },
+            "design": {
+              "n": 560,
+              "mb": 1.118032,
+              "pack_ms": 0.970623,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 1.7931840000000001
+            },
+            "stale": {
+              "n": 560,
+              "mb": 1.118032,
+              "pack_ms": 0.968807,
+              "exact": 0,
+              "diff": 2520,
+              "pairs": 62720,
+              "ms": 1.7965475
+            },
+            "full": {
+              "n": 560,
+              "mb": 13.398165214285715,
+              "pack_ms": 10.3405325,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 26.8025585
+            },
+            "compact": {
+              "n": 560,
+              "mb": 4.373435528571429,
+              "pack_ms": 10.4837925,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 17.641596
+            },
+            "simple": {
+              "n": 560,
+              "mb": 4.026106757142857,
+              "pack_ms": 4.3529365,
+              "complete": 0,
+              "missing": 7345
+            },
+            "live_ref": {
+              "n": 560,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 11.2345535
+            },
+            "frozen_ref": {
+              "n": 560,
+              "exact": 560,
+              "diff": 0,
+              "pairs": 62720,
+              "ms": 11.1911115
+            }
+          }
+        },
+        "routes_rows": 350,
+        "repeat_cost": {
+          "Uniform": {
+            "bytes_per_group": 1118032.0,
+            "ms_group": 1.189336,
+            "ms_remove": 2.0857634999999997
+          },
+          "Frozen": {
+            "bytes_per_group": 1118032.0,
+            "ms_group": 1.181268,
+            "ms_remove": 2.1635285
+          },
+          "Live": {
+            "bytes_per_group": 4147424.0,
+            "ms_group": 12.656149,
+            "ms_remove": 20.573068
+          }
+        },
+        "equal_plot_files": [
+          "optimizer_Fed3R.pdf",
+          "optimizer_FedAvg.pdf",
+          "optimizer_legend.pdf",
+          "optimizer_rounds.pdf"
+        ],
+        "scope": "CPU replay of saved extraction arrays and BF16 trajectories. Extraction checked in a prior GPU run. Timings are machine specific.",
+        "guaranteed_cells": 166,
+        "local_group_orders": 35,
+        "grid_cells": 315,
+        "policy_only_matches": [
+          "matched",
+          "clients",
+          "groups",
+          "frozen_fit",
+          "grid",
+          "questions",
+          "fixed",
+          "sensitivity"
+        ],
+        "verified_raw_results": "Matched 350 per-departure route files except timing fields. All 830 matrix and 350 multi rows matched byte for byte."
+      }
+    },
+    "standalone_checks": [
+      "selftest",
+      "quick order 0",
+      "online-audit 24/24",
+      "catchup-audit 4/4",
+      "stable 66/66 within protocol"
+    ]
+  }
+}

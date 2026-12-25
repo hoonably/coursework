@@ -1,0 +1,1402 @@
+{
+ "main/4B/FedAvg": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 120,
+   "pre": 2.8184304907288418,
+   "post": 2.8184628217737453,
+   "stale_exact": 120
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 120,
+   "pre": 2.8238783918313186,
+   "post": 2.8223520953405594,
+   "stale_exact": 120
+  },
+  "Live": {
+   "diff": 216,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 120,
+   "fixed_head_diff": 120,
+   "ordered_exact": 120,
+   "pre": 2.820528853623941,
+   "post": 2.8204551400802678,
+   "stale_exact": 0
+  }
+ },
+ "main/4B/FedProx": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 120,
+   "pre": 2.8179645188710523,
+   "post": 2.8180806023428593,
+   "stale_exact": 120
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 120,
+   "pre": 2.8235556574523217,
+   "post": 2.822142166032424,
+   "stale_exact": 120
+  },
+  "Live": {
+   "diff": 215,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 120,
+   "fixed_head_diff": 120,
+   "ordered_exact": 120,
+   "pre": 2.8212758015056023,
+   "post": 2.8202866096774,
+   "stale_exact": 0
+  }
+ },
+ "main/4B/FedAvgM": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 120,
+   "pre": 2.8252374188898397,
+   "post": 2.824597017490029,
+   "stale_exact": 120
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 120,
+   "pre": 2.8286170104097206,
+   "post": 2.8269723851654898,
+   "stale_exact": 120
+  },
+  "Live": {
+   "diff": 464,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 120,
+   "fixed_head_diff": 120,
+   "ordered_exact": 120,
+   "pre": 2.823637621078185,
+   "post": 2.823446803070792,
+   "stale_exact": 0
+  }
+ },
+ "main/4B/FedAdam": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 120,
+   "pre": 2.8232645313402234,
+   "post": 2.82211557992721,
+   "stale_exact": 120
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 120,
+   "pre": 2.8261491161621843,
+   "post": 2.825790542015505,
+   "stale_exact": 120
+  },
+  "Live": {
+   "diff": 393,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 120,
+   "fixed_head_diff": 120,
+   "ordered_exact": 120,
+   "pre": 2.8219479055716072,
+   "post": 2.8225470041352834,
+   "stale_exact": 0
+  }
+ },
+ "main/4B/Fed3R": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 120,
+   "pre": 2.82575449812902,
+   "post": 2.825465434976964,
+   "stale_exact": 120
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 120,
+   "pre": 2.829916410231888,
+   "post": 2.829416292862484,
+   "stale_exact": 120
+  },
+  "Live": {
+   "diff": 611,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 120,
+   "fixed_head_diff": 120,
+   "ordered_exact": 120,
+   "pre": 2.826913785970658,
+   "post": 2.826924083772816,
+   "stale_exact": 0
+  }
+ },
+ "main/32B/FedAvg": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 120,
+   "pre": 2.6310891883550127,
+   "post": 2.630924264245111,
+   "stale_exact": 120
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 120,
+   "pre": 2.63500560771014,
+   "post": 2.633379164804037,
+   "stale_exact": 120
+  },
+  "Live": {
+   "diff": 173,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 120,
+   "fixed_head_diff": 120,
+   "ordered_exact": 120,
+   "pre": 2.6313012130112363,
+   "post": 2.6320882578111977,
+   "stale_exact": 0
+  }
+ },
+ "main/32B/FedProx": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 120,
+   "pre": 2.630571569914086,
+   "post": 2.63069275705754,
+   "stale_exact": 120
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 120,
+   "pre": 2.634119535240919,
+   "post": 2.633203587891934,
+   "stale_exact": 120
+  },
+  "Live": {
+   "diff": 168,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 120,
+   "fixed_head_diff": 120,
+   "ordered_exact": 120,
+   "pre": 2.6308184671683326,
+   "post": 2.6318334345306242,
+   "stale_exact": 0
+  }
+ },
+ "main/32B/FedAvgM": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 120,
+   "pre": 2.63637800945891,
+   "post": 2.635342359362583,
+   "stale_exact": 120
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 120,
+   "pre": 2.6388726468244523,
+   "post": 2.6374610813630546,
+   "stale_exact": 120
+  },
+  "Live": {
+   "diff": 470,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 120,
+   "fixed_head_diff": 120,
+   "ordered_exact": 120,
+   "pre": 2.637500095542906,
+   "post": 2.636523437233206,
+   "stale_exact": 0
+  }
+ },
+ "main/32B/FedAdam": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 120,
+   "pre": 2.6348990429838595,
+   "post": 2.634994380467471,
+   "stale_exact": 120
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 120,
+   "pre": 2.6342662480005568,
+   "post": 2.6332966861930363,
+   "stale_exact": 120
+  },
+  "Live": {
+   "diff": 393,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 120,
+   "fixed_head_diff": 120,
+   "ordered_exact": 120,
+   "pre": 2.6329927928158052,
+   "post": 2.6337112696129377,
+   "stale_exact": 0
+  }
+ },
+ "main/32B/Fed3R": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 120,
+   "pre": 2.642568426374816,
+   "post": 2.642610082981416,
+   "stale_exact": 120
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 120,
+   "pre": 2.6416833913086295,
+   "post": 2.6416559148433083,
+   "stale_exact": 120
+  },
+  "Live": {
+   "diff": 609,
+   "pairs": 13440,
+   "single": 120,
+   "single_changed": 120,
+   "fixed_head_diff": 120,
+   "ordered_exact": 120,
+   "pre": 2.6412498459043365,
+   "post": 2.6408116549206517,
+   "stale_exact": 0
+  }
+ },
+ "replication/4B/FedAvg": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 160,
+   "pre": 2.8270772912854034,
+   "post": 2.8273771021788754,
+   "stale_exact": 160
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 160,
+   "pre": 2.827182468078147,
+   "post": 2.8273531118351602,
+   "stale_exact": 160
+  },
+  "Live": {
+   "diff": 225,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 160,
+   "fixed_head_diff": 160,
+   "ordered_exact": 160,
+   "pre": 2.827064423148141,
+   "post": 2.8268414864506655,
+   "stale_exact": 0
+  }
+ },
+ "replication/4B/FedProx": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 160,
+   "pre": 2.826718949656931,
+   "post": 2.8271069114523653,
+   "stale_exact": 160
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 160,
+   "pre": 2.8263767784209284,
+   "post": 2.8270047732155468,
+   "stale_exact": 160
+  },
+  "Live": {
+   "diff": 237,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 160,
+   "fixed_head_diff": 160,
+   "ordered_exact": 160,
+   "pre": 2.8257828250889254,
+   "post": 2.8265721724833064,
+   "stale_exact": 0
+  }
+ },
+ "replication/4B/FedAvgM": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 160,
+   "pre": 2.836152932369227,
+   "post": 2.8353714351626857,
+   "stale_exact": 160
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 160,
+   "pre": 2.8346651178133238,
+   "post": 2.8347770779276757,
+   "stale_exact": 160
+  },
+  "Live": {
+   "diff": 637,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 160,
+   "fixed_head_diff": 160,
+   "ordered_exact": 160,
+   "pre": 2.833809260066265,
+   "post": 2.83486632901656,
+   "stale_exact": 0
+  }
+ },
+ "replication/4B/FedAdam": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 160,
+   "pre": 2.8371766778497554,
+   "post": 2.8357929643102424,
+   "stale_exact": 160
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 160,
+   "pre": 2.8356915192268355,
+   "post": 2.8355341514534667,
+   "stale_exact": 160
+  },
+  "Live": {
+   "diff": 466,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 160,
+   "fixed_head_diff": 160,
+   "ordered_exact": 160,
+   "pre": 2.835574517908939,
+   "post": 2.835323529184036,
+   "stale_exact": 0
+  }
+ },
+ "replication/4B/Fed3R": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 160,
+   "pre": 2.838900044073697,
+   "post": 2.837939098712968,
+   "stale_exact": 160
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 160,
+   "pre": 2.843491009052509,
+   "post": 2.840925203324928,
+   "stale_exact": 160
+  },
+  "Live": {
+   "diff": 761,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 160,
+   "fixed_head_diff": 160,
+   "ordered_exact": 160,
+   "pre": 2.8404870697805826,
+   "post": 2.840726487931328,
+   "stale_exact": 0
+  }
+ },
+ "replication/32B/FedAvg": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 160,
+   "pre": 2.6862176700757123,
+   "post": 2.687238372705756,
+   "stale_exact": 160
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 160,
+   "pre": 2.689143036049514,
+   "post": 2.6884464974618103,
+   "stale_exact": 160
+  },
+  "Live": {
+   "diff": 228,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 160,
+   "fixed_head_diff": 160,
+   "ordered_exact": 160,
+   "pre": 2.6887548848695437,
+   "post": 2.6882664698664973,
+   "stale_exact": 0
+  }
+ },
+ "replication/32B/FedProx": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 160,
+   "pre": 2.686499027979857,
+   "post": 2.6868103902417046,
+   "stale_exact": 160
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 160,
+   "pre": 2.6892382066388656,
+   "post": 2.688604599698926,
+   "stale_exact": 160
+  },
+  "Live": {
+   "diff": 239,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 160,
+   "fixed_head_diff": 160,
+   "ordered_exact": 160,
+   "pre": 2.6884614486906986,
+   "post": 2.6879888335253286,
+   "stale_exact": 0
+  }
+ },
+ "replication/32B/FedAvgM": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 160,
+   "pre": 2.685360599432943,
+   "post": 2.6853565654838807,
+   "stale_exact": 160
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 160,
+   "pre": 2.6853481636972214,
+   "post": 2.6860964816218944,
+   "stale_exact": 160
+  },
+  "Live": {
+   "diff": 502,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 160,
+   "fixed_head_diff": 160,
+   "ordered_exact": 160,
+   "pre": 2.6857133319847253,
+   "post": 2.685978717760126,
+   "stale_exact": 0
+  }
+ },
+ "replication/32B/FedAdam": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 160,
+   "pre": 2.685548405874367,
+   "post": 2.684738579353781,
+   "stale_exact": 160
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 160,
+   "pre": 2.684881320670609,
+   "post": 2.6858767780129282,
+   "stale_exact": 160
+  },
+  "Live": {
+   "diff": 437,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 160,
+   "fixed_head_diff": 160,
+   "ordered_exact": 160,
+   "pre": 2.6860959517810343,
+   "post": 2.6854182879781376,
+   "stale_exact": 0
+  }
+ },
+ "replication/32B/Fed3R": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 160,
+   "pre": 2.683093550484917,
+   "post": 2.682974656609639,
+   "stale_exact": 160
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 160,
+   "pre": 2.6818270569704152,
+   "post": 2.6823295119792228,
+   "stale_exact": 160
+  },
+  "Live": {
+   "diff": 539,
+   "pairs": 17920,
+   "single": 160,
+   "single_changed": 160,
+   "fixed_head_diff": 160,
+   "ordered_exact": 160,
+   "pre": 2.682678077919816,
+   "post": 2.6826098078736935,
+   "stale_exact": 0
+  }
+ },
+ "topics/4B/FedAvg": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.166983209407382,
+   "post": 3.1671276021693053,
+   "stale_exact": 192
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.1673072096603865,
+   "post": 3.167663651777317,
+   "stale_exact": 192
+  },
+  "Live": {
+   "diff": 295,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "ordered_exact": 192,
+   "pre": 3.1661482230045412,
+   "post": 3.167327817075019,
+   "stale_exact": 0
+  }
+ },
+ "topics/4B/FedProx": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.166451833052514,
+   "post": 3.1665826979373874,
+   "stale_exact": 192
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.166448285025808,
+   "post": 3.1673429565141418,
+   "stale_exact": 192
+  },
+  "Live": {
+   "diff": 319,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "ordered_exact": 192,
+   "pre": 3.166041031587112,
+   "post": 3.167004952763378,
+   "stale_exact": 0
+  }
+ },
+ "topics/4B/FedAvgM": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.177645513744094,
+   "post": 3.1771743922346865,
+   "stale_exact": 192
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.1792235870108896,
+   "post": 3.1788108682695486,
+   "stale_exact": 192
+  },
+  "Live": {
+   "diff": 724,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "ordered_exact": 192,
+   "pre": 3.1773322834534277,
+   "post": 3.177813156278649,
+   "stale_exact": 0
+  }
+ },
+ "topics/4B/FedAdam": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.1735812427748726,
+   "post": 3.1739716476874498,
+   "stale_exact": 192
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.175255049037787,
+   "post": 3.174656129437597,
+   "stale_exact": 192
+  },
+  "Live": {
+   "diff": 515,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "ordered_exact": 192,
+   "pre": 3.174347737605784,
+   "post": 3.1740502975114606,
+   "stale_exact": 0
+  }
+ },
+ "topics/4B/Fed3R": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.181298558332505,
+   "post": 3.1810154553864045,
+   "stale_exact": 192
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.1826529177371428,
+   "post": 3.182863581776353,
+   "stale_exact": 192
+  },
+  "Live": {
+   "diff": 811,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "ordered_exact": 192,
+   "pre": 3.182839605591892,
+   "post": 3.1826639295665635,
+   "stale_exact": 0
+  }
+ },
+ "topics/32B/FedAvg": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.0791785039838095,
+   "post": 3.0797736702638474,
+   "stale_exact": 192
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.0794464413709406,
+   "post": 3.0791903105697727,
+   "stale_exact": 192
+  },
+  "Live": {
+   "diff": 313,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "ordered_exact": 192,
+   "pre": 3.079296644234758,
+   "post": 3.079010175531312,
+   "stale_exact": 0
+  }
+ },
+ "topics/32B/FedProx": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.0787077986207563,
+   "post": 3.079302095677869,
+   "stale_exact": 192
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.079146641912899,
+   "post": 3.078834441357479,
+   "stale_exact": 192
+  },
+  "Live": {
+   "diff": 265,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "ordered_exact": 192,
+   "pre": 3.0789290538076437,
+   "post": 3.078781628842893,
+   "stale_exact": 0
+  }
+ },
+ "topics/32B/FedAvgM": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.085766731764011,
+   "post": 3.0867747658414615,
+   "stale_exact": 192
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.085579335087459,
+   "post": 3.085850981992165,
+   "stale_exact": 192
+  },
+  "Live": {
+   "diff": 646,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "ordered_exact": 192,
+   "pre": 3.08605525627372,
+   "post": 3.0863023976474673,
+   "stale_exact": 0
+  }
+ },
+ "topics/32B/FedAdam": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.085585109961966,
+   "post": 3.0851068512032307,
+   "stale_exact": 192
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.083452733093033,
+   "post": 3.08373752197113,
+   "stale_exact": 192
+  },
+  "Live": {
+   "diff": 534,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "ordered_exact": 192,
+   "pre": 3.0832056018450946,
+   "post": 3.083617376153423,
+   "stale_exact": 0
+  }
+ },
+ "topics/32B/Fed3R": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.089866550132347,
+   "post": 3.0894305025640763,
+   "stale_exact": 192
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.0895769341184818,
+   "post": 3.0897492536006363,
+   "stale_exact": 192
+  },
+  "Live": {
+   "diff": 866,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "ordered_exact": 192,
+   "pre": 3.0887847081967927,
+   "post": 3.089094689329096,
+   "stale_exact": 0
+  }
+ },
+ "mixed/4B/FedAvg": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.0387659423832107,
+   "post": 3.0380892956634793,
+   "stale_exact": 192
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.0383856599619623,
+   "post": 3.0387593076635895,
+   "stale_exact": 192
+  },
+  "Live": {
+   "diff": 293,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "ordered_exact": 192,
+   "pre": 3.038281229643038,
+   "post": 3.038543672804558,
+   "stale_exact": 0
+  }
+ },
+ "mixed/4B/FedProx": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.038208093347413,
+   "post": 3.037838655597221,
+   "stale_exact": 192
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.0386157884436855,
+   "post": 3.0384907401836614,
+   "stale_exact": 192
+  },
+  "Live": {
+   "diff": 268,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "ordered_exact": 192,
+   "pre": 3.0382297259699587,
+   "post": 3.038347816304539,
+   "stale_exact": 0
+  }
+ },
+ "mixed/4B/FedAvgM": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.04447507964138,
+   "post": 3.0447476523914623,
+   "stale_exact": 192
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.0483035753332772,
+   "post": 3.0467852663847945,
+   "stale_exact": 192
+  },
+  "Live": {
+   "diff": 759,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "ordered_exact": 192,
+   "pre": 3.0464717315320287,
+   "post": 3.045809521485284,
+   "stale_exact": 0
+  }
+ },
+ "mixed/4B/FedAdam": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.0423662437757693,
+   "post": 3.0418504413651983,
+   "stale_exact": 192
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.044864621138384,
+   "post": 3.044719752987763,
+   "stale_exact": 192
+  },
+  "Live": {
+   "diff": 651,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "ordered_exact": 192,
+   "pre": 3.0440747518523437,
+   "post": 3.0439299547806145,
+   "stale_exact": 0
+  }
+ },
+ "mixed/4B/Fed3R": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.046004770939462,
+   "post": 3.047003458755839,
+   "stale_exact": 192
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 3.0531042503348775,
+   "post": 3.0517648273659783,
+   "stale_exact": 192
+  },
+  "Live": {
+   "diff": 1111,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "ordered_exact": 192,
+   "pre": 3.052991415300326,
+   "post": 3.051566848088804,
+   "stale_exact": 0
+  }
+ },
+ "mixed/32B/FedAvg": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 2.8972092671327387,
+   "post": 2.8972585124994126,
+   "stale_exact": 192
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 2.8975882195504377,
+   "post": 2.8978135676750547,
+   "stale_exact": 192
+  },
+  "Live": {
+   "diff": 274,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "ordered_exact": 192,
+   "pre": 2.8984663319880393,
+   "post": 2.898623613838144,
+   "stale_exact": 0
+  }
+ },
+ "mixed/32B/FedProx": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 2.896941367394843,
+   "post": 2.8970535986865955,
+   "stale_exact": 192
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 2.897476689788544,
+   "post": 2.8978126511019107,
+   "stale_exact": 192
+  },
+  "Live": {
+   "diff": 277,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "ordered_exact": 192,
+   "pre": 2.8978272905178817,
+   "post": 2.89835099720244,
+   "stale_exact": 0
+  }
+ },
+ "mixed/32B/FedAvgM": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 2.9035547426983954,
+   "post": 2.903943274480737,
+   "stale_exact": 192
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 2.9014374311935414,
+   "post": 2.9020370310302255,
+   "stale_exact": 192
+  },
+  "Live": {
+   "diff": 798,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "ordered_exact": 192,
+   "pre": 2.903790047689427,
+   "post": 2.9023588104729794,
+   "stale_exact": 0
+  }
+ },
+ "mixed/32B/FedAdam": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 2.902392351619453,
+   "post": 2.9022804211455657,
+   "stale_exact": 192
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 2.900263879788722,
+   "post": 2.900043247020116,
+   "stale_exact": 192
+  },
+  "Live": {
+   "diff": 612,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "ordered_exact": 192,
+   "pre": 2.899581175524766,
+   "post": 2.9000416204112778,
+   "stale_exact": 0
+  }
+ },
+ "mixed/32B/Fed3R": {
+  "Uniform": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 2.908598765158088,
+   "post": 2.908163525009922,
+   "stale_exact": 192
+  },
+  "Frozen": {
+   "diff": 0,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 0,
+   "fixed_head_diff": 0,
+   "ordered_exact": 192,
+   "pre": 2.9059179873388565,
+   "post": 2.906596562371444,
+   "stale_exact": 192
+  },
+  "Live": {
+   "diff": 1194,
+   "pairs": 21504,
+   "single": 192,
+   "single_changed": 192,
+   "fixed_head_diff": 192,
+   "ordered_exact": 192,
+   "pre": 2.906022427274736,
+   "post": 2.9073691186351938,
+   "stale_exact": 0
+  }
+ }
+}

@@ -1,0 +1,33 @@
+\section{FLED}
+\label{sec:method}
+FLED separates two decisions (Figure~\ref{fig:routes}). We first identify positions every possible draft must propose. We then either fix how clients sample those positions or preserve enough information to select them again after a departure.
+
+\subsection{Learning from Verification Feedback}
+Let $p$ be the draft probabilities normalized over the top eight ranks, $y$ the verifier rank and $x\in\mathbb R^{128}$ frozen features. We fit a shared $128\times8$ head $W$, initially zero, to the residual $z=e_y-p$. The draft proposes
+\begin{equation}
+r=\arg\max_\ell (p+0.5W^\top x)_\ell
+\end{equation}
+if $p_1-p_r\leq\delta$, and rank one otherwise. This bound lets us certify which predictions cannot change. With $S_i$ denoting all samples accumulated through the current stage, both updates target
+\[
+\tfrac12\sum_i\sum_{u\in S_i} w_u\|W^\top x_u-z_u\|_2^2
++\tfrac{\lambda}{2}\|W\|_F^2.
+\]
+
+\paragraph{Fed3R.}
+We choose Fed3R because its additive updates let us isolate the effect of changing records from the effect of iterative optimization. At each stage client $i$ accumulates weighted samples $S_i$ and sends increments of
+\begin{equation}
+ A_i=\sum_{u\in S_i}w_u x_u x_u^\top,\quad
+ B_i=\sum_{u\in S_i}w_u x_u z_u^\top .
+\end{equation}
+The server keeps each client's totals and broadcasts the ridge solution
+\begin{equation}
+(\textstyle\sum_i A_i+\lambda I)W=\textstyle\sum_i B_i .
+\label{eq:ridge}
+\end{equation}
+
+\paragraph{FedAvg.}
+At each stage, clients report cumulative mass $n_i=\sum_{u\in S_i}w_u$ and receive $N=\sum_i n_i$. Each round, participating clients with positive mass start at $U=W$ and take full-batch steps
+\begin{equation}
+U\gets U-\eta\left((A_iU-B_i)/n_i+\lambda U/N\right).
+\end{equation}
+The server averages returned heads with weights $n_i/N$. At a common head the weighted gradient equals the pooled gradient normalized by $N$, but subsequent local gradients are evaluated at different heads.

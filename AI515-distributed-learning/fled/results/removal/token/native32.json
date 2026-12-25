@@ -1,0 +1,370 @@
+{
+ "external/frozen/standard": [
+  {
+   "drop": 0,
+   "n": 448,
+   "output": 17,
+   "record_only": 32,
+   "heads": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "payload": 508012,
+   "tokens": 28442,
+   "calls": 9199,
+   "exact": false,
+   "sample_exact": false,
+   "relative": 0.3450479748233169
+  },
+  {
+   "drop": 7,
+   "n": 448,
+   "output": 12,
+   "record_only": 44,
+   "heads": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "payload": 508012,
+   "tokens": 26631,
+   "calls": 8424,
+   "exact": false,
+   "sample_exact": false,
+   "relative": 0.29766374271702783
+  }
+ ],
+ "external/frozen/aligned": [
+  {
+   "drop": 0,
+   "n": 448,
+   "output": 0,
+   "record_only": 0,
+   "heads": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "payload": 515233,
+   "tokens": 28612,
+   "calls": 13151,
+   "exact": true,
+   "sample_exact": true,
+   "relative": 0.0
+  },
+  {
+   "drop": 7,
+   "n": 448,
+   "output": 0,
+   "record_only": 0,
+   "heads": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "payload": 515233,
+   "tokens": 26830,
+   "calls": 12217,
+   "exact": true,
+   "sample_exact": true,
+   "relative": 0.0
+  }
+ ],
+ "external/live/standard": [
+  {
+   "drop": 0,
+   "n": 448,
+   "output": 10,
+   "record_only": 24,
+   "heads": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "payload": 637492,
+   "tokens": 28470,
+   "calls": 9200,
+   "exact": false,
+   "sample_exact": false,
+   "relative": 0.23105363549601604
+  },
+  {
+   "drop": 7,
+   "n": 448,
+   "output": 19,
+   "record_only": 38,
+   "heads": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "payload": 637492,
+   "tokens": 26660,
+   "calls": 8437,
+   "exact": false,
+   "sample_exact": false,
+   "relative": 0.32815430112189636
+  }
+ ],
+ "external/live/aligned": [
+  {
+   "drop": 0,
+   "n": 448,
+   "output": 0,
+   "record_only": 0,
+   "heads": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "payload": 640563,
+   "tokens": 28612,
+   "calls": 13162,
+   "exact": true,
+   "sample_exact": true,
+   "relative": 0.0
+  },
+  {
+   "drop": 7,
+   "n": 448,
+   "output": 0,
+   "record_only": 0,
+   "heads": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "payload": 640563,
+   "tokens": 26830,
+   "calls": 12211,
+   "exact": true,
+   "sample_exact": true,
+   "relative": 0.0
+  }
+ ],
+ "math/frozen/standard": [
+  {
+   "drop": 0,
+   "n": 448,
+   "output": 43,
+   "record_only": 78,
+   "heads": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "payload": 900353,
+   "tokens": 55691,
+   "calls": 14817,
+   "exact": false,
+   "sample_exact": false,
+   "relative": 0.47274496996186693
+  },
+  {
+   "drop": 7,
+   "n": 448,
+   "output": 49,
+   "record_only": 82,
+   "heads": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "payload": 900353,
+   "tokens": 54876,
+   "calls": 14386,
+   "exact": false,
+   "sample_exact": false,
+   "relative": 0.46485958263032684
+  }
+ ],
+ "math/frozen/aligned": [
+  {
+   "drop": 0,
+   "n": 448,
+   "output": 0,
+   "record_only": 0,
+   "heads": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "payload": 901681,
+   "tokens": 55715,
+   "calls": 23209,
+   "exact": true,
+   "sample_exact": true,
+   "relative": 0.0
+  },
+  {
+   "drop": 7,
+   "n": 448,
+   "output": 0,
+   "record_only": 0,
+   "heads": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "payload": 901681,
+   "tokens": 54864,
+   "calls": 22666,
+   "exact": true,
+   "sample_exact": true,
+   "relative": 0.0
+  }
+ ],
+ "math/live/standard": [
+  {
+   "drop": 0,
+   "n": 448,
+   "output": 34,
+   "record_only": 71,
+   "heads": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "payload": 1086107,
+   "tokens": 55707,
+   "calls": 14834,
+   "exact": false,
+   "sample_exact": false,
+   "relative": 0.38214384483045494
+  },
+  {
+   "drop": 7,
+   "n": 448,
+   "output": 44,
+   "record_only": 75,
+   "heads": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "payload": 1086107,
+   "tokens": 54896,
+   "calls": 14393,
+   "exact": false,
+   "sample_exact": false,
+   "relative": 0.4321679692705106
+  }
+ ],
+ "math/live/aligned": [
+  {
+   "drop": 0,
+   "n": 448,
+   "output": 0,
+   "record_only": 0,
+   "heads": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "payload": 1081210,
+   "tokens": 55715,
+   "calls": 23235,
+   "exact": true,
+   "sample_exact": true,
+   "relative": 0.0
+  },
+  {
+   "drop": 7,
+   "n": 448,
+   "output": 0,
+   "record_only": 0,
+   "heads": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "payload": 1081210,
+   "tokens": 54864,
+   "calls": 22680,
+   "exact": true,
+   "sample_exact": true,
+   "relative": 0.0
+  }
+ ]
+}

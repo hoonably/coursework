@@ -1,0 +1,30 @@
+{
+ "standard": {
+  "tests": 20,
+  "output_diff": 95,
+  "same_output_feature_diff": 345,
+  "exact_regenerated": 0,
+  "n": 8960
+ },
+ "split": {
+  "tests": 20,
+  "output_diff": 89,
+  "same_output_feature_diff": 0,
+  "exact_regenerated": 2,
+  "n": 8960
+ },
+ "verifier": {
+  "tests": 20,
+  "output_diff": 0,
+  "same_output_feature_diff": 347,
+  "exact_regenerated": 0,
+  "n": 8960
+ },
+ "aligned": {
+  "tests": 20,
+  "output_diff": 0,
+  "same_output_feature_diff": 0,
+  "exact_regenerated": 20,
+  "n": 8960
+ }
+}

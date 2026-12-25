@@ -6,6 +6,9 @@
 
 | 폴더 | Main document | Compiler | TeX Live version |
 | --- | --- | --- | --- |
+| `ai515-assignment1` | `main.tex` | pdfLaTeX | 제출 환경 버전 미기록 |
+| `ai515-assignment2` | `main.tex` | pdfLaTeX | 제출 환경 버전 미기록 |
+| `ai515-fled` | `final.tex` | Tectonic 0.17.0 | Tectonic 번들 사용 |
 | `constraintrag` | `main.tex` | pdfLaTeX | 2025 |
 | `delta-agents` | `main.tex` | pdfLaTeX | 2026 |
 | `doyolongo` | `main.tex` | pdfLaTeX | 2025 |
@@ -18,7 +21,7 @@
 | `ubiclaw` | `main.tex` | pdfLaTeX | 2025 |
 | `vsco` | `main.tex` | pdfLaTeX | 2025 |
 
-프로젝트별로 표에 적힌 TeX Live 버전과 pdfLaTeX를 사용합니다. 해당 버전의 `pdflatex`, `bibtex`, `latexmk`가 설치되어 있고 `PATH`에서 먼저 선택되는지 확인합니다. 이전 TeX Live 릴리스는 [TeX Live 보관소](https://www.tug.org/historic/)에서 설치할 수 있습니다.
+pdfLaTeX 프로젝트는 표에 적힌 TeX Live 버전을 사용합니다. 해당 버전의 `pdflatex`, `bibtex`, `latexmk`가 설치되어 있고 `PATH`에서 먼저 선택되는지 확인합니다. 이전 TeX Live 릴리스는 [TeX Live 보관소](https://www.tug.org/historic/)에서 설치할 수 있습니다.
 
 ## 로컬에서 PDF 빌드
 
@@ -42,3 +45,5 @@ export BSTINPUTS="$acmart_dir:"
 ```
 
 배포 전에 이전 PDF와 페이지 수, 섹션 시작 위치, 그림·표 번호, 링크를 비교합니다. 빌드 중간 파일은 임시 디렉터리에 두고, 검증한 PDF만 프로젝트 문서와 사이트에 반영합니다. UbiClaw는 프로젝트의 `docs/report.pdf`, 사이트의 `docs/projects/ubiclaw/assets/report.pdf`, 기존 공개 링크의 `docs/ubiclaw.pdf`에 같은 PDF를 사용합니다.
+
+FLED 제출본은 Tectonic 0.17.0으로 컴파일했습니다. 위에서 만든 `build_dir`을 사용해 저장소 루트에서 `(cd latex/ai515-fled && tectonic --outdir "$build_dir" final.tex)`을 실행합니다.

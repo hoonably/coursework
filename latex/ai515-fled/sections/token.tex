@@ -1,0 +1,33 @@
+\section{Token Correction and Serving Cost}\label{sec:token}
+To vary the head while preserving the removal protocol, we randomly map token IDs to 2,048 bins (seed 515). For candidate $j$ of token $t_j$, let $y_j$ indicate a match and $w$ denote the row weight. Clients accumulate residuals and curvature by bin $k$. The server sums them and solves the diagonal system
+\[
+D_k=\sum_{h(t_j)=k}w(y_j-p_j),\quad H_k=\sum_{h(t_j)=k}wp_j(1-p_j),\quad b_k=D_k/(H_k+4).
+\]
+We rank by $\log p_j+b_{h(t_j)}$, keeping the 0.20 gap bound until collection ends to preserve guaranteed proposals.
+
+On identical Frozen logs across 32 S256 groups and three orders, mean TPC on fixed prefixes rose from 3.1822 to 3.2160 with the 4B verifier and from 3.0870 to 3.1186 with 32B. Lifting the restriction at evaluation raised these values to 3.2800 and 3.1652, respectively.
+
+\begin{center}\begin{minipage}{.65\linewidth}
+\centering\footnotesize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Generation on S256 & 4B & 32B\\
+\midrule
+Verifier alone & 1,904 & 3,256\\
+Uncorrected draft & 2,419 & 2,875\\
+Rank correction & 2,450 & 2,917\\
+Token correction & 2,369 & 2,800\\
+\midrule
+Token correction, aligned & 2,826 & 3,431\\
+\bottomrule
+\end{tabular*}
+\captionof{table}{\textbf{Mean generation time (ms per request).} One held-out prompt per S256 client, 256 per verifier. Standard runs use randomized order and its reverse. Aligned runs use one pass.}
+\label{tab:latency}
+\end{minipage}\end{center}
+
+\paragraph{Serving cost.}
+We time synchronized batch-one BF16 generation from prefill to output IDs on a warmed H200 using one training order. With 32B, token correction reduced mean time by 4.0\% relative to rank correction under standard decoding (Table~\ref{tab:latency}). With 4B, the verifier alone was fastest. Alignment cost more than the measured savings at 32B.
+
+
+\paragraph{Reproduction.}
+Run \texttt{python Final\_20265541.py selftest} for the CPU checks. Use \texttt{collect -{}-world 4} to extract predictions, then \texttt{run -{}-jobs 16} and \texttt{report} for Tables 1--4. Run \mbox{\texttt{bf16 -{}-world 4}} after collection and \mbox{\texttt{bf16 -{}-phase audit}} to check the 66 Fed3R removals and aggregate Tables~\ref{tab:service} and~\ref{tab:latency}. See \texttt{-{}-help} for optional controls and GSM8K.

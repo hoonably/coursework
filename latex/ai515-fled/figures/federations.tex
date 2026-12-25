@@ -1,0 +1,18 @@
+% results/paper/metrics.json, single-client removals, delta = 0.20.
+\begin{figure*}[!ht]
+  \centering
+  \includegraphics[width=.38\linewidth]{federations_legend.pdf}\par
+  \begin{subfigure}[t]{.473\linewidth}
+    \includegraphics[width=\linewidth]{federations_tpc.pdf}
+    \caption{Draft efficiency before removal}
+    \label{fig:groups-tpc}
+  \end{subfigure}\hspace{.035\linewidth}%
+  \begin{subfigure}[t]{.473\linewidth}
+    \includegraphics[width=\linewidth]{federations_disagreement.pdf}
+    \caption{Call-count disagreement after removal}
+    \label{fig:groups-disagreement}
+  \end{subfigure}
+  \caption{\textbf{Optimizer comparison across seven federations.}
+  Points average over collection orders for the main (M1--M5) and replication (R1--R2) groups. Disagreement is the fraction of requests for which fixed-log removal and recollection yield different simulated call counts.}
+  \label{fig:groups}
+\end{figure*}

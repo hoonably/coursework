@@ -1,0 +1,18 @@
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\linewidth]{optimizer_legend.pdf}\par
+\begin{subfigure}[t]{.389\linewidth}
+\includegraphics[width=\linewidth]{optimizer_heat_4B.pdf}
+\caption{S256, 4B verifier}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{.2825\linewidth}
+\includegraphics[width=\linewidth]{optimizer_heat_32B.pdf}
+\caption{S256, 32B verifier}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{.301\linewidth}
+\includegraphics[width=\linewidth]{optimizer_rounds.pdf}
+\caption{PolicyQA, 4B verifier}
+\end{subfigure}
+\caption{\textbf{Sensitivity to stale Live records.} Disagreement is the percentage of survivor queries with different verifier call counts after fitting fixed versus recollected logs. Rows in (a,b) fix the collector and columns vary the fitting algorithm (Fed prefix omitted). Panel (c) varies the final FedAvg round budget.}
+\label{fig:optimizer}
+\end{figure*}

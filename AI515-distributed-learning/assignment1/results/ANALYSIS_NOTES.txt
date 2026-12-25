@@ -1,0 +1,5 @@
+33 of 34 planned cases completed. SCAFFOLD, E=5, seed=44, lr=0.1 failed with a non-finite local loss/model in round 16 (15 full rounds saved).
+The validation-selected parameters and failed run were preserved. No replacement seed or test-based retuning was used.
+Summary CSVs and aggregate figures include only completed runs. SCAFFOLD E=5 therefore has n=2 seeds; the other main cases and E=1 cases have n=3.
+These survivor-only SCAFFOLD means are not an unbiased three-seed comparison. Report the divergence explicitly and use common seeds 42/43 for paired comparisons if needed.
+The full failed-case history, error traceback, client/epoch logs and case_outcomes.csv remain in this bundle. A round-15 value must not be presented as a round-20 result.

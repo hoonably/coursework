@@ -1,0 +1,5234 @@
+{
+ "main/4B": {
+  "scores": {
+   "draft": {
+    "tpc": 2.809010653429424,
+    "calls": 1251.0,
+    "repairs": 0.0,
+    "losses": 0.0,
+    "changes": 0.0,
+    "tokens": 3513.8
+   },
+   "draft_release": {
+    "tpc": 2.809010653429424,
+    "calls": 1251.0,
+    "repairs": 0.0,
+    "losses": 0.0,
+    "changes": 0.0,
+    "tokens": 3513.8
+   },
+   "current": {
+    "tpc": 2.829916410231888,
+    "calls": 1241.6666666666667,
+    "repairs": 45.666666666666664,
+    "losses": 31.733333333333334,
+    "changes": 118.93333333333334,
+    "tokens": 3513.8
+   },
+   "rank_release": {
+    "tpc": 2.825480578675637,
+    "calls": 1243.6666666666667,
+    "repairs": 91.33333333333333,
+    "losses": 78.8,
+    "changes": 259.1333333333333,
+    "tokens": 3513.8
+   },
+   "vocab": {
+    "tpc": 2.8522315567027308,
+    "calls": 1232.0,
+    "repairs": 70.26666666666667,
+    "losses": 46.266666666666666,
+    "changes": 169.4,
+    "tokens": 3513.8
+   },
+   "vocab_release": {
+    "tpc": 2.8697929505551736,
+    "calls": 1224.4,
+    "repairs": 152.86666666666667,
+    "losses": 114.8,
+    "changes": 372.1333333333333,
+    "tokens": 3513.8
+   },
+   "top10": {
+    "tpc": 2.8366706038887344,
+    "calls": 1238.8666666666666,
+    "repairs": 30.733333333333334,
+    "losses": 14.666666666666666,
+    "changes": 66.53333333333333,
+    "tokens": 3513.8
+   },
+   "top10_release": {
+    "tpc": 2.8489425859704682,
+    "calls": 1233.5333333333333,
+    "repairs": 91.13333333333334,
+    "losses": 63.53333333333333,
+    "changes": 215.26666666666668,
+    "tokens": 3513.8
+   },
+   "rest10": {
+    "tpc": 2.8342582562912146,
+    "calls": 1239.7333333333333,
+    "repairs": 55.46666666666667,
+    "losses": 41.86666666666667,
+    "changes": 144.06666666666666,
+    "tokens": 3513.8
+   },
+   "rest10_release": {
+    "tpc": 2.8377617950338156,
+    "calls": 1238.2,
+    "repairs": 76.66666666666667,
+    "losses": 60.0,
+    "changes": 195.66666666666666,
+    "tokens": 3513.8
+   },
+   "top100": {
+    "tpc": 2.850972451562107,
+    "calls": 1232.6,
+    "repairs": 60.13333333333333,
+    "losses": 37.46666666666667,
+    "changes": 144.06666666666666,
+    "tokens": 3513.8
+   },
+   "top100_release": {
+    "tpc": 2.8633830829834634,
+    "calls": 1227.2,
+    "repairs": 137.26666666666668,
+    "losses": 102.8,
+    "changes": 336.06666666666666,
+    "tokens": 3513.8
+   },
+   "rest100": {
+    "tpc": 2.814760612470338,
+    "calls": 1248.4,
+    "repairs": 23.133333333333333,
+    "losses": 19.733333333333334,
+    "changes": 64.46666666666667,
+    "tokens": 3513.8
+   },
+   "rest100_release": {
+    "tpc": 2.8165984743804793,
+    "calls": 1247.6,
+    "repairs": 25.466666666666665,
+    "losses": 21.133333333333333,
+    "changes": 69.33333333333333,
+    "tokens": 3513.8
+   },
+   "hash515": {
+    "tpc": 2.8490031359770183,
+    "calls": 1233.4,
+    "repairs": 68.73333333333333,
+    "losses": 47.13333333333333,
+    "changes": 169.66666666666666,
+    "tokens": 3513.8
+   },
+   "hash515_release": {
+    "tpc": 2.863544145772596,
+    "calls": 1227.1333333333334,
+    "repairs": 151.2,
+    "losses": 116.66666666666667,
+    "changes": 373.4,
+    "tokens": 3513.8
+   },
+   "local": {
+    "tpc": 2.840531773118209,
+    "calls": 1237.0666666666666,
+    "repairs": 63.0,
+    "losses": 46.2,
+    "changes": 159.8,
+    "tokens": 3513.8
+   },
+   "local_release": {
+    "tpc": 2.8482654250773027,
+    "calls": 1233.6666666666667,
+    "repairs": 116.73333333333333,
+    "losses": 92.86666666666666,
+    "changes": 297.6666666666667,
+    "tokens": 3513.8
+   },
+   "other": {
+    "tpc": 2.8437143782987486,
+    "calls": 1235.7333333333333,
+    "repairs": 66.86666666666666,
+    "losses": 47.4,
+    "changes": 167.93333333333334,
+    "tokens": 3513.8
+   },
+   "other_release": {
+    "tpc": 2.8567036071810503,
+    "calls": 1230.0666666666666,
+    "repairs": 147.6,
+    "losses": 115.26666666666667,
+    "changes": 367.3333333333333,
+    "tokens": 3513.8
+   },
+   "frozen": {
+    "tpc": 2.8490031359770183,
+    "calls": 1233.4,
+    "repairs": 68.73333333333333,
+    "losses": 47.13333333333333,
+    "changes": 169.66666666666666,
+    "tokens": 3513.8
+   },
+   "frozen_release": {
+    "tpc": 2.863544145772596,
+    "calls": 1227.1333333333334,
+    "repairs": 151.2,
+    "losses": 116.66666666666667,
+    "changes": 373.4,
+    "tokens": 3513.8
+   },
+   "live": {
+    "tpc": 2.8490453752582283,
+    "calls": 1233.4,
+    "repairs": 67.66666666666667,
+    "losses": 46.0,
+    "changes": 165.53333333333333,
+    "tokens": 3513.8
+   },
+   "live_release": {
+    "tpc": 2.8681734751812216,
+    "calls": 1225.2,
+    "repairs": 151.2,
+    "losses": 114.33333333333333,
+    "changes": 368.73333333333335,
+    "tokens": 3513.8
+   },
+   "hash2026": {
+    "tpc": 2.847292244565373,
+    "calls": 1234.1333333333334,
+    "repairs": 68.66666666666667,
+    "losses": 46.13333333333333,
+    "changes": 167.33333333333334,
+    "tokens": 3513.8
+   },
+   "hash2026_release": {
+    "tpc": 2.8652910630899893,
+    "calls": 1226.3333333333333,
+    "repairs": 147.8,
+    "losses": 112.06666666666666,
+    "changes": 362.1333333333333,
+    "tokens": 3513.8
+   },
+   "hash731": {
+    "tpc": 2.8474494262656433,
+    "calls": 1234.0666666666666,
+    "repairs": 68.86666666666666,
+    "losses": 46.46666666666667,
+    "changes": 167.73333333333332,
+    "tokens": 3513.8
+   },
+   "hash731_release": {
+    "tpc": 2.8658088681958174,
+    "calls": 1226.1333333333334,
+    "repairs": 145.53333333333333,
+    "losses": 111.26666666666667,
+    "changes": 358.8666666666667,
+    "tokens": 3513.8
+   },
+   "other_group": {
+    "tpc": 2.8670877061253743,
+    "calls": 1225.6,
+    "repairs": 151.33333333333334,
+    "losses": 115.4,
+    "changes": 369.2,
+    "tokens": 3513.8
+   },
+   "other_target": {
+    "tpc": 2.805912379745476,
+    "calls": 1252.3333333333333,
+    "repairs": 150.86666666666667,
+    "losses": 152.73333333333332,
+    "changes": 426.8666666666667,
+    "tokens": 3513.8
+   },
+   "other_task": {
+    "tpc": 2.778918327284802,
+    "calls": 1264.4666666666667,
+    "repairs": 54.13333333333333,
+    "losses": 80.53333333333333,
+    "changes": 202.93333333333334,
+    "tokens": 3513.8
+   },
+   "train_id_permute": {
+    "tpc": 2.7866568439467962,
+    "calls": 1261.0,
+    "repairs": 51.46666666666667,
+    "losses": 68.53333333333333,
+    "changes": 173.06666666666666,
+    "tokens": 3513.8
+   }
+  },
+  "checks": {
+   "exact": 120,
+   "live_fixed": 0,
+   "diff": 499,
+   "diff_release": 971,
+   "pairs": 13440
+  },
+  "comparisons": {
+   "frozen vs current": {
+    "delta": 0.01908672574512984,
+    "wins": 5,
+    "groups": 5,
+    "ci95": null
+   },
+   "frozen_release vs current": {
+    "delta": 0.03362773554070771,
+    "wins": 5,
+    "groups": 5,
+    "ci95": null
+   },
+   "frozen_release vs rank_release": {
+    "delta": 0.038063567096959086,
+    "wins": 5,
+    "groups": 5,
+    "ci95": null
+   },
+   "frozen_release vs draft": {
+    "delta": 0.054533492343171286,
+    "wins": 5,
+    "groups": 5,
+    "ci95": null
+   },
+   "frozen_release vs local_release": {
+    "delta": 0.015278720695292769,
+    "wins": 5,
+    "groups": 5,
+    "ci95": null
+   },
+   "frozen_release vs other_release": {
+    "delta": 0.006840538591545098,
+    "wins": 4,
+    "groups": 5,
+    "ci95": null
+   },
+   "live_release vs frozen_release": {
+    "delta": 0.0046293294086264146,
+    "wins": 4,
+    "groups": 5,
+    "ci95": null
+   },
+   "vocab_release vs other_group": {
+    "delta": 0.002705244429799425,
+    "wins": 3,
+    "groups": 5,
+    "ci95": null
+   },
+   "vocab_release vs other_target": {
+    "delta": 0.06388057080969745,
+    "wins": 5,
+    "groups": 5,
+    "ci95": null
+   },
+   "vocab_release vs other_task": {
+    "delta": 0.0908746232703713,
+    "wins": 5,
+    "groups": 5,
+    "ci95": null
+   }
+  },
+  "frequent": {
+   "to_repairs": [
+    [
+     9454,
+     "Yes",
+     140
+    ],
+    [
+     11,
+     ",",
+     114
+    ],
+    [
+     1231,
+     " may",
+     32
+    ],
+    [
+     12345,
+     " privacy",
+     30
+    ],
+    [
+     1995,
+     " information",
+     24
+    ],
+    [
+     553,
+     " by",
+     23
+    ],
+    [
+     311,
+     " to",
+     23
+    ],
+    [
+     4614,
+     " party",
+     19
+    ],
+    [
+     6286,
+     " mention",
+     17
+    ],
+    [
+     323,
+     " and",
+     17
+    ],
+    [
+     279,
+     " the",
+     17
+    ],
+    [
+     1526,
+     " through",
+     11
+    ],
+    [
+     15726,
+     " personally",
+     8
+    ],
+    [
+     821,
+     " data",
+     8
+    ],
+    [
+     785,
+     "The",
+     8
+    ]
+   ],
+   "from_repairs": [
+    [
+     13,
+     ".",
+     183
+    ],
+    [
+     2753,
+     "No",
+     58
+    ],
+    [
+     785,
+     "The",
+     48
+    ],
+    [
+     323,
+     " and",
+     26
+    ],
+    [
+     24031,
+     "-party",
+     23
+    ],
+    [
+     697,
+     " your",
+     22
+    ],
+    [
+     4345,
+     " personal",
+     21
+    ],
+    [
+     4842,
+     " policy",
+     20
+    ],
+    [
+     7771,
+     "Your",
+     16
+    ],
+    [
+     476,
+     " or",
+     15
+    ],
+    [
+     821,
+     " data",
+     11
+    ],
+    [
+     374,
+     " is",
+     11
+    ],
+    [
+     6530,
+     " collect",
+     10
+    ],
+    [
+     1654,
+     "We",
+     10
+    ],
+    [
+     3410,
+     " provide",
+     8
+    ]
+   ],
+   "to_lost": [
+    [
+     11,
+     ",",
+     132
+    ],
+    [
+     9454,
+     "Yes",
+     38
+    ],
+    [
+     279,
+     " the",
+     28
+    ],
+    [
+     1995,
+     " information",
+     22
+    ],
+    [
+     1231,
+     " may",
+     21
+    ],
+    [
+     311,
+     " to",
+     15
+    ],
+    [
+     12345,
+     " privacy",
+     15
+    ],
+    [
+     553,
+     " by",
+     12
+    ],
+    [
+     6286,
+     " mention",
+     11
+    ],
+    [
+     1526,
+     " through",
+     9
+    ],
+    [
+     807,
+     " they",
+     9
+    ],
+    [
+     421,
+     " if",
+     8
+    ],
+    [
+     389,
+     " on",
+     8
+    ],
+    [
+     323,
+     " and",
+     8
+    ],
+    [
+     862,
+     " their",
+     8
+    ]
+   ],
+   "from_lost": [
+    [
+     13,
+     ".",
+     160
+    ],
+    [
+     2753,
+     "No",
+     34
+    ],
+    [
+     323,
+     " and",
+     26
+    ],
+    [
+     279,
+     " the",
+     16
+    ],
+    [
+     697,
+     " your",
+     16
+    ],
+    [
+     476,
+     " or",
+     13
+    ],
+    [
+     4345,
+     " personal",
+     12
+    ],
+    [
+     369,
+     " for",
+     11
+    ],
+    [
+     785,
+     "The",
+     9
+    ],
+    [
+     4842,
+     " policy",
+     9
+    ],
+    [
+     498,
+     " you",
+     8
+    ],
+    [
+     24031,
+     "-party",
+     8
+    ],
+    [
+     525,
+     " are",
+     7
+    ],
+    [
+     504,
+     " from",
+     7
+    ],
+    [
+     1584,
+     " state",
+     6
+    ]
+   ]
+  }
+ },
+ "main/32B": {
+  "scores": {
+   "draft": {
+    "tpc": 2.630557497194123,
+    "calls": 1463.8,
+    "repairs": 0.0,
+    "losses": 0.0,
+    "changes": 0.0,
+    "tokens": 3849.8
+   },
+   "draft_release": {
+    "tpc": 2.630557497194123,
+    "calls": 1463.8,
+    "repairs": 0.0,
+    "losses": 0.0,
+    "changes": 0.0,
+    "tokens": 3849.8
+   },
+   "current": {
+    "tpc": 2.6416833913086295,
+    "calls": 1457.8666666666666,
+    "repairs": 47.266666666666666,
+    "losses": 35.733333333333334,
+    "changes": 142.33333333333334,
+    "tokens": 3849.8
+   },
+   "rank_release": {
+    "tpc": 2.648440096400823,
+    "calls": 1454.0666666666666,
+    "repairs": 112.93333333333334,
+    "losses": 94.66666666666667,
+    "changes": 338.1333333333333,
+    "tokens": 3849.8
+   },
+   "vocab": {
+    "tpc": 2.658927374076028,
+    "calls": 1448.1333333333334,
+    "repairs": 71.53333333333333,
+    "losses": 47.4,
+    "changes": 180.26666666666668,
+    "tokens": 3849.8
+   },
+   "vocab_release": {
+    "tpc": 2.6791603321233946,
+    "calls": 1437.1333333333334,
+    "repairs": 179.66666666666666,
+    "losses": 143.26666666666668,
+    "changes": 468.8666666666667,
+    "tokens": 3849.8
+   },
+   "top10": {
+    "tpc": 2.653510607081348,
+    "calls": 1451.2666666666667,
+    "repairs": 32.0,
+    "losses": 15.066666666666666,
+    "changes": 69.53333333333333,
+    "tokens": 3849.8
+   },
+   "top10_release": {
+    "tpc": 2.667647764808201,
+    "calls": 1443.5333333333333,
+    "repairs": 116.13333333333334,
+    "losses": 87.53333333333333,
+    "changes": 288.26666666666665,
+    "tokens": 3849.8
+   },
+   "rest10": {
+    "tpc": 2.641886107130823,
+    "calls": 1457.4,
+    "repairs": 54.333333333333336,
+    "losses": 45.266666666666666,
+    "changes": 158.2,
+    "tokens": 3849.8
+   },
+   "rest10_release": {
+    "tpc": 2.6462983204448585,
+    "calls": 1454.9333333333334,
+    "repairs": 77.66666666666667,
+    "losses": 66.73333333333333,
+    "changes": 224.0,
+    "tokens": 3849.8
+   },
+   "top100": {
+    "tpc": 2.655518529587921,
+    "calls": 1450.0666666666666,
+    "repairs": 61.4,
+    "losses": 39.4,
+    "changes": 151.73333333333332,
+    "tokens": 3849.8
+   },
+   "top100_release": {
+    "tpc": 2.6738420918091603,
+    "calls": 1440.1333333333334,
+    "repairs": 164.06666666666666,
+    "losses": 130.33333333333334,
+    "changes": 425.3333333333333,
+    "tokens": 3849.8
+   },
+   "rest100": {
+    "tpc": 2.6305581405998906,
+    "calls": 1463.8,
+    "repairs": 25.4,
+    "losses": 23.466666666666665,
+    "changes": 76.26666666666667,
+    "tokens": 3849.8
+   },
+   "rest100_release": {
+    "tpc": 2.630722796198459,
+    "calls": 1463.7333333333333,
+    "repairs": 28.4,
+    "losses": 26.866666666666667,
+    "changes": 85.2,
+    "tokens": 3849.8
+   },
+   "hash515": {
+    "tpc": 2.6621734140377127,
+    "calls": 1446.4,
+    "repairs": 72.06666666666666,
+    "losses": 46.2,
+    "changes": 182.06666666666666,
+    "tokens": 3849.8
+   },
+   "hash515_release": {
+    "tpc": 2.6787574122666986,
+    "calls": 1437.3333333333333,
+    "repairs": 179.53333333333333,
+    "losses": 143.2,
+    "changes": 472.53333333333336,
+    "tokens": 3849.8
+   },
+   "local": {
+    "tpc": 2.6475480017490245,
+    "calls": 1454.5333333333333,
+    "repairs": 63.86666666666667,
+    "losses": 48.13333333333333,
+    "changes": 172.4,
+    "tokens": 3849.8
+   },
+   "local_release": {
+    "tpc": 2.662647137701763,
+    "calls": 1446.2,
+    "repairs": 141.06666666666666,
+    "losses": 113.8,
+    "changes": 374.6666666666667,
+    "tokens": 3849.8
+   },
+   "other": {
+    "tpc": 2.6578956010968064,
+    "calls": 1448.7333333333333,
+    "repairs": 71.4,
+    "losses": 47.93333333333333,
+    "changes": 182.6,
+    "tokens": 3849.8
+   },
+   "other_release": {
+    "tpc": 2.6735622375780523,
+    "calls": 1440.1333333333334,
+    "repairs": 176.26666666666668,
+    "losses": 141.46666666666667,
+    "changes": 463.8666666666667,
+    "tokens": 3849.8
+   },
+   "frozen": {
+    "tpc": 2.6621734140377127,
+    "calls": 1446.4,
+    "repairs": 72.06666666666666,
+    "losses": 46.2,
+    "changes": 182.06666666666666,
+    "tokens": 3849.8
+   },
+   "frozen_release": {
+    "tpc": 2.6787574122666986,
+    "calls": 1437.3333333333333,
+    "repairs": 179.53333333333333,
+    "losses": 143.2,
+    "changes": 472.53333333333336,
+    "tokens": 3849.8
+   },
+   "live": {
+    "tpc": 2.6597072901695684,
+    "calls": 1447.7333333333333,
+    "repairs": 71.46666666666667,
+    "losses": 46.8,
+    "changes": 181.8,
+    "tokens": 3849.8
+   },
+   "live_release": {
+    "tpc": 2.674011802135695,
+    "calls": 1439.8666666666666,
+    "repairs": 176.4,
+    "losses": 143.4,
+    "changes": 468.3333333333333,
+    "tokens": 3849.8
+   },
+   "hash2026": {
+    "tpc": 2.6565992372811693,
+    "calls": 1449.4,
+    "repairs": 71.33333333333333,
+    "losses": 48.46666666666667,
+    "changes": 182.26666666666668,
+    "tokens": 3849.8
+   },
+   "hash2026_release": {
+    "tpc": 2.6807075363459347,
+    "calls": 1436.3333333333333,
+    "repairs": 178.26666666666668,
+    "losses": 142.4,
+    "changes": 463.3333333333333,
+    "tokens": 3849.8
+   },
+   "hash731": {
+    "tpc": 2.656633349487533,
+    "calls": 1449.4,
+    "repairs": 70.6,
+    "losses": 47.86666666666667,
+    "changes": 181.33333333333334,
+    "tokens": 3849.8
+   },
+   "hash731_release": {
+    "tpc": 2.6764677665232743,
+    "calls": 1438.6,
+    "repairs": 172.6,
+    "losses": 137.6,
+    "changes": 454.06666666666666,
+    "tokens": 3849.8
+   },
+   "other_group": {
+    "tpc": 2.676205475347938,
+    "calls": 1438.8666666666666,
+    "repairs": 176.46666666666667,
+    "losses": 139.73333333333332,
+    "changes": 455.8,
+    "tokens": 3849.8
+   },
+   "other_target": {
+    "tpc": 2.680965308724831,
+    "calls": 1436.2,
+    "repairs": 157.2,
+    "losses": 119.6,
+    "changes": 399.46666666666664,
+    "tokens": 3849.8
+   },
+   "other_task": {
+    "tpc": 2.6060777035127076,
+    "calls": 1477.5333333333333,
+    "repairs": 57.4,
+    "losses": 79.93333333333334,
+    "changes": 223.86666666666667,
+    "tokens": 3849.8
+   },
+   "train_id_permute": {
+    "tpc": 2.61745034746497,
+    "calls": 1471.2666666666667,
+    "repairs": 62.13333333333333,
+    "losses": 70.53333333333333,
+    "changes": 206.73333333333332,
+    "tokens": 3849.8
+   }
+  },
+  "checks": {
+   "exact": 120,
+   "live_fixed": 0,
+   "diff": 424,
+   "diff_release": 978,
+   "pairs": 13440
+  },
+  "comparisons": {
+   "frozen vs current": {
+    "delta": 0.02049002272908318,
+    "wins": 4,
+    "groups": 5,
+    "ci95": null
+   },
+   "frozen_release vs current": {
+    "delta": 0.03707402095807009,
+    "wins": 5,
+    "groups": 5,
+    "ci95": null
+   },
+   "frozen_release vs rank_release": {
+    "delta": 0.030317315865877513,
+    "wins": 5,
+    "groups": 5,
+    "ci95": null
+   },
+   "frozen_release vs draft": {
+    "delta": 0.048199915072576795,
+    "wins": 5,
+    "groups": 5,
+    "ci95": null
+   },
+   "frozen_release vs local_release": {
+    "delta": 0.016110274564936678,
+    "wins": 4,
+    "groups": 5,
+    "ci95": null
+   },
+   "frozen_release vs other_release": {
+    "delta": 0.005195174688646986,
+    "wins": 3,
+    "groups": 5,
+    "ci95": null
+   },
+   "live_release vs frozen_release": {
+    "delta": -0.004745610131004963,
+    "wins": 2,
+    "groups": 5,
+    "ci95": null
+   },
+   "vocab_release vs other_group": {
+    "delta": 0.002954856775455994,
+    "wins": 4,
+    "groups": 5,
+    "ci95": null
+   },
+   "vocab_release vs other_target": {
+    "delta": -0.0018049766014368806,
+    "wins": 3,
+    "groups": 5,
+    "ci95": null
+   },
+   "vocab_release vs other_task": {
+    "delta": 0.0730826286106864,
+    "wins": 5,
+    "groups": 5,
+    "ci95": null
+   }
+  },
+  "frequent": {
+   "to_repairs": [
+    [
+     11,
+     ",",
+     236
+    ],
+    [
+     9454,
+     "Yes",
+     135
+    ],
+    [
+     1995,
+     " information",
+     42
+    ],
+    [
+     1231,
+     " may",
+     35
+    ],
+    [
+     279,
+     " the",
+     31
+    ],
+    [
+     311,
+     " to",
+     27
+    ],
+    [
+     1741,
+     " such",
+     24
+    ],
+    [
+     553,
+     " by",
+     20
+    ],
+    [
+     697,
+     " your",
+     12
+    ],
+    [
+     323,
+     " and",
+     11
+    ],
+    [
+     15726,
+     " personally",
+     8
+    ],
+    [
+     476,
+     " or",
+     8
+    ],
+    [
+     24031,
+     "-party",
+     7
+    ],
+    [
+     304,
+     " in",
+     7
+    ],
+    [
+     369,
+     " for",
+     7
+    ]
+   ],
+   "from_repairs": [
+    [
+     13,
+     ".",
+     276
+    ],
+    [
+     2753,
+     "No",
+     61
+    ],
+    [
+     785,
+     "The",
+     48
+    ],
+    [
+     323,
+     " and",
+     41
+    ],
+    [
+     4345,
+     " personal",
+     23
+    ],
+    [
+     821,
+     " data",
+     18
+    ],
+    [
+     476,
+     " or",
+     16
+    ],
+    [
+     6530,
+     " collect",
+     15
+    ],
+    [
+     438,
+     " as",
+     14
+    ],
+    [
+     2670,
+     " including",
+     12
+    ],
+    [
+     7771,
+     "Your",
+     11
+    ],
+    [
+     279,
+     " the",
+     11
+    ],
+    [
+     374,
+     " is",
+     10
+    ],
+    [
+     1654,
+     "We",
+     10
+    ],
+    [
+     3516,
+     " services",
+     10
+    ]
+   ],
+   "to_lost": [
+    [
+     11,
+     ",",
+     227
+    ],
+    [
+     9454,
+     "Yes",
+     44
+    ],
+    [
+     1231,
+     " may",
+     36
+    ],
+    [
+     279,
+     " the",
+     22
+    ],
+    [
+     1995,
+     " information",
+     22
+    ],
+    [
+     311,
+     " to",
+     17
+    ],
+    [
+     304,
+     " in",
+     17
+    ],
+    [
+     4354,
+     " However",
+     16
+    ],
+    [
+     1741,
+     " such",
+     16
+    ],
+    [
+     3847,
+     " users",
+     13
+    ],
+    [
+     862,
+     " their",
+     8
+    ],
+    [
+     5961,
+     " directly",
+     8
+    ],
+    [
+     315,
+     " of",
+     7
+    ],
+    [
+     448,
+     " with",
+     7
+    ],
+    [
+     553,
+     " by",
+     7
+    ]
+   ],
+   "from_lost": [
+    [
+     13,
+     ".",
+     196
+    ],
+    [
+     323,
+     " and",
+     63
+    ],
+    [
+     2753,
+     "No",
+     35
+    ],
+    [
+     151645,
+     "<|im_end|>",
+     20
+    ],
+    [
+     476,
+     " or",
+     17
+    ],
+    [
+     279,
+     " the",
+     15
+    ],
+    [
+     4345,
+     " personal",
+     12
+    ],
+    [
+     369,
+     " for",
+     11
+    ],
+    [
+     785,
+     "The",
+     11
+    ],
+    [
+     438,
+     " as",
+     10
+    ],
+    [
+     686,
+     " will",
+     9
+    ],
+    [
+     374,
+     " is",
+     8
+    ],
+    [
+     646,
+     " can",
+     8
+    ],
+    [
+     311,
+     " to",
+     8
+    ],
+    [
+     821,
+     " data",
+     8
+    ]
+   ]
+  }
+ },
+ "replication/4B": {
+  "scores": {
+   "draft": {
+    "tpc": 2.8234008348467015,
+    "calls": 1242.0,
+    "repairs": 0.0,
+    "losses": 0.0,
+    "changes": 0.0,
+    "tokens": 3504.5
+   },
+   "draft_release": {
+    "tpc": 2.8234008348467015,
+    "calls": 1242.0,
+    "repairs": 0.0,
+    "losses": 0.0,
+    "changes": 0.0,
+    "tokens": 3504.5
+   },
+   "current": {
+    "tpc": 2.843491009052509,
+    "calls": 1232.95,
+    "repairs": 45.65,
+    "losses": 27.4,
+    "changes": 118.15,
+    "tokens": 3504.5
+   },
+   "rank_release": {
+    "tpc": 2.8509959156329794,
+    "calls": 1229.55,
+    "repairs": 94.05,
+    "losses": 68.9,
+    "changes": 259.95,
+    "tokens": 3504.5
+   },
+   "vocab": {
+    "tpc": 2.8632864605716364,
+    "calls": 1224.8,
+    "repairs": 77.45,
+    "losses": 46.2,
+    "changes": 179.3,
+    "tokens": 3504.5
+   },
+   "vocab_release": {
+    "tpc": 2.8949127330934767,
+    "calls": 1211.0,
+    "repairs": 160.45,
+    "losses": 111.0,
+    "changes": 382.75,
+    "tokens": 3504.5
+   },
+   "top10": {
+    "tpc": 2.8454525543530957,
+    "calls": 1232.3,
+    "repairs": 38.05,
+    "losses": 18.9,
+    "changes": 80.3,
+    "tokens": 3504.5
+   },
+   "top10_release": {
+    "tpc": 2.875687835086508,
+    "calls": 1218.9,
+    "repairs": 100.75,
+    "losses": 61.8,
+    "changes": 226.35,
+    "tokens": 3504.5
+   },
+   "rest10": {
+    "tpc": 2.853502256854334,
+    "calls": 1229.05,
+    "repairs": 59.2,
+    "losses": 39.55,
+    "changes": 150.0,
+    "tokens": 3504.5
+   },
+   "rest10_release": {
+    "tpc": 2.8565409581202963,
+    "calls": 1227.65,
+    "repairs": 80.8,
+    "losses": 60.5,
+    "changes": 205.55,
+    "tokens": 3504.5
+   },
+   "top100": {
+    "tpc": 2.8569971641379537,
+    "calls": 1227.6,
+    "repairs": 67.5,
+    "losses": 39.9,
+    "changes": 155.9,
+    "tokens": 3504.5
+   },
+   "top100_release": {
+    "tpc": 2.886268410288961,
+    "calls": 1214.6,
+    "repairs": 146.55,
+    "losses": 102.45,
+    "changes": 350.55,
+    "tokens": 3504.5
+   },
+   "rest100": {
+    "tpc": 2.8313202913778883,
+    "calls": 1238.45,
+    "repairs": 23.9,
+    "losses": 17.15,
+    "changes": 61.9,
+    "tokens": 3504.5
+   },
+   "rest100_release": {
+    "tpc": 2.83079904599476,
+    "calls": 1238.65,
+    "repairs": 25.6,
+    "losses": 18.7,
+    "changes": 65.85,
+    "tokens": 3504.5
+   },
+   "hash515": {
+    "tpc": 2.861859770257584,
+    "calls": 1225.35,
+    "repairs": 77.75,
+    "losses": 46.95,
+    "changes": 181.3,
+    "tokens": 3504.5
+   },
+   "hash515_release": {
+    "tpc": 2.8914690399257625,
+    "calls": 1212.4,
+    "repairs": 159.8,
+    "losses": 112.35,
+    "changes": 384.7,
+    "tokens": 3504.5
+   },
+   "local": {
+    "tpc": 2.8552693216691223,
+    "calls": 1228.25,
+    "repairs": 65.35,
+    "losses": 40.6,
+    "changes": 158.25,
+    "tokens": 3504.5
+   },
+   "local_release": {
+    "tpc": 2.88203443587534,
+    "calls": 1216.45,
+    "repairs": 123.2,
+    "losses": 78.45,
+    "changes": 292.0,
+    "tokens": 3504.5
+   },
+   "other": {
+    "tpc": 2.857314343201515,
+    "calls": 1227.35,
+    "repairs": 75.85,
+    "losses": 48.2,
+    "changes": 180.5,
+    "tokens": 3504.5
+   },
+   "other_release": {
+    "tpc": 2.8836280096347284,
+    "calls": 1215.75,
+    "repairs": 154.8,
+    "losses": 113.0,
+    "changes": 379.0,
+    "tokens": 3504.5
+   },
+   "frozen": {
+    "tpc": 2.861859770257584,
+    "calls": 1225.35,
+    "repairs": 77.75,
+    "losses": 46.95,
+    "changes": 181.3,
+    "tokens": 3504.5
+   },
+   "frozen_release": {
+    "tpc": 2.8914690399257625,
+    "calls": 1212.4,
+    "repairs": 159.8,
+    "losses": 112.35,
+    "changes": 384.7,
+    "tokens": 3504.5
+   },
+   "live": {
+    "tpc": 2.863457088542511,
+    "calls": 1224.7,
+    "repairs": 77.55,
+    "losses": 46.15,
+    "changes": 180.2,
+    "tokens": 3504.5
+   },
+   "live_release": {
+    "tpc": 2.895957909091624,
+    "calls": 1210.6,
+    "repairs": 159.05,
+    "losses": 110.1,
+    "changes": 379.95,
+    "tokens": 3504.5
+   },
+   "hash2026": {
+    "tpc": 2.865410789594848,
+    "calls": 1223.9,
+    "repairs": 75.05,
+    "losses": 44.7,
+    "changes": 177.0,
+    "tokens": 3504.5
+   },
+   "hash2026_release": {
+    "tpc": 2.89147195243334,
+    "calls": 1212.5,
+    "repairs": 154.2,
+    "losses": 105.55,
+    "changes": 366.95,
+    "tokens": 3504.5
+   },
+   "hash731": {
+    "tpc": 2.862101174626661,
+    "calls": 1225.4,
+    "repairs": 75.3,
+    "losses": 46.25,
+    "changes": 178.1,
+    "tokens": 3504.5
+   },
+   "hash731_release": {
+    "tpc": 2.896040068819177,
+    "calls": 1210.6,
+    "repairs": 155.85,
+    "losses": 105.55,
+    "changes": 371.2,
+    "tokens": 3504.5
+   },
+   "other_group": {
+    "tpc": 2.9018691804012136,
+    "calls": 1207.95,
+    "repairs": 159.65,
+    "losses": 106.9,
+    "changes": 379.4,
+    "tokens": 3504.5
+   },
+   "other_target": {
+    "tpc": 2.820394020852172,
+    "calls": 1242.75,
+    "repairs": 152.05,
+    "losses": 145.3,
+    "changes": 425.75,
+    "tokens": 3504.5
+   },
+   "other_task": {
+    "tpc": 2.8019441828883926,
+    "calls": 1251.4,
+    "repairs": 49.8,
+    "losses": 74.55,
+    "changes": 196.95,
+    "tokens": 3504.5
+   },
+   "train_id_permute": {
+    "tpc": 2.8116522561471813,
+    "calls": 1247.25,
+    "repairs": 57.5,
+    "losses": 61.75,
+    "changes": 180.3,
+    "tokens": 3504.5
+   }
+  },
+  "checks": {
+   "exact": 160,
+   "live_fixed": 0,
+   "diff": 611,
+   "diff_release": 1146,
+   "pairs": 17920
+  },
+  "comparisons": {
+   "frozen vs current": {
+    "delta": 0.018368761205075135,
+    "wins": 2,
+    "groups": 2,
+    "ci95": null
+   },
+   "frozen_release vs current": {
+    "delta": 0.047978030873254474,
+    "wins": 2,
+    "groups": 2,
+    "ci95": null
+   },
+   "frozen_release vs rank_release": {
+    "delta": 0.04047312429278427,
+    "wins": 2,
+    "groups": 2,
+    "ci95": null
+   },
+   "frozen_release vs draft": {
+    "delta": 0.06806820507906197,
+    "wins": 2,
+    "groups": 2,
+    "ci95": null
+   },
+   "frozen_release vs local_release": {
+    "delta": 0.009434604050423179,
+    "wins": 2,
+    "groups": 2,
+    "ci95": null
+   },
+   "frozen_release vs other_release": {
+    "delta": 0.007841030291035,
+    "wins": 2,
+    "groups": 2,
+    "ci95": null
+   },
+   "live_release vs frozen_release": {
+    "delta": 0.004488869165859999,
+    "wins": 2,
+    "groups": 2,
+    "ci95": null
+   },
+   "vocab_release vs other_group": {
+    "delta": -0.006956447307736813,
+    "wins": 1,
+    "groups": 2,
+    "ci95": null
+   },
+   "vocab_release vs other_target": {
+    "delta": 0.07451871224130557,
+    "wins": 2,
+    "groups": 2,
+    "ci95": null
+   },
+   "vocab_release vs other_task": {
+    "delta": 0.09296855020508499,
+    "wins": 2,
+    "groups": 2,
+    "ci95": null
+   }
+  },
+  "frequent": {
+   "to_repairs": [
+    [
+     9454,
+     "Yes",
+     57
+    ],
+    [
+     11,
+     ",",
+     48
+    ],
+    [
+     12345,
+     " privacy",
+     25
+    ],
+    [
+     311,
+     " to",
+     17
+    ],
+    [
+     1231,
+     " may",
+     13
+    ],
+    [
+     279,
+     " the",
+     12
+    ],
+    [
+     553,
+     " by",
+     12
+    ],
+    [
+     1995,
+     " information",
+     10
+    ],
+    [
+     785,
+     "The",
+     7
+    ],
+    [
+     4614,
+     " party",
+     6
+    ],
+    [
+     323,
+     " and",
+     6
+    ],
+    [
+     9677,
+     " parties",
+     5
+    ],
+    [
+     315,
+     " of",
+     5
+    ],
+    [
+     448,
+     " with",
+     4
+    ],
+    [
+     1558,
+     " does",
+     4
+    ]
+   ],
+   "from_repairs": [
+    [
+     13,
+     ".",
+     85
+    ],
+    [
+     2753,
+     "No",
+     27
+    ],
+    [
+     785,
+     "The",
+     16
+    ],
+    [
+     4842,
+     " policy",
+     13
+    ],
+    [
+     1654,
+     "We",
+     11
+    ],
+    [
+     476,
+     " or",
+     10
+    ],
+    [
+     369,
+     " for",
+     10
+    ],
+    [
+     24031,
+     "-party",
+     10
+    ],
+    [
+     821,
+     " data",
+     9
+    ],
+    [
+     323,
+     " and",
+     6
+    ],
+    [
+     4345,
+     " personal",
+     6
+    ],
+    [
+     686,
+     " will",
+     5
+    ],
+    [
+     3410,
+     " provide",
+     4
+    ],
+    [
+     7771,
+     "Your",
+     4
+    ],
+    [
+     374,
+     " is",
+     3
+    ]
+   ],
+   "to_lost": [
+    [
+     11,
+     ",",
+     47
+    ],
+    [
+     12345,
+     " privacy",
+     18
+    ],
+    [
+     9454,
+     "Yes",
+     16
+    ],
+    [
+     1231,
+     " may",
+     16
+    ],
+    [
+     279,
+     " the",
+     15
+    ],
+    [
+     553,
+     " by",
+     10
+    ],
+    [
+     311,
+     " to",
+     8
+    ],
+    [
+     1995,
+     " information",
+     7
+    ],
+    [
+     537,
+     " not",
+     4
+    ],
+    [
+     323,
+     " and",
+     4
+    ],
+    [
+     2567,
+     " required",
+     3
+    ],
+    [
+     9677,
+     " parties",
+     3
+    ],
+    [
+     594,
+     "'s",
+     3
+    ],
+    [
+     1483,
+     " used",
+     3
+    ],
+    [
+     807,
+     " they",
+     3
+    ]
+   ],
+   "from_lost": [
+    [
+     13,
+     ".",
+     50
+    ],
+    [
+     2753,
+     "No",
+     16
+    ],
+    [
+     4842,
+     " policy",
+     12
+    ],
+    [
+     323,
+     " and",
+     10
+    ],
+    [
+     821,
+     " data",
+     9
+    ],
+    [
+     151645,
+     "<|im_end|>",
+     6
+    ],
+    [
+     374,
+     " is",
+     6
+    ],
+    [
+     697,
+     " your",
+     5
+    ],
+    [
+     432,
+     " it",
+     5
+    ],
+    [
+     476,
+     " or",
+     4
+    ],
+    [
+     1039,
+     " our",
+     4
+    ],
+    [
+     498,
+     " you",
+     4
+    ],
+    [
+     525,
+     " are",
+     4
+    ],
+    [
+     4566,
+     " via",
+     3
+    ],
+    [
+     24031,
+     "-party",
+     3
+    ]
+   ]
+  }
+ },
+ "replication/32B": {
+  "scores": {
+   "draft": {
+    "tpc": 2.667773216962215,
+    "calls": 1411.0,
+    "repairs": 0.0,
+    "losses": 0.0,
+    "changes": 0.0,
+    "tokens": 3764.5
+   },
+   "draft_release": {
+    "tpc": 2.667773216962215,
+    "calls": 1411.0,
+    "repairs": 0.0,
+    "losses": 0.0,
+    "changes": 0.0,
+    "tokens": 3764.5
+   },
+   "current": {
+    "tpc": 2.6818270569704152,
+    "calls": 1403.65,
+    "repairs": 35.25,
+    "losses": 20.85,
+    "changes": 88.4,
+    "tokens": 3764.5
+   },
+   "rank_release": {
+    "tpc": 2.6880062619234466,
+    "calls": 1400.45,
+    "repairs": 89.4,
+    "losses": 64.95,
+    "changes": 247.5,
+    "tokens": 3764.5
+   },
+   "vocab": {
+    "tpc": 2.7070136703386156,
+    "calls": 1390.65,
+    "repairs": 66.1,
+    "losses": 41.95,
+    "changes": 172.6,
+    "tokens": 3764.5
+   },
+   "vocab_release": {
+    "tpc": 2.7494008170346427,
+    "calls": 1369.2,
+    "repairs": 175.0,
+    "losses": 124.0,
+    "changes": 448.85,
+    "tokens": 3764.5
+   },
+   "top10": {
+    "tpc": 2.685744910023468,
+    "calls": 1401.65,
+    "repairs": 29.8,
+    "losses": 14.55,
+    "changes": 66.65,
+    "tokens": 3764.5
+   },
+   "top10_release": {
+    "tpc": 2.724113113841123,
+    "calls": 1382.0,
+    "repairs": 117.05,
+    "losses": 73.2,
+    "changes": 282.95,
+    "tokens": 3764.5
+   },
+   "rest10": {
+    "tpc": 2.6895600772320476,
+    "calls": 1399.6,
+    "repairs": 50.05,
+    "losses": 37.3,
+    "changes": 143.35,
+    "tokens": 3764.5
+   },
+   "rest10_release": {
+    "tpc": 2.7026290161997233,
+    "calls": 1392.85,
+    "repairs": 74.9,
+    "losses": 58.85,
+    "changes": 206.35,
+    "tokens": 3764.5
+   },
+   "top100": {
+    "tpc": 2.696997747262569,
+    "calls": 1395.85,
+    "repairs": 54.3,
+    "losses": 35.8,
+    "changes": 143.15,
+    "tokens": 3764.5
+   },
+   "top100_release": {
+    "tpc": 2.7379881074295094,
+    "calls": 1374.95,
+    "repairs": 158.1,
+    "losses": 113.6,
+    "changes": 405.5,
+    "tokens": 3764.5
+   },
+   "rest100": {
+    "tpc": 2.6768426778839096,
+    "calls": 1406.2,
+    "repairs": 22.9,
+    "losses": 17.05,
+    "changes": 65.35,
+    "tokens": 3764.5
+   },
+   "rest100_release": {
+    "tpc": 2.6790332380384383,
+    "calls": 1405.05,
+    "repairs": 25.95,
+    "losses": 20.15,
+    "changes": 74.65,
+    "tokens": 3764.5
+   },
+   "hash515": {
+    "tpc": 2.7020091590381172,
+    "calls": 1393.2,
+    "repairs": 65.05,
+    "losses": 42.7,
+    "changes": 170.75,
+    "tokens": 3764.5
+   },
+   "hash515_release": {
+    "tpc": 2.7436256286526324,
+    "calls": 1372.05,
+    "repairs": 172.55,
+    "losses": 124.0,
+    "changes": 445.45,
+    "tokens": 3764.5
+   },
+   "local": {
+    "tpc": 2.6959725402075008,
+    "calls": 1396.3,
+    "repairs": 58.55,
+    "losses": 38.8,
+    "changes": 153.0,
+    "tokens": 3764.5
+   },
+   "local_release": {
+    "tpc": 2.731979287290577,
+    "calls": 1377.9,
+    "repairs": 138.8,
+    "losses": 92.1,
+    "changes": 348.7,
+    "tokens": 3764.5
+   },
+   "other": {
+    "tpc": 2.6976412244165595,
+    "calls": 1395.45,
+    "repairs": 64.0,
+    "losses": 45.75,
+    "changes": 172.1,
+    "tokens": 3764.5
+   },
+   "other_release": {
+    "tpc": 2.7355066257014125,
+    "calls": 1376.1,
+    "repairs": 168.5,
+    "losses": 127.3,
+    "changes": 443.4,
+    "tokens": 3764.5
+   },
+   "frozen": {
+    "tpc": 2.7020091590381172,
+    "calls": 1393.2,
+    "repairs": 65.05,
+    "losses": 42.7,
+    "changes": 170.75,
+    "tokens": 3764.5
+   },
+   "frozen_release": {
+    "tpc": 2.7436256286526324,
+    "calls": 1372.05,
+    "repairs": 172.55,
+    "losses": 124.0,
+    "changes": 445.45,
+    "tokens": 3764.5
+   },
+   "live": {
+    "tpc": 2.7026518497903362,
+    "calls": 1392.85,
+    "repairs": 65.25,
+    "losses": 42.5,
+    "changes": 169.6,
+    "tokens": 3764.5
+   },
+   "live_release": {
+    "tpc": 2.7434968780919484,
+    "calls": 1372.1,
+    "repairs": 171.35,
+    "losses": 123.55,
+    "changes": 442.2,
+    "tokens": 3764.5
+   },
+   "hash2026": {
+    "tpc": 2.7043287165483045,
+    "calls": 1392.05,
+    "repairs": 67.55,
+    "losses": 44.9,
+    "changes": 177.7,
+    "tokens": 3764.5
+   },
+   "hash2026_release": {
+    "tpc": 2.7443418624968787,
+    "calls": 1371.8,
+    "repairs": 170.15,
+    "losses": 122.35,
+    "changes": 441.1,
+    "tokens": 3764.5
+   },
+   "hash731": {
+    "tpc": 2.7046695466906163,
+    "calls": 1391.8,
+    "repairs": 67.9,
+    "losses": 44.0,
+    "changes": 176.2,
+    "tokens": 3764.5
+   },
+   "hash731_release": {
+    "tpc": 2.7442445705746445,
+    "calls": 1371.75,
+    "repairs": 167.3,
+    "losses": 116.9,
+    "changes": 428.35,
+    "tokens": 3764.5
+   },
+   "other_group": {
+    "tpc": 2.7478079645640365,
+    "calls": 1369.95,
+    "repairs": 174.2,
+    "losses": 122.7,
+    "changes": 447.3,
+    "tokens": 3764.5
+   },
+   "other_target": {
+    "tpc": 2.7212969870638295,
+    "calls": 1383.25,
+    "repairs": 148.6,
+    "losses": 116.45,
+    "changes": 400.5,
+    "tokens": 3764.5
+   },
+   "other_task": {
+    "tpc": 2.639962957712833,
+    "calls": 1425.95,
+    "repairs": 50.2,
+    "losses": 73.35,
+    "changes": 199.35,
+    "tokens": 3764.5
+   },
+   "train_id_permute": {
+    "tpc": 2.6531960547757256,
+    "calls": 1418.85,
+    "repairs": 62.55,
+    "losses": 72.35,
+    "changes": 212.35,
+    "tokens": 3764.5
+   }
+  },
+  "checks": {
+   "exact": 160,
+   "live_fixed": 0,
+   "diff": 521,
+   "diff_release": 1262,
+   "pairs": 17920
+  },
+  "comparisons": {
+   "frozen vs current": {
+    "delta": 0.020182102067702212,
+    "wins": 2,
+    "groups": 2,
+    "ci95": null
+   },
+   "frozen_release vs current": {
+    "delta": 0.06179857168221714,
+    "wins": 2,
+    "groups": 2,
+    "ci95": null
+   },
+   "frozen_release vs rank_release": {
+    "delta": 0.05561936672918533,
+    "wins": 2,
+    "groups": 2,
+    "ci95": null
+   },
+   "frozen_release vs draft": {
+    "delta": 0.0758524116904169,
+    "wins": 2,
+    "groups": 2,
+    "ci95": null
+   },
+   "frozen_release vs local_release": {
+    "delta": 0.011646341362055335,
+    "wins": 2,
+    "groups": 2,
+    "ci95": null
+   },
+   "frozen_release vs other_release": {
+    "delta": 0.008119002951219922,
+    "wins": 2,
+    "groups": 2,
+    "ci95": null
+   },
+   "live_release vs frozen_release": {
+    "delta": -0.00012875056068417656,
+    "wins": 1,
+    "groups": 2,
+    "ci95": null
+   },
+   "vocab_release vs other_group": {
+    "delta": 0.001592852470606143,
+    "wins": 1,
+    "groups": 2,
+    "ci95": null
+   },
+   "vocab_release vs other_target": {
+    "delta": 0.028103829970812733,
+    "wins": 2,
+    "groups": 2,
+    "ci95": null
+   },
+   "vocab_release vs other_task": {
+    "delta": 0.10943785932180972,
+    "wins": 2,
+    "groups": 2,
+    "ci95": null
+   }
+  },
+  "frequent": {
+   "to_repairs": [
+    [
+     11,
+     ",",
+     69
+    ],
+    [
+     9454,
+     "Yes",
+     54
+    ],
+    [
+     1231,
+     " may",
+     18
+    ],
+    [
+     1995,
+     " information",
+     18
+    ],
+    [
+     1741,
+     " such",
+     10
+    ],
+    [
+     323,
+     " and",
+     7
+    ],
+    [
+     553,
+     " by",
+     7
+    ],
+    [
+     311,
+     " to",
+     7
+    ],
+    [
+     1654,
+     "We",
+     5
+    ],
+    [
+     15726,
+     " personally",
+     5
+    ],
+    [
+     646,
+     " can",
+     5
+    ],
+    [
+     6286,
+     " mention",
+     4
+    ],
+    [
+     421,
+     " if",
+     4
+    ],
+    [
+     304,
+     " in",
+     4
+    ],
+    [
+     476,
+     " or",
+     4
+    ]
+   ],
+   "from_repairs": [
+    [
+     13,
+     ".",
+     99
+    ],
+    [
+     2753,
+     "No",
+     29
+    ],
+    [
+     785,
+     "The",
+     15
+    ],
+    [
+     323,
+     " and",
+     14
+    ],
+    [
+     438,
+     " as",
+     10
+    ],
+    [
+     4345,
+     " personal",
+     10
+    ],
+    [
+     697,
+     " your",
+     8
+    ],
+    [
+     821,
+     " data",
+     6
+    ],
+    [
+     614,
+     " have",
+     5
+    ],
+    [
+     2670,
+     " including",
+     5
+    ],
+    [
+     1654,
+     "We",
+     5
+    ],
+    [
+     525,
+     " are",
+     5
+    ],
+    [
+     374,
+     " is",
+     4
+    ],
+    [
+     2621,
+     " address",
+     4
+    ],
+    [
+     2679,
+     "If",
+     4
+    ]
+   ],
+   "to_lost": [
+    [
+     11,
+     ",",
+     54
+    ],
+    [
+     1231,
+     " may",
+     22
+    ],
+    [
+     9454,
+     "Yes",
+     16
+    ],
+    [
+     1995,
+     " information",
+     12
+    ],
+    [
+     311,
+     " to",
+     6
+    ],
+    [
+     323,
+     " and",
+     6
+    ],
+    [
+     1741,
+     " such",
+     6
+    ],
+    [
+     279,
+     " the",
+     5
+    ],
+    [
+     2551,
+     " email",
+     4
+    ],
+    [
+     15726,
+     " personally",
+     3
+    ],
+    [
+     476,
+     " or",
+     3
+    ],
+    [
+     429,
+     " that",
+     3
+    ],
+    [
+     553,
+     " by",
+     3
+    ],
+    [
+     369,
+     " for",
+     2
+    ],
+    [
+     582,
+     " we",
+     2
+    ]
+   ],
+   "from_lost": [
+    [
+     13,
+     ".",
+     51
+    ],
+    [
+     2753,
+     "No",
+     11
+    ],
+    [
+     697,
+     " your",
+     11
+    ],
+    [
+     323,
+     " and",
+     7
+    ],
+    [
+     4345,
+     " personal",
+     7
+    ],
+    [
+     785,
+     "The",
+     6
+    ],
+    [
+     6530,
+     " collect",
+     6
+    ],
+    [
+     476,
+     " or",
+     5
+    ],
+    [
+     686,
+     " will",
+     5
+    ],
+    [
+     151645,
+     "<|im_end|>",
+     5
+    ],
+    [
+     498,
+     " you",
+     5
+    ],
+    [
+     438,
+     " as",
+     4
+    ],
+    [
+     389,
+     " on",
+     4
+    ],
+    [
+     646,
+     " can",
+     4
+    ],
+    [
+     2670,
+     " including",
+     3
+    ]
+   ]
+  }
+ },
+ "external/4B": {
+  "scores": {
+   "draft": {
+    "tpc": 3.159083431223744,
+    "calls": 2633.0625,
+    "repairs": 0.0,
+    "losses": 0.0,
+    "changes": 0.0,
+    "tokens": 8315.3125
+   },
+   "draft_release": {
+    "tpc": 3.159083431223744,
+    "calls": 2633.0625,
+    "repairs": 0.0,
+    "losses": 0.0,
+    "changes": 0.0,
+    "tokens": 8315.3125
+   },
+   "current": {
+    "tpc": 3.182193526986375,
+    "calls": 2613.875,
+    "repairs": 67.90625,
+    "losses": 36.614583333333336,
+    "changes": 153.8125,
+    "tokens": 8315.3125
+   },
+   "rank_release": {
+    "tpc": 3.2042524071603027,
+    "calls": 2595.90625,
+    "repairs": 156.96875,
+    "losses": 99.53125,
+    "changes": 371.4895833333333,
+    "tokens": 8315.3125
+   },
+   "vocab": {
+    "tpc": 3.218547780126903,
+    "calls": 2584.4791666666665,
+    "repairs": 132.79166666666666,
+    "losses": 73.54166666666667,
+    "changes": 301.40625,
+    "tokens": 8315.3125
+   },
+   "vocab_release": {
+    "tpc": 3.291707305756239,
+    "calls": 2527.0625,
+    "repairs": 269.40625,
+    "losses": 151.67708333333334,
+    "changes": 591.8125,
+    "tokens": 8315.3125
+   },
+   "top10": {
+    "tpc": 3.2016719902733386,
+    "calls": 2598.0416666666665,
+    "repairs": 65.52083333333333,
+    "losses": 26.916666666666668,
+    "changes": 125.19791666666667,
+    "tokens": 8315.3125
+   },
+   "top10_release": {
+    "tpc": 3.25106175824063,
+    "calls": 2558.6458333333335,
+    "repairs": 151.35416666666666,
+    "losses": 75.40625,
+    "changes": 302.71875,
+    "tokens": 8315.3125
+   },
+   "rest10": {
+    "tpc": 3.1978001572830137,
+    "calls": 2601.25,
+    "repairs": 106.44791666666667,
+    "losses": 64.64583333333333,
+    "changes": 263.3333333333333,
+    "tokens": 8315.3125
+   },
+   "rest10_release": {
+    "tpc": 3.2153755749534763,
+    "calls": 2587.0520833333335,
+    "repairs": 153.13541666666666,
+    "losses": 94.14583333333333,
+    "changes": 373.8229166666667,
+    "tokens": 8315.3125
+   },
+   "top100": {
+    "tpc": 3.217279542134664,
+    "calls": 2585.4375,
+    "repairs": 111.86458333333333,
+    "losses": 54.53125,
+    "changes": 237.22916666666666,
+    "tokens": 8315.3125
+   },
+   "top100_release": {
+    "tpc": 3.2873182619438666,
+    "calls": 2530.40625,
+    "repairs": 240.97916666666666,
+    "losses": 127.82291666666667,
+    "changes": 510.25,
+    "tokens": 8315.3125
+   },
+   "rest100": {
+    "tpc": 3.163539234697712,
+    "calls": 2629.4166666666665,
+    "repairs": 40.59375,
+    "losses": 35.072916666666664,
+    "changes": 124.3125,
+    "tokens": 8315.3125
+   },
+   "rest100_release": {
+    "tpc": 3.164267974315099,
+    "calls": 2628.8125,
+    "repairs": 44.875,
+    "losses": 39.052083333333336,
+    "changes": 135.69791666666666,
+    "tokens": 8315.3125
+   },
+   "hash515": {
+    "tpc": 3.2160270252339807,
+    "calls": 2586.4895833333335,
+    "repairs": 136.04166666666666,
+    "losses": 80.0625,
+    "changes": 318.6041666666667,
+    "tokens": 8315.3125
+   },
+   "hash515_release": {
+    "tpc": 3.2799672710519245,
+    "calls": 2536.1354166666665,
+    "repairs": 271.125,
+    "losses": 165.1875,
+    "changes": 616.9166666666666,
+    "tokens": 8315.3125
+   },
+   "local": {
+    "tpc": 3.207894830531119,
+    "calls": 2593.0833333333335,
+    "repairs": 120.90625,
+    "losses": 73.83333333333333,
+    "changes": 285.5625,
+    "tokens": 8315.3125
+   },
+   "local_release": {
+    "tpc": 3.253403836517967,
+    "calls": 2556.84375,
+    "repairs": 216.36458333333334,
+    "losses": 134.48958333333334,
+    "changes": 486.2291666666667,
+    "tokens": 8315.3125
+   },
+   "other": {
+    "tpc": 3.21411278592767,
+    "calls": 2588.0104166666665,
+    "repairs": 132.625,
+    "losses": 78.65625,
+    "changes": 312.6875,
+    "tokens": 8315.3125
+   },
+   "other_release": {
+    "tpc": 3.275242188116382,
+    "calls": 2539.8020833333335,
+    "repairs": 261.4479166666667,
+    "losses": 161.21875,
+    "changes": 599.2291666666666,
+    "tokens": 8315.3125
+   },
+   "frozen": {
+    "tpc": 3.2160270252339807,
+    "calls": 2586.4895833333335,
+    "repairs": 136.04166666666666,
+    "losses": 80.0625,
+    "changes": 318.6041666666667,
+    "tokens": 8315.3125
+   },
+   "frozen_release": {
+    "tpc": 3.2799672710519245,
+    "calls": 2536.1354166666665,
+    "repairs": 271.125,
+    "losses": 165.1875,
+    "changes": 616.9166666666666,
+    "tokens": 8315.3125
+   },
+   "live": {
+    "tpc": 3.2158026599836327,
+    "calls": 2586.6770833333335,
+    "repairs": 135.26041666666666,
+    "losses": 79.625,
+    "changes": 316.9270833333333,
+    "tokens": 8315.3125
+   },
+   "live_release": {
+    "tpc": 3.2799324014879843,
+    "calls": 2536.1979166666665,
+    "repairs": 269.7916666666667,
+    "losses": 163.94791666666666,
+    "changes": 613.3333333333334,
+    "tokens": 8315.3125
+   },
+   "hash2026": {
+    "tpc": 3.215383132255708,
+    "calls": 2587.03125,
+    "repairs": 135.5625,
+    "losses": 79.20833333333333,
+    "changes": 319.6458333333333,
+    "tokens": 8315.3125
+   },
+   "hash2026_release": {
+    "tpc": 3.284285390658809,
+    "calls": 2532.8125,
+    "repairs": 272.5833333333333,
+    "losses": 163.20833333333334,
+    "changes": 618.5625,
+    "tokens": 8315.3125
+   },
+   "hash731": {
+    "tpc": 3.2126181542464933,
+    "calls": 2589.2708333333335,
+    "repairs": 133.55208333333334,
+    "losses": 80.82291666666667,
+    "changes": 317.0833333333333,
+    "tokens": 8315.3125
+   },
+   "hash731_release": {
+    "tpc": 3.279466028764124,
+    "calls": 2536.5416666666665,
+    "repairs": 268.9895833333333,
+    "losses": 165.80208333333334,
+    "changes": 616.21875,
+    "tokens": 8315.3125
+   },
+   "other_group": {
+    "tpc": 3.286824836667807,
+    "calls": 2530.7708333333335,
+    "repairs": 259.125,
+    "losses": 146.9375,
+    "changes": 572.9791666666666,
+    "tokens": 8315.3125
+   },
+   "other_target": {
+    "tpc": 3.260528700300615,
+    "calls": 2551.15625,
+    "repairs": 241.25,
+    "losses": 150.09375,
+    "changes": 558.4166666666666,
+    "tokens": 8315.3125
+   },
+   "other_task": {
+    "tpc": 3.1500883329683624,
+    "calls": 2640.59375,
+    "repairs": 62.21875,
+    "losses": 72.28125,
+    "changes": 193.69791666666666,
+    "tokens": 8315.3125
+   },
+   "train_id_permute": {
+    "tpc": 3.134940679124297,
+    "calls": 2653.3958333333335,
+    "repairs": 78.14583333333333,
+    "losses": 108.71875,
+    "changes": 287.2604166666667,
+    "tokens": 8315.3125
+   }
+  },
+  "checks": {
+   "exact": 768,
+   "live_fixed": 0,
+   "diff": 3455,
+   "diff_release": 7091,
+   "pairs": 86016
+  },
+  "comparisons": {
+   "frozen vs current": {
+    "delta": 0.03383349824760547,
+    "wins": 31,
+    "groups": 32,
+    "ci95": [
+     0.02882163654975754,
+     0.03863002934256815
+    ]
+   },
+   "frozen_release vs current": {
+    "delta": 0.09777374406554959,
+    "wins": 32,
+    "groups": 32,
+    "ci95": [
+     0.08954478847328784,
+     0.10601480699690732
+    ]
+   },
+   "frozen_release vs rank_release": {
+    "delta": 0.07571486389162163,
+    "wins": 32,
+    "groups": 32,
+    "ci95": [
+     0.06719026113612185,
+     0.08468302314252728
+    ]
+   },
+   "frozen_release vs draft": {
+    "delta": 0.1208838398281794,
+    "wins": 32,
+    "groups": 32,
+    "ci95": [
+     0.11375196682796324,
+     0.12825389849910424
+    ]
+   },
+   "frozen_release vs local_release": {
+    "delta": 0.02656343453395725,
+    "wins": 32,
+    "groups": 32,
+    "ci95": [
+     0.02226122047620036,
+     0.030868707759003883
+    ]
+   },
+   "frozen_release vs other_release": {
+    "delta": 0.0047250829355421214,
+    "wins": 25,
+    "groups": 32,
+    "ci95": [
+     0.0027198765898760816,
+     0.006913839663008633
+    ]
+   },
+   "live_release vs frozen_release": {
+    "delta": -3.486956394009588e-05,
+    "wins": 13,
+    "groups": 32,
+    "ci95": [
+     -0.0016809512924784227,
+     0.001621952187157331
+    ]
+   },
+   "vocab_release vs other_group": {
+    "delta": 0.004882469088432553,
+    "wins": 20,
+    "groups": 32,
+    "ci95": [
+     0.0004287733191667486,
+     0.009466284160694602
+    ]
+   },
+   "vocab_release vs other_target": {
+    "delta": 0.031178605455624314,
+    "wins": 32,
+    "groups": 32,
+    "ci95": [
+     0.026818415980055667,
+     0.03560967116380861
+    ]
+   },
+   "vocab_release vs other_task": {
+    "delta": 0.14161897278787683,
+    "wins": 32,
+    "groups": 32,
+    "ci95": [
+     0.1338035866269363,
+     0.14924312594452843
+    ]
+   }
+  },
+  "frequent": {
+   "to_repairs": [
+    [
+     13,
+     ".",
+     1112
+    ],
+    [
+     5302,
+     " states",
+     978
+    ],
+    [
+     374,
+     " is",
+     604
+    ],
+    [
+     429,
+     " that",
+     547
+    ],
+    [
+     1096,
+     " This",
+     536
+    ],
+    [
+     576,
+     " The",
+     534
+    ],
+    [
+     21085,
+     " passage",
+     482
+    ],
+    [
+     330,
+     " \"",
+     328
+    ],
+    [
+     14807,
+     " indicates",
+     320
+    ],
+    [
+     279,
+     " the",
+     302
+    ],
+    [
+     68357,
+     " evidenced",
+     199
+    ],
+    [
+     315,
+     " of",
+     168
+    ],
+    [
+     892,
+     " which",
+     165
+    ],
+    [
+     10982,
+     " stated",
+     126
+    ],
+    [
+     5961,
+     " directly",
+     116
+    ]
+   ],
+   "from_repairs": [
+    [
+     11,
+     ",",
+     1130
+    ],
+    [
+     33845,
+     " mentions",
+     605
+    ],
+    [
+     151645,
+     "<|im_end|>",
+     456
+    ],
+    [
+     279,
+     " the",
+     266
+    ],
+    [
+     14758,
+     " explains",
+     238
+    ],
+    [
+     9733,
+     " mentioned",
+     158
+    ],
+    [
+     21314,
+     " highlights",
+     126
+    ],
+    [
+     264,
+     " a",
+     121
+    ],
+    [
+     304,
+     " in",
+     119
+    ],
+    [
+     419,
+     " this",
+     112
+    ],
+    [
+     323,
+     " and",
+     110
+    ],
+    [
+     1,
+     "\"",
+     108
+    ],
+    [
+     42396,
+     " confirms",
+     103
+    ],
+    [
+     572,
+     " was",
+     96
+    ],
+    [
+     1181,
+     " its",
+     94
+    ]
+   ],
+   "to_lost": [
+    [
+     13,
+     ".",
+     689
+    ],
+    [
+     576,
+     " The",
+     460
+    ],
+    [
+     330,
+     " \"",
+     297
+    ],
+    [
+     374,
+     " is",
+     295
+    ],
+    [
+     429,
+     " that",
+     203
+    ],
+    [
+     1096,
+     " This",
+     192
+    ],
+    [
+     279,
+     " the",
+     186
+    ],
+    [
+     21085,
+     " passage",
+     169
+    ],
+    [
+     5302,
+     " states",
+     122
+    ],
+    [
+     315,
+     " of",
+     107
+    ],
+    [
+     892,
+     " which",
+     81
+    ],
+    [
+     14807,
+     " indicates",
+     81
+    ],
+    [
+     1189,
+     ".\"",
+     80
+    ],
+    [
+     5961,
+     " directly",
+     62
+    ],
+    [
+     304,
+     " in",
+     45
+    ]
+   ],
+   "from_lost": [
+    [
+     11,
+     ",",
+     597
+    ],
+    [
+     151645,
+     "<|im_end|>",
+     483
+    ],
+    [
+     279,
+     " the",
+     199
+    ],
+    [
+     304,
+     " in",
+     132
+    ],
+    [
+     33845,
+     " mentions",
+     117
+    ],
+    [
+     323,
+     " and",
+     102
+    ],
+    [
+     572,
+     " was",
+     93
+    ],
+    [
+     264,
+     " a",
+     74
+    ],
+    [
+     1,
+     "\"",
+     69
+    ],
+    [
+     11253,
+     " answers",
+     63
+    ],
+    [
+     785,
+     "The",
+     58
+    ],
+    [
+     1096,
+     " This",
+     50
+    ],
+    [
+     432,
+     " it",
+     48
+    ],
+    [
+     419,
+     " this",
+     48
+    ],
+    [
+     438,
+     " as",
+     44
+    ]
+   ]
+  }
+ },
+ "external/32B": {
+  "scores": {
+   "draft": {
+    "tpc": 3.076586531213616,
+    "calls": 2602.5625,
+    "repairs": 0.0,
+    "losses": 0.0,
+    "changes": 0.0,
+    "tokens": 8002.625
+   },
+   "draft_release": {
+    "tpc": 3.076586531213616,
+    "calls": 2602.5625,
+    "repairs": 0.0,
+    "losses": 0.0,
+    "changes": 0.0,
+    "tokens": 8002.625
+   },
+   "current": {
+    "tpc": 3.0870405348878323,
+    "calls": 2593.7916666666665,
+    "repairs": 48.84375,
+    "losses": 33.822916666666664,
+    "changes": 127.83333333333333,
+    "tokens": 8002.625
+   },
+   "rank_release": {
+    "tpc": 3.0974630586670178,
+    "calls": 2584.96875,
+    "repairs": 117.54166666666667,
+    "losses": 91.97916666666667,
+    "changes": 321.9479166666667,
+    "tokens": 8002.625
+   },
+   "vocab": {
+    "tpc": 3.1204901894333203,
+    "calls": 2565.8854166666665,
+    "repairs": 112.11458333333333,
+    "losses": 69.38541666666667,
+    "changes": 282.8125,
+    "tokens": 8002.625
+   },
+   "vocab_release": {
+    "tpc": 3.172700016300872,
+    "calls": 2523.78125,
+    "repairs": 220.29166666666666,
+    "losses": 131.94791666666666,
+    "changes": 530.1041666666666,
+    "tokens": 8002.625
+   },
+   "top10": {
+    "tpc": 3.1064074369667694,
+    "calls": 2577.5625,
+    "repairs": 52.145833333333336,
+    "losses": 24.854166666666668,
+    "changes": 107.90625,
+    "tokens": 8002.625
+   },
+   "top10_release": {
+    "tpc": 3.1399910418246404,
+    "calls": 2550.0729166666665,
+    "repairs": 120.42708333333333,
+    "losses": 65.76041666666667,
+    "changes": 261.0625,
+    "tokens": 8002.625
+   },
+   "rest10": {
+    "tpc": 3.1029824754810504,
+    "calls": 2580.4166666666665,
+    "repairs": 89.33333333333333,
+    "losses": 60.8125,
+    "changes": 248.5,
+    "tokens": 8002.625
+   },
+   "rest10_release": {
+    "tpc": 3.115518010145299,
+    "calls": 2570.1041666666665,
+    "repairs": 127.5,
+    "losses": 85.84375,
+    "changes": 349.1041666666667,
+    "tokens": 8002.625
+   },
+   "top100": {
+    "tpc": 3.1196438300777936,
+    "calls": 2566.6145833333335,
+    "repairs": 93.8125,
+    "losses": 52.510416666666664,
+    "changes": 220.41666666666666,
+    "tokens": 8002.625
+   },
+   "top100_release": {
+    "tpc": 3.1685909723904566,
+    "calls": 2527.0833333333335,
+    "repairs": 194.3125,
+    "losses": 110.60416666666667,
+    "changes": 450.0104166666667,
+    "tokens": 8002.625
+   },
+   "rest100": {
+    "tpc": 3.078014430154198,
+    "calls": 2601.3020833333335,
+    "repairs": 35.885416666666664,
+    "losses": 33.53125,
+    "changes": 121.69791666666667,
+    "tokens": 8002.625
+   },
+   "rest100_release": {
+    "tpc": 3.0783554130292905,
+    "calls": 2601.0416666666665,
+    "repairs": 40.03125,
+    "losses": 37.270833333333336,
+    "changes": 132.76041666666666,
+    "tokens": 8002.625
+   },
+   "hash515": {
+    "tpc": 3.1186061042415587,
+    "calls": 2567.4791666666665,
+    "repairs": 114.5625,
+    "losses": 74.60416666666667,
+    "changes": 296.9270833333333,
+    "tokens": 8002.625
+   },
+   "hash515_release": {
+    "tpc": 3.1651863275591587,
+    "calls": 2529.7916666666665,
+    "repairs": 222.6875,
+    "losses": 143.07291666666666,
+    "changes": 552.2708333333334,
+    "tokens": 8002.625
+   },
+   "local": {
+    "tpc": 3.1093081217266865,
+    "calls": 2575.0416666666665,
+    "repairs": 99.85416666666667,
+    "losses": 68.79166666666667,
+    "changes": 261.8541666666667,
+    "tokens": 8002.625
+   },
+   "local_release": {
+    "tpc": 3.1420519784280807,
+    "calls": 2548.34375,
+    "repairs": 174.10416666666666,
+    "losses": 117.72916666666667,
+    "changes": 429.0520833333333,
+    "tokens": 8002.625
+   },
+   "other": {
+    "tpc": 3.117601550158838,
+    "calls": 2568.3333333333335,
+    "repairs": 112.14583333333333,
+    "losses": 73.86458333333333,
+    "changes": 292.9270833333333,
+    "tokens": 8002.625
+   },
+   "other_release": {
+    "tpc": 3.1601270234341734,
+    "calls": 2533.8854166666665,
+    "repairs": 214.04166666666666,
+    "losses": 140.3125,
+    "changes": 536.6666666666666,
+    "tokens": 8002.625
+   },
+   "frozen": {
+    "tpc": 3.1186061042415587,
+    "calls": 2567.4791666666665,
+    "repairs": 114.5625,
+    "losses": 74.60416666666667,
+    "changes": 296.9270833333333,
+    "tokens": 8002.625
+   },
+   "frozen_release": {
+    "tpc": 3.1651863275591587,
+    "calls": 2529.7916666666665,
+    "repairs": 222.6875,
+    "losses": 143.07291666666666,
+    "changes": 552.2708333333334,
+    "tokens": 8002.625
+   },
+   "live": {
+    "tpc": 3.1187545896924482,
+    "calls": 2567.3333333333335,
+    "repairs": 114.26041666666667,
+    "losses": 74.11458333333333,
+    "changes": 296.8645833333333,
+    "tokens": 8002.625
+   },
+   "live_release": {
+    "tpc": 3.1659257895737873,
+    "calls": 2529.1458333333335,
+    "repairs": 222.35416666666666,
+    "losses": 142.08333333333334,
+    "changes": 551.75,
+    "tokens": 8002.625
+   },
+   "hash2026": {
+    "tpc": 3.1184876892556184,
+    "calls": 2567.4895833333335,
+    "repairs": 114.77083333333333,
+    "losses": 74.125,
+    "changes": 297.8645833333333,
+    "tokens": 8002.625
+   },
+   "hash2026_release": {
+    "tpc": 3.1652430409456316,
+    "calls": 2529.6979166666665,
+    "repairs": 222.39583333333334,
+    "losses": 142.0,
+    "changes": 552.7604166666666,
+    "tokens": 8002.625
+   },
+   "hash731": {
+    "tpc": 3.1174831368681826,
+    "calls": 2568.3854166666665,
+    "repairs": 114.40625,
+    "losses": 74.86458333333333,
+    "changes": 298.9479166666667,
+    "tokens": 8002.625
+   },
+   "hash731_release": {
+    "tpc": 3.1633649998008657,
+    "calls": 2531.2083333333335,
+    "repairs": 219.86458333333334,
+    "losses": 142.375,
+    "changes": 551.1770833333334,
+    "tokens": 8002.625
+   },
+   "other_group": {
+    "tpc": 3.1672895784587873,
+    "calls": 2528.1770833333335,
+    "repairs": 210.3125,
+    "losses": 127.89583333333333,
+    "changes": 509.1145833333333,
+    "tokens": 8002.625
+   },
+   "other_target": {
+    "tpc": 3.1751467492199876,
+    "calls": 2521.7708333333335,
+    "repairs": 224.6875,
+    "losses": 145.58333333333334,
+    "changes": 558.25,
+    "tokens": 8002.625
+   },
+   "other_task": {
+    "tpc": 3.047655952677008,
+    "calls": 2627.3125,
+    "repairs": 65.19791666666667,
+    "losses": 96.25,
+    "changes": 243.45833333333334,
+    "tokens": 8002.625
+   },
+   "train_id_permute": {
+    "tpc": 3.052427653518148,
+    "calls": 2623.2083333333335,
+    "repairs": 72.21875,
+    "losses": 105.64583333333333,
+    "changes": 288.7083333333333,
+    "tokens": 8002.625
+   }
+  },
+  "checks": {
+   "exact": 768,
+   "live_fixed": 0,
+   "diff": 3346,
+   "diff_release": 6780,
+   "pairs": 86016
+  },
+  "comparisons": {
+   "frozen vs current": {
+    "delta": 0.031565569353726175,
+    "wins": 32,
+    "groups": 32,
+    "ci95": [
+     0.027378588873196635,
+     0.03581810796157851
+    ]
+   },
+   "frozen_release vs current": {
+    "delta": 0.0781457926713264,
+    "wins": 32,
+    "groups": 32,
+    "ci95": [
+     0.07376047006385301,
+     0.08278573054215531
+    ]
+   },
+   "frozen_release vs rank_release": {
+    "delta": 0.06772326889214063,
+    "wins": 32,
+    "groups": 32,
+    "ci95": [
+     0.06271744325445529,
+     0.07283846437510527
+    ]
+   },
+   "frozen_release vs draft": {
+    "delta": 0.08859979634554276,
+    "wins": 32,
+    "groups": 32,
+    "ci95": [
+     0.08347393845317978,
+     0.09385324032899325
+    ]
+   },
+   "frozen_release vs local_release": {
+    "delta": 0.02313434913107837,
+    "wins": 32,
+    "groups": 32,
+    "ci95": [
+     0.01938781443097259,
+     0.026784041109617508
+    ]
+   },
+   "frozen_release vs other_release": {
+    "delta": 0.00505930412498537,
+    "wins": 27,
+    "groups": 32,
+    "ci95": [
+     0.003194435433092069,
+     0.006896692380117376
+    ]
+   },
+   "live_release vs frozen_release": {
+    "delta": 0.0007394620146281422,
+    "wins": 18,
+    "groups": 32,
+    "ci95": [
+     -0.0006602987041856648,
+     0.002106437343153424
+    ]
+   },
+   "vocab_release vs other_group": {
+    "delta": 0.005410437842084337,
+    "wins": 22,
+    "groups": 32,
+    "ci95": [
+     0.0016448726879344238,
+     0.00919939861762229
+    ]
+   },
+   "vocab_release vs other_target": {
+    "delta": -0.0024467329191156933,
+    "wins": 14,
+    "groups": 32,
+    "ci95": [
+     -0.007126587934484833,
+     0.002278663233738552
+    ]
+   },
+   "vocab_release vs other_task": {
+    "delta": 0.12504406362386322,
+    "wins": 32,
+    "groups": 32,
+    "ci95": [
+     0.11749997167747582,
+     0.13263960528537552
+    ]
+   }
+  },
+  "frequent": {
+   "to_repairs": [
+    [
+     13,
+     ".",
+     889
+    ],
+    [
+     5302,
+     " states",
+     696
+    ],
+    [
+     1096,
+     " This",
+     595
+    ],
+    [
+     374,
+     " is",
+     569
+    ],
+    [
+     21085,
+     " passage",
+     320
+    ],
+    [
+     10982,
+     " stated",
+     306
+    ],
+    [
+     279,
+     " the",
+     274
+    ],
+    [
+     5961,
+     " directly",
+     259
+    ],
+    [
+     576,
+     " The",
+     240
+    ],
+    [
+     892,
+     " which",
+     233
+    ],
+    [
+     429,
+     " that",
+     210
+    ],
+    [
+     330,
+     " \"",
+     208
+    ],
+    [
+     35511,
+     " identifies",
+     118
+    ],
+    [
+     1335,
+     ",\"",
+     113
+    ],
+    [
+     315,
+     " of",
+     104
+    ]
+   ],
+   "from_repairs": [
+    [
+     11,
+     ",",
+     889
+    ],
+    [
+     33845,
+     " mentions",
+     477
+    ],
+    [
+     151645,
+     "<|im_end|>",
+     235
+    ],
+    [
+     9733,
+     " mentioned",
+     177
+    ],
+    [
+     785,
+     "The",
+     175
+    ],
+    [
+     576,
+     " The",
+     151
+    ],
+    [
+     7248,
+     " supported",
+     139
+    ],
+    [
+     279,
+     " the",
+     112
+    ],
+    [
+     14758,
+     " explains",
+     112
+    ],
+    [
+     304,
+     " in",
+     111
+    ],
+    [
+     11253,
+     " answers",
+     106
+    ],
+    [
+     1,
+     "\"",
+     101
+    ],
+    [
+     42396,
+     " confirms",
+     91
+    ],
+    [
+     572,
+     " was",
+     90
+    ],
+    [
+     264,
+     " a",
+     73
+    ]
+   ],
+   "to_lost": [
+    [
+     13,
+     ".",
+     530
+    ],
+    [
+     1096,
+     " This",
+     335
+    ],
+    [
+     330,
+     " \"",
+     311
+    ],
+    [
+     374,
+     " is",
+     278
+    ],
+    [
+     279,
+     " the",
+     190
+    ],
+    [
+     576,
+     " The",
+     171
+    ],
+    [
+     21085,
+     " passage",
+     135
+    ],
+    [
+     1335,
+     ",\"",
+     117
+    ],
+    [
+     892,
+     " which",
+     104
+    ],
+    [
+     5961,
+     " directly",
+     103
+    ],
+    [
+     429,
+     " that",
+     88
+    ],
+    [
+     315,
+     " of",
+     71
+    ],
+    [
+     5302,
+     " states",
+     66
+    ],
+    [
+     323,
+     " and",
+     48
+    ],
+    [
+     35511,
+     " identifies",
+     46
+    ]
+   ],
+   "from_lost": [
+    [
+     11,
+     ",",
+     582
+    ],
+    [
+     151645,
+     "<|im_end|>",
+     273
+    ],
+    [
+     576,
+     " The",
+     148
+    ],
+    [
+     785,
+     "The",
+     126
+    ],
+    [
+     304,
+     " in",
+     126
+    ],
+    [
+     279,
+     " the",
+     108
+    ],
+    [
+     33845,
+     " mentions",
+     89
+    ],
+    [
+     572,
+     " was",
+     78
+    ],
+    [
+     311,
+     " to",
+     73
+    ],
+    [
+     323,
+     " and",
+     68
+    ],
+    [
+     1189,
+     ".\"",
+     65
+    ],
+    [
+     264,
+     " a",
+     63
+    ],
+    [
+     438,
+     " as",
+     54
+    ],
+    [
+     1,
+     "\"",
+     53
+    ],
+    [
+     220,
+     " ",
+     42
+    ]
+   ]
+  }
+ },
+ "math/4B": {
+  "scores": {
+   "draft": {
+    "tpc": 3.830127169719603,
+    "calls": 4135.0,
+    "repairs": 0.0,
+    "losses": 0.0,
+    "changes": 0.0,
+    "tokens": 15837.3
+   },
+   "draft_release": {
+    "tpc": 3.830127169719603,
+    "calls": 4135.0,
+    "repairs": 0.0,
+    "losses": 0.0,
+    "changes": 0.0,
+    "tokens": 15837.3
+   },
+   "current": {
+    "tpc": 3.8329562108912025,
+    "calls": 4131.9,
+    "repairs": 42.3,
+    "losses": 38.4,
+    "changes": 106.26666666666667,
+    "tokens": 15837.3
+   },
+   "rank_release": {
+    "tpc": 3.834411396893732,
+    "calls": 4130.366666666667,
+    "repairs": 74.5,
+    "losses": 68.9,
+    "changes": 190.46666666666667,
+    "tokens": 15837.3
+   },
+   "vocab": {
+    "tpc": 3.8600111893538074,
+    "calls": 4102.966666666666,
+    "repairs": 193.1,
+    "losses": 142.3,
+    "changes": 415.3333333333333,
+    "tokens": 15837.3
+   },
+   "vocab_release": {
+    "tpc": 3.8717270623323286,
+    "calls": 4090.5333333333333,
+    "repairs": 289.6666666666667,
+    "losses": 223.56666666666666,
+    "changes": 622.5666666666667,
+    "tokens": 15837.3
+   },
+   "top10": {
+    "tpc": 3.8433483096264665,
+    "calls": 4120.766666666666,
+    "repairs": 67.7,
+    "losses": 46.666666666666664,
+    "changes": 139.76666666666668,
+    "tokens": 15837.3
+   },
+   "top10_release": {
+    "tpc": 3.8525954048248767,
+    "calls": 4110.866666666667,
+    "repairs": 110.36666666666666,
+    "losses": 78.6,
+    "changes": 227.76666666666668,
+    "tokens": 15837.3
+   },
+   "rest10": {
+    "tpc": 3.849770034218481,
+    "calls": 4113.866666666667,
+    "repairs": 151.36666666666667,
+    "losses": 118.03333333333333,
+    "changes": 340.2,
+    "tokens": 15837.3
+   },
+   "rest10_release": {
+    "tpc": 3.8544751398021675,
+    "calls": 4108.833333333333,
+    "repairs": 201.6,
+    "losses": 160.8,
+    "changes": 447.76666666666665,
+    "tokens": 15837.3
+   },
+   "top100": {
+    "tpc": 3.858078256900457,
+    "calls": 4105.033333333334,
+    "repairs": 164.9,
+    "losses": 120.1,
+    "changes": 349.6666666666667,
+    "tokens": 15837.3
+   },
+   "top100_release": {
+    "tpc": 3.869978890457176,
+    "calls": 4092.4,
+    "repairs": 254.13333333333333,
+    "losses": 192.06666666666666,
+    "changes": 536.9,
+    "tokens": 15837.3
+   },
+   "rest100": {
+    "tpc": 3.832795172924098,
+    "calls": 4132.1,
+    "repairs": 61.5,
+    "losses": 53.96666666666667,
+    "changes": 147.23333333333332,
+    "tokens": 15837.3
+   },
+   "rest100_release": {
+    "tpc": 3.8321203587433392,
+    "calls": 4132.833333333333,
+    "repairs": 64.8,
+    "losses": 57.766666666666666,
+    "changes": 155.36666666666667,
+    "tokens": 15837.3
+   },
+   "hash515": {
+    "tpc": 3.8593892129196012,
+    "calls": 4103.633333333333,
+    "repairs": 194.06666666666666,
+    "losses": 145.7,
+    "changes": 421.1333333333333,
+    "tokens": 15837.3
+   },
+   "hash515_release": {
+    "tpc": 3.87063615599232,
+    "calls": 4091.7,
+    "repairs": 290.73333333333335,
+    "losses": 227.36666666666667,
+    "changes": 629.7666666666667,
+    "tokens": 15837.3
+   },
+   "local": {
+    "tpc": 3.8491785026295404,
+    "calls": 4114.533333333334,
+    "repairs": 173.7,
+    "losses": 144.5,
+    "changes": 394.1333333333333,
+    "tokens": 15837.3
+   },
+   "local_release": {
+    "tpc": 3.8527680166155567,
+    "calls": 4110.7,
+    "repairs": 245.46666666666667,
+    "losses": 215.03333333333333,
+    "changes": 557.1,
+    "tokens": 15837.3
+   },
+   "other": {
+    "tpc": 3.8589729300420808,
+    "calls": 4104.1,
+    "repairs": 193.1,
+    "losses": 145.83333333333334,
+    "changes": 419.73333333333335,
+    "tokens": 15837.3
+   },
+   "other_release": {
+    "tpc": 3.869126665331096,
+    "calls": 4093.3,
+    "repairs": 288.5,
+    "losses": 226.9,
+    "changes": 626.7,
+    "tokens": 15837.3
+   },
+   "frozen": {
+    "tpc": 3.8593892129196012,
+    "calls": 4103.633333333333,
+    "repairs": 194.06666666666666,
+    "losses": 145.7,
+    "changes": 421.1333333333333,
+    "tokens": 15837.3
+   },
+   "frozen_release": {
+    "tpc": 3.87063615599232,
+    "calls": 4091.7,
+    "repairs": 290.73333333333335,
+    "losses": 227.36666666666667,
+    "changes": 629.7666666666667,
+    "tokens": 15837.3
+   },
+   "live": {
+    "tpc": 3.8585708835959243,
+    "calls": 4104.5,
+    "repairs": 194.16666666666666,
+    "losses": 145.5,
+    "changes": 420.73333333333335,
+    "tokens": 15837.3
+   },
+   "live_release": {
+    "tpc": 3.870314226144418,
+    "calls": 4092.0333333333333,
+    "repairs": 290.96666666666664,
+    "losses": 227.3,
+    "changes": 629.9,
+    "tokens": 15837.3
+   },
+   "hash2026": {
+    "tpc": 3.8579465823227483,
+    "calls": 4105.2,
+    "repairs": 195.36666666666667,
+    "losses": 149.63333333333333,
+    "changes": 429.03333333333336,
+    "tokens": 15837.3
+   },
+   "hash2026_release": {
+    "tpc": 3.8653495632828285,
+    "calls": 4097.333333333333,
+    "repairs": 290.1333333333333,
+    "losses": 236.16666666666666,
+    "changes": 641.3333333333334,
+    "tokens": 15837.3
+   },
+   "hash731": {
+    "tpc": 3.8575517719219716,
+    "calls": 4105.6,
+    "repairs": 193.76666666666668,
+    "losses": 146.43333333333334,
+    "changes": 422.56666666666666,
+    "tokens": 15837.3
+   },
+   "hash731_release": {
+    "tpc": 3.8694582276674963,
+    "calls": 4092.9333333333334,
+    "repairs": 289.06666666666666,
+    "losses": 225.96666666666667,
+    "changes": 625.9333333333333,
+    "tokens": 15837.3
+   },
+   "other_group": {
+    "tpc": 3.874012573068547,
+    "calls": 4088.2,
+    "repairs": 289.7,
+    "losses": 222.63333333333333,
+    "changes": 621.8666666666667,
+    "tokens": 15837.3
+   },
+   "other_target": {
+    "tpc": 3.808745709622705,
+    "calls": 4158.233333333334,
+    "repairs": 304.26666666666665,
+    "losses": 346.2,
+    "changes": 785.7,
+    "tokens": 15837.3
+   },
+   "other_task": {
+    "tpc": 3.7811250262032994,
+    "calls": 4188.6,
+    "repairs": 148.73333333333332,
+    "losses": 249.76666666666668,
+    "changes": 483.96666666666664,
+    "tokens": 15837.3
+   },
+   "train_id_permute": {
+    "tpc": 3.819289467209247,
+    "calls": 4146.7,
+    "repairs": 115.5,
+    "losses": 138.56666666666666,
+    "changes": 313.6,
+    "tokens": 15837.3
+   }
+  },
+  "checks": {
+   "exact": 240,
+   "live_fixed": 0,
+   "diff": 2319,
+   "diff_release": 3660,
+   "pairs": 26880
+  },
+  "comparisons": {
+   "frozen vs current": {
+    "delta": 0.026433002028398978,
+    "wins": 10,
+    "groups": 10,
+    "ci95": [
+     0.01878809654141837,
+     0.034242883254467865
+    ]
+   },
+   "frozen_release vs current": {
+    "delta": 0.03767994510111752,
+    "wins": 10,
+    "groups": 10,
+    "ci95": [
+     0.029201319826303338,
+     0.045235241646570536
+    ]
+   },
+   "frozen_release vs rank_release": {
+    "delta": 0.03622475909858776,
+    "wins": 10,
+    "groups": 10,
+    "ci95": [
+     0.02826657564637356,
+     0.04332464235739879
+    ]
+   },
+   "frozen_release vs draft": {
+    "delta": 0.040508986272716506,
+    "wins": 10,
+    "groups": 10,
+    "ci95": [
+     0.029978264118498354,
+     0.05017308582241436
+    ]
+   },
+   "frozen_release vs local_release": {
+    "delta": 0.017868139376762127,
+    "wins": 10,
+    "groups": 10,
+    "ci95": [
+     0.011598739513273311,
+     0.024290126458974763
+    ]
+   },
+   "frozen_release vs other_release": {
+    "delta": 0.0015094906612227454,
+    "wins": 7,
+    "groups": 10,
+    "ci95": [
+     -0.0008820970022880825,
+     0.0038987884199817016
+    ]
+   },
+   "live_release vs frozen_release": {
+    "delta": -0.0003219298479008703,
+    "wins": 4,
+    "groups": 10,
+    "ci95": [
+     -0.00228592255845256,
+     0.0017340207154605053
+    ]
+   },
+   "vocab_release vs other_group": {
+    "delta": -0.0022855107362190095,
+    "wins": 4,
+    "groups": 10,
+    "ci95": [
+     -0.007062402145118791,
+     0.0026065101573684306
+    ]
+   },
+   "vocab_release vs other_target": {
+    "delta": 0.06298135270962195,
+    "wins": 10,
+    "groups": 10,
+    "ci95": [
+     0.057030106264416194,
+     0.06873481167432376
+    ]
+   },
+   "vocab_release vs other_task": {
+    "delta": 0.09060203612902899,
+    "wins": 10,
+    "groups": 10,
+    "ci95": [
+     0.08102705484248732,
+     0.10107310523105074
+    ]
+   }
+  },
+  "frequent": {
+   "to_repairs": [
+    [
+     3070,
+     " **",
+     329
+    ],
+    [
+     1654,
+     "We",
+     298
+    ],
+    [
+     198,
+     "\n",
+     183
+    ],
+    [
+     25,
+     ":",
+     138
+    ],
+    [
+     382,
+     ".\n\n",
+     102
+    ],
+    [
+     44364,
+     "---\n\n",
+     100
+    ],
+    [
+     334,
+     "**",
+     91
+    ],
+    [
+     21806,
+     " Answer",
+     83
+    ],
+    [
+     1447,
+     ":\n\n",
+     80
+    ],
+    [
+     220,
+     " ",
+     79
+    ],
+    [
+     7379,
+     " Find",
+     62
+    ],
+    [
+     525,
+     " are",
+     60
+    ],
+    [
+     2661,
+     " given",
+     52
+    ],
+    [
+     315,
+     " of",
+     46
+    ],
+    [
+     1246,
+     " how",
+     46
+    ]
+   ],
+   "from_repairs": [
+    [
+     10061,
+     "Let",
+     212
+    ],
+    [
+     220,
+     " ",
+     160
+    ],
+    [
+     271,
+     "\n\n",
+     126
+    ],
+    [
+     66963,
+     ":**",
+     117
+    ],
+    [
+     400,
+     " $",
+     107
+    ],
+    [
+     13,
+     ".",
+     92
+    ],
+    [
+     279,
+     " the",
+     85
+    ],
+    [
+     14374,
+     "###",
+     69
+    ],
+    [
+     12,
+     "-",
+     67
+    ],
+    [
+     4226,
+     " answer",
+     66
+    ],
+    [
+     510,
+     ":\n",
+     50
+    ],
+    [
+     11,
+     ",",
+     49
+    ],
+    [
+     3229,
+     " told",
+     48
+    ],
+    [
+     2303,
+     "  \n",
+     45
+    ],
+    [
+     20517,
+     " Calculate",
+     44
+    ]
+   ],
+   "to_lost": [
+    [
+     3070,
+     " **",
+     283
+    ],
+    [
+     1654,
+     "We",
+     157
+    ],
+    [
+     198,
+     "\n",
+     117
+    ],
+    [
+     1447,
+     ":\n\n",
+     93
+    ],
+    [
+     334,
+     "**",
+     80
+    ],
+    [
+     525,
+     " are",
+     74
+    ],
+    [
+     25,
+     ":",
+     51
+    ],
+    [
+     44364,
+     "---\n\n",
+     50
+    ],
+    [
+     2661,
+     " given",
+     50
+    ],
+    [
+     382,
+     ".\n\n",
+     48
+    ],
+    [
+     315,
+     " of",
+     43
+    ],
+    [
+     220,
+     " ",
+     39
+    ],
+    [
+     594,
+     "'s",
+     37
+    ],
+    [
+     624,
+     ".\n",
+     35
+    ],
+    [
+     817,
+     " per",
+     33
+    ]
+   ],
+   "from_lost": [
+    [
+     400,
+     " $",
+     116
+    ],
+    [
+     220,
+     " ",
+     113
+    ],
+    [
+     279,
+     " the",
+     90
+    ],
+    [
+     271,
+     "\n\n",
+     70
+    ],
+    [
+     10061,
+     "Let",
+     67
+    ],
+    [
+     510,
+     ":\n",
+     55
+    ],
+    [
+     3229,
+     " told",
+     47
+    ],
+    [
+     12,
+     "-",
+     46
+    ],
+    [
+     14374,
+     "###",
+     43
+    ],
+    [
+     1184,
+     " need",
+     43
+    ],
+    [
+     13,
+     ".",
+     42
+    ],
+    [
+     1124,
+     " \\",
+     40
+    ],
+    [
+     11,
+     ",",
+     34
+    ],
+    [
+     284,
+     " =",
+     34
+    ],
+    [
+     1447,
+     ":\n\n",
+     31
+    ]
+   ]
+  }
+ },
+ "math/32B": {
+  "scores": {
+   "draft": {
+    "tpc": 3.706017223662779,
+    "calls": 4258.2,
+    "repairs": 0.0,
+    "losses": 0.0,
+    "changes": 0.0,
+    "tokens": 15780.3
+   },
+   "draft_release": {
+    "tpc": 3.706017223662779,
+    "calls": 4258.2,
+    "repairs": 0.0,
+    "losses": 0.0,
+    "changes": 0.0,
+    "tokens": 15780.3
+   },
+   "current": {
+    "tpc": 3.7087705495374093,
+    "calls": 4255.066666666667,
+    "repairs": 51.86666666666667,
+    "losses": 47.5,
+    "changes": 140.46666666666667,
+    "tokens": 15780.3
+   },
+   "rank_release": {
+    "tpc": 3.7131836645064387,
+    "calls": 4250.0,
+    "repairs": 117.7,
+    "losses": 98.7,
+    "changes": 301.26666666666665,
+    "tokens": 15780.3
+   },
+   "vocab": {
+    "tpc": 3.729391482485697,
+    "calls": 4231.533333333334,
+    "repairs": 196.86666666666667,
+    "losses": 136.9,
+    "changes": 423.53333333333336,
+    "tokens": 15780.3
+   },
+   "vocab_release": {
+    "tpc": 3.7457560728092774,
+    "calls": 4213.033333333334,
+    "repairs": 356.8666666666667,
+    "losses": 262.1,
+    "changes": 759.9,
+    "tokens": 15780.3
+   },
+   "top10": {
+    "tpc": 3.72290995025226,
+    "calls": 4238.9,
+    "repairs": 77.9,
+    "losses": 40.6,
+    "changes": 147.3,
+    "tokens": 15780.3
+   },
+   "top10_release": {
+    "tpc": 3.7416847992124733,
+    "calls": 4217.633333333333,
+    "repairs": 182.86666666666667,
+    "losses": 111.9,
+    "changes": 351.9,
+    "tokens": 15780.3
+   },
+   "rest10": {
+    "tpc": 3.7156383094809184,
+    "calls": 4247.2,
+    "repairs": 149.46666666666667,
+    "losses": 120.33333333333333,
+    "changes": 352.1,
+    "tokens": 15780.3
+   },
+   "rest10_release": {
+    "tpc": 3.71605205164713,
+    "calls": 4246.7,
+    "repairs": 207.0,
+    "losses": 173.3,
+    "changes": 482.3333333333333,
+    "tokens": 15780.3
+   },
+   "top100": {
+    "tpc": 3.728327076339215,
+    "calls": 4232.7,
+    "repairs": 171.0,
+    "losses": 116.6,
+    "changes": 361.2,
+    "tokens": 15780.3
+   },
+   "top100_release": {
+    "tpc": 3.745473661751868,
+    "calls": 4213.3,
+    "repairs": 322.23333333333335,
+    "losses": 232.3,
+    "changes": 673.1666666666666,
+    "tokens": 15780.3
+   },
+   "rest100": {
+    "tpc": 3.7069866074028437,
+    "calls": 4257.133333333333,
+    "repairs": 56.0,
+    "losses": 51.5,
+    "changes": 143.7,
+    "tokens": 15780.3
+   },
+   "rest100_release": {
+    "tpc": 3.706549566461698,
+    "calls": 4257.633333333333,
+    "repairs": 60.9,
+    "losses": 56.166666666666664,
+    "changes": 155.76666666666668,
+    "tokens": 15780.3
+   },
+   "hash515": {
+    "tpc": 3.7301219868875517,
+    "calls": 4230.7,
+    "repairs": 199.8,
+    "losses": 140.63333333333333,
+    "changes": 434.73333333333335,
+    "tokens": 15780.3
+   },
+   "hash515_release": {
+    "tpc": 3.745511884500689,
+    "calls": 4213.333333333333,
+    "repairs": 355.8666666666667,
+    "losses": 264.3666666666667,
+    "changes": 766.1666666666666,
+    "tokens": 15780.3
+   },
+   "local": {
+    "tpc": 3.7217081880511675,
+    "calls": 4240.266666666666,
+    "repairs": 174.93333333333334,
+    "losses": 135.76666666666668,
+    "changes": 402.1,
+    "tokens": 15780.3
+   },
+   "local_release": {
+    "tpc": 3.730075830965832,
+    "calls": 4230.766666666666,
+    "repairs": 283.7,
+    "losses": 230.33333333333334,
+    "changes": 642.3,
+    "tokens": 15780.3
+   },
+   "other": {
+    "tpc": 3.7294941426882673,
+    "calls": 4231.4,
+    "repairs": 198.06666666666666,
+    "losses": 141.66666666666666,
+    "changes": 433.46666666666664,
+    "tokens": 15780.3
+   },
+   "other_release": {
+    "tpc": 3.7436643194107715,
+    "calls": 4215.4,
+    "repairs": 352.8,
+    "losses": 263.96666666666664,
+    "changes": 760.5,
+    "tokens": 15780.3
+   },
+   "frozen": {
+    "tpc": 3.7301219868875517,
+    "calls": 4230.7,
+    "repairs": 199.8,
+    "losses": 140.63333333333333,
+    "changes": 434.73333333333335,
+    "tokens": 15780.3
+   },
+   "frozen_release": {
+    "tpc": 3.745511884500689,
+    "calls": 4213.333333333333,
+    "repairs": 355.8666666666667,
+    "losses": 264.3666666666667,
+    "changes": 766.1666666666666,
+    "tokens": 15780.3
+   },
+   "live": {
+    "tpc": 3.72998473660647,
+    "calls": 4230.866666666667,
+    "repairs": 199.33333333333334,
+    "losses": 141.13333333333333,
+    "changes": 434.2,
+    "tokens": 15780.3
+   },
+   "live_release": {
+    "tpc": 3.747960700878878,
+    "calls": 4210.6,
+    "repairs": 355.53333333333336,
+    "losses": 261.6333333333333,
+    "changes": 762.1666666666666,
+    "tokens": 15780.3
+   },
+   "hash2026": {
+    "tpc": 3.7272591203801637,
+    "calls": 4233.966666666666,
+    "repairs": 197.76666666666668,
+    "losses": 141.26666666666668,
+    "changes": 431.73333333333335,
+    "tokens": 15780.3
+   },
+   "hash2026_release": {
+    "tpc": 3.7417954506106432,
+    "calls": 4217.533333333334,
+    "repairs": 358.2,
+    "losses": 268.8,
+    "changes": 772.1333333333333,
+    "tokens": 15780.3
+   },
+   "hash731": {
+    "tpc": 3.7271676380510557,
+    "calls": 4234.033333333334,
+    "repairs": 197.7,
+    "losses": 141.7,
+    "changes": 433.76666666666665,
+    "tokens": 15780.3
+   },
+   "hash731_release": {
+    "tpc": 3.740317496391974,
+    "calls": 4219.166666666667,
+    "repairs": 352.7,
+    "losses": 264.8333333333333,
+    "changes": 765.8666666666667,
+    "tokens": 15780.3
+   },
+   "other_group": {
+    "tpc": 3.747110905506163,
+    "calls": 4211.5,
+    "repairs": 357.9,
+    "losses": 263.3333333333333,
+    "changes": 762.8333333333334,
+    "tokens": 15780.3
+   },
+   "other_target": {
+    "tpc": 3.7203386879876255,
+    "calls": 4241.8,
+    "repairs": 254.16666666666666,
+    "losses": 221.4,
+    "changes": 598.9,
+    "tokens": 15780.3
+   },
+   "other_task": {
+    "tpc": 3.675842632647936,
+    "calls": 4293.1,
+    "repairs": 119.86666666666666,
+    "losses": 183.83333333333334,
+    "changes": 396.6333333333333,
+    "tokens": 15780.3
+   },
+   "train_id_permute": {
+    "tpc": 3.6936223354954976,
+    "calls": 4272.6,
+    "repairs": 120.2,
+    "losses": 143.73333333333332,
+    "changes": 345.03333333333336,
+    "tokens": 15780.3
+   }
+  },
+  "checks": {
+   "exact": 240,
+   "live_fixed": 0,
+   "diff": 2005,
+   "diff_release": 3403,
+   "pairs": 26880
+  },
+  "comparisons": {
+   "frozen vs current": {
+    "delta": 0.021351437350142177,
+    "wins": 10,
+    "groups": 10,
+    "ci95": [
+     0.016506477724013698,
+     0.026522587935651303
+    ]
+   },
+   "frozen_release vs current": {
+    "delta": 0.03674133496328116,
+    "wins": 10,
+    "groups": 10,
+    "ci95": [
+     0.02853347655186134,
+     0.044719455614133714
+    ]
+   },
+   "frozen_release vs rank_release": {
+    "delta": 0.03232821999425077,
+    "wins": 10,
+    "groups": 10,
+    "ci95": [
+     0.02343452825966555,
+     0.0413018531835611
+    ]
+   },
+   "frozen_release vs draft": {
+    "delta": 0.039494660837910936,
+    "wins": 10,
+    "groups": 10,
+    "ci95": [
+     0.030637065937387766,
+     0.04790633824713432
+    ]
+   },
+   "frozen_release vs local_release": {
+    "delta": 0.015436053534857797,
+    "wins": 10,
+    "groups": 10,
+    "ci95": [
+     0.010533487699218039,
+     0.02168449549112523
+    ]
+   },
+   "frozen_release vs other_release": {
+    "delta": 0.001847565089918124,
+    "wins": 8,
+    "groups": 10,
+    "ci95": [
+     0.0003500937627000678,
+     0.0033717574019157233
+    ]
+   },
+   "live_release vs frozen_release": {
+    "delta": 0.0024488163781876348,
+    "wins": 8,
+    "groups": 10,
+    "ci95": [
+     0.0005877238450835232,
+     0.004557314346190773
+    ]
+   },
+   "vocab_release vs other_group": {
+    "delta": -0.0013548326968855218,
+    "wins": 5,
+    "groups": 10,
+    "ci95": [
+     -0.008465332656979197,
+     0.005727664244738511
+    ]
+   },
+   "vocab_release vs other_target": {
+    "delta": 0.025417384821651633,
+    "wins": 10,
+    "groups": 10,
+    "ci95": [
+     0.019578100038566224,
+     0.031436502838746064
+    ]
+   },
+   "vocab_release vs other_task": {
+    "delta": 0.06991344016134127,
+    "wins": 10,
+    "groups": 10,
+    "ci95": [
+     0.062461327217714066,
+     0.07696613516681466
+    ]
+   }
+  },
+  "frequent": {
+   "to_repairs": [
+    [
+     3070,
+     " **",
+     653
+    ],
+    [
+     198,
+     "\n",
+     313
+    ],
+    [
+     44364,
+     "---\n\n",
+     235
+    ],
+    [
+     21806,
+     " Answer",
+     185
+    ],
+    [
+     1447,
+     ":\n\n",
+     161
+    ],
+    [
+     2303,
+     "  \n",
+     142
+    ],
+    [
+     25521,
+     " \ufffd",
+     80
+    ],
+    [
+     1654,
+     "We",
+     72
+    ],
+    [
+     16,
+     "1",
+     72
+    ],
+    [
+     14374,
+     "###",
+     67
+    ],
+    [
+     220,
+     " ",
+     65
+    ],
+    [
+     334,
+     "**",
+     61
+    ],
+    [
+     525,
+     " are",
+     56
+    ],
+    [
+     284,
+     " =",
+     50
+    ],
+    [
+     14085,
+     "$$",
+     47
+    ]
+   ],
+   "from_repairs": [
+    [
+     220,
+     " ",
+     285
+    ],
+    [
+     271,
+     "\n\n",
+     238
+    ],
+    [
+     400,
+     " $",
+     208
+    ],
+    [
+     279,
+     " the",
+     185
+    ],
+    [
+     4226,
+     " answer",
+     155
+    ],
+    [
+     12,
+     "-",
+     136
+    ],
+    [
+     14374,
+     "###",
+     130
+    ],
+    [
+     10061,
+     "Let",
+     126
+    ],
+    [
+     13023,
+     " Final",
+     79
+    ],
+    [
+     11,
+     ",",
+     66
+    ],
+    [
+     1124,
+     " \\",
+     55
+    ],
+    [
+     334,
+     "**",
+     55
+    ],
+    [
+     11625,
+     " solve",
+     53
+    ],
+    [
+     25,
+     ":",
+     53
+    ],
+    [
+     59,
+     "\\",
+     47
+    ]
+   ],
+   "to_lost": [
+    [
+     3070,
+     " **",
+     519
+    ],
+    [
+     198,
+     "\n",
+     210
+    ],
+    [
+     1447,
+     ":\n\n",
+     146
+    ],
+    [
+     2303,
+     "  \n",
+     93
+    ],
+    [
+     334,
+     "**",
+     79
+    ],
+    [
+     594,
+     "'s",
+     58
+    ],
+    [
+     1654,
+     "We",
+     55
+    ],
+    [
+     44364,
+     "---\n\n",
+     51
+    ],
+    [
+     2661,
+     " given",
+     49
+    ],
+    [
+     220,
+     " ",
+     45
+    ],
+    [
+     25521,
+     " \ufffd",
+     43
+    ],
+    [
+     14085,
+     "$$",
+     42
+    ],
+    [
+     10657,
+     " Total",
+     39
+    ],
+    [
+     382,
+     ".\n\n",
+     36
+    ],
+    [
+     2790,
+     " total",
+     33
+    ]
+   ],
+   "from_lost": [
+    [
+     220,
+     " ",
+     207
+    ],
+    [
+     279,
+     " the",
+     171
+    ],
+    [
+     271,
+     "\n\n",
+     147
+    ],
+    [
+     400,
+     " $",
+     147
+    ],
+    [
+     1124,
+     " \\",
+     93
+    ],
+    [
+     12,
+     "-",
+     91
+    ],
+    [
+     11,
+     ",",
+     64
+    ],
+    [
+     10061,
+     "Let",
+     50
+    ],
+    [
+     13,
+     ".",
+     50
+    ],
+    [
+     334,
+     "**",
+     47
+    ],
+    [
+     3229,
+     " told",
+     43
+    ],
+    [
+     315,
+     " of",
+     41
+    ],
+    [
+     510,
+     ":\n",
+     40
+    ],
+    [
+     25,
+     ":",
+     37
+    ],
+    [
+     56177,
+     "**\n\n",
+     33
+    ]
+   ]
+  }
+ }
+}
