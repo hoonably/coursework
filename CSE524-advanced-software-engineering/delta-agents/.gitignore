@@ -1,0 +1,85 @@
+# Local files
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Extracted dataset working copies
+/.local/
+/.ruff_cache/
+
+# Python generated files
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# LaTeX generated files (keep source PDFs)
+# /report/**/build/
+# /report/**/*.pdf
+# !/report/**/figures/**/*.pdf
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+
+# External checkouts and supplementary data
+/src/baseline/corebench/*
+!/src/baseline/corebench/prepared/
+/src/baseline/corebenchx/
+/src/baseline/coreutils-source/
+/src/baseline/mart/
+/src/baseline/mudelta-artifact/
+/src/baseline/paper-data/
+/src/ours/mudelta-artifact/
+/src/ours/paper-data/
+
+# Local dependencies and extracted paper text
+/src/baseline/.model-tools/
+/src/baseline/.pdf-tools/
+/src/baseline/.mudelta-text
+/src/ours/.mudelta-text
+
+# Setup and smoke-test outputs
+/src/baseline/results/corebench-seq-check/
+/src/baseline/results/corebench-setup.json
+/src/baseline/results/mart-wrapper-check/
+/src/baseline/results/synthetic-comparison.json
+/src/baseline/results/synthetic-data/
+/src/ours/results/corebench-seq-check/
+/src/ours/results/corebench-setup.json
+/src/ours/results/mart-wrapper-check/
+/src/ours/results/synthetic-comparison.json
+/src/ours/results/synthetic-data/
+
+# Local experiment dependencies and checkouts
+/src/ours/.corebench-work/
+/src/ours/lib/model-tools/
+/src/ours/lib/pdf-tools/
+/src/ours/lib/mart/
+/src/ours/lib/mart-runtime/
+/src/ours/lib/mart-image/
+/src/ours/lib/gnulib/
+/src/ours/lib/proot/
+/src/ours/lib/proot-packages/
+/src/ours/lib/compat/coreutils-8.14/source.tar.xz
+/src/ours/dataset_construction/corebench/historical-builds/
+/src/ours/dataset_construction/corebench/images/
+/src/ours/dataset_construction/corebench/corebench/
+/src/ours/dataset_construction/corebench/corebenchx/
+/src/ours/dataset_construction/corebench/coreutils-source/
+
+# XGBoost training datasets and local experiment outputs
+!/src/ours/.llm-work/*
+
+!/src/ours/dataset_construction/corebench/prepared/*
+

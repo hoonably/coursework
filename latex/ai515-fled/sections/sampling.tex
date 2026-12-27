@@ -1,0 +1,28 @@
+\section{Full-Position Sampling Across Training Stages}
+\label{sec:sampling}
+
+We assess whether preferentially logging rejections improves draft efficiency under a smaller training budget or earlier in training. Uniform draws from all eligible positions. Live reserves roughly half of the sample for rejected proposals, subject to availability. We match the row count and random priorities within each client and stage. Each rule trains its own head, so its subsequent verification schedule can differ.
+
+\begin{table}[h]
+\centering
+\small
+\setlength{\tabcolsep}{3.4pt}
+\renewcommand{\arraystretch}{1.13}
+\begin{tabular}{@{}llr*{3}{rrr}@{}}
+\toprule
+& & & \multicolumn{3}{c}{Stage 1} & \multicolumn{3}{c}{Stage 4} & \multicolumn{3}{c}{Stage 8} \\
+\cmidrule(lr){4-6}\cmidrule(lr){7-9}\cmidrule(lr){10-12}
+Panel & Method & Budget & Uniform & Live & $\Delta$ & Uniform & Live & $\Delta$ & Uniform & Live & $\Delta$ \\
+\midrule
+\tablerows{sampling}
+\bottomrule
+\end{tabular}
+\caption{Tokens per verification call (TPC) before removal. $\Delta$ reports Live minus Uniform in tokens per 1,000 verification calls, computed before rounding. Positive values favor Live. Budget denotes the nominal fraction of eligible rows selected per stage.}
+\label{tab:sampling}
+\end{table}
+
+\paragraph{Evaluation panels.}
+Main and Replication evaluate each federation on held-out requests from its own sites. Transfer evaluates each main-cohort head on both replication groups without further training. We average over the two destination groups and then over the source groups and collection orders. The 16 replication sites train their own heads in Replication and contribute no training data to the heads evaluated in Transfer.
+
+\paragraph{Interpretation.}
+At a 5\% budget on the main sites, Fed3R gained 9.73 tokens per 1,000 calls from Live at stage~4, while FedAvg lost 5.66. At the default 25\% budget, the final gains were 2.59 and 1.94, respectively. These differences are small relative to the roughly 2,800 tokens committed per 1,000 calls. Rejection coverage and average decoding efficiency measure different outcomes.

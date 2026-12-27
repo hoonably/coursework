@@ -1,0 +1,49 @@
+\section{Analysis and Ablations}
+\label{sec:analysis}
+\subsection{Proposal Coverage and Position}
+Of 2,800 failed Frozen removals on observed proposals (Table~\ref{tab:routes}), 2,612 needed an unseen row. Another 144 changed the sample within observed rows. In the final 44, only stratum weights changed. Design fixes all three.
+
+At matched draw counts, sampling guaranteed positions throughout the sequence improved TPC over sampling only the first four positions in all 20 settings (Table~\ref{tab:position}).
+
+
+
+\subsection{Error Coverage and Replay}
+On S256, Live captured 67.93\% and 64.58\% of new Fed3R errors at 4B and 32B, versus 15.70\% and 15.64\% for Frozen on the same trajectory. Mean TPC changed little across 16 draws ($-0.00021$ and $+0.00001$).
+
+\paragraph{Archive contents.}
+Saving only original samples and mutable rows sufficed in 4 of 2,800 PolicyQA and 14 of 7,680 S256 departures. The priority bound also preserved fixed rows that could enter the sample, covering all replacements.
+
+\paragraph{Subsequent collection.}
+\label{sec:continued}
+Even when fixed Live logs and Fed3R retraining tied in total calls after stage seven, stage-eight samples or weights differed in 96 of 107 PolicyQA ties and 261 of 290 S256 ties on identical requests.
+
+\subsection{Optimization and Removal}
+\begin{table}[t]\centering
+\footnotesize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+\spanhead{Rounds} &\multicolumn{2}{c}{Main}&\multicolumn{2}{c}{Replication}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+ & Gap (\%) & TPC & Gap (\%) & TPC\\
+\midrule
+\tablerows{frozen-fit-rows}
+\bottomrule
+\end{tabular*}
+\caption{\textbf{FedAvg and Fed3R on identical 4B PolicyQA records.} Rounds vary only in the final stage of FedAvg. Gap is excess regularized training loss over the ridge minimum as a percentage of the excess at zero. Appendix~\ref{sec:robust} derives the FedAvg fixed point.}
+\label{tab:frozenfit}
+\end{table}
+
+\paragraph{Benefit of a direct solve.}
+On identical Frozen records, five final FedAvg rounds left about 39\% of the initial excess ridge loss in both PolicyQA cohorts (Table~\ref{tab:frozenfit}). Increasing only the final stage to 500 rounds reduced this to under 10\%, closing 68\% of the TPC gap on main sites and 57\% on replication.
+
+At 2,500 rounds FedAvg narrowly led on main sites (2.8303 versus 2.8299 TPC) despite higher loss. Minimizing ridge loss need not maximize acceptance.
+
+\paragraph{Sensitivity to stale records.}
+For each S256 collector, we refit the same historical and recollected Live logs with five algorithms. Fed3R yielded the most call disagreement in every row of Figure~\ref{fig:optimizer}(a,b), exceeding FedAvg by 0.96--1.66 percentage points.
+
+Within FedAvg, extending only the final stage from 5 to 500 rounds on its own Live logs raised disagreement from 1.61\% to 2.63\% on 4B PolicyQA main sites and from 1.26\% to 2.10\% on replication (Figure~\ref{fig:optimizer}c). Fitting each log more closely can amplify the effect of stale records.
+
+\paragraph{Client heterogeneity.}
+Balancing question types on 4B PolicyQA (Appendix~\ref{sec:partition}) reduced mean pairwise total variation from 0.580 to 0.475 on main sites and 0.610 to 0.493 on replication. The Frozen Fed3R lead persisted (0.0060 to 0.0063 and 0.0163 to 0.0136 TPC). Redistributing the original weighted rows changed FedAvg by less than 0.0007 TPC in either cohort and left the pooled objective intact. Figure~\ref{fig:size} examines federation size.
+
+\input{sections/generation}

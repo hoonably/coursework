@@ -1,0 +1,21 @@
+{
+  "name": "cse468-midterm-problem-1",
+  "version": "1.0.0",
+  "description": "Multiple-line chart repair for CSE468 Midterm Problem 1.",
+  "main": "js/index.js",
+  "scripts": {
+    "start": "node js/index.js",
+    "dev": "nodemon js/index.js"
+  },
+  "keywords": [
+    "information-visualization",
+    "d3",
+    "line-chart"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2",
+    "nodemon": "^3.1.0"
+  }
+}

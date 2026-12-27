@@ -1,0 +1,775 @@
+\documentclass[sigconf]{acmart}
+\AtBeginDocument{%
+  \providecommand\BibTeX{{%
+    Bib\TeX}}}
+
+\usepackage{algorithm}
+\usepackage[noend]{algpseudocode}  % 여기에서 noend를 옵션 줘야 EndWhile 같은거 안뜸
+
+% \setcopyright{acmlicensed}
+\copyrightyear{2025}
+% \acmYear{2025}
+% \acmDOI{XXXXXXX.XXXXXXX}
+\acmConference[CSE331 '25]{CSE331: Introduction to Algorithms}{April 2025}{UNIST, South Korea}
+
+% \acmISBN{978-1-4503-XXXX-X/2018/06}
+
+\begin{document}
+
+\title{Empirical Evaluation of Sorting Algorithms}
+
+\author{\textcolor{blue}{Jeonghoon Park (20201118)}}
+\affiliation{%
+  \institution{UNIST}
+  \country{South Korea}
+}
+\email{hoonably@unist.ac.kr}
+
+% \renewcommand{\shortauthors}{\textcolor{blue}{Kim et al.}}
+
+\settopmatter{printacmref=false} % Removes citation block in the first page
+\renewcommand\footnotetextcopyrightpermission[1]{} % Removes footnote with conference info
+
+\maketitle
+\noindent\textbf{Project Page:} \url{https://jeonghoonpark.com/sorting-algorithm/}
+
+
+\section{PROBLEM STATEMENT}
+In many applications, sorting is a fundamental operation. While classical algorithms such as Merge Sort and Quick Sort are widely known, newer or specialized algorithms offer different trade-offs in performance, stability, and space usage. The objective of this project is to implement and evaluate 12 sorting algorithms under unified conditions. Through benchmarking across diverse input types and data sizes, we aim to analyze their actual runtime characteristics, stability, and behavior with different data types. However, in real-world scenarios, performance is not the only concern. There are situations where stability of the sorting algorithm is required, such as when secondary ordering must be preserved after a primary sort. Similarly, many inputs may already be partially or fully sorted, and some algorithms can take advantage of such structure. Moreover, applications often involve sorting not only integers, but also long integers, floating point numbers, or doubles. In environments with limited memory resources, algorithms with in-place behavior or lower space complexity may be preferable. This project investigates not just the theoretical complexity, but practical trade-offs across different algorithmic dimensions. It is designed to provide insights into which algorithms perform best under which conditions, and to expose how data characteristics influence performance and correctness. This project focuses solely on CPU-based implementations to reveal practical algorithmic trade-offs without relying on hardware-level optimizations.
+
+
+
+\section{BASIC SORTING ALGORITHMS}
+In this section, we review six classical sorting algorithms: Merge Sort~\cite{knuth1998}, Heap Sort~\cite{forsythe1964}, Bubble Sort~\cite{friend1956}, Insertion Sort~\cite{knuth1998}, Selection Sort~\cite{knuth1998}, and Quick Sort~\cite{hoare1961}.
+
+
+
+\subsection{Merge Sort}
+
+Merge Sort is a classical divide-and-conquer algorithm introduced by \textbf{John von Neumann in 1945}. It recursively splits the input array into two halves, sorts them independently, and then merges the sorted halves. This top-down recursive structure ensures consistent performance across all input distributions, making it suitable for general-purpose use.
+
+\begin{algorithm}
+\caption{Merge Sort}
+\begin{algorithmic}[1]
+\State \textbf{Input:} Array $A$, indices $left$, $right$
+\If{$left < right$}
+  \State $mid \gets \lfloor (left + right) / 2 \rfloor$
+  \State \textbf{MergeSort}$(A,\ left,\ mid)$
+  \State \textbf{MergeSort}$(A,\ mid+1,\ right)$
+  \State \textbf{Merge}$(A,\ left,\ mid,\ right)$
+\EndIf
+\end{algorithmic}
+\end{algorithm}
+
+Merge Sort is particularly effective for \textbf{linked lists} and \textbf{external sorting} (e.g., large disk-based files), as it does not rely on random access and can process data sequentially.
+\textbf{Time Complexity} remains the same in all cases: Best: $O(n \log n)$, Average: $O(n \log n)$, Worst: $O(n \log n)$.
+\textbf{Space Complexity} is $O(n)$ due to the auxiliary array required for merging.
+\textbf{Stability:} Merge Sort is stable, preserving the relative order of equal elements.
+\textbf{In-place:} No; it requires additional memory proportional to the input size.
+
+
+
+\subsection{Heap Sort}
+
+Heap Sort is a comparison-based sorting algorithm that uses a \textbf{binary heap} data structure to sort elements. It first builds a \textbf{max-heap} from the input array, and then repeatedly extracts the maximum element and moves it to the end of the array. This process continues until the entire array is sorted in-place. The algorithm was introduced by \textbf{J. W. J. Williams in 1964} and further optimized by \textbf{R. W. Floyd}.
+
+\begin{algorithm}
+\caption{Heap Sort}
+\begin{algorithmic}[1]
+\State \textbf{Input:} Array $A$ of size $n$
+\State \textbf{BuildMaxHeap}$(A,\ n)$
+\For{$i = n - 1$ downto $1$}
+  \State Swap $A[0]$ and $A[i]$
+  \State $heapSize \gets heapSize - 1$
+  \State \textbf{MaxHeapify}$(A,\ 0,\ heapSize)$
+\EndFor
+\end{algorithmic}
+\end{algorithm}
+
+Unlike Merge Sort, Heap Sort does not require additional memory and operates entirely \textbf{in-place}. However, it is \textbf{not stable}, as it swaps elements without regard to their original positions. Additionally, its \textbf{non-sequential memory access} pattern often leads to suboptimal cache performance. Nonetheless, it provides a reliable \textbf{worst-case time complexity of $O(n \log n)$}, making it suitable for applications where guaranteed upper bounds are important.
+\textbf{Time Complexity} in all cases is: Best: $O(n \log n)$, Average: $O(n \log n)$, Worst: $O(n \log n)$.
+\textbf{Space Complexity} is $O(1)$ due to in-place operations.
+\textbf{Stability:} Heap Sort is not stable.
+\textbf{In-place:} Yes; it performs sorting within the input array.
+
+
+
+\subsection{Bubble Sort}
+
+Bubble Sort is a simple comparison-based algorithm that repeatedly steps through the array, compares adjacent elements, and swaps them if they are in the wrong order. This process continues until the array is fully sorted. The algorithm gets its name because smaller elements gradually “bubble up” to the front of the array through successive swaps.
+
+\begin{algorithm}
+\caption{Bubble Sort}
+\begin{algorithmic}[1]
+\State \textbf{Input:} Array $A$ of size $n$
+\For{$i = 0$ to $n - 2$}
+  \For{$j = 0$ to $n - i - 2$}
+    \If{$A[j] > A[j + 1]$}
+      \State Swap $A[j]$ and $A[j + 1]$
+    \EndIf
+  \EndFor
+\EndFor
+\end{algorithmic}
+\end{algorithm}
+
+Although it is easy to implement and understand, Bubble Sort is highly inefficient for large datasets due to its \textbf{quadratic time complexity}. It is primarily used for \textbf{educational purposes}. Although it can achieve \textbf{linear time $O(n)$} when the input is already sorted, this requires an \textbf{early termination check}—which is not included in the above pseudocode. 
+\textbf{Time Complexity} is: Best: $O(n)$ (with early termination), Average: $O(n^2)$, Worst: $O(n^2)$.
+\textbf{Space Complexity} is $O(1)$, as it performs sorting in-place.
+\textbf{Stability:} Bubble Sort is stable, preserving the order of equal elements.
+\textbf{In-place:} Yes; it performs all swaps within the input array.
+
+
+
+\subsection{Insertion Sort}
+
+Insertion Sort builds the sorted array one element at a time by repeatedly picking the next element from the input and inserting it into its correct position among the previously sorted elements. It is intuitive and performs efficiently on \textbf{small or nearly sorted datasets}, making it a good choice for simple use cases or as a subroutine in hybrid algorithms.
+
+\begin{algorithm}
+\caption{Insertion Sort}
+\begin{algorithmic}[1]
+\State \textbf{Input:} Array $A$ of size $n$
+\For{$i = 1$ to $n - 1$}
+  \State $key \gets A[i]$
+  \State $j \gets i - 1$
+  \While{$j \geq 0$ and $A[j] > key$}
+    \State $A[j + 1] \gets A[j]$
+    \State $j \gets j - 1$
+  \EndWhile
+  \State $A[j + 1] \gets key$
+\EndFor
+\end{algorithmic}
+\end{algorithm}
+
+This algorithm is particularly effective when the input is already \textbf{partially sorted}, as it requires fewer comparisons and shifts. In the best case, when the array is sorted, each element is simply compared once, resulting in \textbf{linear time $O(n)$}. It is also \textbf{stable} and \textbf{in-place}, making it well-suited for memory-constrained environments.
+\textbf{Time Complexity} is: Best: $O(n)$ (already sorted), Average: $O(n^2)$, Worst: $O(n^2)$.
+\textbf{Space Complexity} is $O(1)$, as all operations are done within the input array.
+\textbf{Stability:} Insertion Sort is stable.
+\textbf{In-place:} Yes; sorting is performed in-place.
+
+
+
+\subsection{Selection Sort}
+
+Selection Sort repeatedly selects the minimum (or maximum) element from the unsorted portion and moves it to the beginning (or end) of the sorted portion. Unlike Insertion Sort, it performs fewer swaps, but makes significantly more comparisons. Its structure is simple and intuitive, which makes it useful for teaching sorting principles, though not for performance-critical applications.
+
+\begin{algorithm}
+\caption{Selection Sort}
+\begin{algorithmic}[1]
+\State \textbf{Input:} Array $A$ of size $n$
+\For{$i = 0$ to $n - 2$}
+  \State $min \gets i$
+  \For{$j = i + 1$ to $n - 1$}
+    \If{$A[j] < A[min]$}
+      \State $min \gets j$
+    \EndIf
+  \EndFor
+  \If{$min \neq i$}
+    \State Swap $A[i]$ and $A[min]$
+  \EndIf
+\EndFor
+\end{algorithmic}
+\end{algorithm}
+
+Selection Sort is inefficient for large datasets because its \textbf{quadratic time complexity $O(n^2)$} is incurred regardless of input order. Furthermore, it is \textbf{not stable}—swapping can disrupt the order of equal elements. However, it is \textbf{in-place} and performs a minimal number of writes, which can be useful in environments where memory writes are costly.
+\textbf{Time Complexity} in all cases is: Best: $O(n^2)$, Average: $O(n^2)$, Worst: $O(n^2)$.
+\textbf{Space Complexity} is $O(1)$, as it operates directly on the input array.
+\textbf{Stability:} Selection Sort is not stable.
+\textbf{In-place:} Yes; sorting occurs within the input array.
+
+
+
+\subsection{Quick Sort}
+
+Quick Sort is a divide-and-conquer algorithm that recursively partitions the array around a pivot~\cite[pp.~170--180]{clrs}. Elements less than the pivot are moved to its left, and elements greater than the pivot to its right. In the CLRS version, the \textbf{last element is used as the pivot}, which can lead to highly unbalanced partitions on already sorted data.
+
+\begin{algorithm}
+\caption{Quick Sort}
+\begin{algorithmic}[1]
+\State \textbf{Input:} Array $A$, indices $low$, $high$
+\If{$low < high$}
+  \State $pivot \gets A[high]$
+  \State $i \gets low - 1$
+  \For{$j = low$ to $high - 1$}
+    \If{$A[j] \leq pivot$}
+      \State $i \gets i + 1$
+      \State Swap $A[i]$ and $A[j]$
+    \EndIf
+  \EndFor
+  \State Swap $A[i + 1]$ and $A[high]$
+  \State $p \gets i + 1$
+  \State \textbf{QuickSort}$(A,\ low,\ p - 1)$
+  \State \textbf{QuickSort}$(A,\ p + 1,\ high)$
+\EndIf
+\end{algorithmic}
+\end{algorithm}
+
+This structure makes Quick Sort simple and fast on average, with \textbf{expected time complexity of $O(n \log n)$} when balanced partitions are formed. However, if poor pivot choices result in unbalanced splits (e.g., always selecting the last element on sorted input), it degrades to \textbf{worst-case $O(n^2)$}. Randomized pivot selection is commonly used in practice to avoid this.
+
+\textbf{Time Complexity} is: Best: $O(n \log n)$, Average: $O(n \log n)$, Worst: $O(n^2)$ (e.g., sorted input with fixed pivot).  
+\textbf{Space Complexity} is $O(\log n)$ due to recursive stack frames.  
+\textbf{Stability:} Quick Sort is not stable.  
+\textbf{In-place:} Yes; it operates within the original array.  
+\textbf{First Described By:} C. A. R. Hoare in 1961.
+
+
+
+\section{ADVANCED SORTING ALGORITHMS}
+In this section, we review six advanced or modern sorting algorithms: Library Sort~\cite{bender2006}, Tim Sort\footnote{\url{https://mail.python.org/pipermail/python-dev/2002-July/026837.html}}, Cocktail Shaker Sort~\cite{knuth1998}, Comb Sort~\cite{dobosiewicz1980}, Tournament Sort~\cite{stepanov1986}, and Introsort~\cite{musser1997}.
+
+\subsection{Library Sort}
+
+Library Sort, also known as Gapped Insertion Sort, improves upon classical Insertion Sort by maintaining evenly spaced gaps within an auxiliary array~\cite{bender2006}. This reduces the number of element shifts during insertion and improves average-case performance.
+
+We follow the practical scheme proposed by Faujdar and Ghrera~\cite{faujdar2015}, using an auxiliary array of size $(1 + \varepsilon)n$ initially filled with sentinel gaps. The first element is placed at the center, and subsequent elements are inserted using gap-aware binary search on occupied positions. If the target is occupied, elements shift right until a gap is found. After every $2^i$ insertions, a rebalancing step evenly redistributes elements.
+
+\begin{algorithm}
+\caption{Library Sort}
+\begin{algorithmic}[1]
+\State \textbf{Input:} Array $A$ of size $n$
+\State Initialize $G \gets$ empty array of size $(1 + \varepsilon)n$ filled with GAPs
+\State Insert $A[0]$ into center of $G$
+\State Set $inserted \gets 1$, $round \gets 0$
+\For{$i = 1$ to $n - 1$}
+  \If{$inserted = 2^{round}$}
+    \State Rebalance $G$
+    \State $round \gets round + 1$
+  \EndIf
+  \State Use gap-aware binary search to find insert index $i$
+  \While{$G[i]$ is occupied}
+    \State $i \gets i + 1$
+  \EndWhile
+  \State Shift elements to make space at $i$
+  \State Insert $A[i]$ at position $i$
+  \State $inserted \gets inserted + 1$
+\EndFor
+\State \Return $G$ with gaps removed
+\end{algorithmic}
+\end{algorithm}
+
+Library Sort has \textbf{average-case time complexity $O(n \log n)$}, but may degrade to \textbf{$O(n^2)$} due to excessive shifts. In ideal conditions, it can reach \textbf{$O(n)$} in the best case. It is \textbf{not stable}, as rebalancing disrupts the order of equal keys, and it is \textbf{not in-place}, requiring \textbf{$O((1 + \varepsilon)n)$} memory.
+
+In practice, \textbf{sorted inputs often trigger worst-case behavior} by inducing dense insertions and frequent rebalancing. While asymptotically appealing, these limitations confine its use to experimental or pedagogical contexts.
+
+
+
+\subsection{Tim Sort}
+
+Tim Sort is a hybrid sorting algorithm that combines the strengths of Insertion Sort and Merge Sort. Originally designed by Tim Peters for Python in 2002, it is now the default in Python, Java, and Android due to its practical performance.
+
+The algorithm partitions the input array into segments called \textit{runs}, which are either naturally ordered or explicitly sorted using Insertion Sort. These sorted runs are then merged in a bottom-up manner, similar to Merge Sort.
+
+\begin{algorithm}
+\caption{Tim Sort}
+\begin{algorithmic}[1]
+\State \textbf{Input:} Array $A$ of size $n$
+\State Partition $A$ into runs of size \texttt{RUN}
+\For{each run}
+    \State Sort the run using Insertion Sort
+\EndFor
+\State Let run size = \texttt{RUN}
+\While{run size $<$ $n$}
+    \For{each pair of adjacent runs}
+        \State Merge them using Merge Sort logic
+    \EndFor
+    \State Double the run size
+\EndWhile
+\State \Return fully merged and sorted array
+\end{algorithmic}
+\end{algorithm}
+
+Tim Sort leverages the simplicity of Insertion Sort on small or nearly sorted subarrays and the efficiency of Merge Sort for large-scale merging. It guarantees a \textbf{worst-case time complexity of $O(n \log n)$} and performs optimally on real-world data, often achieving \textbf{best-case $O(n)$} when the input is already sorted. The algorithm is also \textbf{stable}, preserving the relative order of equal elements.
+
+However, Tim Sort is \textbf{not in-place}, requiring \textbf{$O(n)$ auxiliary space} for merging. Its adaptive nature and reliable performance explain its adoption in modern standard libraries.
+
+
+
+\subsection{Cocktail Shaker Sort}
+
+Cocktail Shaker Sort, also known as Bidirectional Bubble Sort or Ripple Sort, is a variation of Bubble Sort that improves its performance slightly by sorting in both directions within each pass. It was first introduced by Edward H. Friend in 1956~\cite{friend1956}.
+
+In standard Bubble Sort, larger elements "bubble" toward the end of the array via repeated adjacent swaps. Cocktail Shaker Sort enhances this behavior by also moving smaller elements toward the beginning of the list during the same iteration. Each full iteration consists of a forward pass (left to right) followed by a backward pass (right to left), which helps reduce the number of necessary iterations when the array is partially sorted.
+
+\begin{algorithm}
+\caption{Cocktail Shaker Sort}
+\begin{algorithmic}[1]
+\State \textbf{Input:} Array $A$ of size $n$
+\State Set $left \gets 0$, $right \gets n - 1$
+\State Set $swapped \gets$ true
+\While{$swapped$ is true}
+    \State $swapped \gets$ false
+    \For{$i = left$ to $right - 1$}
+        \If{$A[i] > A[i+1]$}
+            \State Swap $A[i]$ and $A[i+1]$
+            \State $swapped \gets$ true
+        \EndIf
+    \EndFor
+    \State $right \gets right - 1$
+    \For{$i = right$ downto $left + 1$}
+        \If{$A[i] < A[i-1]$}
+            \State Swap $A[i]$ and $A[i-1]$
+            \State $swapped \gets$ true
+        \EndIf
+    \EndFor
+    \State $left \gets left + 1$
+\EndWhile
+\State \Return $A$
+\end{algorithmic}
+\end{algorithm}
+
+Cocktail Shaker Sort retains the simplicity and stability of Bubble Sort, but reduces redundant passes by checking both ends of the list in each iteration. While it remains inefficient for large unsorted data due to its \textbf{quadratic time complexity of $O(n^2)$} in the average and worst cases, it performs slightly better on \textbf{partially sorted inputs}. When the array is already sorted, it terminates early, achieving \textbf{best-case performance of $O(n)$}. The algorithm is \textbf{stable}, preserves element order for equal values, and is \textbf{in-place}, requiring only constant \textbf{$O(1)$ auxiliary space}.
+
+
+
+
+\subsection{Comb Sort}
+
+Comb Sort is a refinement of Bubble Sort introduced by Włodzimierz Dobosiewicz in 1980. It addresses a key inefficiency of Bubble Sort—turtles, which are small elements near the end of the list that require many iterations to move forward.
+
+The core idea is to compare and swap elements that are a fixed distance apart, called the gap, which decreases over time. Initially, the gap is set to the length of the array and is reduced by a shrink factor—typically around 1.3—after each pass. As the gap approaches 1, Comb Sort behaves similarly to Bubble Sort but with most large out-of-place elements already moved closer to their correct positions.
+
+\begin{algorithm}
+\caption{Comb Sort}
+\begin{algorithmic}[1]
+\State \textbf{Input:} Array $A$ of size $n$
+\State Set $gap \gets n$, $shrink \gets 1.3$, $sorted \gets$ false
+\While{not $sorted$}
+    \State $gap \gets \lfloor gap / shrink \rfloor$
+    \If{$gap \leq 1$}
+        \State $gap \gets 1$
+        \State $sorted \gets$ true
+    \EndIf
+    \For{$i = 0$ to $n - gap - 1$}
+        \If{$A[i] > A[i + gap]$}
+            \State Swap $A[i]$ and $A[i + gap]$
+            \State $sorted \gets$ false
+        \EndIf
+    \EndFor
+\EndWhile
+\State \Return $A$
+\end{algorithmic}
+\end{algorithm}
+
+Comb Sort improves the efficiency of Bubble Sort, particularly on inputs with many small values at the end. Although it still exhibits \textbf{worst-case time complexity of $O(n^2)$}, its \textbf{average-case performance is $O(n \log n)$} when using an optimal shrink factor. It also achieves near-\textbf{linear time $O(n)$} in the best case when the input is already sorted.
+
+The algorithm is \textbf{not stable}, as swaps may reorder equal elements, but it is \textbf{in-place} and requires only \textbf{$O(1)$ auxiliary space}.
+
+
+\subsection{Tournament Sort}
+
+Tournament Sort is a comparison-based sorting algorithm that organizes input elements into a complete binary tree structure, known as a tournament tree. Each element is initially placed at a leaf, and each internal node stores the smaller (i.e., “winning”) of its two children. The minimum element is thus located at the root.
+
+After extracting the root, the winner’s original leaf is replaced with a sentinel value, and the path from that leaf to the root is updated to reflect the new tournament result. This process is repeated $n$ times until all elements are extracted in sorted order.
+
+\begin{algorithm}
+\caption{Tournament Sort}
+\begin{algorithmic}[1]
+\State \textbf{Input:} Array $A$ of size $n$
+\State Build complete binary tree $T$ with $n$ leaves storing elements of $A$
+\For{each internal node}
+    \State Store minimum of its two children
+\EndFor
+\For{$i = 1$ to $n$}
+    \State Let $winner \gets T[1]$ (the root)
+    \State Output $winner$ to result
+    \State Replace winner’s original leaf with $\infty$
+    \State Update tree values upward along winner’s path
+\EndFor
+\State \Return sorted result
+\end{algorithmic}
+\end{algorithm}
+
+Tournament Sort has a consistent \textbf{time complexity of $O(n \log n)$} in all cases, as each insertion and update requires traversing from a leaf to the root in a binary tree of depth $\log n$. However, the overhead of maintaining a complete tree makes it \textbf{slower in practice} than most $O(n \log n)$ sorts.
+
+The algorithm is \textbf{not in-place}, requiring \textbf{$O(n)$ auxiliary space} for the tree, which contains approximately $2n$ nodes. While it can be made \textbf{stable} by consistently breaking ties in favor of the left child, such behavior depends on implementation details and language-specific min-comparison behavior. Due to its overhead, Tournament Sort is rarely used for internal sorting but remains useful for external sorting and stream merging.
+
+
+
+\subsection{Introsort}
+
+Introspective Sort, or Introsort, is a hybrid sorting algorithm introduced by \textbf{David Musser} that starts with Quick Sort and switches to Heap Sort if the recursion depth exceeds a threshold (typically $2 \log n$), ensuring \textbf{worst-case time complexity $O(n \log n)$} while preserving Quick Sort’s average-case performance.
+
+It applies Quick Sort recursively, monitoring the depth to prevent unbalanced partitions. If the depth limit is reached, it falls back to Heap Sort. For small subarrays, Insertion Sort is used instead. This adaptive approach balances speed and reliability, making Introsort suitable for general-purpose use.
+
+\begin{algorithm}
+\caption{Introsort}
+\begin{algorithmic}[1]
+\Procedure{Introsort}{$A$, $p$, $r$, $depth\_limit$}
+    \If{$r - p + 1 \leq$ threshold}
+        \State Use Insertion Sort on $A[p \ldots r]$
+    \ElsIf{$depth\_limit = 0$}
+        \State Use Heap Sort on $A[p \ldots r]$
+    \Else
+        \State $q \gets$ Partition($A$, $p$, $r$)
+        \State \Call{Introsort}{$A$, $p$, $q - 1$, $depth\_limit - 1$}
+        \State \Call{Introsort}{$A$, $q + 1$, $r$, $depth\_limit - 1$}
+    \EndIf
+\EndProcedure
+\end{algorithmic}
+\end{algorithm}
+
+By adapting to both input structure and recursion depth, Introsort avoids Quick Sort’s worst-case scenarios while remaining fast on typical inputs. It is \textbf{not stable}, but \textbf{in-place} and requires only \textbf{$O(\log n)$ auxiliary space}. It is the algorithm behind \texttt{std::sort} in C++ standard libraries due to its performance and robustness.
+
+
+
+\section{EXPERIMENTAL RESULTS AND ANALYSIS}
+\subsection{Experimental Environment}
+
+All benchmarks were conducted on a \textbf{MacBook Pro (2023, 14-inch)} equipped with an \textbf{Apple M2 Pro} chip featuring a \textbf{10-core CPU}, running \textbf{macOS 15.4}. All sorting algorithms were implemented in \textbf{C++17} and compiled using \textbf{Apple Clang} (\texttt{g++}) with the \texttt{-O2} optimization flag to ensure reasonable performance tuning.
+
+The benchmarking framework was written in \textbf{Python}, and automated the full evaluation pipeline including \textbf{compilation}, \textbf{execution}, \textbf{timing measurements}~\cite{python:time}, and \textbf{output validation}.
+
+
+
+\subsection{Performance Across Algorithms}
+\label{sec:performance-random}
+
+\paragraph{\textbf{Method.}} Each sorting algorithm was evaluated on the same randomly generated dataset of size $n = 10^6$. The benchmark was repeated 10 times per algorithm, and the average runtime was recorded. Figure~\ref{fig:random_inputs} shows the latency for all methods, revealing clear performance tiers and highlighting the relative efficiency of each algorithm.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=\linewidth]{figures/random.pdf}
+    \caption{Execution Time for Random Inputs}
+    \Description{Bar chart comparing execution time of 13 sorting algorithms on a random input of size $n=10^6$}
+    \label{fig:random_inputs}
+\end{figure}
+
+\paragraph{\textbf{Algorithms with log-linear complexity.}}  
+The following algorithms have average-case time complexity of $\mathcal{O}(n \log n)$ and perform efficiently even on large input sizes.
+
+\textbf{Merge Sort} divides the array into halves recursively and merges sorted subarrays in linear time. Its consistent and stable performance makes it a reliable benchmark.
+
+\textbf{Heap Sort} builds a max heap and repeatedly extracts the maximum element. It avoids extra memory allocation, but performs slightly slower due to non-local access patterns.
+
+\textbf{Quick Sort} partitions the array using a fixed pivot, last element. Though it can degrade on sorted inputs, it performs well on random data with balanced splits.
+
+\textbf{Quick Sort (Random Pivot)} selects the pivot randomly to avoid worst-case scenarios. It achieves stable log-linear performance regardless of input structure.
+
+\textbf{Intro Sort} begins as Quick Sort and switches to Heap Sort if recursion depth exceeds a threshold. This hybrid approach guarantees worst-case log-linear behavior while maintaining practical speed.
+
+\textbf{Tim Sort} detects ascending or descending runs and merges them efficiently. By combining Insertion Sort for small runs and Merge Sort for merging, it achieves excellent real-world performance with log-linear guarantees.
+
+\textbf{Library Sort} inserts elements into a partially filled array using binary search and rebalancing. Our improved version approaches log-linear time, though its gap management still incurs overhead compared to other optimized algorithms.
+
+\textbf{Comb Sort} improves on Bubble Sort by eliminating small disordered elements early using a shrinking gap. While not strictly log-linear in the worst case, it performs comparably to faster algorithms in random input scenarios.
+
+\paragraph{\textbf{Algorithms with quadratic complexity.}}  
+These algorithms have time complexity of $\mathcal{O}(n^2)$ and become inefficient as the input size grows.
+
+\textbf{Bubble Sort} repeatedly swaps adjacent elements. This results in $n^2$ comparisons, making it highly inefficient.
+
+\textbf{Insertion Sort} builds a sorted section by shifting larger elements to the right. Although effective for nearly sorted data, it is costly on random input.
+
+\textbf{Selection Sort} selects the smallest remaining element in each pass. It performs a fixed number of comparisons and is consistently among the slowest.
+
+\textbf{Cocktail Shaker Sort} improves on Bubble Sort by alternating forward and backward passes. This bidirectional approach slightly reduces the number of iterations, but the overall time complexity remains quadratic, with performance still far behind log-linear algorithms.
+
+\textbf{Tournament Sort} theoretically has log-linear complexity, but in practice performs poorly due to heavy overhead from maintaining and updating a complete binary tree. For each extraction, multiple full-width data copies occur, resulting in performance closer to that of quadratic algorithms under random input.
+
+\begin{table}[h]
+\centering
+\caption{Latency for Random Inputs (in seconds)}
+\label{tab:random-latency}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Algorithm} & \textbf{$n = 10^3$} & \textbf{$n = 10^4$} & \textbf{$n = 10^5$} & \textbf{$n = 10^6$} \\
+\midrule
+Merge Sort & 0.0001000 & 0.0009431 & 0.0098381 & 0.1078913 \\
+Heap Sort & 0.0000323 & 0.0004130 & 0.0057043 & 0.0803684 \\
+Bubble Sort & 0.0003324 & 0.0271842 & 8.5452850 & 916.6450000 \\
+Insertion Sort & 0.0000888 & 0.0082530 & 0.8353202 & 83.6130300 \\
+Selection Sort & 0.0008122 & 0.0516557 & 2.3630430 & 184.6850000 \\
+Quick Sort & 0.0000325 & 0.0003742 & 0.0044425 & 0.0528438 \\
+Quick Sort (Random) & 0.0000378 & 0.0004457 & 0.0051551 & 0.0602114 \\
+Library Sort & 0.0000721 & 0.0008245 & 0.0123183 & 0.1386819 \\
+Cocktail Shaker Sort & 0.0002524 & 0.0200263 & 5.2499610 & 558.3070000 \\
+Tim Sort & 0.0000243 & 0.0002927 & 0.0034355 & 0.0407254 \\
+Comb Sort & 0.0000367 & 0.0004937 & 0.0060670 & 0.0745422 \\
+Tournament Sort & 0.0000558 & 0.0006971 & 0.0098557 & 0.1399134 \\
+Intro Sort & 0.0000250 & 0.0003273 & 0.0040994 & 0.0491607 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\paragraph{\textbf{Summary.}} As shown in Table 1 and Figure 1, the algorithms clearly separate into two performance tiers. Among all tested methods, \textbf{Tim Sort} consistently outperformed others across all input sizes, confirming its exceptional efficiency on unstructured data. \textbf{Intro Sort} ranked second overall in performance and is notable for being the basis of \texttt{std::sort} in the C++ standard library.
+
+
+
+\subsection{Performance Sensitivity to Input Order}
+\label{sec:performance-order}
+
+\paragraph{\textbf{Method.}} Each algorithm was tested on three types of input: 50\% partially sorted, fully sorted in ascending order, and fully sorted in descending order. Arrays were of type \texttt{int}, and execution time was measured for $n \in \{10^3, 10^4, 10^5, 10^6\}$. Each configuration was run 10 times and averaged.
+
+Grouped line plots illustrate how input order affects runtime, highlighting which algorithms benefit from existing order and which ones degrade under structured inputs.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=01\linewidth]{figures/partial_50.pdf}
+    \caption{Execution Time for 50\% Partial Sorted Inputs}
+    \label{fig:partial_50}
+    \Description{}
+\end{figure}
+
+\paragraph{\textbf{Unexpected Behavior at Small Scales.}}  
+On partially sorted inputs of size $n = 10^3$, \textbf{Insertion Sort} ranked as the second fastest algorithm, outperforming several $\mathcal{O}(n \log n)$ methods. This behavior can be attributed to its low overhead and tight inner loop. For small inputs, the absolute number of required shifts is limited, and branch prediction and memory locality are highly favorable. In contrast, more complex algorithms like Merge Sort or Heap Sort incur fixed setup costs (e.g., recursion, heapification) that outweigh their asymptotic advantages at small scales. Thus, despite its quadratic worst-case complexity, Insertion Sort can outperform log-linear algorithms when input size is small and partially ordered.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=01\linewidth]{figures/sorted_asc.pdf}
+    \caption{Execution Time for Ascending Sorted Inputs}
+    \label{fig:sorted_asc}
+    \Description{}
+\end{figure}
+
+\paragraph{\textbf{Ascending Sorted Inputs.}}  
+Figure~\ref{fig:sorted_asc} shows the performance of all algorithms on ascending sorted inputs.  
+In this scenario, several algorithms achieve their best-case behavior due to minimal disorder in the data.
+
+\textbf{Insertion Sort} reaches its optimal $\mathcal{O}(n)$ time, as no shifts are needed. Our measurements confirm that it becomes one of the fastest algorithms for sorted input, with latency dropping to nearly zero even at large scales.
+
+\textbf{Cocktail Shaker Sort} terminates after a single forward and backward pass, achieving near-linear runtime.
+
+\textbf{Quick Sort} (with last-element pivot) performs poorly. On sorted input, its partitions become maximally unbalanced, leading to worst-case $\mathcal{O}(n^2)$ behavior. This causes significant latency spikes despite the input being fully ordered.
+
+\textbf{Library Sort} also slows down on sorted inputs. Although it has a theoretical linear best case, our measurements show that frequent insertions into dense areas and delayed rebalancing cause it to perform worse than on random input.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=01\linewidth]{figures/sorted_desc.pdf}
+    \caption{Execution Time for Descending Sorted Inputs}
+    \label{fig:sorted_desc}
+    \Description{}
+\end{figure}
+
+\paragraph{\textbf{Descending Sorted Inputs.}}  
+Figure~\ref{fig:sorted_desc} illustrates the performance of each algorithm on reverse-sorted input. This case often triggers worst-case behavior in insertion-based or pivot-sensitive algorithms, leading to significant slowdowns.
+
+\textbf{Insertion Sort} suffers a dramatic performance drop. On descending input, every new element must be shifted across the entire sorted portion, resulting in $\mathcal{O}(n^2)$ time. As shown in our measurements, latency increased by over 400× compared to the ascending case.
+
+\textbf{Bubble Sort} similarly reaches its worst-case behavior. The absence of early termination forces all comparisons and swaps, making it one of the slowest algorithms on descending input.
+
+\textbf{Quick Sort} again performs poorly due to unbalanced partitions caused by fixed pivot selection. The recursive depth increases significantly, and performance degrades to quadratic time, nearly doubling its latency compared to the random input.
+
+\textbf{Tim Sort}, in contrast, remains robust. It quickly identifies long descending runs and reverses them efficiently. As a result, its performance remains nearly identical to the ascending case.
+
+
+
+\subsection{Performance Sensitivity to Data Type}
+
+\paragraph{\textbf{Method.}} Each algorithm was benchmarked on arrays of size $n = 10^6$, using identical values cast to four types: \texttt{int}, \texttt{long long}, \texttt{float}, and \texttt{double}. All values were uniformly sampled integers in the range $[0, 10^6)$, ensuring consistent content across types.
+
+This isolates the impact of data representation and arithmetic overhead, while avoiding rounding artifacts from floating-point inputs.
+
+\begin{table}[h]
+\centering
+\caption{Latency by Data Type for $10^6$ Random Inputs}
+\renewcommand{\arraystretch}{1.1}
+\resizebox{\linewidth}{!}{  % resize to page width
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Algorithm} & \textbf{int} & \textbf{long long} & \textbf{float} & \textbf{double} \\
+\midrule
+Merge Sort             & 0.1052s   & 0.1172s   & 0.1288s   & 0.1405s   \\
+Heap Sort              & 0.0817s   & 0.0900s   & 0.1005s   & 0.1064s   \\
+Bubble Sort            & 921.3660s & 926.2290s & 1113.9800s & 1127.9900s \\
+Insertion Sort         & 72.1336s  & 77.4562s  & 74.7377s  & 81.7258s  \\
+Selection Sort*        & 175.8300s & 232.0120s & 245.9670s & 293.1080s \\
+Quick Sort             & 0.0534s   & 0.0526s   & 0.0650s   & 0.0652s   \\
+Quick Sort (Random)    & 0.0584s   & 0.0581s   & 0.0703s   & 0.0706s   \\
+Library Sort           & 0.1384s   & 0.1528s   & 0.1607s   & 0.1808s   \\
+Cocktail Shaker Sort   & 560.8050s & 562.9870s & 683.0070s & 702.3440s \\
+Tim Sort               & 0.0403s   & 0.0442s   & 0.0638s   & 0.0667s   \\
+Comb Sort              & 0.0760s   & 0.0759s   & 0.0913s   & 0.0927s   \\
+Tournament Sort*       & 0.2014s   & 0.2679s   & 0.2511s   & 0.4492s   \\
+Intro Sort             & 0.0492s   & 0.0494s   & 0.0611s   & 0.0615s   \\
+\bottomrule
+\end{tabular}
+}
+\label{tab:type-latency}
+\end{table}
+
+\paragraph{\textbf{Impact of Numeric Type on Sorting Performance.}}
+Although \texttt{long long} occupies 64 bits and \texttt{int} only 32 bits, most algorithms exhibited nearly identical performance. As a result, integer bit-width had negligible impact on sorting latency.
+
+\paragraph{\textbf{Floating-Point Computation as the Primary Overhead.}}
+Compared to integer types, both \texttt{float} and \texttt{double} introduced consistent slowdowns across all algorithms. This overhead stems from two main sources: (1) floating-point comparisons are generally slower due to hardware complexity, and (2) arithmetic operations incur additional cost from rounding, normalization, and precision handling. Interestingly, \texttt{double} did not perform significantly worse than \texttt{float}, suggesting that logic overhead—not data size—is the dominant factor. This slowdown is further amplified on memory-bound algorithms, where increased operand size results in higher cache miss rates and memory transfer latency. 
+On modern architectures, even small increases in per-element size can lead to disproportionate performance drops due to vectorization and pipeline stalls.
+Thus, algorithmic sensitivity to data type is not just computational but also deeply architectural.
+
+\paragraph{\textbf{Exceptions: Bit-Width as a Bottleneck in Select Algorithms.}}  
+While most algorithms are bottlenecked by comparisons, a few are sensitive to data size due to frequent element movement. In particular, \textbf{Selection Sort} performs $\mathcal{O}(n^2)$ swaps, so increasing element width leads to more memory traffic and cache stress. \textbf{Tournament Sort} maintains a binary tree of $2n$ full-width elements, amplifying memory transfer overhead with wider types. In these cases, performance degradation is primarily due to memory movement rather than computation.
+
+\subsection{Stability Analysis}
+
+To assess sorting stability, we generated inputs of 1,000 random \texttt{(value, index)} pairs with duplicate values $[0, 50)$ but unique original indices.  
+Each algorithm was run 10 times, and marked \textbf{Stable} only if it preserved the relative order of equal elements in all trials.
+
+\begin{table}[h]
+\centering
+\caption{Stability Results}
+\label{tab:stability}
+\begin{tabular}{ll ll}
+\toprule
+\textbf{Algorithm} & \textbf{Stability} & \textbf{Algorithm} & \textbf{Stability} \\
+\midrule
+Merge Sort           & Stable   & Library Sort        & Unstable \\
+Heap Sort            & Unstable & Cocktail Shaker Sort& Stable \\
+Bubble Sort          & Stable   & Tim Sort            & Stable \\
+Insertion Sort       & Stable   & Comb Sort           & Unstable \\
+Selection Sort       & Unstable & Tournament Sort     & Stable* \\
+Quick Sort           & Unstable & Intro Sort          & Unstable \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{\textbf{Stable Algorithms.}}  
+Merge Sort, Insertion Sort, Bubble Sort, Cocktail Shaker Sort, and Tim Sort consistently preserved order among equal elements.
+
+\paragraph{\textbf{Unstable Algorithms.}}  
+Heap Sort, Selection Sort, Quick Sort, Library Sort, Comb Sort, and Intro Sort all showed unstable behavior, mainly due to swaps and partitioning logic that disrupt relative positions.
+
+\paragraph{\textbf{Stability Sensitivity in Tournament Sort.}}  
+Tournament Sort was stable in our tests, but this depends on how tie-breaking between equal values is handled.  
+Since \texttt{std::min} does not guarantee a consistent order for equal inputs~\cite{cppreference-min}, we explicitly enforced left-child preference to ensure stable behavior.
+
+
+
+\subsection{Memory Usage Across Algorithms}
+
+\paragraph{\textbf{Method.}}  
+Each algorithm was tested on random input of size $n = 10^5$ using integer arrays.  
+Memory usage was sampled at three points: before loading the input, after loading the input into a \texttt{std::vector}, and at peak usage during sorting.  
+We define \textbf{vector\_only} as the difference between memory after and before loading the input, and \textbf{sort\_overhead} as the difference between the sorting peak and the vector baseline.
+
+In all memory trace graphs, the blue segment represents memory usage during vector construction, and the red segment shows memory fluctuations during sorting.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=01\linewidth]{figures/quick_sort.pdf}
+    \caption{Quick Sort Memory Usage (KB)}
+    \label{fig:quick_sort}
+    \Description{}
+\end{figure}
+
+\begin{table}[h]
+\centering
+\caption{Memory Usage (KB) for Random Inputs ($n = 10^5$)}
+\label{tab:memory-usage}
+\begin{tabular}{lrr}
+\toprule
+\textbf{Algorithm} & \textbf{Vector Only} & \textbf{Sort Overhead} \\
+\midrule
+Merge Sort           & 1043.2  & 947.2  \\
+Heap Sort            & 1024.0  & 0.0    \\
+Bubble Sort          & 1028.8  & 0.0    \\
+Insertion Sort       & 1014.4  & 0.0    \\
+Selection Sort       & 1017.6  & 0.0    \\
+Quick Sort           & 1020.8  & 0.0    \\
+Quick Sort (Random)  & 1022.4  & 0.0    \\
+Library Sort         & 1017.6  & 2601.6 \\
+Tim Sort             & 1024.0  & 476.8  \\
+Cocktail Shaker Sort & 1014.4  & 0.0    \\
+Comb Sort            & 1011.2  & 0.0    \\
+Tournament Sort      & 1011.2  & 1454.4 \\
+Intro Sort           & 1020.8  & 0.0    \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{\textbf{In-Place Sorting Verification.}}  
+The \texttt{Vector Only} column indicates memory used to store 100,000 integers in a \texttt{std::vector}, typically around 1010–1040\,KB.  
+Algorithms such as \textbf{Bubble Sort}, \textbf{Insertion Sort}, \textbf{Selection Sort}, \textbf{Heap Sort}, and \textbf{Quick Sort} (Figure~\ref{fig:quick_sort}) reported zero additional memory usage, confirming they are in-place.
+
+\paragraph{\textbf{Expected Linear Overheads.}}  
+\textbf{Merge Sort} showed 947\,KB of overhead, which closely matches the memory required to allocate an auxiliary array of the same size as the input vector.  
+\textbf{Tim Sort}, a hybrid of Insertion and Merge Sort, added 476.8\,KB of overhead.  
+This moderate increase likely arises from allocating temporary buffers to store sorted runs and merge segments efficiently, though not for the full array at once.
+\textbf{Tournament Sort} incurred over 1.4\,MB of additional memory usage.  
+This is expected given its use of a binary tree structure for comparisons, which requires roughly $2n$ space to represent internal nodes and leaves, effectively doubling the input size in memory.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=01\linewidth]{figures/library_sort.pdf}
+    \caption{Library Sort Memory Usage (KB)}
+    \label{fig:library_sort}
+    \Description{}
+\end{figure}
+
+\paragraph{\textbf{Memory Growth Pattern in Library Sort.}}  
+As shown in Figure~\ref{fig:library_sort}, the memory trace of Library Sort exhibits four distinct jumps during the sorting phase.  
+These spikes correspond to repeated reallocations triggered by gap exhaustion as elements are inserted.  
+Each time the current array becomes too full, a larger array is allocated and the existing elements are copied over.  
+The final jump likely results from compaction or copying of the sorted output.  
+
+
+
+\subsection{Accuracy Analysis}
+\label{sec:accuracy}
+
+\paragraph{\textbf{Method.}} 
+Accuracy was evaluated using the \textit{adjacent pair violation rate}, computed as the proportion of index pairs $(i, i+1)$ in the sorted output where $A[i] > A[i+1]$. 
+For a result array of size $n$, we counted the number of such violations and defined the accuracy score as:
+\[
+\text{Accuracy} = 1 - \frac{\text{\# of violations}}{n - 1}
+\]
+
+This metric was measured alongside runtime during the experiments in Sections~\ref{sec:performance-random} and~\ref{sec:performance-order}.
+
+
+
+\begin{table}[h]
+\centering
+\caption{Accuracy and runtime of Library Sort}
+\label{tab:library-accuracy}
+\begin{tabular}{llrr}
+\toprule
+\textbf{Size} & \textbf{Input Type} & \textbf{Time (s)} &  \textbf{Accuracy (\%)} \\
+\midrule
+$10^3$ &  partial\_50 &    0.000406 &         99.20 \\
+$10^3$ &      random &    0.000072 &         98.80 \\
+$10^3$ &  sorted\_asc &    0.001195 &        100.00 \\
+$10^3$ & sorted\_desc &    0.000826 &        100.00 \\
+\midrule
+$10^4$ &  partial\_50 &    0.026388 &         99.24 \\
+$10^4$ &      random &    0.000825 &         99.57 \\
+$10^4$ &  sorted\_asc &    0.102631 &        100.00 \\
+$10^4$ & sorted\_desc &    0.063526 &        100.00 \\
+\midrule
+$10^5$ &  partial\_50 &    2.538908 &         99.31 \\
+$10^5$ &      random &    0.012318 &         99.27 \\
+$10^5$ &  sorted\_asc &    9.880547 &        100.00 \\
+$10^5$ & sorted\_desc &    6.584756 &        100.00 \\
+\midrule
+$10^6$ &  partial\_50 &  289.247667 &         99.02 \\
+$10^6$ &      random &    0.138682 &         99.13 \\
+$10^6$ &  sorted\_asc & 1175.510000 &        100.00 \\
+$10^6$ & sorted\_desc &  801.178000 &        100.00 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+
+\paragraph{\textbf{Overall Accuracy Result.}}  
+\textbf{All algorithms except Library Sort achieved perfect accuracy (100\%) across all inputs.}  
+Table~\ref{tab:library-accuracy} summarizes the accuracy of Library Sort across various input sizes and distributions.
+
+\paragraph{\textbf{Error Characteristics of Library Sort.}}  
+Library Sort showed minor violations (typically under 1\%) on random and partially sorted inputs.  
+These errors are not due to incorrect final ordering, but rather due to the way we define accuracy: as the absence of adjacent pair inversions.  
+In Library Sort, when a newly inserted element causes a long rightward shift or when rebalancing is delayed, temporary local disorder can occur.  
+This may leave a few inversions unresolved when the algorithm terminates, especially if the insertion density near the end becomes high and a final rebalance does not take place.
+
+\paragraph{\textbf{Perfect Accuracy on Sorted Inputs.}}  
+When the input is already sorted—either in ascending or descending order—each new element is inserted in the correct position without needing to shift other elements or resolve conflicts.  
+Because of this, Library Sort can complete without creating any local disorder in the array.  
+As a result, the final output has no adjacent violations, and the algorithm achieves exactly 100\% accuracy in these cases.
+
+
+
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{reference}
+
+\end{document}

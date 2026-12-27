@@ -1,0 +1,125 @@
+{
+  "benchmark": "Defects4J Commons CSV",
+  "artifact_version": "v3.0.1",
+  "artifact_revision": "6d54320e0db5a357f9ab38a8e4d2e5aead7e1c09",
+  "artifact_url": "https://github.com/rjust/defects4j.git",
+  "source_url": "https://github.com/apache/commons-csv.git",
+  "cases": [
+    {
+      "id": "Csv-1",
+      "buggy_commit": "0833f45bffd40f44ba6f294d84e9bac8a9ba0a37",
+      "fixed_commit": "de1838ea067f3fbc4c7c21b9eeae077c739ecb73",
+      "trigger_tests": "benchmark/Csv/trigger_tests/1",
+      "issue": "https://issues.apache.org/jira/browse/CSV-75"
+    },
+    {
+      "id": "Csv-2",
+      "buggy_commit": "5744ee8a1698687fe4acc0c269cbbbb1e234b06d",
+      "fixed_commit": "a0d975933d6fe9eb5f359088de43508c1d3109bf",
+      "trigger_tests": "benchmark/Csv/trigger_tests/2",
+      "issue": "https://issues.apache.org/jira/browse/CSV-96"
+    },
+    {
+      "id": "Csv-3",
+      "buggy_commit": "e31980892ce9873047db98ab8ef1b3259607b988",
+      "fixed_commit": "2c6120826245f89fedf2f936ab4a0c3edd8717f3",
+      "trigger_tests": "benchmark/Csv/trigger_tests/3",
+      "issue": "https://issues.apache.org/jira/browse/CSV-58"
+    },
+    {
+      "id": "Csv-4",
+      "buggy_commit": "2b5f84ede12cfadd7946ffb07a56709b8322a02f",
+      "fixed_commit": "22601f647f2ce9a05fa4ce20ea356492c670940c",
+      "trigger_tests": "benchmark/Csv/trigger_tests/4",
+      "issue": "https://issues.apache.org/jira/browse/CSV-100"
+    },
+    {
+      "id": "Csv-5",
+      "buggy_commit": "bf8f23c3104a137cb42e13bd69b10321cdf92135",
+      "fixed_commit": "73cc5246cf789db8f459e2f539831b6e91bedd26",
+      "trigger_tests": "benchmark/Csv/trigger_tests/5",
+      "issue": "https://issues.apache.org/jira/browse/CSV-106"
+    },
+    {
+      "id": "Csv-6",
+      "buggy_commit": "a84668e0eafc96b88fe133cf4225a586986a5255",
+      "fixed_commit": "9f03b06a1ec8cb2cb64aec6068d2a6c1f663fbc9",
+      "trigger_tests": "benchmark/Csv/trigger_tests/6",
+      "issue": "https://issues.apache.org/jira/browse/CSV-111"
+    },
+    {
+      "id": "Csv-7",
+      "buggy_commit": "c84328e64a226304d277be6164b85351502edd94",
+      "fixed_commit": "ce4e72701b1ad4caabc3bd668bd058fff082f2b6",
+      "trigger_tests": "benchmark/Csv/trigger_tests/7",
+      "issue": "https://issues.apache.org/jira/browse/CSV-112"
+    },
+    {
+      "id": "Csv-8",
+      "buggy_commit": "692a1e362dfab949006d3419d1addbfe12552c73",
+      "fixed_commit": "35d101c2adecd51730f88e43941d85d16034886f",
+      "trigger_tests": "benchmark/Csv/trigger_tests/8",
+      "issue": "https://issues.apache.org/jira/browse/CSV-114"
+    },
+    {
+      "id": "Csv-9",
+      "buggy_commit": "0331565fbaf33fab24bfd588948e653475e795d9",
+      "fixed_commit": "2480dffa6d8343b189c6fb57b88b325c45f0b83f",
+      "trigger_tests": "benchmark/Csv/trigger_tests/9",
+      "issue": "https://issues.apache.org/jira/browse/CSV-118"
+    },
+    {
+      "id": "Csv-10",
+      "buggy_commit": "65f110ec14b9e7f202bb1a696c4c58560cfca48c",
+      "fixed_commit": "1282503fb97d621b4225bd031757adbfada66181",
+      "trigger_tests": "benchmark/Csv/trigger_tests/10",
+      "issue": "https://issues.apache.org/jira/browse/CSV-120"
+    },
+    {
+      "id": "Csv-11",
+      "buggy_commit": "d3afa156e4ddf8ec76847504988e7979146d9fd6",
+      "fixed_commit": "b67524da7fd146634c7112b23e95d1d45c398b82",
+      "trigger_tests": "benchmark/Csv/trigger_tests/11",
+      "issue": "https://issues.apache.org/jira/browse/CSV-122"
+    },
+    {
+      "id": "Csv-12",
+      "buggy_commit": "bc504117fceb2c254eea5158a62de54c80a5d81d",
+      "fixed_commit": "c81ad0328eefb438cc875b9c9f081be93f9fdcc2",
+      "trigger_tests": "benchmark/Csv/trigger_tests/12",
+      "issue": "https://issues.apache.org/jira/browse/CSV-128"
+    },
+    {
+      "id": "Csv-13",
+      "buggy_commit": "913e4a8b97fc4ef6a860cd94a996442ec86cc3a9",
+      "fixed_commit": "f8b80e83417c3c7eeed1282118f64fa0e85c4787",
+      "trigger_tests": "benchmark/Csv/trigger_tests/13",
+      "issue": "https://issues.apache.org/jira/browse/CSV-168"
+    },
+    {
+      "id": "Csv-14",
+      "buggy_commit": "1023690dc284afaf380b0cf3eb74c411e0663465",
+      "fixed_commit": "190390bf5dd83d6137ca3045902fcecbeafa3227",
+      "trigger_tests": "benchmark/Csv/trigger_tests/14",
+      "issue": "https://issues.apache.org/jira/browse/CSV-171"
+    },
+    {
+      "id": "Csv-15",
+      "buggy_commit": "e76c4d809cf2b39a9d7fe831b63e60891fe47f55",
+      "fixed_commit": "8b3de71fd99d0fa07cb6a3a35b583bbb170aab66",
+      "trigger_tests": "benchmark/Csv/trigger_tests/15",
+      "issue": "https://issues.apache.org/jira/browse/CSV-219"
+    },
+    {
+      "id": "Csv-16",
+      "buggy_commit": "33f662b219b439af5134de4553a1bb9485136999",
+      "fixed_commit": "f368f64fa7f9acdcc01084f676e8b9c2b86f946e",
+      "trigger_tests": "benchmark/Csv/trigger_tests/16",
+      "issue": "https://issues.apache.org/jira/browse/CSV-224"
+    }
+  ],
+  "source_archive": {
+    "path": "source.git.tar.gz",
+    "sha256": "e6a7ecc8e535b925d1c3d479cbfc81a0c10b9ea3d28c8325e863831ca1610ac2"
+  }
+}

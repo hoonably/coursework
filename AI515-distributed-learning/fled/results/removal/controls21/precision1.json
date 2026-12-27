@@ -1,0 +1,1160 @@
+{
+ "model": "0.6B",
+ "dtype": "torch.float32",
+ "torch": "2.11.0+cu130",
+ "tf32": false,
+ "rows": [
+  {
+   "site": 0,
+   "request": 64,
+   "n": 26,
+   "ids": 0,
+   "features": 26,
+   "l1": 2.9383264520238324e-05,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 65,
+   "n": 26,
+   "ids": 0,
+   "features": 26,
+   "l1": 2.905006360305425e-05,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 66,
+   "n": 34,
+   "ids": 0,
+   "features": 34,
+   "l1": 2.7274403402120465e-05,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 67,
+   "n": 37,
+   "ids": 0,
+   "features": 37,
+   "l1": 4.7328768245346535e-05,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 68,
+   "n": 34,
+   "ids": 0,
+   "features": 34,
+   "l1": 3.133868212271421e-05,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 69,
+   "n": 17,
+   "ids": 0,
+   "features": 17,
+   "l1": 2.5178267786200297e-05,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 70,
+   "n": 30,
+   "ids": 0,
+   "features": 30,
+   "l1": 2.0697964224830827e-05,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 71,
+   "n": 11,
+   "ids": 0,
+   "features": 11,
+   "l1": 3.5552797437957917e-06,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 72,
+   "n": 38,
+   "ids": 0,
+   "features": 38,
+   "l1": 1.9617786570033602e-05,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 73,
+   "n": 28,
+   "ids": 0,
+   "features": 28,
+   "l1": 2.2437009488526222e-05,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 74,
+   "n": 19,
+   "ids": 0,
+   "features": 19,
+   "l1": 1.3668871886974768e-05,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 75,
+   "n": 40,
+   "ids": 0,
+   "features": 40,
+   "l1": 3.437810358285923e-05,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 76,
+   "n": 34,
+   "ids": 0,
+   "features": 34,
+   "l1": 4.619735756993721e-05,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 77,
+   "n": 30,
+   "ids": 0,
+   "features": 30,
+   "l1": 4.179274389767935e-05,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 78,
+   "n": 19,
+   "ids": 0,
+   "features": 19,
+   "l1": 2.5301907314851283e-05,
+   "argmax": 0
+  },
+  {
+   "site": 0,
+   "request": 79,
+   "n": 26,
+   "ids": 0,
+   "features": 26,
+   "l1": 2.7591405379536465e-05,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 64,
+   "n": 14,
+   "ids": 0,
+   "features": 14,
+   "l1": 1.3627079387033987e-05,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 65,
+   "n": 18,
+   "ids": 0,
+   "features": 18,
+   "l1": 1.0722943318293572e-05,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 66,
+   "n": 21,
+   "ids": 0,
+   "features": 21,
+   "l1": 1.2846700930270936e-05,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 67,
+   "n": 61,
+   "ids": 0,
+   "features": 61,
+   "l1": 6.0712558919450345e-05,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 68,
+   "n": 21,
+   "ids": 0,
+   "features": 21,
+   "l1": 1.1291671455952933e-05,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 69,
+   "n": 47,
+   "ids": 0,
+   "features": 47,
+   "l1": 5.1661168650047804e-05,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 70,
+   "n": 28,
+   "ids": 0,
+   "features": 28,
+   "l1": 3.0024654441500462e-05,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 71,
+   "n": 32,
+   "ids": 0,
+   "features": 32,
+   "l1": 2.82426831864868e-05,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 72,
+   "n": 18,
+   "ids": 0,
+   "features": 18,
+   "l1": 8.317232516590983e-06,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 73,
+   "n": 20,
+   "ids": 0,
+   "features": 20,
+   "l1": 1.4715234748803653e-05,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 74,
+   "n": 22,
+   "ids": 0,
+   "features": 22,
+   "l1": 3.215869742567865e-05,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 75,
+   "n": 38,
+   "ids": 0,
+   "features": 38,
+   "l1": 4.5843087221862147e-05,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 76,
+   "n": 32,
+   "ids": 0,
+   "features": 32,
+   "l1": 3.6211766076127945e-05,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 77,
+   "n": 35,
+   "ids": 0,
+   "features": 35,
+   "l1": 3.6070815425461236e-05,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 78,
+   "n": 21,
+   "ids": 0,
+   "features": 21,
+   "l1": 2.268548178955835e-05,
+   "argmax": 0
+  },
+  {
+   "site": 1,
+   "request": 79,
+   "n": 26,
+   "ids": 0,
+   "features": 26,
+   "l1": 2.5134683415545892e-05,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 64,
+   "n": 23,
+   "ids": 0,
+   "features": 23,
+   "l1": 2.811209053298182e-05,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 65,
+   "n": 27,
+   "ids": 0,
+   "features": 27,
+   "l1": 2.151041112890518e-05,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 66,
+   "n": 36,
+   "ids": 0,
+   "features": 36,
+   "l1": 3.072291961508741e-05,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 67,
+   "n": 14,
+   "ids": 0,
+   "features": 14,
+   "l1": 3.522186805780629e-06,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 68,
+   "n": 26,
+   "ids": 0,
+   "features": 26,
+   "l1": 4.039778388764963e-05,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 69,
+   "n": 19,
+   "ids": 0,
+   "features": 19,
+   "l1": 2.5018972730082785e-05,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 70,
+   "n": 14,
+   "ids": 0,
+   "features": 14,
+   "l1": 8.051196983185332e-06,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 71,
+   "n": 14,
+   "ids": 0,
+   "features": 14,
+   "l1": 8.844829737378154e-06,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 72,
+   "n": 35,
+   "ids": 0,
+   "features": 35,
+   "l1": 3.0060730686770286e-05,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 73,
+   "n": 32,
+   "ids": 0,
+   "features": 32,
+   "l1": 4.746892212972472e-05,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 74,
+   "n": 15,
+   "ids": 0,
+   "features": 15,
+   "l1": 4.243378103043872e-06,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 75,
+   "n": 22,
+   "ids": 0,
+   "features": 22,
+   "l1": 2.2296534321537666e-05,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 76,
+   "n": 42,
+   "ids": 0,
+   "features": 42,
+   "l1": 5.09188146323863e-05,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 77,
+   "n": 30,
+   "ids": 0,
+   "features": 30,
+   "l1": 2.4373930938679065e-05,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 78,
+   "n": 27,
+   "ids": 0,
+   "features": 27,
+   "l1": 3.1677522131368925e-05,
+   "argmax": 0
+  },
+  {
+   "site": 2,
+   "request": 79,
+   "n": 29,
+   "ids": 0,
+   "features": 29,
+   "l1": 3.137997804842982e-05,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 64,
+   "n": 33,
+   "ids": 0,
+   "features": 33,
+   "l1": 2.9364636365566662e-05,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 65,
+   "n": 26,
+   "ids": 0,
+   "features": 26,
+   "l1": 1.9832797385152325e-05,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 66,
+   "n": 14,
+   "ids": 0,
+   "features": 14,
+   "l1": 1.418287385733233e-05,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 67,
+   "n": 26,
+   "ids": 0,
+   "features": 26,
+   "l1": 2.743179301206596e-05,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 68,
+   "n": 37,
+   "ids": 0,
+   "features": 37,
+   "l1": 2.861670713042068e-05,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 69,
+   "n": 23,
+   "ids": 0,
+   "features": 23,
+   "l1": 3.0059514519545663e-05,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 70,
+   "n": 34,
+   "ids": 0,
+   "features": 34,
+   "l1": 4.623973572986936e-05,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 71,
+   "n": 25,
+   "ids": 0,
+   "features": 25,
+   "l1": 2.2403443195212262e-05,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 72,
+   "n": 20,
+   "ids": 0,
+   "features": 20,
+   "l1": 1.2128614150269924e-05,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 73,
+   "n": 39,
+   "ids": 0,
+   "features": 39,
+   "l1": 4.1548585713129794e-05,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 74,
+   "n": 18,
+   "ids": 0,
+   "features": 18,
+   "l1": 1.4680785381236606e-05,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 75,
+   "n": 26,
+   "ids": 0,
+   "features": 26,
+   "l1": 2.078300755667001e-05,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 76,
+   "n": 14,
+   "ids": 0,
+   "features": 14,
+   "l1": 4.4898727458253046e-06,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 77,
+   "n": 20,
+   "ids": 0,
+   "features": 20,
+   "l1": 1.968417355268588e-05,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 78,
+   "n": 26,
+   "ids": 0,
+   "features": 26,
+   "l1": 3.334655758102315e-05,
+   "argmax": 0
+  },
+  {
+   "site": 3,
+   "request": 79,
+   "n": 23,
+   "ids": 0,
+   "features": 23,
+   "l1": 1.8950096020598902e-05,
+   "argmax": 0
+  },
+  {
+   "site": 4,
+   "request": 64,
+   "n": 39,
+   "ids": 0,
+   "features": 39,
+   "l1": 6.127535592487104e-05,
+   "argmax": 0
+  },
+  {
+   "site": 4,
+   "request": 65,
+   "n": 32,
+   "ids": 0,
+   "features": 32,
+   "l1": 2.469064410918599e-05,
+   "argmax": 0
+  },
+  {
+   "site": 4,
+   "request": 66,
+   "n": 34,
+   "ids": 0,
+   "features": 34,
+   "l1": 3.7245276523114614e-05,
+   "argmax": 0
+  },
+  {
+   "site": 4,
+   "request": 67,
+   "n": 31,
+   "ids": 0,
+   "features": 31,
+   "l1": 4.330888433876136e-05,
+   "argmax": 0
+  },
+  {
+   "site": 4,
+   "request": 68,
+   "n": 17,
+   "ids": 0,
+   "features": 17,
+   "l1": 1.2806900293522081e-05,
+   "argmax": 0
+  },
+  {
+   "site": 4,
+   "request": 69,
+   "n": 21,
+   "ids": 0,
+   "features": 21,
+   "l1": 1.584276766924315e-05,
+   "argmax": 0
+  },
+  {
+   "site": 4,
+   "request": 70,
+   "n": 19,
+   "ids": 0,
+   "features": 19,
+   "l1": 1.4378177396117458e-05,
+   "argmax": 0
+  },
+  {
+   "site": 4,
+   "request": 71,
+   "n": 25,
+   "ids": 0,
+   "features": 25,
+   "l1": 3.6233930098342755e-05,
+   "argmax": 0
+  },
+  {
+   "site": 4,
+   "request": 72,
+   "n": 27,
+   "ids": 0,
+   "features": 27,
+   "l1": 3.1975030495745074e-05,
+   "argmax": 0
+  },
+  {
+   "site": 4,
+   "request": 73,
+   "n": 31,
+   "ids": 0,
+   "features": 31,
+   "l1": 3.825196337219636e-05,
+   "argmax": 0
+  },
+  {
+   "site": 4,
+   "request": 74,
+   "n": 14,
+   "ids": 0,
+   "features": 14,
+   "l1": 1.3374154092120065e-05,
+   "argmax": 0
+  },
+  {
+   "site": 4,
+   "request": 75,
+   "n": 38,
+   "ids": 0,
+   "features": 38,
+   "l1": 3.0024615351398474e-05,
+   "argmax": 0
+  },
+  {
+   "site": 4,
+   "request": 76,
+   "n": 16,
+   "ids": 0,
+   "features": 16,
+   "l1": 1.7687208708925575e-05,
+   "argmax": 0
+  },
+  {
+   "site": 4,
+   "request": 77,
+   "n": 35,
+   "ids": 0,
+   "features": 35,
+   "l1": 3.272128570917041e-05,
+   "argmax": 0
+  },
+  {
+   "site": 4,
+   "request": 78,
+   "n": 29,
+   "ids": 0,
+   "features": 29,
+   "l1": 4.342370324134642e-05,
+   "argmax": 0
+  },
+  {
+   "site": 4,
+   "request": 79,
+   "n": 15,
+   "ids": 0,
+   "features": 15,
+   "l1": 8.381599808302674e-06,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 64,
+   "n": 23,
+   "ids": 0,
+   "features": 23,
+   "l1": 2.310412817568089e-05,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 65,
+   "n": 11,
+   "ids": 0,
+   "features": 11,
+   "l1": 1.0650491612243511e-05,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 66,
+   "n": 30,
+   "ids": 0,
+   "features": 30,
+   "l1": 2.491668606305986e-05,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 67,
+   "n": 18,
+   "ids": 0,
+   "features": 18,
+   "l1": 1.5294342320743857e-05,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 68,
+   "n": 53,
+   "ids": 0,
+   "features": 53,
+   "l1": 5.488917138402439e-05,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 69,
+   "n": 17,
+   "ids": 0,
+   "features": 17,
+   "l1": 1.8564438785909327e-05,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 70,
+   "n": 14,
+   "ids": 0,
+   "features": 14,
+   "l1": 1.4497371437598085e-06,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 71,
+   "n": 26,
+   "ids": 0,
+   "features": 26,
+   "l1": 2.2057636114769524e-05,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 72,
+   "n": 17,
+   "ids": 0,
+   "features": 17,
+   "l1": 4.4894523098780645e-06,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 73,
+   "n": 21,
+   "ids": 0,
+   "features": 21,
+   "l1": 3.535704848869311e-05,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 74,
+   "n": 39,
+   "ids": 0,
+   "features": 39,
+   "l1": 5.0750544202216155e-05,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 75,
+   "n": 17,
+   "ids": 0,
+   "features": 17,
+   "l1": 1.916684110759465e-05,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 76,
+   "n": 25,
+   "ids": 0,
+   "features": 25,
+   "l1": 2.8330846745074984e-05,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 77,
+   "n": 40,
+   "ids": 0,
+   "features": 40,
+   "l1": 4.991417898523927e-05,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 78,
+   "n": 28,
+   "ids": 0,
+   "features": 28,
+   "l1": 3.0731135485502125e-05,
+   "argmax": 0
+  },
+  {
+   "site": 5,
+   "request": 79,
+   "n": 37,
+   "ids": 0,
+   "features": 37,
+   "l1": 1.4733744089976066e-05,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 64,
+   "n": 14,
+   "ids": 0,
+   "features": 14,
+   "l1": 7.037112129818145e-06,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 65,
+   "n": 34,
+   "ids": 0,
+   "features": 34,
+   "l1": 3.2238534951885014e-05,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 66,
+   "n": 18,
+   "ids": 0,
+   "features": 18,
+   "l1": 2.2155505582784735e-05,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 67,
+   "n": 32,
+   "ids": 0,
+   "features": 32,
+   "l1": 3.2617961477014666e-05,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 68,
+   "n": 24,
+   "ids": 0,
+   "features": 24,
+   "l1": 1.865853421760416e-05,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 69,
+   "n": 39,
+   "ids": 0,
+   "features": 39,
+   "l1": 2.2724162325953943e-05,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 70,
+   "n": 14,
+   "ids": 0,
+   "features": 14,
+   "l1": 3.962114204069104e-06,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 71,
+   "n": 30,
+   "ids": 0,
+   "features": 30,
+   "l1": 2.6818969350143326e-05,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 72,
+   "n": 35,
+   "ids": 0,
+   "features": 35,
+   "l1": 3.200080171878116e-05,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 73,
+   "n": 32,
+   "ids": 0,
+   "features": 32,
+   "l1": 1.6035078604296816e-05,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 74,
+   "n": 18,
+   "ids": 0,
+   "features": 18,
+   "l1": 1.3849446412324486e-05,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 75,
+   "n": 13,
+   "ids": 0,
+   "features": 13,
+   "l1": 9.566942551927734e-06,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 76,
+   "n": 29,
+   "ids": 0,
+   "features": 29,
+   "l1": 2.95327134319561e-05,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 77,
+   "n": 31,
+   "ids": 0,
+   "features": 31,
+   "l1": 3.184018272823172e-05,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 78,
+   "n": 28,
+   "ids": 0,
+   "features": 28,
+   "l1": 1.777075947975529e-05,
+   "argmax": 0
+  },
+  {
+   "site": 6,
+   "request": 79,
+   "n": 18,
+   "ids": 0,
+   "features": 18,
+   "l1": 1.8542129156850474e-05,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 64,
+   "n": 15,
+   "ids": 0,
+   "features": 15,
+   "l1": 1.1536030365056145e-05,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 65,
+   "n": 40,
+   "ids": 0,
+   "features": 40,
+   "l1": 4.9060170935706095e-05,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 66,
+   "n": 22,
+   "ids": 0,
+   "features": 22,
+   "l1": 2.5971184586714097e-05,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 67,
+   "n": 40,
+   "ids": 0,
+   "features": 40,
+   "l1": 4.04811516819097e-05,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 68,
+   "n": 37,
+   "ids": 0,
+   "features": 37,
+   "l1": 3.150519217736233e-05,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 69,
+   "n": 16,
+   "ids": 0,
+   "features": 16,
+   "l1": 1.0157982390066113e-05,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 70,
+   "n": 27,
+   "ids": 0,
+   "features": 27,
+   "l1": 1.9835190573652432e-05,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 71,
+   "n": 3,
+   "ids": 0,
+   "features": 3,
+   "l1": 6.990098447588765e-08,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 72,
+   "n": 16,
+   "ids": 0,
+   "features": 16,
+   "l1": 9.231255502733295e-06,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 73,
+   "n": 37,
+   "ids": 0,
+   "features": 37,
+   "l1": 4.6883213792547994e-05,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 74,
+   "n": 30,
+   "ids": 0,
+   "features": 30,
+   "l1": 2.4766527663749066e-05,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 75,
+   "n": 36,
+   "ids": 0,
+   "features": 36,
+   "l1": 3.073816117170331e-05,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 76,
+   "n": 27,
+   "ids": 0,
+   "features": 27,
+   "l1": 2.323236851565695e-05,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 77,
+   "n": 30,
+   "ids": 0,
+   "features": 30,
+   "l1": 5.133569559423219e-05,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 78,
+   "n": 35,
+   "ids": 0,
+   "features": 35,
+   "l1": 3.409488354413417e-05,
+   "argmax": 0
+  },
+  {
+   "site": 7,
+   "request": 79,
+   "n": 34,
+   "ids": 0,
+   "features": 34,
+   "l1": 3.605247093521692e-05,
+   "argmax": 0
+  }
+ ]
+}

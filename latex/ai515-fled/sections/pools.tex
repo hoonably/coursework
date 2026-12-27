@@ -1,0 +1,18 @@
+\section{Cost of Restricting the Candidate Pool}
+\label{sec:pools}
+\begin{center}
+\small
+\begin{tabular}{@{}lllrrrrrr@{}}
+\toprule
+&&&\multicolumn{3}{c}{Mean TPC}&\multicolumn{3}{c}{$10^3(\mathrm{Guaranteed}-\mathrm{Full})$}\\
+\cmidrule(lr){4-6}\cmidrule(lr){7-9}
+Sites & Update & Rule & Full & Observed & Guaranteed & Mean & Min & Max\\
+\midrule
+\tablerows{pool-rows}
+\bottomrule
+\end{tabular}
+\captionof{table}{\textbf{Candidate availability at a fixed row budget.} Each draw first averages TPC across groups and orders within a cohort. The last three columns summarize paired differences across 16 priority draws before rounding. The range describes seed sensitivity.}
+\label{tab:pool}
+\end{center}
+Each block uses the same quota, one quarter of the guaranteed pool rounded down with a minimum of two. We permute all positions once per draw before filtering. Full scores every eligible prefix, including bonuses. Observed scores actual proposals and Guaranteed uses the conservative subset from Section~\ref{sec:guaranteed}. Frozen stratifies by the initial top choice. Live prioritizes rejected proposals, so a bonus in Full falls in the other stratum. Each arm weights samples to represent its own pool. Restricting the pool reduces total mass $N$, increasing effective regularization $\lambda/N$ at fixed $\lambda$. This comparison includes both effects. These draws differ from those in Table~\ref{tab:paired}, where only guaranteed candidates are permuted.
+

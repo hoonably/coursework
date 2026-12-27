@@ -1,0 +1,618 @@
+{
+ "PolicyQA/4B": {
+  "Fed3R/Frozen": {
+   "all": {
+    "n": 280,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 86926,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 280,
+    "same_calls8": 280
+   },
+   "same_total": {
+    "n": 280,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 86926,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 280,
+    "same_calls8": 280
+   },
+   "same_calls": {
+    "n": 280,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 86926,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 280,
+    "same_calls8": 280
+   }
+  },
+  "Fed3R/Live": {
+   "all": {
+    "n": 280,
+    "new_record": 265,
+    "new_ids": 224,
+    "new_sites": 646,
+    "different_ids": 402,
+    "draws": 86926,
+    "diff7": 1464,
+    "diff8": 1307,
+    "same_head8": 0,
+    "same_calls8": 4
+   },
+   "same_total": {
+    "n": 52,
+    "new_record": 49,
+    "new_ids": 43,
+    "new_sites": 114,
+    "different_ids": 76,
+    "draws": 15999,
+    "diff7": 222,
+    "diff8": 249,
+    "same_head8": 0,
+    "same_calls8": 0
+   },
+   "same_calls": {
+    "n": 1,
+    "new_record": 1,
+    "new_ids": 0,
+    "new_sites": 1,
+    "different_ids": 0,
+    "draws": 307,
+    "diff7": 0,
+    "diff8": 1,
+    "same_head8": 0,
+    "same_calls8": 0
+   }
+  },
+  "FedAvg/Frozen": {
+   "all": {
+    "n": 280,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 86926,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 280,
+    "same_calls8": 280
+   },
+   "same_total": {
+    "n": 280,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 86926,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 280,
+    "same_calls8": 280
+   },
+   "same_calls": {
+    "n": 280,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 86926,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 280,
+    "same_calls8": 280
+   }
+  },
+  "FedAvg/Live": {
+   "all": {
+    "n": 280,
+    "new_record": 146,
+    "new_ids": 95,
+    "new_sites": 203,
+    "different_ids": 108,
+    "draws": 86926,
+    "diff7": 433,
+    "diff8": 448,
+    "same_head8": 0,
+    "same_calls8": 77
+   },
+   "same_total": {
+    "n": 100,
+    "new_record": 49,
+    "new_ids": 29,
+    "new_sites": 68,
+    "different_ids": 33,
+    "draws": 31166,
+    "diff7": 66,
+    "diff8": 118,
+    "same_head8": 0,
+    "same_calls8": 38
+   },
+   "same_calls": {
+    "n": 71,
+    "new_record": 35,
+    "new_ids": 21,
+    "new_sites": 45,
+    "different_ids": 24,
+    "draws": 22164,
+    "diff7": 0,
+    "diff8": 68,
+    "same_head8": 0,
+    "same_calls8": 33
+   }
+  }
+ },
+ "external/4B": {
+  "Fed3R/Frozen": {
+   "all": {
+    "n": 768,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 527800,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 768,
+    "same_calls8": 768
+   },
+   "same_total": {
+    "n": 768,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 527800,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 768,
+    "same_calls8": 768
+   },
+   "same_calls": {
+    "n": 768,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 527800,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 768,
+    "same_calls8": 768
+   }
+  },
+  "Fed3R/Live": {
+   "all": {
+    "n": 768,
+    "new_record": 705,
+    "new_ids": 637,
+    "new_sites": 1689,
+    "different_ids": 1377,
+    "draws": 527800,
+    "diff7": 3552,
+    "diff8": 3139,
+    "same_head8": 0,
+    "same_calls8": 42
+   },
+   "same_total": {
+    "n": 149,
+    "new_record": 134,
+    "new_ids": 120,
+    "new_sites": 309,
+    "different_ids": 248,
+    "draws": 102371,
+    "diff7": 552,
+    "diff8": 561,
+    "same_head8": 0,
+    "same_calls8": 10
+   },
+   "same_calls": {
+    "n": 20,
+    "new_record": 14,
+    "new_ids": 13,
+    "new_sites": 28,
+    "different_ids": 24,
+    "draws": 13766,
+    "diff7": 0,
+    "diff8": 46,
+    "same_head8": 0,
+    "same_calls8": 3
+   }
+  },
+  "FedAvg/Frozen": {
+   "all": {
+    "n": 768,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 527800,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 768,
+    "same_calls8": 768
+   },
+   "same_total": {
+    "n": 768,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 527800,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 768,
+    "same_calls8": 768
+   },
+   "same_calls": {
+    "n": 768,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 527800,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 768,
+    "same_calls8": 768
+   }
+  },
+  "FedAvg/Live": {
+   "all": {
+    "n": 768,
+    "new_record": 426,
+    "new_ids": 320,
+    "new_sites": 628,
+    "different_ids": 448,
+    "draws": 527800,
+    "diff7": 1162,
+    "diff8": 1198,
+    "same_head8": 0,
+    "same_calls8": 192
+   },
+   "same_total": {
+    "n": 314,
+    "new_record": 154,
+    "new_ids": 110,
+    "new_sites": 212,
+    "different_ids": 142,
+    "draws": 216780,
+    "diff7": 228,
+    "diff8": 390,
+    "same_head8": 0,
+    "same_calls8": 99
+   },
+   "same_calls": {
+    "n": 227,
+    "new_record": 95,
+    "new_ids": 71,
+    "new_sites": 128,
+    "different_ids": 91,
+    "draws": 156216,
+    "diff7": 0,
+    "diff8": 237,
+    "same_head8": 0,
+    "same_calls8": 80
+   }
+  }
+ },
+ "PolicyQA/32B": {
+  "Fed3R/Frozen": {
+   "all": {
+    "n": 280,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 97132,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 280,
+    "same_calls8": 280
+   },
+   "same_total": {
+    "n": 280,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 97132,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 280,
+    "same_calls8": 280
+   },
+   "same_calls": {
+    "n": 280,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 97132,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 280,
+    "same_calls8": 280
+   }
+  },
+  "Fed3R/Live": {
+   "all": {
+    "n": 280,
+    "new_record": 251,
+    "new_ids": 187,
+    "new_sites": 609,
+    "different_ids": 333,
+    "draws": 97132,
+    "diff7": 1284,
+    "diff8": 1100,
+    "same_head8": 0,
+    "same_calls8": 8
+   },
+   "same_total": {
+    "n": 55,
+    "new_record": 47,
+    "new_ids": 39,
+    "new_sites": 124,
+    "different_ids": 75,
+    "draws": 19116,
+    "diff7": 233,
+    "diff8": 206,
+    "same_head8": 0,
+    "same_calls8": 2
+   },
+   "same_calls": {
+    "n": 8,
+    "new_record": 5,
+    "new_ids": 4,
+    "new_sites": 8,
+    "different_ids": 6,
+    "draws": 2774,
+    "diff7": 0,
+    "diff8": 17,
+    "same_head8": 0,
+    "same_calls8": 1
+   }
+  },
+  "FedAvg/Frozen": {
+   "all": {
+    "n": 280,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 97132,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 280,
+    "same_calls8": 280
+   },
+   "same_total": {
+    "n": 280,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 97132,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 280,
+    "same_calls8": 280
+   },
+   "same_calls": {
+    "n": 280,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 97132,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 280,
+    "same_calls8": 280
+   }
+  },
+  "FedAvg/Live": {
+   "all": {
+    "n": 280,
+    "new_record": 151,
+    "new_ids": 93,
+    "new_sites": 221,
+    "different_ids": 114,
+    "draws": 97132,
+    "diff7": 348,
+    "diff8": 394,
+    "same_head8": 0,
+    "same_calls8": 80
+   },
+   "same_total": {
+    "n": 124,
+    "new_record": 60,
+    "new_ids": 31,
+    "new_sites": 78,
+    "different_ids": 35,
+    "draws": 43097,
+    "diff7": 64,
+    "diff8": 146,
+    "same_head8": 0,
+    "same_calls8": 43
+   },
+   "same_calls": {
+    "n": 93,
+    "new_record": 44,
+    "new_ids": 20,
+    "new_sites": 55,
+    "different_ids": 21,
+    "draws": 32304,
+    "diff7": 0,
+    "diff8": 90,
+    "same_head8": 0,
+    "same_calls8": 39
+   }
+  }
+ },
+ "external/32B": {
+  "Fed3R/Frozen": {
+   "all": {
+    "n": 768,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 517524,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 768,
+    "same_calls8": 768
+   },
+   "same_total": {
+    "n": 768,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 517524,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 768,
+    "same_calls8": 768
+   },
+   "same_calls": {
+    "n": 768,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 517524,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 768,
+    "same_calls8": 768
+   }
+  },
+  "Fed3R/Live": {
+   "all": {
+    "n": 768,
+    "new_record": 693,
+    "new_ids": 624,
+    "new_sites": 1880,
+    "different_ids": 1457,
+    "draws": 517524,
+    "diff7": 3793,
+    "diff8": 3370,
+    "same_head8": 0,
+    "same_calls8": 27
+   },
+   "same_total": {
+    "n": 141,
+    "new_record": 127,
+    "new_ids": 109,
+    "new_sites": 314,
+    "different_ids": 238,
+    "draws": 95556,
+    "diff7": 573,
+    "diff8": 554,
+    "same_head8": 0,
+    "same_calls8": 7
+   },
+   "same_calls": {
+    "n": 15,
+    "new_record": 11,
+    "new_ids": 9,
+    "new_sites": 21,
+    "different_ids": 13,
+    "draws": 10371,
+    "diff7": 0,
+    "diff8": 29,
+    "same_head8": 0,
+    "same_calls8": 2
+   }
+  },
+  "FedAvg/Frozen": {
+   "all": {
+    "n": 768,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 517524,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 768,
+    "same_calls8": 768
+   },
+   "same_total": {
+    "n": 768,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 517524,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 768,
+    "same_calls8": 768
+   },
+   "same_calls": {
+    "n": 768,
+    "new_record": 0,
+    "new_ids": 0,
+    "new_sites": 0,
+    "different_ids": 0,
+    "draws": 517524,
+    "diff7": 0,
+    "diff8": 0,
+    "same_head8": 768,
+    "same_calls8": 768
+   }
+  },
+  "FedAvg/Live": {
+   "all": {
+    "n": 768,
+    "new_record": 425,
+    "new_ids": 324,
+    "new_sites": 633,
+    "different_ids": 447,
+    "draws": 517524,
+    "diff7": 1095,
+    "diff8": 1122,
+    "same_head8": 0,
+    "same_calls8": 234
+   },
+   "same_total": {
+    "n": 318,
+    "new_record": 165,
+    "new_ids": 123,
+    "new_sites": 238,
+    "different_ids": 167,
+    "draws": 214001,
+    "diff7": 244,
+    "diff8": 385,
+    "same_head8": 0,
+    "same_calls8": 123
+   },
+   "same_calls": {
+    "n": 215,
+    "new_record": 97,
+    "new_ids": 75,
+    "new_sites": 134,
+    "different_ids": 96,
+    "draws": 144391,
+    "diff7": 0,
+    "diff8": 176,
+    "same_head8": 0,
+    "same_calls8": 107
+   }
+  }
+ }
+}

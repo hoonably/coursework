@@ -1,0 +1,21 @@
+\section{Optimization and Replay Protocols}
+\label{sec:robust}
+\paragraph{Final-stage optimization.}
+\label{sec:fit}
+We verified identical Frozen weights and sufficient statistics in all 35 group--order pairs for Table~\ref{tab:frozenfit}.
+
+With fixed statistics, the local gradient steps and aggregation define an affine round $W\mapsto PW+Q$. For client $i$ write $L_i=I-\eta(A_i/n_i+\lambda I/N)$. Five local steps give $P_i=L_i^5$ and $Q_i=(\eta/n_i)\sum_{k=0}^4 L_i^k B_i$. We averaged $P_i,Q_i$ by sample mass to obtain $P,Q$. We verified $\|P\|_2<1$ in every run, solved $(I-P)W=Q$ and checked that another round left the solution unchanged to $10^{-12}$ per entry.
+
+\paragraph{Client communication.}
+
+Each survivor replayed its own Live packet in a separate CPU process. Across 32 S256 groups, two verifiers and two single departures (first or last client, one order), FedAvg and Fed3R each matched all eight reference stages in 128 tests under the same encoding. Per survivor, FedAvg exchanged 655,488 bytes including masses. Fed3R used 1,179,648 bytes with dense matrices and 659,456 with the upper triangle. We count numerical payloads after setup and exclude message headers. Mirroring the triangle changed the dense result by at most $5.43\times10^{-13}$ in relative norm with identical call counts on all 14,336 survivor queries.
+
+\paragraph{Additional updates.}
+FedProx \citep{li2020fedprox} adds $U-W$ to the gradient with $W$ fixed at round start. On the weighted mean client displacement, FedAvgM \citep{hsu2019fedavgm} uses momentum 0.9. FedAdam \citep{reddi2021fedadam} uses rate 0.01, decays $(0.9,0.99)$, denominator offset 0.001 and initial second moment $10^{-6}$ without bias correction. Other moments start at zero. We carry state across stages and reset it for retraining.
+
+\paragraph{Transfer to math prompts.}
+For GSM8K \citep{cobbe2021gsm}, we deduplicate questions and sample 5,120 training and 1,280 test prompts from the official splits. Each of ten federations has one client per prompt-length octile (64 training and 16 test prompts each). We disable thinking and cap generation at 128 tokens. Three orders, eight single departures, five updates and two verifiers give 2,400 comparisons per policy on fixed prefixes. Design and Replay each recovered all 2,400 heads, compared with 11 for fixed Live logs. With 4B and 32B, Frozen Fed3R raised TPC from 3.8301 to 3.8330 and from 3.7060 to 3.7088, respectively. Fixed Live logs under Fed3R changed call counts on 4.99\% and 5.20\% of survivor queries relative to retraining.
+
+
+
+\paragraph{Aligned generation.} We process the last draft proposal and bonus in separate passes. The verifier prefills all but the last prompt token, then uses a fixed five-token grid with causal right-padding.

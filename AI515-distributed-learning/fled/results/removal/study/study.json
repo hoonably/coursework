@@ -1,0 +1,155 @@
+{
+ "PolicyQA": {
+  "affected": 465,
+  "queries": 1253,
+  "pairs": 62720,
+  "deletions": 560,
+  "same_total": 107,
+  "same_total_new_log": 96
+ },
+ "external": {
+  "affected": 1236,
+  "queries": 3212,
+  "pairs": 172032,
+  "deletions": 1536,
+  "same_total": 290,
+  "same_total_new_log": 261
+ },
+ "visibility": {
+  "FedAvg": {
+   "observed_uniform": 251,
+   "observed_frozen": 245,
+   "observed_live": 236,
+   "safe_uniform": 0,
+   "safe_frozen": 0,
+   "safe_live": 0
+  },
+  "FedProx": {
+   "observed_uniform": 251,
+   "observed_frozen": 239,
+   "observed_live": 242,
+   "safe_uniform": 0,
+   "safe_frozen": 0,
+   "safe_live": 0
+  },
+  "FedAvgM": {
+   "observed_uniform": 276,
+   "observed_frozen": 275,
+   "observed_live": 277,
+   "safe_uniform": 0,
+   "safe_frozen": 0,
+   "safe_live": 0
+  },
+  "FedAdam": {
+   "observed_uniform": 277,
+   "observed_frozen": 271,
+   "observed_live": 276,
+   "safe_uniform": 0,
+   "safe_frozen": 0,
+   "safe_live": 0
+  },
+  "Fed3R": {
+   "observed_uniform": 280,
+   "observed_frozen": 280,
+   "observed_live": 280,
+   "safe_uniform": 0,
+   "safe_frozen": 0,
+   "safe_live": 0
+  }
+ },
+ "pools": {
+  "main/4B": {
+   "FedAvg": {
+    "observed": 2.820000512306989,
+    "safe": 2.8202251963774234
+   },
+   "FedProx": {
+    "observed": 2.8198302750195925,
+    "safe": 2.8201060964815676
+   },
+   "FedAvgM": {
+    "observed": 2.8263461220326263,
+    "safe": 2.8255737579207376
+   },
+   "FedAdam": {
+    "observed": 2.8256833743320104,
+    "safe": 2.8261048896635432
+   },
+   "Fed3R": {
+    "observed": 2.826002054338425,
+    "safe": 2.8257426725773835
+   }
+  },
+  "replication/4B": {
+   "FedAvg": {
+    "observed": 2.8269606673344834,
+    "safe": 2.826672457675041
+   },
+   "FedProx": {
+    "observed": 2.8266482364901004,
+    "safe": 2.826238764458762
+   },
+   "FedAvgM": {
+    "observed": 2.8342267559334795,
+    "safe": 2.8337417504493585
+   },
+   "FedAdam": {
+    "observed": 2.8352114967499187,
+    "safe": 2.834863960343683
+   },
+   "Fed3R": {
+    "observed": 2.8405473138782336,
+    "safe": 2.8402086575382044
+   }
+  },
+  "external/4B": {
+   "FedAvg": {
+    "observed": 3.171344591106998,
+    "safe": 3.1712530126894563
+   },
+   "FedProx": {
+    "observed": 3.1709879111581145,
+    "safe": 3.170903651690294
+   },
+   "FedAvgM": {
+    "observed": 3.1790832317485083,
+    "safe": 3.1790319036092805
+   },
+   "FedAdam": {
+    "observed": 3.1769074979094163,
+    "safe": 3.1767163202515576
+   },
+   "Fed3R": {
+    "observed": 3.181797085379511,
+    "safe": 3.18176878279083
+   }
+  },
+  "external/32B": {
+   "FedAvg": {
+    "observed": 3.076285468776813,
+    "safe": 3.0763565079882387
+   },
+   "FedProx": {
+    "observed": 3.076092432439882,
+    "safe": 3.076054763180052
+   },
+   "FedAvgM": {
+    "observed": 3.082891365410566,
+    "safe": 3.082981139611006
+   },
+   "FedAdam": {
+    "observed": 3.0811121633298533,
+    "safe": 3.0815007254657005
+   },
+   "Fed3R": {
+    "observed": 3.086730504738392,
+    "safe": 3.0869265139112927
+   }
+  }
+ },
+ "mechanism": {
+  "unseen": 2612,
+  "weights_only": 44,
+  "seen_changed": 144
+ }
+}

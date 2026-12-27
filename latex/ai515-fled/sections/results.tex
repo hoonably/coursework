@@ -1,0 +1,23 @@
+\subsection{Main Results}
+\label{sec:results}
+\paragraph{Frozen selection.}
+On PolicyQA, fixed logs recovered none of 2,800 heads on observed proposals. Design recovered all 2,800 at unchanged storage by restricting collection to guaranteed proposals (Table~\ref{tab:routes}). Each reference retrains on its own pool with fixed prefix predictions. Matching priorities and per-stage draw counts, the largest absolute change in mean TPC across five updates and four settings was 0.00077 over 16 paired draws.
+
+\paragraph{Removal cost.}
+FedAvg reruns 40 rounds. Summing survivor statistics in order lets Fed3R solve once, reducing median CPU time from 22.82 to 1.79\,ms and storage from 3.353 to 1.118\,MB. Times exclude collection and packing. Direct subtraction \citep{quan2026ridge} matched all 560 Design solutions within $10^{-9}$ relative error and none under observed Frozen or guaranteed Live.
+
+\paragraph{Live selection.}
+All three archives recovered every head. Replacing the conservative quota of $n$ fixed rows per stratum with $Q_s$ reduced storage by 34.7\% and removal time by 7--12\%. Relative to full replay the savings were 67.4\% and 21--34\%. Retraining from cached arrays was faster for Fed3R (11.10 versus 17.90\,ms including Replay packet reads).
+
+\subsection{Generalization Across Federations}
+Design recovered every Uniform and Frozen head. Under Live, fixed logs failed throughout, while Replay restored the ordered samples, weights and heads (Table~\ref{tab:paired}). Fixed logs changed 1.22--5.55\% of survivor call counts. Increases and decreases largely canceled, leaving a net 38 extra calls out of 652,871 for Fed3R on PolicyQA. Appendix~\ref{sec:robust} extends the test to GSM8K.
+
+\subsection{Effect of Federated Optimization}
+\input{tables/solver}
+\input{figures/optimizer}
+We compare Fed3R and FedAvg on identical Frozen samples at nearly equal communication volume. Appendix~\ref{sec:robust} details the payloads and additional optimizers. Fed3R had the highest TPC in nine of ten settings (Table~\ref{tab:solver}). FedProx led on 32B replication, 0.0001 above FedAvg. On the 4B main sites, the frozen draft achieved 2.8090 TPC and local ridge 2.8038, compared with 2.8239 for FedAvg and 2.8299 for Fed3R. In both 4B PolicyQA cohorts, Fed3R exceeded all nine FedAvg configurations (Tables~\ref{tab:local} and~\ref{tab:grid}).
+
+The gain over FedAvg on the main sites is 0.0060 TPC (0.21\%). On S256, relative to FedAvg, Fed3R gained 10.90 tokens per 1,000 calls with 4B and 10.35 with 32B. Fed3R led in 29 and 31 of the 32 groups, respectively. Averaging orders within group and resampling groups 10,000 times gives paired 95\% percentile intervals of $[8.20,13.47]$ and $[8.08,12.63]$.
+
+\paragraph{Other removal methods.}
+FedEraser \citep{liu2020federated} retained 0.51\% call disagreement even with fresh Live samples. Under matched draws, FATS-CU \citep{Tao_2024} recovered none of 560 Live recollections using fixed logs and all 560 with Replay (Table~\ref{tab:prior}).

@@ -1,0 +1,114 @@
+{
+ "32B/external/standard/0": {
+  "fixed": {
+   "shared": 5144,
+   "union": 5871,
+   "weight_diff": 2757,
+   "relative": 0.23443943663785116
+  },
+  "replay": {
+   "shared": 5157,
+   "union": 5858,
+   "weight_diff": 2012,
+   "relative": 0.23105363549601604
+  }
+ },
+ "32B/external/standard/7": {
+  "fixed": {
+   "shared": 4670,
+   "union": 5645,
+   "weight_diff": 2424,
+   "relative": 0.33854804800098504
+  },
+  "replay": {
+   "shared": 4689,
+   "union": 5626,
+   "weight_diff": 2047,
+   "relative": 0.32815430112189636
+  }
+ },
+ "32B/external/aligned/0": {
+  "fixed": {
+   "shared": 5562,
+   "union": 5602,
+   "weight_diff": 2215,
+   "relative": 0.07621764690744207
+  },
+  "replay": {
+   "shared": 5582,
+   "union": 5582,
+   "weight_diff": 0,
+   "relative": 0.0
+  }
+ },
+ "32B/external/aligned/7": {
+  "fixed": {
+   "shared": 5192,
+   "union": 5292,
+   "weight_diff": 3670,
+   "relative": 0.11943910472275522
+  },
+  "replay": {
+   "shared": 5242,
+   "union": 5242,
+   "weight_diff": 0,
+   "relative": 0.0
+  }
+ },
+ "32B/math/standard/0": {
+  "fixed": {
+   "shared": 7957,
+   "union": 11210,
+   "weight_diff": 3859,
+   "relative": 0.384006713840893
+  },
+  "replay": {
+   "shared": 7963,
+   "union": 11204,
+   "weight_diff": 3813,
+   "relative": 0.38214384483045494
+  }
+ },
+ "32B/math/standard/7": {
+  "fixed": {
+   "shared": 7254,
+   "union": 11578,
+   "weight_diff": 2849,
+   "relative": 0.43380002933547623
+  },
+  "replay": {
+   "shared": 7268,
+   "union": 11564,
+   "weight_diff": 2525,
+   "relative": 0.4321679692705106
+  }
+ },
+ "32B/math/aligned/0": {
+  "fixed": {
+   "shared": 9539,
+   "union": 9651,
+   "weight_diff": 3919,
+   "relative": 0.07352718516628166
+  },
+  "replay": {
+   "shared": 9595,
+   "union": 9595,
+   "weight_diff": 0,
+   "relative": 0.0
+  }
+ },
+ "32B/math/aligned/7": {
+  "fixed": {
+   "shared": 9313,
+   "union": 9449,
+   "weight_diff": 3389,
+   "relative": 0.1323747541035575
+  },
+  "replay": {
+   "shared": 9381,
+   "union": 9381,
+   "weight_diff": 0,
+   "relative": 0.0
+  }
+ }
+}

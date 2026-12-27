@@ -1,0 +1,275 @@
+\section{Numerical Analysis of Denoising}
+\label{app:sensitivity}
+
+This appendix provides the mathematical background
+for the numerical analysis in
+Section~\ref{sec:numerical}.
+We distinguish variation along a continuous
+denoising trajectory from approximation error
+introduced by discrete sampling.
+
+\subsection{Rectified-flow formulation}
+
+Rectified Flow defines a linear interpolation
+between clean data $x_0$ and noise $\epsilon$:
+\begin{equation}
+ y_t=(1-t)x_0+t\epsilon.
+\end{equation}
+The corresponding interpolation velocity is
+$\epsilon-x_0$.
+A learned velocity field $F_\theta$ therefore
+provides the clean prediction
+\begin{equation}
+ \hat{x}_0=y_t-tF_\theta(y_t,t).
+\end{equation}
+
+The deployed denoiser uses the sigma-space
+parameterization
+\begin{equation}
+ x_\sigma=x_0+\sigma\epsilon,
+ \qquad
+ t=\frac{\sigma}{1+\sigma}.
+\end{equation}
+Consequently,
+\begin{equation}
+ y_t=(1-t)x_\sigma.
+\end{equation}
+
+The rectified-flow-preconditioned clean prediction
+can thus be expressed as
+\begin{equation}
+ D_\theta=(1-t)x_\sigma-tF_\theta(y_t,t).
+\end{equation}
+This formulation follows the rectified-flow
+parameterization \citep{liu2023rectified}
+and the deployed Cosmos Policy implementation.
+
+
+\subsection{Continuous denoising dynamics}
+
+To understand why fewer denoiser evaluations
+can approximate an individual prediction,
+we examine the variation of the clean estimate
+along a fixed denoising trajectory.
+
+The sigma-space denoising velocity is
+\begin{equation}
+ v=\frac{x_\sigma-D}{\sigma},
+ \qquad D=\hat{x}_0.
+\end{equation}
+Unlike $F_\theta$, this velocity is expressed
+in the sigma-space coordinates used by the sampler.
+
+For a continuous ODE trajectory with fixed
+conditioning,
+\begin{equation}
+ \frac{dx_\sigma}{d\sigma}=v.
+\end{equation}
+Differentiating $D=x_\sigma-\sigma v$ gives
+\begin{align}
+ \frac{dD}{d\sigma}
+ &=\frac{dx_\sigma}{d\sigma}
+   -v-\sigma\frac{dv}{d\sigma}\\
+ &=-\sigma\frac{dv}{d\sigma}.
+\end{align}
+
+For $\sigma_a>\sigma_b>0$, integration yields
+\begin{equation}
+ \|D_b-D_a\|
+ \leq
+ \int_{\sigma_b}^{\sigma_a}
+ \sigma\left\|\frac{dv}{d\sigma}\right\|d\sigma.
+\end{equation}
+
+An exactly constant velocity therefore implies
+an unchanged clean prediction along the
+continuous trajectory.
+This relationship motivates the velocity analysis
+in Figure~\ref{fig:edm-dynamics}.
+
+
+\subsection{Discrete sampling}
+
+The deployed sampler evaluates the denoiser
+at a finite set of noise levels.
+For two discrete states, the identity
+$D=x_\sigma-\sigma v$ gives
+\begin{equation}
+ \Delta D=\Delta x-\Delta(\sigma v).
+\end{equation}
+
+Using endpoint averages,
+\begin{equation}
+ \Delta(\sigma v)
+ =\bar{\sigma}\Delta v+\bar{v}\Delta\sigma.
+\end{equation}
+Hence,
+\begin{align}
+ \Delta D&=-\bar{\sigma}\Delta v+r,\\
+ r&=\Delta x-\bar{v}\Delta\sigma.
+\end{align}
+
+The residual $r$ measures the difference between
+the actual state displacement and the displacement
+estimated from the endpoint-average velocity.
+It is not itself an estimate of the global
+integration error.
+
+The archived trajectory summaries do not permit
+independent evaluation of this vector residual.
+Therefore, the continuous analysis provides
+a numerical motivation for schedule reduction,
+rather than a validated error bound or a rule
+for selecting individual noise levels.
+
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4.2pt}
+\begin{tabular*}{\textwidth}
+{@{\extracolsep{\fill}}lcccrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{Denoiser calls per decision} & & & \\
+\cmidrule(lr){2-5}
+\spanhead{Schedule} & Action & Future & Value & Total
+& \spanhead{Speedup\,$\uparrow$} & \spanhead{Same winner\,$\uparrow$} & \spanhead{Mean gap (mm)\,$\downarrow$} \\
+\midrule
+Full schedule
+& 40 & 36 & 168 & 244
+& 1.00$\times$ & 165/165 & 0.00 \\
+Action-only
+& \reducedcalls{action}{8} & 36 & 168 & 212
+& 1.12$\times$ & 129/165 & 1.06 \\
+Future-only
+& 40 & \reducedcalls{future}{12} & 168 & 220
+& 1.09$\times$ & 135/165 & 0.41 \\
+Value-only
+& 40 & 36 & \reducedcalls{value}{60} & 136
+& \textbf{1.54}$\times$ & 137/165 & 0.39 \\
+\bottomrule
+\end{tabular*}
+\caption{Single-stage reductions on 165 held-out
+ALOHA scenes ($N=4$). Gap averages the distance
+between the selected and reference paths over
+both wrists and 50 commands. Same winner refers
+to the proposal index.}
+\label{tab:aloha}
+\end{table*}
+
+\subsection{\revised{Stage-conditioned denoising}}
+\label{app:conditioning}
+
+\revised{
+The numerical analysis considers a denoising
+trajectory with fixed conditioning.
+In Cosmos Policy, the conditioning depends on
+the current generation stage.
+}
+
+\revised{
+Let $M_r$ select the fixed conditioning slots
+of stage $r$, and let $P_r=I-M_r$ select the
+remaining noisy slots.
+Using the rectified-flow parameterization
+$t=\sigma/(1+\sigma)$, the network input is
+}
+\begin{equation}
+ z_r=(1-t)P_rx+M_rc_r.
+\end{equation}
+
+\revised{
+Here, $x$ denotes the noisy latent and $c_r$
+denotes the clean conditioning.
+The predicted clean latent is
+}
+\begin{equation}
+ D_r=M_rc_r+
+ P_r[(1-t)x-tF_\theta(z_r)].
+\end{equation}
+
+\revised{
+This formulation preserves the conditioning
+prefix while denoising the remaining slots.
+Action generation conditions on the observation;
+Future generation additionally conditions on
+the generated action; Value generation also
+conditions on the predicted future.
+}
+
+\revised{
+The noisy input is scaled by
+$1-t=1/(1+\sigma)$, whereas clean conditioning
+is not subject to the same scaling.
+This distinction must be considered when
+interpreting the directional gains in
+Figure~\ref{fig:cross-stage}.
+}
+
+\revised{
+The measured gains characterize finite input
+perturbations in the deployed denoiser.
+They do not establish how strongly actual
+schedule reductions affect subsequent predictions.
+}
+
+\section{Additional Planning Results}
+\label{app:additional-results}
+
+\subsection{Detailed ALOHA replay}
+\label{app:aloha-detail}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{gap-cdf-legend}\par
+\begin{subfigure}[t]{.49\linewidth}
+\centering
+\includegraphics[width=\linewidth]{gap-cdf-robocasa}
+\caption{RoboCasa}\label{fig:gap-cdf-robocasa}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{.49\linewidth}
+\centering
+\includegraphics[width=\linewidth]{gap-cdf-aloha}
+\caption{ALOHA}\label{fig:gap-cdf-aloha}
+\end{subfigure}
+\caption{Cumulative distribution of mean path gaps for 500 initial RoboCasa decisions and 165 recorded ALOHA scenes.}
+\label{fig:gap-distributions}
+\end{figure}
+
+
+
+
+\paragraph{Computational efficiency.}
+As shown in Table~\ref{tab:aloha}, Value-only
+provides the largest single-stage speedup.
+Median scoring time decreases from 1.68 to
+0.63\,s. Action-only accelerates proposal generation
+by $2.57\times$, but the complete planning decision
+by only $1.12\times$.
+
+With Value-only, the 95th-percentile planning
+latency is 1.985\,s, slightly below the two-second
+execution horizon of one action chunk
+(Appendix~\ref{app:latency}).
+
+\paragraph{Motion fidelity.}
+The paired difference in wrist gaps between
+Value-only and Future-only is $-0.02$\,mm
+(95\% interval $[-0.21,0.17]$).
+% ===== REPLACE BEGIN (original lines 380-381) =====
+% Both schedules have zero median gap on ALOHA and RoboCasa. The original gap-distributions figure reference is undefined; restore the figure or omit the reference.
+Both schedules have zero median gap on ALOHA
+and RoboCasa (Figure~\ref{fig:gap-distributions}).
+
+% ===== REPLACE END =====
+
+Action-only retains the winning proposal index
+in 129 of 165 scenes, yet produces a mean wrist
+gap of 1.06\,mm. Preserving the proposal index
+does not guarantee preservation of the generated
+trajectory.
+
+\paragraph{Schedule placement.}
+All three selected single-stage schedules coincide
+with uniform grids at their respective budgets.
+Unlike the RoboCasa calibration results, these
+ALOHA experiments do not establish an advantage
+from nonuniform placement.

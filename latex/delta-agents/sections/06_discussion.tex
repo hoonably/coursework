@@ -1,0 +1,27 @@
+\section{Analysis and Ablation Studies}
+\label{sec:analysis}
+
+\subsection{Mutant Filtering vs. Test Filtering}
+Sol tested only three more relevant mutants than Qwen3-8B (Figure~\ref{fig:filtering}). The larger gap arose in test filtering. Among the 48 relevant mutants both models tested, Sol chose tests that exposed 22 more mutants than Qwen3-8B did.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=\columnwidth]{figures/filtering.pdf}
+\caption{Coverage of all 59 relevant mutants (top) and detection among the 48 tested by both models (bottom).}
+\Description{Qwen3-8B and Sol tested 49 and 52 of 59 relevant mutants, respectively. Among the 48 they both tested, Qwen3-8B detected 15 and Sol detected 37.}
+\label{fig:filtering}
+\end{figure}
+
+\subsection{Effect of Selective Feedback}
+Table~\ref{tab:context} compares six ways to select feedback from a fixed set of 2,578 initial test results. Selective feedback kept a result only when the test distinguished the post-commit mutant from both the pre-commit mutant and the unmodified post-commit program.
+
+\paragraph{How much context did the agent need?}
+Sending only the 90 relevant results reduced the history from 35,871 to 2,974 tokens (91.7\%) and the full prompt input from 56,880 to 23,983 tokens (57.8\%). Selective and full feedback identified the same 36 relevant mutants. The pair detection rate was 70.08\% with selective feedback and 70.01\% with full feedback.
+
+\paragraph{Would a random sample work as well?}
+We drew nested 10\% and 25\% samples within each commit using a fixed seed. The 10\% sample contained 255 results, yet only seven showed a relevant interaction. They covered six of the 35 relevant mutants identified by the initial tests. Selective feedback covered all 35 while using 72.0\% fewer history tokens than the 10\% sample. Both approaches ultimately found 36 relevant mutants.
+
+\subsection{Case Study: Coreutils~21}
+On Coreutils~21, two mutants invert the comma and end-of-input checks in \texttt{cut}. Both byte and character selection on the overlapping ranges \texttt{2-4,3-5} exposed both mutants, accounting for the four blue squares in Figure~\ref{fig:pipeline}.
+
+Of the 93 initial results, the Feedback Agent received just these four. They showed that the same input pattern exposed both mutants in two different modes of \texttt{cut}. Subsequent tests exposed the same two mutants in 90 more cases. This example illustrates why we count distinct mutants and mutant--test pairs separately. All 94 pairs provide evidence about just two commit-relevant mutants.

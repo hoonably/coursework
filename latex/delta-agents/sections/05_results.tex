@@ -1,0 +1,36 @@
+\input{sections/feedback_table}
+
+\subsection{Results}
+\begin{figure}[!b]
+\centering
+\includegraphics[width=\columnwidth]{figures/sol-vs-remt.pdf}
+\Description{DeltaAgents with Sol leads ReMT on eight commits, ties on three, and trails on CLI 37 and CLI 38 by 63.6 and 100 percentage points, respectively.}
+\caption{Pair detection rates by commit. Counts show known pairs and those detected by each method. Concentric dots indicate ties.}
+\label{fig:paired}
+\end{figure}
+\paragraph{Commit-Relevant Mutant Detection.}
+As shown in Table~\ref{tab:main}, our approach effectively detects commit-relevant mutants in an evolving codebase. With Sol, it achieves 67.80\% recall and a pair detection rate of 63.97\%, significantly outperforming the state-of-the-art regression testing method, ReMT. Furthermore, in terms of absolute detection counts, our approach identifies 459 relevant mutant-test pairs compared to 83 by ReMT, and detects 40 unique commit-relevant mutants compared to only 8 by ReMT, demonstrating superior performance. Figure~\ref{fig:paired} shows that Sol achieved a higher pair detection rate than ReMT on eight commits, tied on three, and trailed on two.
+
+\paragraph{Execution Time.}
+Although DeltaAgents takes slightly longer to execute (99.1 seconds) compared to ReMT (75.7 seconds) and other baselines, it detects five times as many commit-relevant mutants as ReMT. Therefore, DeltaAgents offers a favorable trade-off between execution time and detection effectiveness.
+
+% 이런 친구들은 In-Depth Analysis로 빼면 어떨까요?
+% \subsection{How much history does the model need?}
+% \label{sec:results}
+% We varied the records shown to the feedback agent while the scheduler retained every probe (Table~\ref{tab:context}). We drew nested 10\% and 25\% samples per commit with a fixed seed.
+
+% \paragraph{Selecting witnesses.}
+% With just 90 witnesses, DeltaAgents found the same 36 relevant mutants as it did with all 2,578 probes. Recall matched full feedback on 12 commits and exceeded it on one. Mean recall across these 13 commits was 70.08\% with selective feedback and 70.01\% with full feedback.
+
+% \paragraph{Selecting versus sampling.}
+% Selective feedback reduced history input by 91.7\% and total review input by 57.8\%. A random 10\% sample contained only seven witnesses among 255 records. Sending the 90 witnesses directly preserved evidence for every mutant exposed in round one and used 72.0\% fewer history tokens than the random sample.
+
+
+
+% 위에 합쳐서 정리했습니다
+% \subsection{How well does the full system perform?}
+% \label{sec:results}
+% \paragraph{System comparison.}
+% Five baselines use the same 349 mutants selected by parent kill count (Table~\ref{tab:main}). They order tests using ReMT's kill and reach rules~\cite{zhang2012regression}, patch word overlap, REPiR weights~\cite{saha2015repir}, or test groups scored by Qwen3-8B or Sol. With Sol, DeltaAgents gained 35.12 percentage points in recall over ReMT ordering. This system comparison varies both mutant selection and test ordering.
+
+% Sol found every known relevant mutant in the baseline pool by scoring test groups. Even a perfect test ranking could go no further without changing which mutants were tested. With the same execution budget, DeltaAgents found 21 relevant mutants outside that pool, more than half of all the relevant mutants it detected with Sol.

@@ -1,0 +1,52 @@
+\section{Related Work}
+
+\paragraph{VLAs and world-action models.}
+OpenVLA predicts discretized actions \citep{kim2025openvla},
+whereas $\pi_0$ generates continuous action chunks through
+flow matching \citep{black2025pi}.
+Recent world-action models additionally learn to predict
+the visual consequences of robot actions.
+GR00T~2 generates video alongside actions
+\citep{nvidia2026gr00t2}, while Fast-WAM uses future prediction
+during training but omits video generation at inference
+\citep{yuan2026fastwam}.
+Cosmos Policy uses predicted futures to evaluate and rank
+candidate actions \citep{kim2026cosmos}.
+
+\paragraph{Planning with predicted futures.}
+Diffuser guides trajectory denoising using a task objective
+\citep{janner2022diffuser}, while DINO-WM evaluates candidate
+actions using predicted visual features \citep{zhou2025dinowm}.
+AOPSI reports less than one percentage point of change
+in task success from eight-proposal value planning for
+each evaluated model on RoboCasa \citep{park2026aopsi}.
+
+\paragraph{Inference and execution.}
+Diffusion Policy combines iterative action generation with
+receding-horizon control \citep{chi2025diffusion}.
+Real-time chunking overlaps inference and execution
+\citep{black2025rtc}, while Consistency Policy accelerates
+generation through distillation \citep{prasad2024consistency}.
+D3P learns a state-dependent denoising budget
+\citep{yu2026d3p}, and RealtimeWAM reduces computation
+by reusing features and transformer residuals
+\citep{liu2026realtimewam}.
+
+\paragraph{Generative dynamics and efficient sampling.}
+Flow Matching learns a velocity field that transports samples
+between probability distributions \citep{lipman2023flow},
+while Rectified Flow uses linear interpolation to encourage
+straighter transport trajectories and facilitate numerical
+integration \citep{liu2023rectified}.
+
+DDIM enables sampling with fewer timesteps
+\citep{song2021ddim}, and EDM separates noise schedules
+from numerical integration rules \citep{karras2022edm}.
+Align Your Steps optimizes sampling schedules based on
+discretization error \citep{sabour2024ays}.
+CliffStop selects denoising schedules by measuring deviations
+from reference action chunks \citep{fan2026cliffstop}.
+We build on CliffStop's motion-guided approach to study
+value-based planning in Cosmos Policy, where reducing
+computation can change which action is selected, even
+when the action candidates themselves remain unchanged.

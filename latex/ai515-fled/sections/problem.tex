@@ -1,0 +1,15 @@
+\section{Problem Formulation}
+\label{sec:problem}
+\paragraph{Federated drafting.}
+Each client answers questions about its own privacy policy. It keeps requests, passages and verification feedback locally, sending only statistics or model updates and sample masses. Sites encounter different questions but can share useful corrections, such as which word to copy from a passage. A server learns a common rank predictor from client updates while the draft and verifier stay frozen.
+
+\input{tables/visibility}
+The draft proposes from its top eight tokens. The verifier corrects the first miss or supplies a bonus token after four hits. The draft skips that position. We train only if the top eight include the greedy verifier token.
+
+\paragraph{Removal target.}
+Suppose sites discard request text after serving a query but keep selected features for training. They can refit a head but cannot rerun the language models on past requests. A departing site sends nothing further. Can the survivors recover the head they would have trained without it? We study model reconstruction without a privacy guarantee. Our reference, \emph{recollection}, starts training over with the same survivor requests, order, random priorities and prefix predictions. \emph{Fixed-log removal} instead fits the records survivors originally kept.
+
+\paragraph{Why uniform sampling can fail.}
+We simulated 280 single departures on PolicyQA (\S\ref{sec:setup}). Using complete offline traces, we checked whether a survivor would now select a position it had never proposed. We drew equal quotas from observed proposals or from positions guaranteed under every admissible head, assigning priorities before filtering. The quota is one quarter of the guaranteed pool rounded down, with a minimum of two when available. Uniform gives every candidate equal probability. Frozen and Live stratify by errors of the original and current draft, respectively.
+
+With Fed3R and Uniform, only 0.27\% of reselected rows were missing, yet every departure needed at least one (Table~\ref{tab:observed}). The guaranteed pool eliminated missing rows while retaining 83.25\% of eligible positions on the main sites and 84.46\% on replication. Even then, a change in the shared head can alter which observable rows a client keeps.

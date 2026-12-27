@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Pintos kernel</title>
+  <desc id="desc">User programs, thread scheduling, virtual memory and the file system connected to the Pintos kernel.</desc>
+  <defs>
+    <path id="pins" d="M-36 0v12m18-12v12M0 0v12m18-12v12m18-12v12" stroke="#8496a4" stroke-width="5"/>
+    <path id="trace" d="M176 73h24q12 0 12 12v44q0 12 12 12h32"/>
+  </defs>
+  <rect width="640" height="360" fill="white"/>
+  <g stroke="#b2bfc9" fill="none" stroke-width="3">
+    <use href="#trace"/>
+    <use href="#trace" transform="translate(640 0) scale(-1 1)"/>
+    <use href="#trace" transform="translate(0 336) scale(1 -1)"/>
+    <use href="#trace" transform="translate(640 336) scale(-1)"/>
+  </g>
+
+  <g transform="translate(320 168)" text-anchor="middle" font-family="system-ui, sans-serif">
+    <use href="#pins" y="61"/>
+    <use href="#pins" y="61" transform="rotate(90)"/>
+    <use href="#pins" y="61" transform="rotate(180)"/>
+    <use href="#pins" y="61" transform="rotate(270)"/>
+    <rect x="-61" y="-61" width="122" height="122" rx="12" fill="#edf2f6" stroke="#607689" stroke-width="3.5"/>
+    <circle cx="-45" cy="-45" r="3.5" fill="#8699a8"/>
+    <text y="-1" font-size="31" font-weight="650" fill="#344c60">Pintos</text>
+    <text y="27" font-size="18" letter-spacing="2.5" fill="#576e80">KERNEL</text>
+  </g>
+
+  <g stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Terminal -->
+    <g id="user-programs" transform="translate(60 27)" stroke="#6a8ba6" fill="none">
+      <rect width="116" height="83" rx="8" fill="#ebf2f8"/>
+      <path d="M0 22h116"/>
+      <path d="M13 11h1m10 0h1m10 0h1" stroke-width="5"/>
+      <path d="m22 41 14 12-14 12m26 0h23" stroke-width="5"/>
+    </g>
+
+    <!-- Thread scheduling -->
+    <g id="threads" transform="translate(464 27)" stroke="#6b958b">
+      <rect width="116" height="83" rx="8" fill="#edf5f2"/>
+      <path d="M12 22h92M12 42h92M12 62h92" stroke="#b9d3ca" stroke-width="2"/>
+      <path d="M14 22h17m53 0h18M39 42h16M63 62h13" stroke-width="10"/>
+    </g>
+
+    <!-- Virtual pages mapped to physical frames -->
+    <g id="virtual-memory" transform="translate(60 220)" stroke="#8b82a6" fill="#f1eff7">
+      <path d="m40 14 36 28M40 42l36 28M40 70l36-56" stroke-width="3"/>
+      <rect width="40" height="84" rx="5"/>
+      <rect x="76" width="40" height="84" rx="5"/>
+      <path d="M0 28h40M0 56h40M76 28h40M76 56h40"/>
+      <path d="M12 14h16m60 28h16" stroke-width="8"/>
+    </g>
+
+    <!-- File folder -->
+    <g id="file-systems" transform="translate(464 220)" stroke="#ab8b5f">
+      <path d="M0 76V9q0-7 7-7h34l13 14h55q7 0 7 7v53q0 7-7 7H7q-7 0-7-7Z" fill="#f4e8d3"/>
+      <path d="M0 31h116v45q0 7-7 7H7q-7 0-7-7Z" fill="#fbf5eb"/>
+      <path d="M16 48h31"/>
+    </g>
+  </g>
+
+  <g font-family="system-ui, sans-serif" font-size="22" font-weight="550" fill="#405365" text-anchor="middle">
+    <text x="118" y="146">User programs</text>
+    <text x="522" y="146">Threads</text>
+    <text x="118" y="340">Virtual memory</text>
+    <text x="522" y="340">File system</text>
+  </g>
+</svg>

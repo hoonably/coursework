@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://jeonghoonpark.com/pintos/">
+  <title>Pintos · UNIST CSE311 Operating Systems</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon.svg">
+  <meta name="description" content="How we extended Stanford’s Pintos teaching OS in UNIST CSE311, from sleeping threads to demand paging and indexed files.">
+  <link rel="stylesheet" href="../project.css">
+  <script src="../citation.js" defer></script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="frame">
+    <p class="project-name">Pintos</p>
+    <nav aria-label="On this page">
+      <a href="#threads">Threads</a>
+      <a href="#user-programs">User Programs</a>
+      <a href="#virtual-memory">Virtual Memory</a>
+      <a href="#file-systems">File Systems</a>
+      <a href="#design-documents">PDFs</a>
+      <a href="#citation">Citation</a>
+    </nav>
+  </div>
+</header>
+<main class="frame" id="main">
+  <header class="intro">
+    <h1>Pintos</h1>
+    <p class="subtitle">Threads, User Programs, Virtual Memory, and File Systems</p>
+    <ul class="authors" aria-label="Authors"><li><a href="https://jeonghoonpark.com/">Jeonghoon Park</a></li><li>Deokhyeon Kim</li></ul>
+    <p class="project-year"><time datetime="2025">2025</time></p>
+    <div class="actions">
+<a class="action primary" href="reports.html?project=3" title="View all project PDFs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg>PDF</a>
+<a class="action" href="https://github.com/hoonably/pintos" title="Project source on GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-.95-2.7-.95-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.81.06 1.23.82 1.23.82.71 1.22 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.13 0 0 .67-.21 2.2.82A7.7 7.7 0 0 1 8 3.85c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.13.51.56.82 1.28.82 2.15 0 3.07-1.87 3.74-3.65 3.94.29.25.54.73.54 1.48v2.21c0 .21.14.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>GitHub</a>
+<a class="action" href="https://web.stanford.edu/class/cs140/projects/pintos/pintos.html">Stanford CS140 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <section class="highlight balanced" aria-labelledby="highlight-title">
+    <div class="highlight-copy">
+      <h2 id="highlight-title">Building on Stanford’s Pintos kernel</h2>
+      <p>Pintos is a teaching operating system developed at Stanford for CS140. In UNIST’s CSE311 Operating Systems course, we extended it in four stages. We started with a single thread waiting for a timer and ended with multiple processes sharing memory and disk resources.</p>
+    </div>
+    <figure class="plate">
+      <img src="assets/pintos.svg" width="640" height="360" alt="The Pintos kernel connects user programs, thread scheduling, virtual memory, and the file system.">
+    </figure>
+  </section>
+  <div class="article" id="implementation">
+    <section id="threads" class="subsystem" aria-labelledby="threads-title">
+      <h2 id="threads-title">Project 1 · Threads</h2>
+      <svg aria-hidden="true" viewBox="461 24 122 90" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+        <use href="assets/pintos.svg#threads"/>
+      </svg>
+      <div>
+        <h3>How does a thread sleep without using the CPU?</h3>
+        <p>In the starter kernel, a thread waiting for a timer repeatedly yields the CPU, only to run again and check the clock. We changed <code>timer_sleep()</code> so the thread records its wake-up tick, joins a sleep list, and blocks. Each timer interrupt moves threads whose deadlines have arrived back to the ready queue.</p>
+        <p>The tricky part was the gap between joining the list and blocking. If the timer fired in that gap, the thread could miss its wake-up. We disabled interrupts around those two operations so the timer always sees a consistent list.</p>
+      </div>
+    </section>
+    <section id="user-programs" class="subsystem" aria-labelledby="user-title">
+      <h2 id="user-title">Project 2 · User Programs</h2>
+      <svg aria-hidden="true" viewBox="57 24 122 90" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+        <use href="assets/pintos.svg#user-programs"/>
+      </svg>
+      <div>
+        <h3>From a command line to the first instruction</h3>
+        <p>Consider a command like <code>echo hello</code>. The loader needs the executable name, while the program expects two arguments. We split the command, copied the strings onto the user stack, and arranged their addresses, a null terminator, and the argument count so the program receives <code>argc</code> and <code>argv</code> in the expected layout.</p>
+        <h3>When should a parent process resume?</h3>
+        <p>Starting a child and waiting for it to finish involve two separate events. We used one semaphore to let <code>exec()</code> report whether the executable loaded and another to let <code>wait()</code> collect the exit status exactly once. Each process also keeps its own file descriptor table, so the same number can refer to different files in different processes.</p>
+      </div>
+    </section>
+    <section id="virtual-memory" class="subsystem" aria-labelledby="memory-title">
+      <h2 id="memory-title">Project 3 · Virtual Memory</h2>
+      <svg aria-hidden="true" viewBox="57 217 122 90" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+        <use href="assets/pintos.svg#virtual-memory"/>
+      </svg>
+      <div>
+        <h3>What happens on the first access to a page?</h3>
+        <p>We gave each process a supplemental page table keyed by virtual address. For a memory-mapped file, the table records which file offset backs each page. The first access triggers a page fault, and the kernel uses that entry to fetch the data into a physical frame and install the mapping. A process can map a large file and read just one page without loading the rest.</p>
+        <h3>Choosing a frame to reuse</h3>
+        <p>When memory fills up, a clock sweep checks the accessed bit of each candidate. A recently used page gets a second chance. We clear its bit and keep scanning. Once we select a frame, the kernel preserves its contents as needed before reusing it. Changes to a mapped file go back to the file, while private data can move to swap.</p>
+      </div>
+    </section>
+    <section id="file-systems" class="subsystem" aria-labelledby="files-title">
+      <h2 id="files-title">Project 4 · File Systems</h2>
+      <svg aria-hidden="true" viewBox="461 217 122 90" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+        <use href="assets/pintos.svg#file-systems"/>
+      </svg>
+      <div>
+        <h3>What happens when a file grows past 64,000 bytes?</h3>
+        <p>Our on-disk inode holds 125 direct pointers. Each points to a 512-byte sector, so the first 64,000 bytes need only a direct lookup. The next byte takes a different path. The inode points to an index block with room for another 128 sector addresses.</p>
+        <p>That single level of indirection keeps the lookup short and sets a maximum file size of 129,536 bytes. To handle two writers extending the same file, we held the file system lock across allocation and the length update. The second writer then sees the new length before deciding which blocks it needs.</p>
+      </div>
+    </section>
+    <section id="design-documents" aria-labelledby="documents-title">
+      <h2 id="documents-title">Design Documents</h2>
+      <div class="table-scroll" role="region" aria-label="Pintos design documents" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Project</th><th scope="col">Subsystem</th><th scope="col">Design</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1</th><td>Threads</td><td><a href="reports.html?project=1">PDF</a></td></tr>
+            <tr><th scope="row">2-1</th><td>User programs, part 1</td><td><a href="reports.html?project=2-1">PDF</a></td></tr>
+            <tr><th scope="row">2-2</th><td>User programs, part 2</td><td><a href="reports.html?project=2-2">PDF</a></td></tr>
+            <tr><th scope="row">3</th><td>Virtual memory</td><td><a href="reports.html?project=3">PDF</a></td></tr>
+            <tr><th scope="row">4</th><td>File systems</td><td><a href="reports.html?project=4">PDF</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+<section id="citation" aria-labelledby="citation-title">
+<h2 id="citation-title">Citation</h2>
+<div class="citation-box">
+  <div class="citation-toolbar">
+    <span class="citation-format">BibTeX</span>
+    <button class="citation-copy" type="button" hidden>
+      <svg class="copy-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+      <svg class="copy-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+      <span class="copy-label">Copy</span>
+    </button>
+  </div>
+<pre class="bibtex" tabindex="0" aria-label="BibTeX citation"><code>@misc{park2025pintos,
+  title        = {Pintos Project},
+  author       = {Park, Jeonghoon and Kim, Deokhyeon},
+  year         = {2025},
+  howpublished = {UNIST CSE311 course project},
+  url          = {https://jeonghoonpark.com/pintos/}
+}</code></pre>
+  <span class="citation-status" role="status"></span>
+</div>
+</section>
+  </div>
+</main>
+<footer class="frame page-end">
+  <span>Pintos</span>
+  <a href="#top">Back to top ↑</a>
+</footer>
+</body>
+</html>

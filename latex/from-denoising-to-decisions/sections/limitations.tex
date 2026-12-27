@@ -1,0 +1,29 @@
+\section{Limitations}
+
+Our evaluation covers ten RoboCasa tasks and one
+set of sampling seeds.
+Similar observed success rates do not establish
+statistical equivalence.
+ALOHA replay does not evaluate physical task success.
+
+Schedule selection uses only 20 calibration
+observations, and the motion criterion omits
+orientation, gripper closure, and contact forces.
+
+\revised{
+Our numerical analysis does not identify optimal
+noise-level placements.
+The sensitivity analysis uses a fixed perturbation
+direction and does not measure how actual
+schedule errors propagate.
+}
+
+The intervention cases are selected retrospectively.
+Although score margins indicate ranking sensitivity,
+they do not establish when additional computation
+improves task success.
+
+\revised{
+Adaptive scoring and physical robot evaluation
+remain future work.
+}

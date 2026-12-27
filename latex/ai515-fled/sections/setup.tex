@@ -1,0 +1,21 @@
+\section{Experiments}
+\label{sec:experiments}
+\input{tables/routes}
+\subsection{Experimental Setup}
+\label{sec:setup}
+\paragraph{Non-IID clients.}
+Each PolicyQA\footnote{\url{https://github.com/wasiahmad/PolicyQA}} site \citep{ahmad-etal-2020-policyqa} has its own policy text and question mix. We retain questions unique within site and connect question strings to their types in the training split. Hashing the 138 connected components reserves about one fifth for evaluation. Question strings, types and IDs are disjoint. Passages can recur, so we test new questions on potentially familiar text.
+
+Each client supplies 64 training and 16 evaluation queries. We group the 40 largest eligible sites by usable question count into five federations of eight. Five other sites supply a dictionary of 36 prompt tokens. For replication we use eight development and eight test sites, excluding source training passages and keeping the same family split. Mean within-group pairwise total variation between training question-type distributions is 0.580 on main sites and 0.610 on replication.
+
+\input{sections/extra-setup}
+
+\paragraph{Models.}
+We pair Qwen3-0.6B with Qwen3-4B or Qwen3-32B \citep{yang2025qwen}. We cache greedy verifier outputs and draft predictions on committed prefixes with thinking off, eager attention and length-sorted batches of 20 on four H200 GPUs. Answer limits are 64 tokens for PolicyQA and 128 for SQuAD. Features use draft scores, the prompt and tokens preceding the proposal, with no reference answer or future token (Appendix~\ref{sec:features}). We selected features, weighting and correction strength on main sites and froze them for replication.
+
+\paragraph{Matched training.}
+All eight clients participate in each of eight stages with eight requests per client. We fix priorities by seed 515, order and client ID, with $\lambda=4$ and $\delta=0.20$. At each stage Fed3R solves once and iterative methods take five rounds of five local steps at $\eta=0.04$. CPU simulations use dense FP64 matrices. Counting only the upper triangle of $A_i$, all of $B_i$ and the returned head gives $8(8256+1024+1024)=82{,}432$ scalars per client versus $8\times5\times2\times1024=81{,}920$ for iterative updates, excluding metadata and masses. Appendix~\ref{sec:robust} tests both encodings.
+
+\input{tables/paired}
+\paragraph{Evaluation.}
+Exact recovery means elementwise equality of ordered row IDs, weights and FP64 heads under the same reduction order. We report tolerance-based subtraction separately. With fixed greedy outputs, we average tokens per simulated verification call (TPC) over groups and orders. Disagreement is the fraction of survivor queries with different call counts under fixed logs and recollection ($7\times16$ queries per single departure).

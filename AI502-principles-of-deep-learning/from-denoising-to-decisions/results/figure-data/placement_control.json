@@ -1,0 +1,34 @@
+{
+  "action+future": {
+    "placements": 6,
+    "within_limit": 1,
+    "selected_above": 2,
+    "uniform_above": 4,
+    "selected_gap_mm": 0.4811821000830882,
+    "uniform_gap_mm": 0.6944682917312137
+  },
+  "action+value": {
+    "placements": 108,
+    "within_limit": 1,
+    "selected_above": 2,
+    "uniform_above": 5,
+    "selected_gap_mm": 0.432531283520279,
+    "uniform_gap_mm": 0.840293852376025
+  },
+  "future+value": {
+    "placements": 3,
+    "within_limit": 2,
+    "selected_above": 2,
+    "uniform_above": 2,
+    "selected_gap_mm": 0.44416640607226865,
+    "uniform_gap_mm": 0.5674727664917258
+  },
+  "action+future+value": {
+    "placements": 72,
+    "within_limit": 1,
+    "selected_above": 2,
+    "uniform_above": 4,
+    "selected_gap_mm": 0.4134564756691975,
+    "uniform_gap_mm": 0.48443364085169494
+  }
+}

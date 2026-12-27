@@ -1,0 +1,41 @@
+\section{Numerical Limits of Client Removal}
+\label{sec:native}
+In BF16, a different acceptance pattern can regroup tokens across forward passes. Rounding can then change the records needed for removal.
+
+\paragraph{Controlling the generation path.}
+With Fed3R and 4B, we test first and last departures under three policies in seven PolicyQA and four S256 groups. All 66 heads matched retraining on recorded prefixes. None matched fresh standard generation.
+
+We split draft catch-up and align verification to a fixed grid (Appendix~\ref{sec:robust}). In 20 Live tests across five updates, splitting alone recovered two heads and the grid alone recovered none. Together they recovered all 20 and all 66 Fed3R cases. Alignment changed 25.8\% of training outputs and increased verifier passes by 41.6\%. Each reference therefore uses the same protocol as its removal.
+
+\begin{table}[t]
+\centering\footnotesize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+\spanhead{Verifier / data} & \multicolumn{2}{c}{Standard} & \multicolumn{2}{c}{Aligned}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+& Fixed & Replay & Fixed & Replay\\
+\midrule
+4B PolicyQA & 31 & 25 & 14 & 0\\
+4B S256 & 62 & 65 & 23 & 0\\
+32B S256 & 62 & 62 & 12 & 0\\
+32B GSM8K & 83 & 82 & 15 & 0\\
+\midrule
+Total & 238 & 234 & 64 & \cellcolor{fledReplay}\textbf{0}\\
+\bottomrule
+\end{tabular*}
+\caption{\textbf{Verifier calls after removal.} Counts of held-out requests whose verifier call count differs from fresh Live retraining with token correction. Each row contains 224 paired comparisons per column. Fixed reuses the original survivor logs.}
+\label{tab:service}
+\end{table}
+
+\paragraph{Transfer to a second head.}
+For each setting in Table~\ref{tab:service}, we fit token corrections (Appendix~\ref{sec:token}) in one eight-client group and independently retrain after the first or last client leaves. Across Frozen and Live, alignment recovered all 16 heads. Standard generation recovered none.
+
+\paragraph{Parameter recovery.}
+Across the eight Live departures, mean relative head error under standard generation fell only from 30.45\% with fixed logs to 29.75\% with Replay. Under alignment it fell from 10.47\% to zero. Thus the discrepancy precedes evaluation.
+
+\paragraph{Precision control.}
+For the first departure in the 4B PolicyQA group, we repeat all eight Live stages under standard decoding with TF32 off. Replay error was 19.19\% in BF16, 22.19\% with only the draft in FP32 and 9.57\% with only the verifier in FP32. With both in FP32, relative error fell to $2.94\times10^{-7}$ versus 11.78\% for fixed logs. Both reproduced all 112 retrained responses. Replay also matched every call count, while fixed logs changed ten.
+
+\paragraph{Agreement in serving.} Under standard BF16, Replay changed 234 of 896 call counts (16 prompts per survivor). Under alignment, both fixed logs and Replay reproduced all 896 output sequences. Yet fixed logs changed 64 call counts, with increases and decreases summing to just 12 fewer calls. Replay recovered each request's call count.
+
+On 32B S256, alignment raised mean latency from 2.80 to 3.43 seconds, exceeding the verifier alone at 3.26 seconds (Table~\ref{tab:latency}).

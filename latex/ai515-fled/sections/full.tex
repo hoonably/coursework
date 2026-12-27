@@ -1,0 +1,71 @@
+\section{Full-Position Controls}
+\label{sec:full}
+We score every committed prefix, including bonuses. Live stratifies rejected proposals against all other eligible positions. Unlike the guaranteed pool in Figure~\ref{fig:routes}, this control includes position 5 whenever the target is in the top eight, even if the verifier supplies a bonus. The unadapted draft in Table~\ref{tab:main} has $W=0$.
+\par\medskip
+
+\noindent
+\begin{minipage}[t]{.52\linewidth}
+\centering
+\small
+\setlength{\tabcolsep}{3.6pt}
+\begin{tabular}{llrrr}
+\toprule
+Sites & Method & Hit (\%) & TPC & Diff. (\%) \\
+\midrule
+\tablerows{methods}
+\bottomrule
+\end{tabular}
+\captionof{table}{Hit rate, TPC and post-removal call disagreement (Diff.) for the full-position control.}
+\label{tab:main}
+\end{minipage}\hfill%
+\begin{minipage}[t]{.44\linewidth}
+\centering
+\small
+\begin{tabular}{lrr}
+\toprule
+Rows retained (\%) & Main & Rep \\
+\midrule
+\tablerows{storage}
+\bottomrule
+\end{tabular}
+\captionof{table}{Archive sizes. The retrospective union requires advance knowledge of all recollections.}
+\label{tab:archive}
+\end{minipage}
+\par\medskip
+\paragraph{Local and shared heads.}
+Each local control uses the same row budget and gap constraint. Local ridge refits with $\lambda=4$ at each stage. Local GD starts at zero, carries its head across stages and takes 25 full-batch steps per stage ($\eta=0.04$, $\lambda=4$, $N=n_i$) without averaging. Fed3R improves TPC over local ridge in six of seven groups. The gains are modest, and FedAvg trails local gradient descent on the replication sites (Table~\ref{tab:main}).
+
+Fed3R showed more call disagreements than FedAvg in all seven groups (Figure~\ref{fig:groups-disagreement}). On the main sites, \MainRidgeOne{} of \MainRidgeCount{} Fed3R disagreements were a single call.
+
+\input{figures/federations}
+\paragraph{Separating collection from fitting.}
+Fed3R subtraction matched a direct fit on surviving fixed records to relative parameter error below $10^{-8}$. We then froze each pair of historical and recollected logs and changed only the fitter. On main Fed3R logs, fitting FedAvg reduced disagreement from \MainRidgeRate\% to \MainRidgeCross\%. On FedAvg logs, fitting Fed3R increased it from \MainAvgRate\% to \MainAvgCross\%. Both directions held on the replication sites.
+
+\paragraph{Does the optimization budget matter?}
+We fixed the historical and recollected FedAvg logs and extended only the final stage to 5, 25, 100 and 500 rounds. Main-cohort disagreement rose (\MainCurve). For each fit we normalized the excess regularized loss above the ridge minimum by the excess at $W=0$. Its mean fell from \MainFitStart\% to \MainFitEnd\%. Replication disagreement rose from \RepDiffStart\% to \RepDiffEnd\%. Thus the smaller budget dampened disagreement, and even 500 rounds left a nonzero loss gap.
+
+\clearpage
+\begin{figure*}[!ht]
+  \centering
+  \includegraphics[width=.603\linewidth]{gap_legend.pdf}\par
+  \begin{subfigure}[t]{.473\linewidth}
+    \includegraphics[width=\linewidth]{gap_retention.pdf}
+    \caption{Local archive size}
+    \label{fig:gap-retention}
+  \end{subfigure}\hspace{.035\linewidth}%
+  \begin{subfigure}[t]{.473\linewidth}
+    \includegraphics[width=\linewidth]{gap_tpc.pdf}
+    \caption{Draft efficiency}
+    \label{fig:gap-tpc}
+  \end{subfigure}
+  \caption{\textbf{Fed3R sensitivity to the reranking constraint.}
+  The cohorts retain nearly identical fractions of eligible rows. The dashed vertical line marks the default $\delta=0.20$ on a logarithmic axis. At $\delta=1$, the head can select any of the eight candidates.}
+  \label{fig:gap}
+\end{figure*}
+
+
+\paragraph{Archive coverage.}
+For the full-position control, we propagate possible hit streaks through every prefix. A row can be rejected only on paths where it is proposed. We retain mutable rows and use the priority bound from Section~\ref{sec:replay} to cover changes in both proposal status and stratum. For each of 35 group--order pairs, ten random fills kept original and mutable rows and matched the replay budget. Testing each archive on eight single removals gave 2,800 checks. Every check missed a required row. Replay matched all 8,890 subset tests.
+
+\paragraph{Space and efficiency.}
+With $\delta=0.20$, Replay retained \MainRetention\% of eligible main-cohort rows (Table~\ref{tab:archive}). Without a gap limit this rose to \MainNoCap\%, while TPC changed from \MainCapTPC{} to \MainAllTPC{} (Figure~\ref{fig:gap}).

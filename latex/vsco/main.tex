@@ -1,0 +1,260 @@
+\documentclass{article}
+
+% if you need to pass options to natbib, use, e.g.:
+%     \PassOptionsToPackage{numbers, compress}{natbib}
+% before loading neurips_2024
+\usepackage{graphicx} 
+\usepackage{float}
+
+% ready for submission
+
+\usepackage[final]{neurips}
+
+% to compile a preprint version, e.g., for submission to arXiv, add add the
+% [preprint] option:
+%     \usepackage[preprint]{neurips_2024}
+
+
+% to compile a camera-ready version, add the [final] option, e.g.:
+%     \usepackage[final]{neurips_2024}
+
+
+% to avoid loading the natbib package, add option nonatbib:
+%    \usepackage[nonatbib]{neurips_2024}
+
+
+\usepackage[utf8]{inputenc} % allow utf-8 input
+\usepackage[T1]{fontenc}    % use 8-bit T1 fonts
+\usepackage{hyperref}       % hyperlinks
+\usepackage{url}            % simple URL typesetting
+\usepackage{booktabs}       % professional-quality tables
+\usepackage{amsfonts}       % blackboard math symbols
+\usepackage{nicefrac}       % compact symbols for 1/2, etc.
+\usepackage{microtype}      % microtypography
+\usepackage{xcolor}         % colors
+\usepackage{amsmath} 
+\usepackage{enumitem} 
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage{wrapfig}
+\usepackage{subcaption}
+\usepackage{hyperref}
+\setcitestyle{numbers,square}
+\bibliographystyle{unsrtnat}
+
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+
+
+% \usepackage[ruled,vlined]{algorithm2e}
+\usepackage{float}
+\usepackage{amsthm}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+% \usepackage[colorlinks=true, linkcolor=blue]{hyperref}
+
+\title{
+    % \raisebox{-0.22\height}{
+        % \includegraphics[height=1.3em]{figures/doYOLOngo.png}
+    % }
+    A Variance-Scaled Confidence-Overlap Strategy for Multi-Armed Bandits
+}
+
+
+% The \author macro works with any number of authors. There are two commands
+% used to separate the names and addresses of multiple authors: \And and \AND.
+%
+% Using \And between authors leaves it to LaTeX to determine where to break the
+% lines. Using \AND forces a line break at that point. So, if LaTeX puts 3 of 4
+% authors names on the first line, and the last on the second line, try using
+% \AND instead of \And before the third author name.
+
+
+\course{UNIST CSE303 Basic Math for AI 2026}
+
+\author{%
+Jeonghoon Park\\
+  UNIST \\
+  \texttt{hoonably@unist.ac.kr}\quad \href{https://jeonghoonpark.com/vsco/}{Project Page}
+}
+
+\begin{document}
+
+
+\maketitle
+
+
+% \begin{abstract}
+% \end{abstract}
+
+
+% ==========================================================
+\section{Introduction and Design Motivation}
+
+This assignment considers a stochastic multi-armed bandit problem. At each round $t=1,\ldots,T$, the learner selects an arm $a_t \in \{1,\ldots,K\}$ and observes a random reward $r_t$. Each arm $i$ has an unknown reward distribution with mean $\mu_i$. The objective is to minimize cumulative pseudo-regret,
+\[
+R(T)=\sum_{t=1}^{T}(\mu^\ast-\mu_{a_t}),
+\qquad
+\mu^\ast=\max_i \mu_i .
+\]
+Since the regret is computed from the true means rather than realized noisy rewards, a good algorithm should not simply chase arms that receive lucky early samples. It should estimate expected rewards reliably and concentrate on the best arm as quickly as possible.
+
+The main difficulty is the exploration--exploitation tradeoff. Greedy selection can commit too early to a wrong arm, while $\epsilon$-greedy continues random exploration even after enough information has been collected. Softmax selection is smoother, but its behavior depends heavily on the temperature and does not directly account for the uncertainty of each empirical mean.
+
+While testing the public environments, I observed several different failure modes. In \texttt{env1}, the best arm is clearly separated, so fast exploitation is important. In \texttt{env2}, the gaps are small, so premature commitment is risky. In \texttt{env3}, the best arm has high variance, so it may look bad after unlucky early samples. In \texttt{env4}, a high-variance suboptimal arm can look deceptively good. In \texttt{env5}, many arms make unnecessary exploration costly.
+
+These observations motivated my final method, the \emph{Variance-Scaled Confidence-Overlap Strategy} (VSCO). The core idea of VSCO is to explore only arms that are still plausible competitors to the current empirical best arm. VSCO uses empirical means for exploitation, an uncertainty bonus for exploration, empirical variance to adjust the bonus size, and a confidence-overlap rule to prune arms that are unlikely to be optimal. 
+
+
+\section{Proposed Method}
+
+For each arm $i$, VSCO maintains the number of pulls $N_i(t)$, the reward sum
+$S_i(t)=\sum_{s<t:a_s=i}r_s$, and the squared reward sum
+$Q_i(t)=\sum_{s<t:a_s=i}r_s^2$. From these values, it computes
+\[
+\hat{\mu}_i(t)=\frac{S_i(t)}{N_i(t)}, \qquad
+\hat{\sigma}_i(t)=
+\sqrt{\max\left(0,\frac{Q_i(t)}{N_i(t)}-\hat{\mu}_i(t)^2\right)} .
+\]
+The algorithm begins with a short warm-up phase, where each arm is pulled
+\[
+m_T=\min\left(4,\max\left(1,\left\lfloor \frac{T}{20K}\right\rfloor\right)\right)
+\]
+times. This guarantees initial observations for all arms while preventing excessive forced exploration when $T$ is small.
+
+After warm-up, each arm receives the variance-scaled confidence bonus
+\[
+B_i(t)=
+\left(0.12\cdot\frac{T}{T+25}\right)
+\sqrt{\frac{\log(t+1)}{N_i(t)}}
+\cdot
+\operatorname{clip}\left(\frac{\hat{\sigma}_i(t)}{0.10},0.50,1.50\right).
+\]
+The first factor controls the overall exploration scale, the square-root term gives larger bonuses to less-sampled arms, and the clipped standard-deviation multiplier increases caution for high-variance arms without allowing unstable early variance estimates to dominate.
+
+Let $b(t)=\arg\max_i\hat{\mu}_i(t)$ be the current empirical best arm. Its score is
+\[
+\operatorname{score}_{b(t)}(t)=\hat{\mu}_{b(t)}(t)+0.95B_{b(t)}(t).
+\]
+For every other arm $i\neq b(t)$, VSCO keeps it as a challenger only if its optimistic estimate overlaps with the pessimistic estimate of the current empirical best arm:
+\[
+\hat{\mu}_i(t)+B_i(t)\ge \hat{\mu}_{b(t)}(t)-B_{b(t)}(t).
+\]
+If the condition holds, $\operatorname{score}_i(t)=\hat{\mu}_i(t)+B_i(t)$; otherwise, $\operatorname{score}_i(t)=-\infty$. The algorithm then selects
+\[
+a_t=\arg\max_i \operatorname{score}_i(t),
+\]
+pulls arm $a_t$, and updates $N_i(t)$, $S_i(t)$, and $Q_i(t)$.
+
+
+\begin{algorithm}[H]
+\caption{Variance-Scaled Confidence-Overlap Strategy (VSCO)}
+\label{alg:vsco}
+\begin{algorithmic}[1]
+\State Initialize $N_i,S_i,Q_i \gets 0$ for all arms $i$
+\State $m_T \gets \min(4,\max(1,\lfloor T/(20K)\rfloor))$, 
+$c_T \gets 0.12T/(T+25)$, $w \gets 0.95$
+\For{$t=0,\ldots,T-1$}
+    \If{$\exists i$ such that $N_i<m_T$}
+        \State Choose an arm $a_t$ with $N_{a_t}<m_T$
+    \Else
+        \State Compute $\hat{\mu}_i=S_i/N_i$, 
+        $\hat{\sigma}_i=\sqrt{\max(0,Q_i/N_i-\hat{\mu}_i^2)}$ for all arms
+        \State Compute $B_i=c_T\sqrt{\log(t+1)/N_i}
+        \cdot\operatorname{clip}(\hat{\sigma}_i/0.10,0.50,1.50)$ for all arms
+        \State $b\gets\arg\max_i\hat{\mu}_i$
+        \State Set $\operatorname{score}_b\gets\hat{\mu}_b+wB_b$
+        \State For $i\ne b$, set 
+        $\operatorname{score}_i\gets\hat{\mu}_i+B_i$ if 
+        $\hat{\mu}_i+B_i\ge\hat{\mu}_b-B_b$, otherwise $-\infty$
+        \State $a_t\gets\arg\max_i\operatorname{score}_i$
+    \EndIf
+    \State Pull $a_t$, observe $r_t$, and update $N_{a_t},S_{a_t},Q_{a_t}$
+\EndFor
+\end{algorithmic}
+\end{algorithm}
+
+
+\section{Hyperparameters and Experiments}
+
+The final hyperparameters are summarized in Table~\ref{tab:hyperparams}. I selected these values by comparing performance on the public environments and additional stress environments.
+
+\begin{table}[H]
+\centering
+\caption{Final hyperparameters of VSCO.}
+\label{tab:hyperparams}
+\small
+\begin{tabular}{lll}
+\toprule
+Component & Final value & Reason \\
+\midrule
+Warm-up pulls & $\min(4,\max(1,\lfloor T/(20K)\rfloor))$ & Limits forced exploration \\
+Confidence scale & $0.12\cdot T/(T+25)$ & Balances exploration and exploitation \\
+Best-arm weight & $0.95$ & Stabilizes current empirical best arm \\
+Std. reference & $0.10$ & Basic public noise scale \\
+Std. multiplier clip & $[0.50,1.50]$ & Prevents extreme variance effects \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The most important coefficient was the confidence scale. I tested nearby values and found that smaller values such as $0.10$ sometimes performed well on public seeds, but were less stable in longer-horizon and high-variance settings. A larger value gives more protection to high-variance best arms, but can also over-explore noisy suboptimal arms. I chose $0.12$ because it gave strong public performance while remaining stable in additional stress tests. For example, the average final regrets for confidence bases $0.100,0.105,0.110,0.115,0.120$ on public $T=10000$ tests were $13.720,13.761,16.731,17.713,13.257$, respectively.
+
+Table~\ref{tab:public_results} reports public results for $T=10000$ and seeds $0,\ldots,9$, where VSCO achieved the lowest regret in every environment.
+
+\begin{table}[H]
+\centering
+\caption{Public evaluation results with $T=10000$ and seeds $0,\ldots,9$. Lower regret is better.}
+\label{tab:public_results}
+\small
+\begin{tabular}{lrrl}
+\toprule
+Environment & VSCO regret & Lowest baseline & Baseline method \\
+\midrule
+\texttt{env1\_basic\_clear\_best} & $\mathbf{2.100}$ & $100.610$ & Softmax \\
+\texttt{env2\_small\_gap} & $\mathbf{15.485}$ & $23.399$ & $\epsilon$-greedy \\
+\texttt{env3\_high\_variance\_best\_arm} & $\mathbf{2.698}$ & $75.130$ & $\epsilon$-greedy \\
+\texttt{env4\_deceptive\_high\_variance\_suboptimal} & $\mathbf{4.096}$ & $24.912$ & Softmax \\
+\texttt{env5\_many\_arms\_mixed} & $\mathbf{22.496}$ & $40.036$ & Softmax \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+With 50 random seeds, the average regrets of Greedy, $\epsilon$-greedy, Softmax, and VSCO were 151.781, 74.662, 96.636, and 12.365, respectively, showing that the improvement was not due to a few lucky seeds.
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}{0.46\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{figures/public_horizon_average_regret.pdf}
+    \caption{Average regret over different horizons.}
+    \label{fig:public_horizon}
+\end{subfigure}
+\hfill
+\begin{subfigure}{0.53\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{figures/public_h10000_regret_curves.pdf}
+    \caption{Regret curves on public environments at $T=10000$.}
+    \label{fig:public_regret_curves}
+\end{subfigure}
+\caption{Public regret results.}
+\label{fig:public_results}
+\end{figure}
+
+Figure~\ref{fig:public_results} shows that VSCO remains competitive across horizons and that its regret usually grows mainly in the early stage before becoming almost flat. This supports the intended behavior: brief exploration, pruning of implausible arms, and concentration on the best arm.
+
+\section{Additional Tests and Discussion}
+
+To check robustness beyond the public environments, I created five stress environments testing small gaps, high-variance optimal arms, deceptive noisy suboptimal arms, many-arm settings, and very easy clear-best cases.
+
+With $T=10000$ and $50$ seeds, the average final regrets of Greedy, $\epsilon$-greedy, Softmax, and VSCO on these stress environments were $102.399$, $91.847$, $64.447$, and $\mathbf{24.618}$, respectively. VSCO performed best on average, although Greedy and Softmax were better in the easiest \texttt{stress\_clear\_best} case. This is expected because VSCO intentionally spends some samples on warm-up and confidence comparison to handle harder hidden cases.
+
+VSCO works well because it does not explore all arms forever. Early on, many arms remain active because their confidence-style intervals are wide; later, arms whose optimistic estimates fall below the current best arm's pessimistic estimate are pruned, so most rounds are spent exploiting the best arm. Its limitations are late identification after unlucky high-variance samples and small warm-up cost in very easy cases. Nevertheless, VSCO uses sample mean, empirical variance, uncertainty estimation, and confidence-style comparison, and performed robustly across the tests.
+
+% \newpage 
+% \bibliography{references}
+
+% \newpage
+% \input{apendix}
+
+
+\end{document}

@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering\footnotesize
+\renewcommand{\arraystretch}{1.18}
+\setlength{\tabcolsep}{3.3pt}
+\begin{tabularx}{\textwidth}{lXrrrrrrrr}
+\toprule
+\spanhead{Policy} & \spanhead{Removal} & \spanhead{Exact heads $\uparrow$} &\multicolumn{2}{c}{Storage (MB) $\downarrow$}&\multicolumn{5}{c}{Median removal time (ms) $\downarrow$}\\
+\cmidrule(lr){4-5}\cmidrule(lr){6-10}
+&& & Iterative & Fed3R & FedAvg & FedProx & FedAvgM & FedAdam & Fed3R\\
+\midrule
+\tablerows{routes-rows}
+\midrule
+\multicolumn{2}{l}{\spanhead{Frozen TPC $\uparrow$}} & \multicolumn{2}{c}{Main (4B)} & \multicolumn{2}{c}{Repl.\ (4B)} & \multicolumn{2}{c}{S256 (4B)} & \multicolumn{2}{c}{S256 (32B)}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+\multicolumn{2}{l}{} & Obs. & Design & Obs. & Design & Obs. & Design & Obs. & Design\\
+\midrule
+\tablerows{utility-rows}
+\bottomrule
+\end{tabularx}
+\caption{\textbf{Client removal on PolicyQA.}
+Top, 560 PolicyQA departures per update (280 per verifier). Exact counts pool all five updates, each compared with retraining on its own pool. Storage is the mean per federation. Retrain uses cached arrays on guaranteed positions. Other times include packet reads. First four caps the budget at the eligible prefix count. Quota $n$ reserves up to $n$ fixed rows per stratum.
+Bottom, observed proposals (Obs.) versus FLED-Design before removal. Each pair uses 16 matched draws with equal sample counts per client and stage.}
+\label{tab:routes}
+\end{table*}

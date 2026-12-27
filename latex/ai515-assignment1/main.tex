@@ -1,0 +1,179 @@
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,graphicx,microtype,url}
+\usepackage[hidelinks]{hyperref}
+\usepackage[preprint]{icml2026}
+\graphicspath{{images/}}
+\urlstyle{same}
+\hypersetup{pdftitle={Federated Learning under Label Skew},pdfauthor={Jeonghoon Park (20265541)},pdfsubject={AI51501 Distributed Learning, UNIST, 2026}}
+\icmltitlerunning{Federated Learning under Label Skew}
+\makeatletter
+\renewcommand{\Notice@String}{AI51501 Distributed Learning, UNIST, 2026}
+\makeatother
+
+\begin{document}
+\raggedbottom
+\twocolumn[
+\icmltitle{Federated Learning under Label Skew:\texorpdfstring{\\}{ }FedAvg, FedSAM, and SCAFFOLD on CIFAR-10}
+\begin{icmlauthorlist}
+\icmlauthor{Jeonghoon Park (20265541)}{unist}
+\end{icmlauthorlist}
+\icmlaffiliation{unist}{UNIST, Ulsan, South Korea}
+\icmlcorrespondingauthor{Jeonghoon Park}{hoonably@unist.ac.kr}
+\icmlkeywords{Federated learning, Non-IID data, FedAvg, FedSAM, SCAFFOLD}
+\vskip 0.3in
+]
+\printAffiliationsAndNotice{}
+
+\begin{abstract}
+FedAvg, FedSAM, and SCAFFOLD are compared on CIFAR-10 with twenty clients and twenty communication rounds. The final submitted Colab run reaches 69.27\%, 70.16\%, and 69.65\% Non-IID accuracy, respectively. A separate paired FedAvg comparison at the original seed 42 reaches 70.78\% under IID data and 69.16\% under Non-IID data. A ten-candidate validation search retains learning rate 0.1 for all methods and SAM radius 0.05. The analysis focuses on the submitted convergence curves, the effect of data heterogeneity, and the evidence for these parameter choices. These are single-seed observations, not a statistical ranking.
+\end{abstract}
+
+\section{Introduction}
+FedAvg alternates local SGD and model averaging~\cite{fedavg,lectures}. Heterogeneous client data can make local updates favor different directions. FedSAM perturbs parameters before computing the update gradient~\cite{fedsam}; SCAFFOLD uses control variates~\cite{scaffold,lectures}. This report compares these mechanisms, FedAvg under IID/Non-IID data, and the three methods under Non-IID data. The submitted Colab run is complemented by a paired IID/Non-IID comparison and a validation-based parameter search.
+
+\section{Algorithms}
+Let $S_t$ be the selected clients, $N$ the total clients, $n_i$ the local sample count, and $g_i(w;B)=\nabla\ell(w;B)$ the minibatch gradient. Every selected client starts from the current global model $w^t$.
+
+\noindent\textbf{FedAvg.}
+Each client uses SGD, $w_i^{k+1}=w_i^k-\eta g_i(w_i^k;B_k)$. The server averages the resulting models using the selected clients' sample counts:
+\begin{equation}
+w^{t+1}=\sum_{i\in S_t}\frac{n_i}{\sum_{j\in S_t}n_j}w_i^{K_i}.
+\label{eq:avg}
+\end{equation}
+Weights are renormalized over participating clients, so larger selected clients contribute more~\cite{fedavg}.
+
+\noindent\textbf{FedSAM.}
+Instead of updating with the gradient at the current parameters, FedSAM takes a second gradient at perturbed parameters~\cite{fedsam,lectures}:
+\begin{align}
+\epsilon_i^k&=\rho\frac{g_i(w_i^k;B_k)}{\|g_i(w_i^k;B_k)\|_2+10^{-12}},\\
+w_i^{k+1}&=w_i^k-\eta\nabla\ell(w_i^k+\epsilon_i^k;B_k).
+\label{eq:sam}
+\end{align}
+The norm covers the whole model; both gradients use the same minibatch. Parameters are restored before applying the second gradient, requiring two gradient evaluations per step. Server aggregation retains Eq.~\eqref{eq:avg}, adapting the paper's equal-client-size setting to the template. Accuracy alone does not establish global flatness~\cite{lectures}.
+
+\noindent\textbf{SCAFFOLD.}
+A client stores $c_i$, while the server stores $c$. For global parameters $x$ and local parameters $y_i$, the local step and Option~II control update are~\cite{scaffold,lectures}
+\begin{align}
+y_i^{k+1}&=y_i^k-\eta\bigl(g_i(y_i^k;B_k)-c_i+c\bigr),\\
+c_i^+&=c_i-c+\frac{x-y_i^{K_i}}{K_i\eta}.
+\label{eq:localcontrol}
+\end{align}
+Here $K_i$ counts actual minibatch steps: $K_i=E\lceil n_i/32\rceil$. With server step size one,
+\begin{align}
+x^+&=\frac{1}{|S_t|}\sum_{i\in S_t}y_i^{K_i},\\
+c^+&=c+\frac{1}{N}\sum_{i\in S_t}(c_i^+-c_i).
+\label{eq:servercontrol}
+\end{align}
+Inactive clients keep their controls. Dividing control changes by $N$, rather than $|S_t|$, maintains $c=N^{-1}\sum_i c_i$. Unlike Eq.~\eqref{eq:avg}, the model aggregation is uniform. Thus a comparison against sample-weighted FedAvg changes both the control correction and the aggregation rule; the control term is not isolated by this comparison.
+
+\section{Experimental Protocol}
+CIFAR-10 has 50,000 training and 10,000 test images~\cite{cifar}. The supplied CNN has two convolution/pooling blocks (32/64 channels), a 512-unit ReLU layer, and ten outputs. Inputs are normalized with channel mean and standard deviation 0.5; there is no augmentation or pretraining.
+
+All main runs use $N=20$, eight selected clients per round, $T=20$ rounds, $E=5$ local epochs, training batch size 32, and SGD with $\eta=0.1$. FedSAM uses $\rho=0.05$. IID data are equally sized random subsets. Non-IID data use one allocation vector $p_{a,:}\sim\operatorname{Dirichlet}_N(0.5\mathbf{1})$ per class $a$, producing both label skew and unequal client sizes~\cite{lectures}. This comparison does not isolate label composition from sample-count imbalance.
+
+\noindent\textbf{Submitted Colab run.}
+The final T4 notebook resets seed 42 before each Non-IID method and completes all sixty rounds with saved outputs and no errors. Only seven \texttt{Implement Here} bodies change. Its \emph{template CE} averages minibatch means over 79 test batches, including a final batch of 16 images; this differs from an exact sample mean.
+
+\noindent\textbf{Validation and paired server comparison.}
+The validation search and IID comparison use RTX 6000 Ada GPUs with PyTorch 2.11.0+cu130. A stratified 45,000/5,000 training/validation split is fixed using seed 20265541. Each candidate receives eight rounds at seed 42. Selection maximizes mean validation accuracy over rounds 6--8, with final validation CE as a tie-breaker; the official test set is not used to select parameters. Selected settings are then trained on all 50,000 training images for twenty rounds.
+
+The IID comparison uses seed 42, fixed in the original template before observing results. The two server cases share initialization, participation schedule, and round/client minibatch seeds. The server initializes the global model before client copies and separates partition/participation RNG streams; the template initializes it after client models. Therefore, server IID/Non-IID values are compared within that paired protocol, not mixed with the submitted Colab trajectory. Server CE is the exact test-sample mean. Every reported endpoint is from round twenty, not a best-test checkpoint.
+
+\section{Results and Analysis}
+\subsection{Final Colab Results}
+Table~\ref{tab:colab} and Figure~\ref{fig:colab} summarize the submitted execution. FedSAM improves final accuracy over FedAvg by 0.89 percentage points, but starts lower and does not dominate every round. SCAFFOLD improves final accuracy by 0.38 points and has the lowest template CE. Cross-entropy depends on the predicted probability of the true class, so its ranking can differ from accuracy; calibration was not measured. These observations describe one seed, rather than statistical superiority.
+
+FedSAM's perturbed-gradient step is intended to reduce sensitivity to local parameter changes, consistent with its late accuracy gain here; sharpness itself was not measured. SCAFFOLD's $c-c_i$ correction aims to reduce client drift. Its lower test CE is compatible with that motivation, but its uniform aggregation also differs from FedAvg, so this run cannot attribute the gain solely to the control term.
+
+\begin{table}[!htbp]
+\caption{Final submitted Colab run: Non-IID, seed 42, round 20. CE follows the template's batch averaging.}
+\label{tab:colab}
+\centering
+\begin{tabular}{lrr}
+\toprule
+Method & Accuracy (\%) & Template CE\\
+\midrule
+FedAvg & 69.27 & 1.3563\\
+FedSAM & 70.16 & 1.1309\\
+SCAFFOLD & 69.65 & 0.9724\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\columnwidth]{colab_non_iid.pdf}
+\caption{Saved Colab results under Non-IID data. FedSAM has the highest final accuracy; SCAFFOLD has the lowest final template CE.}
+\label{fig:colab}
+\end{figure}
+
+
+
+\subsection{FedAvg: IID versus Non-IID}
+Figure~\ref{fig:iid} shows the paired seed-42 server comparison. FedAvg reaches 70.78\% under IID data and 69.16\% under Non-IID data, a final gap of 1.62 percentage points. The first-round accuracies are 47.12\% and 41.58\%. Both runs first reach 60\% at round four, but IID reaches 68\% at round eight versus round twelve for Non-IID. Final sample-mean CE is 1.2523 for IID and 1.3216 for Non-IID. These observations support an IID advantage in this run without implying uniform dominance at every round.
+
+Different class mixtures make local steps emphasize different examples and directions. Selecting only eight clients changes the mixture contributing to each round. Five local epochs can amplify these differences before averaging; unequal client sizes additionally affect local work and sample weights. These mechanisms explain why heterogeneity can hurt convergence, without identifying a single cause from the partition comparison alone.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\columnwidth]{server_iid_seed42.pdf}
+\caption{Paired server FedAvg comparison at seed 42. Each line is one twenty-round run; the right panel uses exact sample-mean CE.}
+\label{fig:iid}
+\end{figure}
+
+\subsection{Hyperparameter Selection}
+Table~\ref{tab:tuning} reports all ten tested candidates: two learning rates for FedAvg and SCAFFOLD, and the same two rates crossed with three SAM radii for FedSAM. The best validation candidate in each method uses $\eta=0.1$; FedSAM selects $\rho=0.05$. Validation therefore supports retaining the original defaults.
+
+\begin{table}[!htbp]
+\caption{Server validation search: eight rounds at seed 42 and five local epochs. Scores average validation accuracy (\%) over rounds 6--8. Bold marks the selected candidate per method.}
+\label{tab:tuning}
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrrr}
+\toprule
+Method & $\eta$ & $\rho$ & \shortstack{Validation\\accuracy (\%)}\\
+\midrule
+FedAvg & 0.1 & -- & \textbf{64.35} \\
+FedAvg & 0.05 & -- & 62.09 \\
+FedSAM & 0.1 & 0.025 & 64.53 \\
+FedSAM & 0.1 & 0.05 & \textbf{65.18} \\
+FedSAM & 0.1 & 0.1 & 63.72 \\
+FedSAM & 0.05 & 0.025 & 61.81 \\
+FedSAM & 0.05 & 0.05 & 60.63 \\
+FedSAM & 0.05 & 0.1 & 57.98 \\
+SCAFFOLD & 0.1 & -- & \textbf{65.26} \\
+SCAFFOLD & 0.05 & -- & 60.51 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For FedSAM at $\eta=0.1$, validation accuracy is 64.53\%, 65.18\%, and 63.72\% at radii 0.025, 0.05, and 0.1. Increasing the radius is therefore not uniformly beneficial in this search. Learning rate 0.1 also outperforms 0.05 for both FedAvg and SCAFFOLD. These choices are best among the tested eight-round candidates; the limited grid does not establish a global optimum or guarantee stability under every partition.
+
+\section{Conclusion}
+The submitted Colab execution gives the highest Non-IID accuracy to FedSAM and the lowest template CE to SCAFFOLD. The paired IID comparison shows earlier high-accuracy convergence and a 1.62-point final advantage for IID FedAvg. Validation search supports retaining learning rate 0.1 and SAM radius 0.05. The evidence concerns these recorded runs and the tested grid, rather than a universal ordering of the methods.
+
+\bibliography{references}
+\bibliographystyle{icml2026}
+
+\newpage
+\appendix
+\onecolumn
+\section{Recorded Data Heterogeneity}
+\label{app:partition}
+Figure~\ref{fig:partition_diagnostics} checks the actual full-training partitions used by the server's seed-42 cases. Each heatmap row is a client's class proportions, using the same 0--1 color scale. IID clients are close to 10\% per class. Non-IID clients show pronounced class concentration and sample-count imbalance: their sizes range from 861 to 7,327, versus exactly 2,500 for every IID client. Thus the partition comparison changes both label mixtures and local dataset sizes. These panels describe the recorded partition, rather than adding a new training result.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{partition_diagnostics.pdf}
+\caption{Server seed-42 partition diagnostics. Panels (a)--(b) show class proportions; panel (c) shows local sample counts. Client indices align across panels. Classes 0--9 follow CIFAR-10 order. The uniform color scale prevents an independently rescaled IID heatmap from exaggerating small class-count differences.}
+\label{fig:partition_diagnostics}
+\end{figure}
+
+
+\section{Additional Stability Observation}
+\label{app:stability}
+A separate exploratory server run of SCAFFOLD at seed 44 ($E=5$, $\eta=0.1$) develops a NaN local loss on client 7 in round sixteen. Its last complete evaluation is round fifteen: 66.82\% accuracy and sample-mean CE 1.0085. No round-twenty result exists. This failed run is preserved without imputation or retuning and is not part of the primary seed-42 comparisons. The logs do not identify a unique cause; the control-mean invariant remains accurate through the completed rounds.
+
+\end{document}

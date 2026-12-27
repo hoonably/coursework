@@ -1,0 +1,360 @@
+{
+ "main/4B": {
+  "ref": "unadapted",
+  "means": {
+   "unadapted": {
+    "tpc": 2.5894171653568203,
+    "losses": 0.0,
+    "repairs": 0.0,
+    "changes": 0.0
+   },
+   "FedAvg/Frozen": {
+    "tpc": 2.5861453210278627,
+    "losses": 14.6,
+    "repairs": 13.6,
+    "changes": 86.73333333333333
+   },
+   "Fed3R/Frozen": {
+    "tpc": 2.5845962002277743,
+    "losses": 33.4,
+    "repairs": 31.333333333333332,
+    "changes": 189.2
+   },
+   "local": {
+    "tpc": 2.580757014193798,
+    "losses": 73.93333333333334,
+    "repairs": 70.2,
+    "changes": 324.73333333333335
+   },
+   "FedAvg/Live": {
+    "tpc": 2.5865191759287374,
+    "losses": 14.2,
+    "repairs": 13.4,
+    "changes": 85.46666666666667
+   },
+   "Fed3R/Live": {
+    "tpc": 2.5853767941287322,
+    "losses": 31.466666666666665,
+    "repairs": 29.8,
+    "changes": 184.66666666666666
+   }
+  }
+ },
+ "replication/4B": {
+  "ref": "unadapted",
+  "means": {
+   "unadapted": {
+    "tpc": 2.605781342225522,
+    "losses": 0.0,
+    "repairs": 0.0,
+    "changes": 0.0
+   },
+   "FedAvg/Frozen": {
+    "tpc": 2.608918746969629,
+    "losses": 16.6,
+    "repairs": 16.75,
+    "changes": 87.0
+   },
+   "Fed3R/Frozen": {
+    "tpc": 2.6177171068399083,
+    "losses": 28.2,
+    "repairs": 34.95,
+    "changes": 195.5
+   },
+   "local": {
+    "tpc": 2.6154157559716764,
+    "losses": 66.15,
+    "repairs": 69.2,
+    "changes": 317.3
+   },
+   "FedAvg/Live": {
+    "tpc": 2.609504188028411,
+    "losses": 15.55,
+    "repairs": 16.15,
+    "changes": 86.6
+   },
+   "Fed3R/Live": {
+    "tpc": 2.617955530610476,
+    "losses": 24.95,
+    "repairs": 32.3,
+    "changes": 183.75
+   }
+  }
+ },
+ "external/4B": {
+  "ref": "unadapted",
+  "means": {
+   "unadapted": {
+    "tpc": 3.217548149330199,
+    "losses": 0.0,
+    "repairs": 0.0,
+    "changes": 0.0
+   },
+   "FedAvg/Frozen": {
+    "tpc": 3.21690431490083,
+    "losses": 15.916666666666666,
+    "repairs": 15.385416666666666,
+    "changes": 57.947916666666664
+   },
+   "Fed3R/Frozen": {
+    "tpc": 3.2215070560580377,
+    "losses": 32.385416666666664,
+    "repairs": 37.510416666666664,
+    "changes": 209.41666666666666
+   },
+   "local": {
+    "tpc": 3.2117837883890807,
+    "losses": 83.03125,
+    "repairs": 77.8125,
+    "changes": 331.8958333333333
+   },
+   "FedAvg/Live": {
+    "tpc": 3.216671380592985,
+    "losses": 16.239583333333332,
+    "repairs": 15.4375,
+    "changes": 59.239583333333336
+   },
+   "Fed3R/Live": {
+    "tpc": 3.221349370764617,
+    "losses": 31.75,
+    "repairs": 36.895833333333336,
+    "changes": 210.80208333333334
+   }
+  },
+  "per1000": {
+   "fed_vs_local": {
+    "mean": 9.723267668957291,
+    "ci95": [
+     5.872915682543338,
+     13.500153381666472
+    ],
+    "positive": 26,
+    "negative": 6
+   },
+   "FedAvg/Frozen": {
+    "mean": -0.6438344293689715,
+    "ci95": [
+     -2.7784066954649105,
+     1.343618537706586
+    ],
+    "positive": 20,
+    "negative": 12
+   },
+   "Fed3R/Frozen": {
+    "mean": 3.9589067278390697,
+    "ci95": [
+     1.590524641767258,
+     6.420400402144788
+    ],
+    "positive": 26,
+    "negative": 6
+   },
+   "local": {
+    "mean": -5.7643609411182215,
+    "ci95": [
+     -10.166667093974324,
+     -1.2689506036948
+    ],
+    "positive": 12,
+    "negative": 20
+   },
+   "FedAvg/Live": {
+    "mean": -0.876768737213739,
+    "ci95": [
+     -3.1124117776565474,
+     1.0809655687681987
+    ],
+    "positive": 17,
+    "negative": 15
+   },
+   "Fed3R/Live": {
+    "mean": 3.80122143441769,
+    "ci95": [
+     1.3523059683207117,
+     6.243699574636097
+    ],
+    "positive": 24,
+    "negative": 8
+   }
+  }
+ },
+ "main/32B": {
+  "ref": "unadapted",
+  "means": {
+   "unadapted": {
+    "tpc": 2.531652949021433,
+    "losses": 0.0,
+    "repairs": 0.0,
+    "changes": 0.0
+   },
+   "FedAvg/Frozen": {
+    "tpc": 2.5342304853874884,
+    "losses": 22.666666666666668,
+    "repairs": 21.733333333333334,
+    "changes": 114.0
+   },
+   "Fed3R/Frozen": {
+    "tpc": 2.534963869571255,
+    "losses": 39.0,
+    "repairs": 38.733333333333334,
+    "changes": 190.86666666666667
+   },
+   "local": {
+    "tpc": 2.5263147853674437,
+    "losses": 75.53333333333333,
+    "repairs": 70.4,
+    "changes": 338.3333333333333
+   },
+   "FedAvg/Live": {
+    "tpc": 2.5358022337104384,
+    "losses": 21.866666666666667,
+    "repairs": 22.133333333333333,
+    "changes": 109.6
+   },
+   "Fed3R/Live": {
+    "tpc": 2.5361305384014092,
+    "losses": 40.0,
+    "repairs": 40.53333333333333,
+    "changes": 196.46666666666667
+   }
+  }
+ },
+ "replication/32B": {
+  "ref": "unadapted",
+  "means": {
+   "unadapted": {
+    "tpc": 2.54983137784848,
+    "losses": 0.0,
+    "repairs": 0.0,
+    "changes": 0.0
+   },
+   "FedAvg/Frozen": {
+    "tpc": 2.5453919892089503,
+    "losses": 21.1,
+    "repairs": 18.35,
+    "changes": 90.05
+   },
+   "Fed3R/Frozen": {
+    "tpc": 2.5461695567086453,
+    "losses": 35.1,
+    "repairs": 36.5,
+    "changes": 179.8
+   },
+   "local": {
+    "tpc": 2.522457873784545,
+    "losses": 80.95,
+    "repairs": 65.45,
+    "changes": 323.2
+   },
+   "FedAvg/Live": {
+    "tpc": 2.5462519121752627,
+    "losses": 20.75,
+    "repairs": 18.3,
+    "changes": 90.3
+   },
+   "Fed3R/Live": {
+    "tpc": 2.5458938787609604,
+    "losses": 34.6,
+    "repairs": 35.85,
+    "changes": 181.95
+   }
+  }
+ },
+ "external/32B": {
+  "ref": "unadapted",
+  "means": {
+   "unadapted": {
+    "tpc": 3.087803672533738,
+    "losses": 0.0,
+    "repairs": 0.0,
+    "changes": 0.0
+   },
+   "FedAvg/Frozen": {
+    "tpc": 3.084474283199038,
+    "losses": 29.375,
+    "repairs": 25.239583333333332,
+    "changes": 105.02083333333333
+   },
+   "Fed3R/Frozen": {
+    "tpc": 3.091054990500003,
+    "losses": 31.15625,
+    "repairs": 33.604166666666664,
+    "changes": 196.51041666666666
+   },
+   "local": {
+    "tpc": 3.082256318053968,
+    "losses": 84.375,
+    "repairs": 75.52083333333333,
+    "changes": 338.3541666666667
+   },
+   "FedAvg/Live": {
+    "tpc": 3.0846956756259956,
+    "losses": 28.6875,
+    "repairs": 24.6875,
+    "changes": 101.55208333333333
+   },
+   "Fed3R/Live": {
+    "tpc": 3.0911881245134047,
+    "losses": 27.875,
+    "repairs": 30.489583333333332,
+    "changes": 182.32291666666666
+   }
+  },
+  "per1000": {
+   "fed_vs_local": {
+    "mean": 8.798672446035152,
+    "ci95": [
+     5.911461335414865,
+     11.706263690541887
+    ],
+    "positive": 28,
+    "negative": 4
+   },
+   "FedAvg/Frozen": {
+    "mean": -3.3293893347004917,
+    "ci95": [
+     -5.623911130141829,
+     -1.0098887331578015
+    ],
+    "positive": 10,
+    "negative": 22
+   },
+   "Fed3R/Frozen": {
+    "mean": 3.251317966264655,
+    "ci95": [
+     1.6847142023402677,
+     4.865882578411727
+    ],
+    "positive": 25,
+    "negative": 7
+   },
+   "local": {
+    "mean": -5.547354479770496,
+    "ci95": [
+     -8.305553962304467,
+     -2.8408560148561564
+    ],
+    "positive": 9,
+    "negative": 23
+   },
+   "FedAvg/Live": {
+    "mean": -3.107996907743502,
+    "ci95": [
+     -5.3673171405272075,
+     -0.7995921462793996
+    ],
+    "positive": 8,
+    "negative": 24
+   },
+   "Fed3R/Live": {
+    "mean": 3.3844519796663355,
+    "ci95": [
+     1.6795895700154277,
+     5.0600173691249495
+    ],
+    "positive": 24,
+    "negative": 8
+   }
+  }
+ }
+}

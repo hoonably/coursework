@@ -1,0 +1,3586 @@
+[
+ {
+  "key": [
+   "4B",
+   8
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.5675887966311916e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 5.641391535288533e-14,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   9
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.4024047705197495e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.7937367395369998e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   10
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.595972051363288e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.0540341893040031e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   11
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 5.432297477658255e-14,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 9.26747328526323e-14,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   12
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.545715868587839e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 9.126490655364641e-14,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   13
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.002353375833636e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.7394298422221392e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   14
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.8609280802833933e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 3.3301102371907765e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   15
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 8.171344373468814e-14,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.4099337785991057e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   8
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.049890884908243e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 3.187495393656716e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   9
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.2156997909084082e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.8156805283109972e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   10
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 3.67140675831055e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.4575059943373825e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   11
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.7797458810755833e-14,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.1239680607760421e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   12
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 3.785964618915779e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.6996409478931779e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   13
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.561201162668475e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.1723190749028987e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   14
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.1675049724943347e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.495223436997522e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   15
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.433749697787803e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.3969804198305836e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   16
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.2929157202218804e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.9509383138942933e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   17
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.6806060424150287e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.937005562992243e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   18
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 6.524597392334348e-14,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.483495356362157e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   19
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 5.280913535786236e-14,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 4.2639423769519063e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   20
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 8.957510143061216e-14,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.7424973269234307e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   21
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.750688190015351e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 4.729146331157557e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   22
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.554444509657395e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.459794465448869e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   23
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 3.428778687624387e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.9287422767983679e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   16
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.6315850182070675e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.1195227749562238e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   17
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 3.474477958895142e-14,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 5.429192900215253e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   18
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 3.0215220584712643e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 9.606647209387448e-14,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   19
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.2310771321586175e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.935436653344279e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   20
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.1007558046362937e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.3204244050452494e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   21
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.454348987970447e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.2883765926393124e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   22
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.2816783119322467e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.224533880512768e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   23
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.2457299758943503e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 9.021649998332717e-14,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   24
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 4.027923853917631e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.7579978898178885e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   25
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.5590647974905165e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.0103254839251011e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   26
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.2916254049776964e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 6.753849975421612e-14,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   27
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 8.569189587450585e-14,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.1070953592246903e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   28
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 3.1819404209371617e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 3.44434948228413e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   29
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.2345576926007637e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 9.682084053409595e-14,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   30
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.2436262202726203e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.8327579770971657e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   31
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.247698952521249e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.0435196178100809e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   24
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.833243922154821e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.537563809843078e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   25
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 8.30162031978293e-14,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 6.780405013893553e-14,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   26
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 9.622055119297235e-14,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.6027455668405135e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   27
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 3.1360412079301464e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.406451454610899e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   28
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 3.2850078322866637e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 4.3284958509078874e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   29
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 7.090448885848216e-14,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.5438052691243895e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   30
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.9363237316193888e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.6736657784503427e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   31
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 8.368643711098932e-14,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.1283058425272009e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   32
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.8541651168093147e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.4731234742810335e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   33
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.2313619254226518e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 7.546227197218866e-14,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   34
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.5650547132284633e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.3347275325355695e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   35
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.1429846054534225e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.1455839117036665e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   36
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.6947820156998264e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.360863972955115e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   37
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.0375831260444775e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.1890371086155673e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   38
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.0020838555999046e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 3.1269423625083e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "4B",
+   39
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.3460470452531007e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.2323544300947747e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   32
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.1938061086098066e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.2427652011141914e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   33
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.0525863553174045e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 3.499914986764108e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   34
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.3157009120126197e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 6.662733603236572e-14,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   35
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 6.147591795867522e-14,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 8.655838724931618e-14,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   36
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 8.38527023591257e-14,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.7595948767959906e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   37
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 7.862042765529066e-14,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.1419381117462138e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   38
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 9.522052816414311e-14,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 1.7410961845365246e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ },
+ {
+  "key": [
+   "32B",
+   39
+  ],
+  "cases": [
+   {
+    "drop": 0,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 0,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.369460707075939e-13,
+    "diff": 0,
+    "pairs": 112
+   },
+   {
+    "drop": 7,
+    "method": "FedAvg",
+    "up": 327744,
+    "down": 327744,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Dense",
+    "up": 1114112,
+    "down": 65536,
+    "stages": 8
+   },
+   {
+    "drop": 7,
+    "method": "Triangle",
+    "up": 593920,
+    "down": 65536,
+    "stages": 8,
+    "relative": 2.5641612892908546e-13,
+    "diff": 0,
+    "pairs": 112
+   }
+  ]
+ }
+]

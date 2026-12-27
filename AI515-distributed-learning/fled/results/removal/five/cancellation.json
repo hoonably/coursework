@@ -1,0 +1,250 @@
+{
+  "PolicyQA/4B": {
+    "FedAvg": {
+      "more": 234,
+      "less": 207,
+      "net": 23,
+      "absolute": 445,
+      "reference": 304446,
+      "pairs": 31360,
+      "cases": 280,
+      "equal_total": 114,
+      "equal_total_different_queries": 32,
+      "all_calls_equal": 82
+    },
+    "FedProx": {
+      "more": 231,
+      "less": 221,
+      "net": 8,
+      "absolute": 456,
+      "reference": 304469,
+      "pairs": 31360,
+      "cases": 280,
+      "equal_total": 112,
+      "equal_total_different_queries": 43,
+      "all_calls_equal": 69
+    },
+    "FedAvgM": {
+      "more": 542,
+      "less": 559,
+      "net": -12,
+      "absolute": 1120,
+      "reference": 303822,
+      "pairs": 31360,
+      "cases": 280,
+      "equal_total": 57,
+      "equal_total_different_queries": 52,
+      "all_calls_equal": 5
+    },
+    "FedAdam": {
+      "more": 431,
+      "less": 428,
+      "net": 6,
+      "absolute": 868,
+      "reference": 303831,
+      "pairs": 31360,
+      "cases": 280,
+      "equal_total": 77,
+      "equal_total_different_queries": 60,
+      "all_calls_equal": 17
+    },
+    "Fed3R": {
+      "more": 692,
+      "less": 680,
+      "net": 15,
+      "absolute": 1393,
+      "reference": 303295,
+      "pairs": 31360,
+      "cases": 280,
+      "equal_total": 50,
+      "equal_total_different_queries": 49,
+      "all_calls_equal": 1
+    }
+  },
+  "external/4B": {
+    "FedAvg": {
+      "more": 614,
+      "less": 603,
+      "net": 12,
+      "absolute": 1224,
+      "reference": 1762613,
+      "pairs": 86016,
+      "cases": 768,
+      "equal_total": 263,
+      "equal_total_different_queries": 81,
+      "all_calls_equal": 182
+    },
+    "FedProx": {
+      "more": 564,
+      "less": 532,
+      "net": 29,
+      "absolute": 1101,
+      "reference": 1762837,
+      "pairs": 86016,
+      "cases": 768,
+      "equal_total": 323,
+      "equal_total_different_queries": 85,
+      "all_calls_equal": 238
+    },
+    "FedAvgM": {
+      "more": 1390,
+      "less": 1436,
+      "net": -43,
+      "absolute": 2865,
+      "reference": 1758370,
+      "pairs": 86016,
+      "cases": 768,
+      "equal_total": 172,
+      "equal_total_different_queries": 139,
+      "all_calls_equal": 33
+    },
+    "FedAdam": {
+      "more": 1107,
+      "less": 1128,
+      "net": -13,
+      "absolute": 2249,
+      "reference": 1759313,
+      "pairs": 86016,
+      "cases": 768,
+      "equal_total": 194,
+      "equal_total_different_queries": 129,
+      "all_calls_equal": 65
+    },
+    "Fed3R": {
+      "more": 1645,
+      "less": 1606,
+      "net": 45,
+      "absolute": 3293,
+      "reference": 1756274,
+      "pairs": 86016,
+      "cases": 768,
+      "equal_total": 174,
+      "equal_total_different_queries": 136,
+      "all_calls_equal": 38
+    }
+  },
+  "PolicyQA/32B": {
+    "FedAvg": {
+      "more": 209,
+      "less": 192,
+      "net": 16,
+      "absolute": 404,
+      "reference": 349687,
+      "pairs": 31360,
+      "cases": 280,
+      "equal_total": 111,
+      "equal_total_different_queries": 36,
+      "all_calls_equal": 75
+    },
+    "FedProx": {
+      "more": 200,
+      "less": 207,
+      "net": -8,
+      "absolute": 410,
+      "reference": 349721,
+      "pairs": 31360,
+      "cases": 280,
+      "equal_total": 102,
+      "equal_total_different_queries": 23,
+      "all_calls_equal": 79
+    },
+    "FedAvgM": {
+      "more": 491,
+      "less": 481,
+      "net": 14,
+      "absolute": 982,
+      "reference": 349586,
+      "pairs": 31360,
+      "cases": 280,
+      "equal_total": 59,
+      "equal_total_different_queries": 50,
+      "all_calls_equal": 9
+    },
+    "FedAdam": {
+      "more": 421,
+      "less": 409,
+      "net": 10,
+      "absolute": 834,
+      "reference": 349794,
+      "pairs": 31360,
+      "cases": 280,
+      "equal_total": 81,
+      "equal_total_different_queries": 59,
+      "all_calls_equal": 22
+    },
+    "Fed3R": {
+      "more": 584,
+      "less": 564,
+      "net": 23,
+      "absolute": 1161,
+      "reference": 349576,
+      "pairs": 31360,
+      "cases": 280,
+      "equal_total": 54,
+      "equal_total_different_queries": 42,
+      "all_calls_equal": 12
+    }
+  },
+  "external/32B": {
+    "FedAvg": {
+      "more": 531,
+      "less": 596,
+      "net": -62,
+      "absolute": 1130,
+      "reference": 1748969,
+      "pairs": 86016,
+      "cases": 768,
+      "equal_total": 351,
+      "equal_total_different_queries": 116,
+      "all_calls_equal": 235
+    },
+    "FedProx": {
+      "more": 495,
+      "less": 553,
+      "net": -58,
+      "absolute": 1050,
+      "reference": 1749127,
+      "pairs": 86016,
+      "cases": 768,
+      "equal_total": 334,
+      "equal_total_different_queries": 97,
+      "all_calls_equal": 237
+    },
+    "FedAvgM": {
+      "more": 1439,
+      "less": 1402,
+      "net": 36,
+      "absolute": 2872,
+      "reference": 1745618,
+      "pairs": 86016,
+      "cases": 768,
+      "equal_total": 183,
+      "equal_total_different_queries": 144,
+      "all_calls_equal": 39
+    },
+    "FedAdam": {
+      "more": 1069,
+      "less": 1134,
+      "net": -62,
+      "absolute": 2240,
+      "reference": 1746540,
+      "pairs": 86016,
+      "cases": 768,
+      "equal_total": 193,
+      "equal_total_different_queries": 130,
+      "all_calls_equal": 63
+    },
+    "Fed3R": {
+      "more": 1684,
+      "less": 1800,
+      "net": -122,
+      "absolute": 3538,
+      "reference": 1743278,
+      "pairs": 86016,
+      "cases": 768,
+      "equal_total": 163,
+      "equal_total_different_queries": 141,
+      "all_calls_equal": 22
+    }
+  }
+}

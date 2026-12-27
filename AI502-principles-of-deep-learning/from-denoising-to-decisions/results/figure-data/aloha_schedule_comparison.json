@@ -1,0 +1,48 @@
+{
+  "scenes": 165,
+  "sources": {
+    "baseline_and_single": "aloha_best_of_four.json and the calibrated single-stage grids"
+  },
+  "modes": {
+    "official": {
+      "stage_calls": {
+        "action": 40,
+        "future": 36,
+        "value": 168
+      },
+      "speedup": 1.0,
+      "mean_gap_mm": 0.0,
+      "provisional": false
+    },
+    "action-only": {
+      "stage_calls": {
+        "action": 8,
+        "future": 36,
+        "value": 168
+      },
+      "speedup": 1.1189388862831742,
+      "mean_gap_mm": 1.057931099308175,
+      "provisional": false
+    },
+    "future-only": {
+      "stage_calls": {
+        "action": 40,
+        "future": 12,
+        "value": 168
+      },
+      "speedup": 1.0864915394281194,
+      "mean_gap_mm": 0.40704839556131983,
+      "provisional": false
+    },
+    "value-only": {
+      "stage_calls": {
+        "action": 40,
+        "future": 36,
+        "value": 60
+      },
+      "speedup": 1.5445051972076733,
+      "mean_gap_mm": 0.3866809501948421,
+      "provisional": false
+    }
+  }
+}

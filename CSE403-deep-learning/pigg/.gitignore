@@ -1,0 +1,14 @@
+/data/fingertip-20k/
+
+/data/dataset_pkl/
+__pycache__/
+.DS_Store/
+/results/checkpoints/
+/results/logs/
+/src/SM_section/
+/results/eval_results/
+/results/visualizations/
+/results/visualizations_personalized/
+/results/visualizations_global/
+
+/results/survey/

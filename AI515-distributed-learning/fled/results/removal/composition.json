@@ -1,0 +1,182 @@
+{
+ "4B/FedAvg": {
+  "separate": {
+   "diff": 312,
+   "pairs": 21504,
+   "tokens": 144672,
+   "calls": 47643,
+   "after_tokens": 1012704,
+   "after_calls": 333435
+  },
+  "mixed": {
+   "diff": 293,
+   "pairs": 21504,
+   "tokens": 144672,
+   "calls": 47691,
+   "after_tokens": 1012704,
+   "after_calls": 333799
+  }
+ },
+ "4B/FedProx": {
+  "separate": {
+   "diff": 296,
+   "pairs": 21504,
+   "tokens": 144672,
+   "calls": 47636,
+   "after_tokens": 1012704,
+   "after_calls": 333457
+  },
+  "mixed": {
+   "diff": 268,
+   "pairs": 21504,
+   "tokens": 144672,
+   "calls": 47691,
+   "after_tokens": 1012704,
+   "after_calls": 333822
+  }
+ },
+ "4B/FedAvgM": {
+  "separate": {
+   "diff": 776,
+   "pairs": 21504,
+   "tokens": 144672,
+   "calls": 47486,
+   "after_tokens": 1012704,
+   "after_calls": 332348
+  },
+  "mixed": {
+   "diff": 759,
+   "pairs": 21504,
+   "tokens": 144672,
+   "calls": 47561,
+   "after_tokens": 1012704,
+   "after_calls": 333005
+  }
+ },
+ "4B/FedAdam": {
+  "separate": {
+   "diff": 559,
+   "pairs": 21504,
+   "tokens": 144672,
+   "calls": 47510,
+   "after_tokens": 1012704,
+   "after_calls": 332597
+  },
+  "mixed": {
+   "diff": 651,
+   "pairs": 21504,
+   "tokens": 144672,
+   "calls": 47599,
+   "after_tokens": 1012704,
+   "after_calls": 333207
+  }
+ },
+ "4B/Fed3R": {
+  "separate": {
+   "diff": 945,
+   "pairs": 21504,
+   "tokens": 144672,
+   "calls": 47369,
+   "after_tokens": 1012704,
+   "after_calls": 331600
+  },
+  "mixed": {
+   "diff": 1111,
+   "pairs": 21504,
+   "tokens": 144672,
+   "calls": 47459,
+   "after_tokens": 1012704,
+   "after_calls": 332379
+  }
+ },
+ "32B/FedAvg": {
+  "separate": {
+   "diff": 330,
+   "pairs": 21504,
+   "tokens": 146454,
+   "calls": 50577,
+   "after_tokens": 1025178,
+   "after_calls": 354034
+  },
+  "mixed": {
+   "diff": 274,
+   "pairs": 21504,
+   "tokens": 146454,
+   "calls": 50590,
+   "after_tokens": 1025178,
+   "after_calls": 354110
+  }
+ },
+ "32B/FedProx": {
+  "separate": {
+   "diff": 276,
+   "pairs": 21504,
+   "tokens": 146454,
+   "calls": 50582,
+   "after_tokens": 1025178,
+   "after_calls": 354060
+  },
+  "mixed": {
+   "diff": 277,
+   "pairs": 21504,
+   "tokens": 146454,
+   "calls": 50601,
+   "after_tokens": 1025178,
+   "after_calls": 354140
+  }
+ },
+ "32B/FedAvgM": {
+  "separate": {
+   "diff": 724,
+   "pairs": 21504,
+   "tokens": 146454,
+   "calls": 50437,
+   "after_tokens": 1025178,
+   "after_calls": 353107
+  },
+  "mixed": {
+   "diff": 798,
+   "pairs": 21504,
+   "tokens": 146454,
+   "calls": 50495,
+   "after_tokens": 1025178,
+   "after_calls": 353642
+  }
+ },
+ "32B/FedAdam": {
+  "separate": {
+   "diff": 610,
+   "pairs": 21504,
+   "tokens": 146454,
+   "calls": 50514,
+   "after_tokens": 1025178,
+   "after_calls": 353534
+  },
+  "mixed": {
+   "diff": 612,
+   "pairs": 21504,
+   "tokens": 146454,
+   "calls": 50570,
+   "after_tokens": 1025178,
+   "after_calls": 353933
+  }
+ },
+ "32B/Fed3R": {
+  "separate": {
+   "diff": 956,
+   "pairs": 21504,
+   "tokens": 146454,
+   "calls": 50340,
+   "after_tokens": 1025178,
+   "after_calls": 352415
+  },
+  "mixed": {
+   "diff": 1194,
+   "pairs": 21504,
+   "tokens": 146454,
+   "calls": 50454,
+   "after_tokens": 1025178,
+   "after_calls": 353013
+  }
+ }
+}

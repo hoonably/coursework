@@ -1,0 +1,7002 @@
+[
+ {
+  "task": [
+   "main",
+   "4B",
+   0,
+   0,
+   0.05
+  ],
+  "pool": 12598,
+  "eligible": 14111,
+  "mutable": 213,
+  "compact": 3653599,
+  "full": 13736650,
+  "ridgeFrozen": 2.82414068745004,
+  "ridgeLive": 2.821884984025559,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.817384370015949,
+  "avgLive": 2.817384370015949,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   0,
+   0,
+   0.1
+  ],
+  "pool": 12375,
+  "eligible": 14111,
+  "mutable": 442,
+  "compact": 3843085,
+  "full": 13493803,
+  "ridgeFrozen": 2.844605475040258,
+  "ridgeLive": 2.8537964458804526,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.835473515248796,
+  "avgLive": 2.8377510040160643,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   0,
+   0,
+   0.2
+  ],
+  "pool": 11770,
+  "eligible": 14111,
+  "mutable": 922,
+  "compact": 4200277,
+  "full": 12834958,
+  "ridgeFrozen": 2.8514931396287326,
+  "ridgeLive": 2.844605475040258,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8514931396287326,
+  "avgLive": 2.8491935483870967,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   0,
+   0,
+   0.3
+  ],
+  "pool": 11014,
+  "eligible": 14111,
+  "mutable": 1315,
+  "compact": 4415899,
+  "full": 12011674,
+  "ridgeFrozen": 2.8561034761519806,
+  "ridgeLive": 2.8491935483870967,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8491935483870967,
+  "avgLive": 2.842316975060338,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   0,
+   0,
+   0.5
+  ],
+  "pool": 8896,
+  "eligible": 14111,
+  "mutable": 1762,
+  "compact": 4332046,
+  "full": 9705172,
+  "ridgeFrozen": 2.860728744939271,
+  "ridgeLive": 2.860728744939271,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8491935483870967,
+  "avgLive": 2.8561034761519806,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   0,
+   0,
+   0.05
+  ],
+  "pool": 13907,
+  "eligible": 15362,
+  "mutable": 245,
+  "compact": 4047512,
+  "full": 15162935,
+  "ridgeFrozen": 2.666906474820144,
+  "ridgeLive": 2.666906474820144,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6649892163910858,
+  "avgLive": 2.6649892163910858,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   0,
+   0,
+   0.1
+  ],
+  "pool": 13692,
+  "eligible": 15362,
+  "mutable": 506,
+  "compact": 4272935,
+  "full": 14928800,
+  "ridgeFrozen": 2.67267483777938,
+  "ridgeLive": 2.6649892163910858,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6746031746031744,
+  "avgLive": 2.67267483777938,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   0,
+   0,
+   0.2
+  ],
+  "pool": 13132,
+  "eligible": 15362,
+  "mutable": 1001,
+  "compact": 4659530,
+  "full": 14318960,
+  "ridgeFrozen": 2.6765342960288807,
+  "ridgeLive": 2.67267483777938,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.67267483777938,
+  "avgLive": 2.6746031746031744,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   0,
+   0,
+   0.3
+  ],
+  "pool": 12457,
+  "eligible": 15362,
+  "mutable": 1446,
+  "compact": 4957916,
+  "full": 13583885,
+  "ridgeFrozen": 2.6688264938804895,
+  "ridgeLive": 2.6630747126436782,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6784682080924855,
+  "avgLive": 2.6765342960288807,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   0,
+   0,
+   0.5
+  ],
+  "pool": 10303,
+  "eligible": 15362,
+  "mutable": 2000,
+  "compact": 4975340,
+  "full": 11238179,
+  "ridgeFrozen": 2.6688264938804895,
+  "ridgeLive": 2.67267483777938,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6688264938804895,
+  "avgLive": 2.67267483777938,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   0,
+   1,
+   0.05
+  ],
+  "pool": 12592,
+  "eligible": 14111,
+  "mutable": 218,
+  "compact": 3657955,
+  "full": 13730116,
+  "ridgeFrozen": 2.8309294871794872,
+  "ridgeLive": 2.8309294871794872,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.835473515248796,
+  "avgLive": 2.8309294871794872,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   0,
+   1,
+   0.1
+  ],
+  "pool": 12385,
+  "eligible": 14111,
+  "mutable": 450,
+  "compact": 3850708,
+  "full": 13504693,
+  "ridgeFrozen": 2.842316975060338,
+  "ridgeLive": 2.844605475040258,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.844605475040258,
+  "avgLive": 2.840032154340836,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   0,
+   1,
+   0.2
+  ],
+  "pool": 11754,
+  "eligible": 14111,
+  "mutable": 934,
+  "compact": 4207900,
+  "full": 12817534,
+  "ridgeFrozen": 2.8561034761519806,
+  "ridgeLive": 2.8514931396287326,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.844605475040258,
+  "avgLive": 2.844605475040258,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   0,
+   1,
+   0.3
+  ],
+  "pool": 10972,
+  "eligible": 14111,
+  "mutable": 1320,
+  "compact": 4416988,
+  "full": 11965936,
+  "ridgeFrozen": 2.8377510040160643,
+  "ridgeLive": 2.8377510040160643,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.844605475040258,
+  "avgLive": 2.846897663174859,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   0,
+   1,
+   0.5
+  ],
+  "pool": 8967,
+  "eligible": 14111,
+  "mutable": 1766,
+  "compact": 4354915,
+  "full": 9782491,
+  "ridgeFrozen": 2.8309294871794872,
+  "ridgeLive": 2.842316975060338,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.842316975060338,
+  "avgLive": 2.842316975060338,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   0,
+   1,
+   0.05
+  ],
+  "pool": 13919,
+  "eligible": 15362,
+  "mutable": 245,
+  "compact": 4047512,
+  "full": 15176003,
+  "ridgeFrozen": 2.6535433070866143,
+  "ridgeLive": 2.651645207439199,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6611629576453697,
+  "avgLive": 2.6611629576453697,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   0,
+   1,
+   0.1
+  ],
+  "pool": 13699,
+  "eligible": 15362,
+  "mutable": 515,
+  "compact": 4281647,
+  "full": 14936423,
+  "ridgeFrozen": 2.6649892163910858,
+  "ridgeLive": 2.6649892163910858,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6707492795389047,
+  "avgLive": 2.6746031746031744,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   0,
+   1,
+   0.2
+  ],
+  "pool": 13117,
+  "eligible": 15362,
+  "mutable": 1009,
+  "compact": 4659530,
+  "full": 14302625,
+  "ridgeFrozen": 2.6784682080924855,
+  "ridgeLive": 2.6765342960288807,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6804049168474333,
+  "avgLive": 2.6746031746031744,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   0,
+   1,
+   0.3
+  ],
+  "pool": 12478,
+  "eligible": 15362,
+  "mutable": 1443,
+  "compact": 4964450,
+  "full": 13606754,
+  "ridgeFrozen": 2.684286748732802,
+  "ridgeLive": 2.6784682080924855,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6746031746031744,
+  "avgLive": 2.6707492795389047,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   0,
+   1,
+   0.5
+  ],
+  "pool": 10265,
+  "eligible": 15362,
+  "mutable": 2019,
+  "compact": 4985141,
+  "full": 11196797,
+  "ridgeFrozen": 2.6707492795389047,
+  "ridgeLive": 2.67267483777938,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6765342960288807,
+  "avgLive": 2.6784682080924855,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   0,
+   2,
+   0.05
+  ],
+  "pool": 12602,
+  "eligible": 14111,
+  "mutable": 225,
+  "compact": 3664489,
+  "full": 13741006,
+  "ridgeFrozen": 2.833199679230152,
+  "ridgeLive": 2.833199679230152,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8264,
+  "avgLive": 2.8286629303442754,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   0,
+   2,
+   0.1
+  ],
+  "pool": 12382,
+  "eligible": 14111,
+  "mutable": 464,
+  "compact": 3868132,
+  "full": 13501426,
+  "ridgeFrozen": 2.8537964458804526,
+  "ridgeLive": 2.8561034761519806,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.844605475040258,
+  "avgLive": 2.8491935483870967,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   0,
+   2,
+   0.2
+  ],
+  "pool": 11741,
+  "eligible": 14111,
+  "mutable": 946,
+  "compact": 4219879,
+  "full": 12803377,
+  "ridgeFrozen": 2.846897663174859,
+  "ridgeLive": 2.8537964458804526,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.860728744939271,
+  "avgLive": 2.8537964458804526,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   0,
+   2,
+   0.3
+  ],
+  "pool": 10977,
+  "eligible": 14111,
+  "mutable": 1335,
+  "compact": 4434412,
+  "full": 11971381,
+  "ridgeFrozen": 2.8514931396287326,
+  "ridgeLive": 2.840032154340836,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8491935483870967,
+  "avgLive": 2.8514931396287326,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   0,
+   2,
+   0.5
+  ],
+  "pool": 8962,
+  "eligible": 14111,
+  "mutable": 1786,
+  "compact": 4370161,
+  "full": 9777046,
+  "ridgeFrozen": 2.844605475040258,
+  "ridgeLive": 2.8561034761519806,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8514931396287326,
+  "avgLive": 2.8491935483870967,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   0,
+   2,
+   0.05
+  ],
+  "pool": 13910,
+  "eligible": 15362,
+  "mutable": 245,
+  "compact": 4046423,
+  "full": 15166202,
+  "ridgeFrozen": 2.6649892163910858,
+  "ridgeLive": 2.6649892163910858,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6688264938804895,
+  "avgLive": 2.6688264938804895,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   0,
+   2,
+   0.1
+  ],
+  "pool": 13690,
+  "eligible": 15362,
+  "mutable": 506,
+  "compact": 4271846,
+  "full": 14926622,
+  "ridgeFrozen": 2.6688264938804895,
+  "ridgeLive": 2.67267483777938,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6707492795389047,
+  "avgLive": 2.67267483777938,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   0,
+   2,
+   0.2
+  ],
+  "pool": 13102,
+  "eligible": 15362,
+  "mutable": 1010,
+  "compact": 4659530,
+  "full": 14286290,
+  "ridgeFrozen": 2.6765342960288807,
+  "ridgeLive": 2.6707492795389047,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.686231884057971,
+  "avgLive": 2.684286748732802,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   0,
+   2,
+   0.3
+  ],
+  "pool": 12432,
+  "eligible": 15362,
+  "mutable": 1464,
+  "compact": 4969895,
+  "full": 13556660,
+  "ridgeFrozen": 2.6823444283646887,
+  "ridgeLive": 2.6746031746031744,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.686231884057971,
+  "avgLive": 2.684286748732802,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   0,
+   2,
+   0.5
+  ],
+  "pool": 10253,
+  "eligible": 15362,
+  "mutable": 2025,
+  "compact": 4988408,
+  "full": 11183729,
+  "ridgeFrozen": 2.6688264938804895,
+  "ridgeLive": 2.686231884057971,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6823444283646887,
+  "avgLive": 2.686231884057971,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   1,
+   0,
+   0.05
+  ],
+  "pool": 12323,
+  "eligible": 13741,
+  "mutable": 221,
+  "compact": 3587018,
+  "full": 13437023,
+  "ridgeFrozen": 2.7721311475409838,
+  "ridgeLive": 2.7789646672144617,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7766830870279144,
+  "avgLive": 2.774405250205086,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   1,
+   0,
+   0.1
+  ],
+  "pool": 12140,
+  "eligible": 13741,
+  "mutable": 462,
+  "compact": 3800462,
+  "full": 13237736,
+  "ridgeFrozen": 2.7996688741721854,
+  "ridgeLive": 2.8019884009942007,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.785831960461285,
+  "avgLive": 2.785831960461285,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   1,
+   0,
+   0.2
+  ],
+  "pool": 11474,
+  "eligible": 13741,
+  "mutable": 955,
+  "compact": 4158743,
+  "full": 12512462,
+  "ridgeFrozen": 2.8066390041493774,
+  "ridgeLive": 2.7950413223140496,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.785831960461285,
+  "avgLive": 2.788128606760099,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   1,
+   0,
+   0.3
+  ],
+  "pool": 10840,
+  "eligible": 13741,
+  "mutable": 1370,
+  "compact": 4433171,
+  "full": 11822036,
+  "ridgeFrozen": 2.792733278282411,
+  "ridgeLive": 2.7996688741721854,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.785831960461285,
+  "avgLive": 2.792733278282411,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   1,
+   0,
+   0.5
+  ],
+  "pool": 8778,
+  "eligible": 13741,
+  "mutable": 1810,
+  "compact": 4350407,
+  "full": 9576518,
+  "ridgeFrozen": 2.7950413223140496,
+  "ridgeLive": 2.78125,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7721311475409838,
+  "avgLive": 2.785831960461285,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   1,
+   0,
+   0.05
+  ],
+  "pool": 13704,
+  "eligible": 15120,
+  "mutable": 230,
+  "compact": 3973344,
+  "full": 14941752,
+  "ridgeFrozen": 2.5776892430278884,
+  "ridgeLive": 2.5759787657597877,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.5657633840052876,
+  "avgLive": 2.5674603174603177,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   1,
+   0,
+   0.1
+  ],
+  "pool": 13489,
+  "eligible": 15120,
+  "mutable": 496,
+  "compact": 4205301,
+  "full": 14707617,
+  "ridgeFrozen": 2.5776892430278884,
+  "ridgeLive": 2.589726484322882,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.5623762376237624,
+  "avgLive": 2.572564612326044,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   1,
+   0,
+   0.2
+  ],
+  "pool": 12921,
+  "eligible": 15120,
+  "mutable": 998,
+  "compact": 4595163,
+  "full": 14089065,
+  "ridgeFrozen": 2.582834331337325,
+  "ridgeLive": 2.5845539280958723,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.5759787657597877,
+  "avgLive": 2.5708609271523177,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   1,
+   0,
+   0.3
+  ],
+  "pool": 12124,
+  "eligible": 15120,
+  "mutable": 1402,
+  "compact": 4821675,
+  "full": 13221132,
+  "ridgeFrozen": 2.6001339584728735,
+  "ridgeLive": 2.5983935742971886,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.572564612326044,
+  "avgLive": 2.5759787657597877,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   1,
+   0,
+   0.5
+  ],
+  "pool": 10029,
+  "eligible": 15120,
+  "mutable": 1995,
+  "compact": 4892460,
+  "full": 10939677,
+  "ridgeFrozen": 2.6036217303822937,
+  "ridgeLive": 2.6088709677419355,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.5742705570291777,
+  "avgLive": 2.5708609271523177,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   1,
+   1,
+   0.05
+  ],
+  "pool": 12315,
+  "eligible": 13741,
+  "mutable": 225,
+  "compact": 3588107,
+  "full": 13428311,
+  "ridgeFrozen": 2.7835390946502057,
+  "ridgeLive": 2.788128606760099,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.774405250205086,
+  "avgLive": 2.774405250205086,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   1,
+   1,
+   0.1
+  ],
+  "pool": 12106,
+  "eligible": 13741,
+  "mutable": 467,
+  "compact": 3796106,
+  "full": 13200710,
+  "ridgeFrozen": 2.7950413223140496,
+  "ridgeLive": 2.792733278282411,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.785831960461285,
+  "avgLive": 2.785831960461285,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   1,
+   1,
+   0.2
+  ],
+  "pool": 11473,
+  "eligible": 13741,
+  "mutable": 946,
+  "compact": 4143497,
+  "full": 12511373,
+  "ridgeFrozen": 2.785831960461285,
+  "ridgeLive": 2.7721311475409838,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7904290429042904,
+  "avgLive": 2.7835390946502057,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   1,
+   1,
+   0.3
+  ],
+  "pool": 10890,
+  "eligible": 13741,
+  "mutable": 1357,
+  "compact": 4430993,
+  "full": 11876486,
+  "ridgeFrozen": 2.7973531844499586,
+  "ridgeLive": 2.8019884009942007,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7973531844499586,
+  "avgLive": 2.7973531844499586,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   1,
+   1,
+   0.5
+  ],
+  "pool": 8861,
+  "eligible": 13741,
+  "mutable": 1821,
+  "compact": 4387433,
+  "full": 9666905,
+  "ridgeFrozen": 2.8066390041493774,
+  "ridgeLive": 2.804311774461028,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7835390946502057,
+  "avgLive": 2.788128606760099,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   1,
+   1,
+   0.05
+  ],
+  "pool": 13705,
+  "eligible": 15120,
+  "mutable": 215,
+  "compact": 3957009,
+  "full": 14942841,
+  "ridgeFrozen": 2.5742705570291777,
+  "ridgeLive": 2.5742705570291777,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.5708609271523177,
+  "avgLive": 2.5674603174603177,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   1,
+   1,
+   0.1
+  ],
+  "pool": 13469,
+  "eligible": 15120,
+  "mutable": 492,
+  "compact": 4197678,
+  "full": 14685837,
+  "ridgeFrozen": 2.5776892430278884,
+  "ridgeLive": 2.5776892430278884,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.5708609271523177,
+  "avgLive": 2.5742705570291777,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   1,
+   1,
+   0.2
+  ],
+  "pool": 12889,
+  "eligible": 15120,
+  "mutable": 1003,
+  "compact": 4594074,
+  "full": 14054217,
+  "ridgeFrozen": 2.5845539280958723,
+  "ridgeLive": 2.582834331337325,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.5776892430278884,
+  "avgLive": 2.572564612326044,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   1,
+   1,
+   0.3
+  ],
+  "pool": 12022,
+  "eligible": 15120,
+  "mutable": 1420,
+  "compact": 4814052,
+  "full": 13110054,
+  "ridgeFrozen": 2.589726484322882,
+  "ridgeLive": 2.589726484322882,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.5674603174603177,
+  "avgLive": 2.5657633840052876,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   1,
+   1,
+   0.5
+  ],
+  "pool": 9975,
+  "eligible": 15120,
+  "mutable": 1996,
+  "compact": 4884837,
+  "full": 10880871,
+  "ridgeFrozen": 2.5949197860962565,
+  "ridgeLive": 2.589726484322882,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.5691594970218397,
+  "avgLive": 2.5657633840052876,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   1,
+   2,
+   0.05
+  ],
+  "pool": 12317,
+  "eligible": 13741,
+  "mutable": 218,
+  "compact": 3583751,
+  "full": 13430489,
+  "ridgeFrozen": 2.7789646672144617,
+  "ridgeLive": 2.7721311475409838,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7766830870279144,
+  "avgLive": 2.7766830870279144,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   1,
+   2,
+   0.1
+  ],
+  "pool": 12113,
+  "eligible": 13741,
+  "mutable": 461,
+  "compact": 3791750,
+  "full": 13208333,
+  "ridgeFrozen": 2.7789646672144617,
+  "ridgeLive": 2.774405250205086,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7835390946502057,
+  "avgLive": 2.7835390946502057,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   1,
+   2,
+   0.2
+  ],
+  "pool": 11516,
+  "eligible": 13741,
+  "mutable": 949,
+  "compact": 4163099,
+  "full": 12558200,
+  "ridgeFrozen": 2.7950413223140496,
+  "ridgeLive": 2.7973531844499586,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7789646672144617,
+  "avgLive": 2.774405250205086,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   1,
+   2,
+   0.3
+  ],
+  "pool": 10865,
+  "eligible": 13741,
+  "mutable": 1363,
+  "compact": 4435349,
+  "full": 11849261,
+  "ridgeFrozen": 2.8183333333333334,
+  "ridgeLive": 2.8206839032527107,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.785831960461285,
+  "avgLive": 2.7835390946502057,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   1,
+   2,
+   0.5
+  ],
+  "pool": 8844,
+  "eligible": 13741,
+  "mutable": 1826,
+  "compact": 4386344,
+  "full": 9648392,
+  "ridgeFrozen": 2.804311774461028,
+  "ridgeLive": 2.808970099667774,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7721311475409838,
+  "avgLive": 2.774405250205086,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   1,
+   2,
+   0.05
+  ],
+  "pool": 13706,
+  "eligible": 15120,
+  "mutable": 222,
+  "compact": 3964632,
+  "full": 14943930,
+  "ridgeFrozen": 2.5776892430278884,
+  "ridgeLive": 2.5742705570291777,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.5708609271523177,
+  "avgLive": 2.5708609271523177,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   1,
+   2,
+   0.1
+  ],
+  "pool": 13485,
+  "eligible": 15120,
+  "mutable": 491,
+  "compact": 4195500,
+  "full": 14703261,
+  "ridgeFrozen": 2.582834331337325,
+  "ridgeLive": 2.5794019933554817,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.5657633840052876,
+  "avgLive": 2.5589980224126565,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   1,
+   2,
+   0.2
+  ],
+  "pool": 12913,
+  "eligible": 15120,
+  "mutable": 997,
+  "compact": 4595163,
+  "full": 14080353,
+  "ridgeFrozen": 2.588,
+  "ridgeLive": 2.5845539280958723,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.5759787657597877,
+  "avgLive": 2.5657633840052876,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   1,
+   2,
+   0.3
+  ],
+  "pool": 12070,
+  "eligible": 15120,
+  "mutable": 1399,
+  "compact": 4800984,
+  "full": 13162326,
+  "ridgeFrozen": 2.582834331337325,
+  "ridgeLive": 2.581117021276596,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.5708609271523177,
+  "avgLive": 2.5742705570291777,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   1,
+   2,
+   0.5
+  ],
+  "pool": 10062,
+  "eligible": 15120,
+  "mutable": 1979,
+  "compact": 4885926,
+  "full": 10975614,
+  "ridgeFrozen": 2.5966555183946487,
+  "ridgeLive": 2.6001339584728735,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.5742705570291777,
+  "avgLive": 2.572564612326044,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   2,
+   0,
+   0.05
+  ],
+  "pool": 12305,
+  "eligible": 13830,
+  "mutable": 220,
+  "compact": 3582686,
+  "full": 13417445,
+  "ridgeFrozen": 2.8365384615384617,
+  "ridgeLive": 2.8297362110311752,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8207171314741037,
+  "avgLive": 2.8274760383386583,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   2,
+   0,
+   0.1
+  ],
+  "pool": 12102,
+  "eligible": 13830,
+  "mutable": 449,
+  "compact": 3776528,
+  "full": 13196378,
+  "ridgeFrozen": 2.8365384615384617,
+  "ridgeLive": 2.834267413931145,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8274760383386583,
+  "avgLive": 2.832,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   2,
+   0,
+   0.2
+  ],
+  "pool": 11529,
+  "eligible": 13830,
+  "mutable": 924,
+  "compact": 4135898,
+  "full": 12572381,
+  "ridgeFrozen": 2.8502415458937196,
+  "ridgeLive": 2.847948511665326,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.834267413931145,
+  "avgLive": 2.834267413931145,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   2,
+   0,
+   0.3
+  ],
+  "pool": 10800,
+  "eligible": 13830,
+  "mutable": 1282,
+  "compact": 4330829,
+  "full": 11778500,
+  "ridgeFrozen": 2.8456591639871385,
+  "ridgeLive": 2.8594507269789986,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8365384615384617,
+  "avgLive": 2.825219473264166,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   2,
+   0,
+   0.5
+  ],
+  "pool": 8876,
+  "eligible": 13830,
+  "mutable": 1745,
+  "compact": 4312316,
+  "full": 9683264,
+  "ridgeFrozen": 2.8548387096774195,
+  "ridgeLive": 2.852538275584206,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.825219473264166,
+  "avgLive": 2.834267413931145,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   2,
+   0,
+   0.05
+  ],
+  "pool": 13431,
+  "eligible": 14920,
+  "mutable": 242,
+  "compact": 3914410,
+  "full": 14644327,
+  "ridgeFrozen": 2.6434841323430116,
+  "ridgeLive": 2.6434841323430116,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6434841323430116,
+  "avgLive": 2.6399190829399863,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   2,
+   0,
+   0.1
+  ],
+  "pool": 13191,
+  "eligible": 14920,
+  "mutable": 504,
+  "compact": 4131121,
+  "full": 14382967,
+  "ridgeFrozen": 2.6560379918588874,
+  "ridgeLive": 2.652439024390244,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6417004048582995,
+  "avgLive": 2.6381401617250675,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   2,
+   0,
+   0.2
+  ],
+  "pool": 12688,
+  "eligible": 14920,
+  "mutable": 972,
+  "compact": 4502470,
+  "full": 13835200,
+  "ridgeFrozen": 2.663265306122449,
+  "ridgeLive": 2.6614547926580556,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.632817753866846,
+  "avgLive": 2.631048387096774,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   2,
+   0,
+   0.3
+  ],
+  "pool": 11841,
+  "eligible": 14920,
+  "mutable": 1397,
+  "compact": 4736605,
+  "full": 12912817,
+  "ridgeFrozen": 2.6381401617250675,
+  "ridgeLive": 2.6381401617250675,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.631048387096774,
+  "avgLive": 2.6292813969106783,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   2,
+   0,
+   0.5
+  ],
+  "pool": 10003,
+  "eligible": 14920,
+  "mutable": 1978,
+  "compact": 4870552,
+  "full": 10911235,
+  "ridgeFrozen": 2.6417004048582995,
+  "ridgeLive": 2.6434841323430116,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.632817753866846,
+  "avgLive": 2.6363636363636362,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   2,
+   1,
+   0.05
+  ],
+  "pool": 12308,
+  "eligible": 13830,
+  "mutable": 218,
+  "compact": 3575063,
+  "full": 13420712,
+  "ridgeFrozen": 2.832,
+  "ridgeLive": 2.8297362110311752,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.834267413931145,
+  "avgLive": 2.8365384615384617,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   2,
+   1,
+   0.1
+  ],
+  "pool": 12114,
+  "eligible": 13830,
+  "mutable": 458,
+  "compact": 3787418,
+  "full": 13209446,
+  "ridgeFrozen": 2.8229665071770333,
+  "ridgeLive": 2.8229665071770333,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8433734939759034,
+  "avgLive": 2.838813151563753,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   2,
+   1,
+   0.2
+  ],
+  "pool": 11542,
+  "eligible": 13830,
+  "mutable": 917,
+  "compact": 4132631,
+  "full": 12586538,
+  "ridgeFrozen": 2.8365384615384617,
+  "ridgeLive": 2.834267413931145,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8365384615384617,
+  "avgLive": 2.8297362110311752,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   2,
+   1,
+   0.3
+  ],
+  "pool": 10820,
+  "eligible": 13830,
+  "mutable": 1266,
+  "compact": 4311227,
+  "full": 11800280,
+  "ridgeFrozen": 2.8456591639871385,
+  "ridgeLive": 2.838813151563753,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8365384615384617,
+  "avgLive": 2.8297362110311752,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   2,
+   1,
+   0.5
+  ],
+  "pool": 8897,
+  "eligible": 13830,
+  "mutable": 1744,
+  "compact": 4307960,
+  "full": 9706133,
+  "ridgeFrozen": 2.8433734939759034,
+  "ridgeLive": 2.8297362110311752,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8365384615384617,
+  "avgLive": 2.8274760383386583,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   2,
+   1,
+   0.05
+  ],
+  "pool": 13441,
+  "eligible": 14920,
+  "mutable": 231,
+  "compact": 3908965,
+  "full": 14655217,
+  "ridgeFrozen": 2.6542372881355933,
+  "ridgeLive": 2.6542372881355933,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6434841323430116,
+  "avgLive": 2.6434841323430116,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   2,
+   1,
+   0.1
+  ],
+  "pool": 13205,
+  "eligible": 14920,
+  "mutable": 480,
+  "compact": 4114786,
+  "full": 14398213,
+  "ridgeFrozen": 2.6399190829399863,
+  "ridgeLive": 2.6417004048582995,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6363636363636362,
+  "avgLive": 2.6417004048582995,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   2,
+   1,
+   0.2
+  ],
+  "pool": 12706,
+  "eligible": 14920,
+  "mutable": 963,
+  "compact": 4502470,
+  "full": 13854802,
+  "ridgeFrozen": 2.6542372881355933,
+  "ridgeLive": 2.6381401617250675,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6345895020188426,
+  "avgLive": 2.631048387096774,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   2,
+   1,
+   0.3
+  ],
+  "pool": 11906,
+  "eligible": 14920,
+  "mutable": 1384,
+  "compact": 4742050,
+  "full": 12983602,
+  "ridgeFrozen": 2.6560379918588874,
+  "ridgeLive": 2.6399190829399863,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6399190829399863,
+  "avgLive": 2.6363636363636362,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   2,
+   1,
+   0.5
+  ],
+  "pool": 10080,
+  "eligible": 14920,
+  "mutable": 1978,
+  "compact": 4889065,
+  "full": 10995088,
+  "ridgeFrozen": 2.6578411405295315,
+  "ridgeLive": 2.670532060027285,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.631048387096774,
+  "avgLive": 2.6363636363636362,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   2,
+   2,
+   0.05
+  ],
+  "pool": 12301,
+  "eligible": 13830,
+  "mutable": 227,
+  "compact": 3591398,
+  "full": 13413089,
+  "ridgeFrozen": 2.8365384615384617,
+  "ridgeLive": 2.8365384615384617,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8297362110311752,
+  "avgLive": 2.8297362110311752,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   2,
+   2,
+   0.1
+  ],
+  "pool": 12125,
+  "eligible": 13830,
+  "mutable": 450,
+  "compact": 3783062,
+  "full": 13221425,
+  "ridgeFrozen": 2.834267413931145,
+  "ridgeLive": 2.847948511665326,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8297362110311752,
+  "avgLive": 2.8297362110311752,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   2,
+   2,
+   0.2
+  ],
+  "pool": 11517,
+  "eligible": 13830,
+  "mutable": 919,
+  "compact": 4127186,
+  "full": 12559313,
+  "ridgeFrozen": 2.8502415458937196,
+  "ridgeLive": 2.8502415458937196,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8229665071770333,
+  "avgLive": 2.8162291169451072,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   2,
+   2,
+   0.3
+  ],
+  "pool": 10769,
+  "eligible": 13830,
+  "mutable": 1272,
+  "compact": 4309049,
+  "full": 11744741,
+  "ridgeFrozen": 2.834267413931145,
+  "ridgeLive": 2.834267413931145,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8297362110311752,
+  "avgLive": 2.8229665071770333,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   2,
+   2,
+   0.5
+  ],
+  "pool": 8839,
+  "eligible": 13830,
+  "mutable": 1737,
+  "compact": 4288358,
+  "full": 9642971,
+  "ridgeFrozen": 2.8502415458937196,
+  "ridgeLive": 2.857142857142857,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.832,
+  "avgLive": 2.8297362110311752,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   2,
+   2,
+   0.05
+  ],
+  "pool": 13452,
+  "eligible": 14920,
+  "mutable": 229,
+  "compact": 3905698,
+  "full": 14667196,
+  "ridgeFrozen": 2.6488497970230043,
+  "ridgeLive": 2.64527027027027,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.64527027027027,
+  "avgLive": 2.6417004048582995,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   2,
+   2,
+   0.1
+  ],
+  "pool": 13225,
+  "eligible": 14920,
+  "mutable": 485,
+  "compact": 4121320,
+  "full": 14419993,
+  "ridgeFrozen": 2.6506431956668925,
+  "ridgeLive": 2.652439024390244,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6434841323430116,
+  "avgLive": 2.64527027027027,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   2,
+   2,
+   0.2
+  ],
+  "pool": 12695,
+  "eligible": 14920,
+  "mutable": 963,
+  "compact": 4494847,
+  "full": 13842823,
+  "ridgeFrozen": 2.6488497970230043,
+  "ridgeLive": 2.6506431956668925,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6381401617250675,
+  "avgLive": 2.6345895020188426,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   2,
+   2,
+   0.3
+  ],
+  "pool": 11845,
+  "eligible": 14920,
+  "mutable": 1390,
+  "compact": 4727893,
+  "full": 12917173,
+  "ridgeFrozen": 2.6578411405295315,
+  "ridgeLive": 2.6614547926580556,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.64527027027027,
+  "avgLive": 2.6417004048582995,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   2,
+   2,
+   0.5
+  ],
+  "pool": 9948,
+  "eligible": 14920,
+  "mutable": 1968,
+  "compact": 4841149,
+  "full": 10851340,
+  "ridgeFrozen": 2.6668937329700273,
+  "ridgeLive": 2.663265306122449,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6434841323430116,
+  "avgLive": 2.6417004048582995,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   3,
+   0,
+   0.05
+  ],
+  "pool": 12245,
+  "eligible": 13680,
+  "mutable": 211,
+  "compact": 3556482,
+  "full": 13352037,
+  "ridgeFrozen": 2.7845559845559844,
+  "ridgeLive": 2.791021671826625,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.793183578621224,
+  "avgLive": 2.7953488372093025,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   3,
+   0,
+   0.1
+  ],
+  "pool": 12021,
+  "eligible": 13680,
+  "mutable": 440,
+  "compact": 3744879,
+  "full": 13108101,
+  "ridgeFrozen": 2.799689440993789,
+  "ridgeLive": 2.801864801864802,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7975174553917768,
+  "avgLive": 2.793183578621224,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   3,
+   0,
+   0.2
+  ],
+  "pool": 11435,
+  "eligible": 13680,
+  "mutable": 897,
+  "compact": 4078113,
+  "full": 12469947,
+  "ridgeFrozen": 2.799689440993789,
+  "ridgeLive": 2.7953488372093025,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.799689440993789,
+  "avgLive": 2.799689440993789,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   3,
+   0,
+   0.3
+  ],
+  "pool": 10745,
+  "eligible": 13680,
+  "mutable": 1264,
+  "compact": 4295913,
+  "full": 11718537,
+  "ridgeFrozen": 2.799689440993789,
+  "ridgeLive": 2.801864801864802,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8040435458786934,
+  "avgLive": 2.799689440993789,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   3,
+   0,
+   0.5
+  ],
+  "pool": 8878,
+  "eligible": 13680,
+  "mutable": 1779,
+  "compact": 4346007,
+  "full": 9685374,
+  "ridgeFrozen": 2.791021671826625,
+  "ridgeLive": 2.8040435458786934,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.793183578621224,
+  "avgLive": 2.7975174553917768,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   3,
+   0,
+   0.05
+  ],
+  "pool": 13298,
+  "eligible": 14722,
+  "mutable": 245,
+  "compact": 3877300,
+  "full": 14499406,
+  "ridgeFrozen": 2.6260754467240237,
+  "ridgeLive": 2.6278145695364237,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.624338624338624,
+  "avgLive": 2.6226040978189027,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   3,
+   0,
+   0.1
+  ],
+  "pool": 13060,
+  "eligible": 14722,
+  "mutable": 527,
+  "compact": 4123414,
+  "full": 14240224,
+  "ridgeFrozen": 2.636544850498339,
+  "ridgeLive": 2.6382978723404253,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.607095926412615,
+  "avgLive": 2.613965744400527,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   3,
+   0,
+   0.2
+  ],
+  "pool": 12447,
+  "eligible": 14722,
+  "mutable": 1034,
+  "compact": 4508920,
+  "full": 13572667,
+  "ridgeFrozen": 2.624338624338624,
+  "ridgeLive": 2.624338624338624,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6036745406824147,
+  "avgLive": 2.6036745406824147,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   3,
+   0,
+   0.3
+  ],
+  "pool": 11767,
+  "eligible": 14722,
+  "mutable": 1432,
+  "compact": 4755034,
+  "full": 12832147,
+  "ridgeFrozen": 2.6122448979591835,
+  "ridgeLive": 2.6226040978189027,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6122448979591835,
+  "avgLive": 2.608809993425378,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   3,
+   0,
+   0.5
+  ],
+  "pool": 9776,
+  "eligible": 14722,
+  "mutable": 1985,
+  "compact": 4810573,
+  "full": 10663948,
+  "ridgeFrozen": 2.6053841103086013,
+  "ridgeLive": 2.613965744400527,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.601967213114754,
+  "avgLive": 2.607095926412615,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   3,
+   1,
+   0.05
+  ],
+  "pool": 12237,
+  "eligible": 13680,
+  "mutable": 207,
+  "compact": 3548859,
+  "full": 13343325,
+  "ridgeFrozen": 2.791021671826625,
+  "ridgeLive": 2.788863109048724,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.791021671826625,
+  "avgLive": 2.791021671826625,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   3,
+   1,
+   0.1
+  ],
+  "pool": 12015,
+  "eligible": 13680,
+  "mutable": 437,
+  "compact": 3740523,
+  "full": 13101567,
+  "ridgeFrozen": 2.810600155884645,
+  "ridgeLive": 2.806225680933852,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8040435458786934,
+  "avgLive": 2.7975174553917768,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   3,
+   1,
+   0.2
+  ],
+  "pool": 11444,
+  "eligible": 13680,
+  "mutable": 903,
+  "compact": 4090092,
+  "full": 12479748,
+  "ridgeFrozen": 2.828235294117647,
+  "ridgeLive": 2.828235294117647,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7975174553917768,
+  "avgLive": 2.801864801864802,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   3,
+   1,
+   0.3
+  ],
+  "pool": 10769,
+  "eligible": 13680,
+  "mutable": 1279,
+  "compact": 4312248,
+  "full": 11744673,
+  "ridgeFrozen": 2.812792511700468,
+  "ridgeLive": 2.8171875,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.812792511700468,
+  "avgLive": 2.799689440993789,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   3,
+   1,
+   0.5
+  ],
+  "pool": 8880,
+  "eligible": 13680,
+  "mutable": 1788,
+  "compact": 4355808,
+  "full": 9687552,
+  "ridgeFrozen": 2.8149882903981265,
+  "ridgeLive": 2.8215962441314555,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.812792511700468,
+  "avgLive": 2.808411214953271,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   3,
+   1,
+   0.05
+  ],
+  "pool": 13292,
+  "eligible": 14722,
+  "mutable": 252,
+  "compact": 3886012,
+  "full": 14492872,
+  "ridgeFrozen": 2.624338624338624,
+  "ridgeLive": 2.6260754467240237,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.624338624338624,
+  "avgLive": 2.6226040978189027,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   3,
+   1,
+   0.1
+  ],
+  "pool": 13064,
+  "eligible": 14722,
+  "mutable": 524,
+  "compact": 4122325,
+  "full": 14244580,
+  "ridgeFrozen": 2.6260754467240237,
+  "ridgeLive": 2.6226040978189027,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6174142480211082,
+  "avgLive": 2.613965744400527,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   3,
+   1,
+   0.2
+  ],
+  "pool": 12442,
+  "eligible": 14722,
+  "mutable": 1021,
+  "compact": 4495852,
+  "full": 13567222,
+  "ridgeFrozen": 2.6226040978189027,
+  "ridgeLive": 2.6278145695364237,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6174142480211082,
+  "avgLive": 2.6156888595912986,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   3,
+   1,
+   0.3
+  ],
+  "pool": 11784,
+  "eligible": 14722,
+  "mutable": 1406,
+  "compact": 4733254,
+  "full": 12850660,
+  "ridgeFrozen": 2.6312997347480107,
+  "ridgeLive": 2.6260754467240237,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.613965744400527,
+  "avgLive": 2.610526315789474,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   3,
+   1,
+   0.5
+  ],
+  "pool": 9784,
+  "eligible": 14722,
+  "mutable": 1964,
+  "compact": 4796416,
+  "full": 10672660,
+  "ridgeFrozen": 2.624338624338624,
+  "ridgeLive": 2.6278145695364237,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.607095926412615,
+  "avgLive": 2.607095926412615,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   3,
+   2,
+   0.05
+  ],
+  "pool": 12232,
+  "eligible": 13680,
+  "mutable": 217,
+  "compact": 3561927,
+  "full": 13337880,
+  "ridgeFrozen": 2.799689440993789,
+  "ridgeLive": 2.7975174553917768,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.793183578621224,
+  "avgLive": 2.7953488372093025,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   3,
+   2,
+   0.1
+  ],
+  "pool": 12013,
+  "eligible": 13680,
+  "mutable": 443,
+  "compact": 3747057,
+  "full": 13099389,
+  "ridgeFrozen": 2.810600155884645,
+  "ridgeLive": 2.808411214953271,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7953488372093025,
+  "avgLive": 2.7953488372093025,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   3,
+   2,
+   0.2
+  ],
+  "pool": 11407,
+  "eligible": 13680,
+  "mutable": 923,
+  "compact": 4105338,
+  "full": 12439455,
+  "ridgeFrozen": 2.801864801864802,
+  "ridgeLive": 2.791021671826625,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.810600155884645,
+  "avgLive": 2.8040435458786934,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   3,
+   2,
+   0.3
+  ],
+  "pool": 10745,
+  "eligible": 13680,
+  "mutable": 1289,
+  "compact": 4325316,
+  "full": 11718537,
+  "ridgeFrozen": 2.8215962441314555,
+  "ridgeLive": 2.808411214953271,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.808411214953271,
+  "avgLive": 2.799689440993789,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   3,
+   2,
+   0.5
+  ],
+  "pool": 8781,
+  "eligible": 13680,
+  "mutable": 1798,
+  "compact": 4341651,
+  "full": 9579741,
+  "ridgeFrozen": 2.8193901485535573,
+  "ridgeLive": 2.812792511700468,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8040435458786934,
+  "avgLive": 2.810600155884645,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   3,
+   2,
+   0.05
+  ],
+  "pool": 13304,
+  "eligible": 14722,
+  "mutable": 243,
+  "compact": 3877300,
+  "full": 14505940,
+  "ridgeFrozen": 2.624338624338624,
+  "ridgeLive": 2.6312997347480107,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6174142480211082,
+  "avgLive": 2.620871862615588,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   3,
+   2,
+   0.1
+  ],
+  "pool": 13099,
+  "eligible": 14722,
+  "mutable": 517,
+  "compact": 4120147,
+  "full": 14282695,
+  "ridgeFrozen": 2.624338624338624,
+  "ridgeLive": 2.620871862615588,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6260754467240237,
+  "avgLive": 2.6278145695364237,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   3,
+   2,
+   0.2
+  ],
+  "pool": 12451,
+  "eligible": 14722,
+  "mutable": 1010,
+  "compact": 4482784,
+  "full": 13577023,
+  "ridgeFrozen": 2.619141914191419,
+  "ridgeLive": 2.634794156706507,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6122448979591835,
+  "avgLive": 2.610526315789474,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   3,
+   2,
+   0.3
+  ],
+  "pool": 11780,
+  "eligible": 14722,
+  "mutable": 1424,
+  "compact": 4752856,
+  "full": 12846304,
+  "ridgeFrozen": 2.620871862615588,
+  "ridgeLive": 2.620871862615588,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.619141914191419,
+  "avgLive": 2.6260754467240237,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   3,
+   2,
+   0.5
+  ],
+  "pool": 9686,
+  "eligible": 14722,
+  "mutable": 1987,
+  "compact": 4795327,
+  "full": 10565938,
+  "ridgeFrozen": 2.6053841103086013,
+  "ridgeLive": 2.620871862615588,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6174142480211082,
+  "avgLive": 2.6174142480211082,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   4,
+   0,
+   0.05
+  ],
+  "pool": 12210,
+  "eligible": 13749,
+  "mutable": 229,
+  "compact": 3564133,
+  "full": 13313950,
+  "ridgeFrozen": 2.838187702265372,
+  "ridgeLive": 2.842787682333874,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.842787682333874,
+  "avgLive": 2.840485829959514,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   4,
+   0,
+   0.1
+  ],
+  "pool": 11960,
+  "eligible": 13749,
+  "mutable": 473,
+  "compact": 3762331,
+  "full": 13041700,
+  "ridgeFrozen": 2.83589329021827,
+  "ridgeLive": 2.8336025848142166,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.842787682333874,
+  "avgLive": 2.838187702265372,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   4,
+   0,
+   0.2
+  ],
+  "pool": 11324,
+  "eligible": 13749,
+  "mutable": 932,
+  "compact": 4090120,
+  "full": 12349096,
+  "ridgeFrozen": 2.854353132628153,
+  "ridgeLive": 2.8474025974025974,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.842787682333874,
+  "avgLive": 2.8313155770782887,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   4,
+   0,
+   0.3
+  ],
+  "pool": 10575,
+  "eligible": 13749,
+  "mutable": 1293,
+  "compact": 4278517,
+  "full": 11533435,
+  "ridgeFrozen": 2.8520325203252033,
+  "ridgeLive": 2.8520325203252033,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8336025848142166,
+  "avgLive": 2.8267526188557617,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   4,
+   0,
+   0.5
+  ],
+  "pool": 8643,
+  "eligible": 13749,
+  "mutable": 1740,
+  "compact": 4236046,
+  "full": 9429487,
+  "ridgeFrozen": 2.842787682333874,
+  "ridgeLive": 2.8450932684509325,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.829032258064516,
+  "avgLive": 2.829032258064516,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   4,
+   0,
+   0.05
+  ],
+  "pool": 13669,
+  "eligible": 15076,
+  "mutable": 237,
+  "compact": 3976579,
+  "full": 14903605,
+  "ridgeFrozen": 2.65798733286418,
+  "ridgeLive": 2.65798733286418,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6654904728299225,
+  "avgLive": 2.6654904728299225,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   4,
+   0,
+   0.1
+  ],
+  "pool": 13459,
+  "eligible": 15076,
+  "mutable": 502,
+  "compact": 4207447,
+  "full": 14674915,
+  "ridgeFrozen": 2.671145685997171,
+  "ridgeLive": 2.6654904728299225,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.680624556422995,
+  "avgLive": 2.674929178470255,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   4,
+   0,
+   0.2
+  ],
+  "pool": 12993,
+  "eligible": 15076,
+  "mutable": 1006,
+  "compact": 4628890,
+  "full": 14167441,
+  "ridgeFrozen": 2.669257950530035,
+  "ridgeLive": 2.671145685997171,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6768249468462084,
+  "avgLive": 2.673036093418259,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   4,
+   0,
+   0.3
+  ],
+  "pool": 12177,
+  "eligible": 15076,
+  "mutable": 1460,
+  "compact": 4900051,
+  "full": 13278817,
+  "ridgeFrozen": 2.6654904728299225,
+  "ridgeLive": 2.6617336152219875,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6654904728299225,
+  "avgLive": 2.6598591549295776,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   4,
+   0,
+   0.5
+  ],
+  "pool": 10044,
+  "eligible": 15076,
+  "mutable": 2032,
+  "compact": 4938166,
+  "full": 10955980,
+  "ridgeFrozen": 2.6768249468462084,
+  "ridgeLive": 2.688256227758007,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.678723404255319,
+  "avgLive": 2.6768249468462084,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   4,
+   1,
+   0.05
+  ],
+  "pool": 12203,
+  "eligible": 13749,
+  "mutable": 233,
+  "compact": 3569578,
+  "full": 13306327,
+  "ridgeFrozen": 2.8520325203252033,
+  "ridgeLive": 2.859005704971475,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8450932684509325,
+  "avgLive": 2.840485829959514,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   4,
+   1,
+   0.1
+  ],
+  "pool": 11963,
+  "eligible": 13749,
+  "mutable": 465,
+  "compact": 3756886,
+  "full": 13044967,
+  "ridgeFrozen": 2.838187702265372,
+  "ridgeLive": 2.840485829959514,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.829032258064516,
+  "avgLive": 2.8336025848142166,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   4,
+   1,
+   0.2
+  ],
+  "pool": 11335,
+  "eligible": 13749,
+  "mutable": 922,
+  "compact": 4080319,
+  "full": 12361075,
+  "ridgeFrozen": 2.842787682333874,
+  "ridgeLive": 2.842787682333874,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8474025974025974,
+  "avgLive": 2.8474025974025974,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   4,
+   1,
+   0.3
+  ],
+  "pool": 10547,
+  "eligible": 13749,
+  "mutable": 1290,
+  "compact": 4266538,
+  "full": 11502943,
+  "ridgeFrozen": 2.824476650563607,
+  "ridgeLive": 2.8267526188557617,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.829032258064516,
+  "avgLive": 2.8267526188557617,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   4,
+   1,
+   0.5
+  ],
+  "pool": 8631,
+  "eligible": 13749,
+  "mutable": 1731,
+  "compact": 4225156,
+  "full": 9416419,
+  "ridgeFrozen": 2.840485829959514,
+  "ridgeLive": 2.842787682333874,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.83589329021827,
+  "avgLive": 2.842787682333874,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   4,
+   1,
+   0.05
+  ],
+  "pool": 13671,
+  "eligible": 15076,
+  "mutable": 218,
+  "compact": 3950443,
+  "full": 14905783,
+  "ridgeFrozen": 2.667372881355932,
+  "ridgeLive": 2.6636107193229903,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6654904728299225,
+  "avgLive": 2.6636107193229903,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   4,
+   1,
+   0.1
+  ],
+  "pool": 13467,
+  "eligible": 15076,
+  "mutable": 481,
+  "compact": 4180222,
+  "full": 14683627,
+  "ridgeFrozen": 2.671145685997171,
+  "ridgeLive": 2.6768249468462084,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.667372881355932,
+  "avgLive": 2.669257950530035,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   4,
+   1,
+   0.2
+  ],
+  "pool": 12973,
+  "eligible": 15076,
+  "mutable": 991,
+  "compact": 4604932,
+  "full": 14145661,
+  "ridgeFrozen": 2.667372881355932,
+  "ridgeLive": 2.669257950530035,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6654904728299225,
+  "avgLive": 2.6617336152219875,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   4,
+   1,
+   0.3
+  ],
+  "pool": 12142,
+  "eligible": 15076,
+  "mutable": 1461,
+  "compact": 4885894,
+  "full": 13240702,
+  "ridgeFrozen": 2.671145685997171,
+  "ridgeLive": 2.680624556422995,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6636107193229903,
+  "avgLive": 2.6654904728299225,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   4,
+   1,
+   0.5
+  ],
+  "pool": 10000,
+  "eligible": 15076,
+  "mutable": 2004,
+  "compact": 4896784,
+  "full": 10908064,
+  "ridgeFrozen": 2.69593147751606,
+  "ridgeLive": 2.674929178470255,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6768249468462084,
+  "avgLive": 2.669257950530035,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   4,
+   2,
+   0.05
+  ],
+  "pool": 12210,
+  "eligible": 13749,
+  "mutable": 233,
+  "compact": 3566311,
+  "full": 13313950,
+  "ridgeFrozen": 2.849715678310317,
+  "ridgeLive": 2.8450932684509325,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8450932684509325,
+  "avgLive": 2.842787682333874,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   4,
+   2,
+   0.1
+  ],
+  "pool": 11960,
+  "eligible": 13749,
+  "mutable": 473,
+  "compact": 3764509,
+  "full": 13041700,
+  "ridgeFrozen": 2.8520325203252033,
+  "ridgeLive": 2.842787682333874,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.824476650563607,
+  "avgLive": 2.8267526188557617,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   4,
+   2,
+   0.2
+  ],
+  "pool": 11345,
+  "eligible": 13749,
+  "mutable": 935,
+  "compact": 4101010,
+  "full": 12371965,
+  "ridgeFrozen": 2.842787682333874,
+  "ridgeLive": 2.8520325203252033,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.854353132628153,
+  "avgLive": 2.849715678310317,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   4,
+   2,
+   0.3
+  ],
+  "pool": 10587,
+  "eligible": 13749,
+  "mutable": 1291,
+  "compact": 4283962,
+  "full": 11546503,
+  "ridgeFrozen": 2.859005704971475,
+  "ridgeLive": 2.8566775244299674,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.842787682333874,
+  "avgLive": 2.840485829959514,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "4B",
+   4,
+   2,
+   0.5
+  ],
+  "pool": 8719,
+  "eligible": 13749,
+  "mutable": 1732,
+  "compact": 4257826,
+  "full": 9512251,
+  "ridgeFrozen": 2.859005704971475,
+  "ridgeLive": 2.8613376835236544,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.840485829959514,
+  "avgLive": 2.842787682333874,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   4,
+   2,
+   0.05
+  ],
+  "pool": 13667,
+  "eligible": 15076,
+  "mutable": 228,
+  "compact": 3964600,
+  "full": 14901427,
+  "ridgeFrozen": 2.6617336152219875,
+  "ridgeLive": 2.6654904728299225,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6636107193229903,
+  "avgLive": 2.6617336152219875,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   4,
+   2,
+   0.1
+  ],
+  "pool": 13445,
+  "eligible": 15076,
+  "mutable": 495,
+  "compact": 4194379,
+  "full": 14659669,
+  "ridgeFrozen": 2.6654904728299225,
+  "ridgeLive": 2.6654904728299225,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6654904728299225,
+  "avgLive": 2.6654904728299225,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   4,
+   2,
+   0.2
+  ],
+  "pool": 12959,
+  "eligible": 15076,
+  "mutable": 994,
+  "compact": 4607110,
+  "full": 14130415,
+  "ridgeFrozen": 2.669257950530035,
+  "ridgeLive": 2.669257950530035,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.674929178470255,
+  "avgLive": 2.6654904728299225,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   4,
+   2,
+   0.3
+  ],
+  "pool": 12140,
+  "eligible": 15076,
+  "mutable": 1466,
+  "compact": 4898962,
+  "full": 13238524,
+  "ridgeFrozen": 2.682528409090909,
+  "ridgeLive": 2.671145685997171,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.674929178470255,
+  "avgLive": 2.6636107193229903,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "main",
+   "32B",
+   4,
+   2,
+   0.5
+  ],
+  "pool": 9993,
+  "eligible": 15076,
+  "mutable": 2035,
+  "compact": 4928365,
+  "full": 10900441,
+  "ridgeFrozen": 2.686344238975818,
+  "ridgeLive": 2.694008559201141,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6654904728299225,
+  "avgLive": 2.667372881355932,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   0,
+   0.05
+  ],
+  "pool": 12247,
+  "eligible": 13645,
+  "mutable": 197,
+  "compact": 3539034,
+  "full": 13354191,
+  "ridgeFrozen": 2.8699664429530203,
+  "ridgeLive": 2.86756077116513,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.85559265442404,
+  "avgLive": 2.8627615062761507,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   0,
+   0.1
+  ],
+  "pool": 12084,
+  "eligible": 13645,
+  "mutable": 429,
+  "compact": 3749211,
+  "full": 13176684,
+  "ridgeFrozen": 2.8627615062761507,
+  "ridgeLive": 2.8651591289782243,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.85559265442404,
+  "avgLive": 2.8579782790309105,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   0,
+   0.2
+  ],
+  "pool": 11555,
+  "eligible": 13645,
+  "mutable": 904,
+  "compact": 4123827,
+  "full": 12600603,
+  "ridgeFrozen": 2.8772077375946172,
+  "ridgeLive": 2.8772077375946172,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8627615062761507,
+  "avgLive": 2.8627615062761507,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   0,
+   0.3
+  ],
+  "pool": 10871,
+  "eligible": 13645,
+  "mutable": 1279,
+  "compact": 4341627,
+  "full": 11855727,
+  "ridgeFrozen": 2.8603678929765888,
+  "ridgeLive": 2.8651591289782243,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.848459616985845,
+  "avgLive": 2.8579782790309105,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   0,
+   0.5
+  ],
+  "pool": 8871,
+  "eligible": 13645,
+  "mutable": 1805,
+  "compact": 4374297,
+  "full": 9677727,
+  "ridgeFrozen": 2.8508333333333336,
+  "ridgeLive": 2.85559265442404,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8723761544920237,
+  "avgLive": 2.8723761544920237,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   0,
+   0.05
+  ],
+  "pool": 13684,
+  "eligible": 15064,
+  "mutable": 214,
+  "compact": 3949350,
+  "full": 14919936,
+  "ridgeFrozen": 2.63831308077198,
+  "ridgeLive": 2.6364285714285716,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6420901932712955,
+  "avgLive": 2.6420901932712955,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   0,
+   0.1
+  ],
+  "pool": 13476,
+  "eligible": 15064,
+  "mutable": 473,
+  "compact": 4173684,
+  "full": 14693424,
+  "ridgeFrozen": 2.6289173789173788,
+  "ridgeLive": 2.6326676176890156,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.640200286123033,
+  "avgLive": 2.6364285714285716,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   0,
+   0.2
+  ],
+  "pool": 12994,
+  "eligible": 15064,
+  "mutable": 964,
+  "compact": 4577703,
+  "full": 14168526,
+  "ridgeFrozen": 2.63831308077198,
+  "ridgeLive": 2.6345467523197716,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6496769562096194,
+  "avgLive": 2.6458781362007167,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   0,
+   0.3
+  ],
+  "pool": 12279,
+  "eligible": 15064,
+  "mutable": 1428,
+  "compact": 4885890,
+  "full": 13389891,
+  "ridgeFrozen": 2.640200286123033,
+  "ridgeLive": 2.6458781362007167,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6477761836441895,
+  "avgLive": 2.6439828080229226,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   0,
+   0.5
+  ],
+  "pool": 10163,
+  "eligible": 15064,
+  "mutable": 2065,
+  "compact": 5007858,
+  "full": 11085567,
+  "ridgeFrozen": 2.6420901932712955,
+  "ridgeLive": 2.6458781362007167,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.640200286123033,
+  "avgLive": 2.6439828080229226,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   1,
+   0.05
+  ],
+  "pool": 12253,
+  "eligible": 13645,
+  "mutable": 205,
+  "compact": 3549924,
+  "full": 13360725,
+  "ridgeFrozen": 2.8627615062761507,
+  "ridgeLive": 2.86756077116513,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8437240232751453,
+  "avgLive": 2.8437240232751453,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   1,
+   0.1
+  ],
+  "pool": 12090,
+  "eligible": 13645,
+  "mutable": 435,
+  "compact": 3752478,
+  "full": 13183218,
+  "ridgeFrozen": 2.86756077116513,
+  "ridgeLive": 2.882055602358888,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8603678929765888,
+  "avgLive": 2.8651591289782243,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   1,
+   0.2
+  ],
+  "pool": 11582,
+  "eligible": 13645,
+  "mutable": 892,
+  "compact": 4115115,
+  "full": 12630006,
+  "ridgeFrozen": 2.8723761544920237,
+  "ridgeLive": 2.8699664429530203,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8699664429530203,
+  "avgLive": 2.8651591289782243,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   1,
+   0.3
+  ],
+  "pool": 10922,
+  "eligible": 13645,
+  "mutable": 1260,
+  "compact": 4336182,
+  "full": 11911266,
+  "ridgeFrozen": 2.8747899159663866,
+  "ridgeLive": 2.8699664429530203,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8508333333333336,
+  "avgLive": 2.853211009174312,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   1,
+   0.5
+  ],
+  "pool": 8982,
+  "eligible": 13645,
+  "mutable": 1805,
+  "compact": 4398255,
+  "full": 9798606,
+  "ridgeFrozen": 2.8747899159663866,
+  "ridgeLive": 2.8772077375946172,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8651591289782243,
+  "avgLive": 2.8651591289782243,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   1,
+   0.05
+  ],
+  "pool": 13686,
+  "eligible": 15064,
+  "mutable": 205,
+  "compact": 3941727,
+  "full": 14922114,
+  "ridgeFrozen": 2.63831308077198,
+  "ridgeLive": 2.63831308077198,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.640200286123033,
+  "avgLive": 2.6439828080229226,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   1,
+   0.1
+  ],
+  "pool": 13460,
+  "eligible": 15064,
+  "mutable": 474,
+  "compact": 4171506,
+  "full": 14676000,
+  "ridgeFrozen": 2.630791161796151,
+  "ridgeLive": 2.6345467523197716,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6496769562096194,
+  "avgLive": 2.6477761836441895,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   1,
+   0.2
+  ],
+  "pool": 13002,
+  "eligible": 15064,
+  "mutable": 941,
+  "compact": 4551567,
+  "full": 14177238,
+  "ridgeFrozen": 2.6420901932712955,
+  "ridgeLive": 2.6439828080229226,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6458781362007167,
+  "avgLive": 2.6439828080229226,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   1,
+   0.3
+  ],
+  "pool": 12330,
+  "eligible": 15064,
+  "mutable": 1390,
+  "compact": 4858665,
+  "full": 13445430,
+  "ridgeFrozen": 2.6477761836441895,
+  "ridgeLive": 2.63831308077198,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.63831308077198,
+  "avgLive": 2.640200286123033,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   1,
+   0.5
+  ],
+  "pool": 10280,
+  "eligible": 15064,
+  "mutable": 2035,
+  "compact": 5007858,
+  "full": 11212980,
+  "ridgeFrozen": 2.6439828080229226,
+  "ridgeLive": 2.63831308077198,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6364285714285716,
+  "avgLive": 2.6364285714285716,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   2,
+   0.05
+  ],
+  "pool": 12237,
+  "eligible": 13645,
+  "mutable": 211,
+  "compact": 3551013,
+  "full": 13343301,
+  "ridgeFrozen": 2.8651591289782243,
+  "ridgeLive": 2.8699664429530203,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8508333333333336,
+  "avgLive": 2.848459616985845,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   2,
+   0.1
+  ],
+  "pool": 12064,
+  "eligible": 13645,
+  "mutable": 443,
+  "compact": 3757923,
+  "full": 13154904,
+  "ridgeFrozen": 2.882055602358888,
+  "ridgeLive": 2.8772077375946172,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8699664429530203,
+  "avgLive": 2.86756077116513,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   2,
+   0.2
+  ],
+  "pool": 11531,
+  "eligible": 13645,
+  "mutable": 918,
+  "compact": 4126005,
+  "full": 12574467,
+  "ridgeFrozen": 2.8747899159663866,
+  "ridgeLive": 2.85559265442404,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8627615062761507,
+  "avgLive": 2.8651591289782243,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   2,
+   0.3
+  ],
+  "pool": 10847,
+  "eligible": 13645,
+  "mutable": 1299,
+  "compact": 4356873,
+  "full": 11829591,
+  "ridgeFrozen": 2.86756077116513,
+  "ridgeLive": 2.8747899159663866,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8627615062761507,
+  "avgLive": 2.8651591289782243,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   2,
+   0.5
+  ],
+  "pool": 8847,
+  "eligible": 13645,
+  "mutable": 1806,
+  "compact": 4361229,
+  "full": 9651591,
+  "ridgeFrozen": 2.86756077116513,
+  "ridgeLive": 2.8747899159663866,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8651591289782243,
+  "avgLive": 2.8603678929765888,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   2,
+   0.05
+  ],
+  "pool": 13697,
+  "eligible": 15064,
+  "mutable": 207,
+  "compact": 3943905,
+  "full": 14934093,
+  "ridgeFrozen": 2.63831308077198,
+  "ridgeLive": 2.6364285714285716,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6477761836441895,
+  "avgLive": 2.6477761836441895,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   2,
+   0.1
+  ],
+  "pool": 13464,
+  "eligible": 15064,
+  "mutable": 475,
+  "compact": 4174773,
+  "full": 14680356,
+  "ridgeFrozen": 2.6364285714285716,
+  "ridgeLive": 2.640200286123033,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6553956834532375,
+  "avgLive": 2.653486700215672,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   2,
+   0.2
+  ],
+  "pool": 12985,
+  "eligible": 15064,
+  "mutable": 946,
+  "compact": 4555923,
+  "full": 14158725,
+  "ridgeFrozen": 2.6345467523197716,
+  "ridgeLive": 2.6326676176890156,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6420901932712955,
+  "avgLive": 2.640200286123033,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   2,
+   0.3
+  ],
+  "pool": 12312,
+  "eligible": 15064,
+  "mutable": 1399,
+  "compact": 4867377,
+  "full": 13425828,
+  "ridgeFrozen": 2.63831308077198,
+  "ridgeLive": 2.630791161796151,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6345467523197716,
+  "avgLive": 2.630791161796151,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   2,
+   0.5
+  ],
+  "pool": 10165,
+  "eligible": 15064,
+  "mutable": 2031,
+  "compact": 4971921,
+  "full": 11087745,
+  "ridgeFrozen": 2.6364285714285716,
+  "ridgeLive": 2.6345467523197716,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6364285714285716,
+  "avgLive": 2.63831308077198,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   3,
+   0.05
+  ],
+  "pool": 12244,
+  "eligible": 13645,
+  "mutable": 208,
+  "compact": 3548835,
+  "full": 13350924,
+  "ridgeFrozen": 2.8699664429530203,
+  "ridgeLive": 2.8699664429530203,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8508333333333336,
+  "avgLive": 2.8508333333333336,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   3,
+   0.1
+  ],
+  "pool": 12089,
+  "eligible": 13645,
+  "mutable": 432,
+  "compact": 3750300,
+  "full": 13182129,
+  "ridgeFrozen": 2.8723761544920237,
+  "ridgeLive": 2.8723761544920237,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8603678929765888,
+  "avgLive": 2.8603678929765888,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   3,
+   0.2
+  ],
+  "pool": 11559,
+  "eligible": 13645,
+  "mutable": 899,
+  "compact": 4116204,
+  "full": 12604959,
+  "ridgeFrozen": 2.8747899159663866,
+  "ridgeLive": 2.882055602358888,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8579782790309105,
+  "avgLive": 2.853211009174312,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   3,
+   0.3
+  ],
+  "pool": 10852,
+  "eligible": 13645,
+  "mutable": 1285,
+  "compact": 4348161,
+  "full": 11835036,
+  "ridgeFrozen": 2.848459616985845,
+  "ridgeLive": 2.848459616985845,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8579782790309105,
+  "avgLive": 2.85559265442404,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   3,
+   0.5
+  ],
+  "pool": 8896,
+  "eligible": 13645,
+  "mutable": 1802,
+  "compact": 4379742,
+  "full": 9704952,
+  "ridgeFrozen": 2.848459616985845,
+  "ridgeLive": 2.848459616985845,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.86756077116513,
+  "avgLive": 2.8699664429530203,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   3,
+   0.05
+  ],
+  "pool": 13694,
+  "eligible": 15064,
+  "mutable": 205,
+  "compact": 3938460,
+  "full": 14930826,
+  "ridgeFrozen": 2.63831308077198,
+  "ridgeLive": 2.63831308077198,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6439828080229226,
+  "avgLive": 2.6439828080229226,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   3,
+   0.1
+  ],
+  "pool": 13473,
+  "eligible": 15064,
+  "mutable": 467,
+  "compact": 4167150,
+  "full": 14690157,
+  "ridgeFrozen": 2.6326676176890156,
+  "ridgeLive": 2.640200286123033,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6496769562096194,
+  "avgLive": 2.651580459770115,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   3,
+   0.2
+  ],
+  "pool": 13013,
+  "eligible": 15064,
+  "mutable": 952,
+  "compact": 4570080,
+  "full": 14189217,
+  "ridgeFrozen": 2.6364285714285716,
+  "ridgeLive": 2.63831308077198,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.653486700215672,
+  "avgLive": 2.651580459770115,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   3,
+   0.3
+  ],
+  "pool": 12348,
+  "eligible": 15064,
+  "mutable": 1403,
+  "compact": 4877178,
+  "full": 13465032,
+  "ridgeFrozen": 2.6345467523197716,
+  "ridgeLive": 2.6420901932712955,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6496769562096194,
+  "avgLive": 2.6439828080229226,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   3,
+   0.5
+  ],
+  "pool": 10185,
+  "eligible": 15064,
+  "mutable": 2034,
+  "compact": 4981722,
+  "full": 11109525,
+  "ridgeFrozen": 2.63831308077198,
+  "ridgeLive": 2.6326676176890156,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.651580459770115,
+  "avgLive": 2.651580459770115,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   4,
+   0.05
+  ],
+  "pool": 12247,
+  "eligible": 13645,
+  "mutable": 201,
+  "compact": 3546657,
+  "full": 13354191,
+  "ridgeFrozen": 2.8627615062761507,
+  "ridgeLive": 2.8699664429530203,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8437240232751453,
+  "avgLive": 2.848459616985845,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   4,
+   0.1
+  ],
+  "pool": 12078,
+  "eligible": 13645,
+  "mutable": 433,
+  "compact": 3755745,
+  "full": 13170150,
+  "ridgeFrozen": 2.86756077116513,
+  "ridgeLive": 2.8723761544920237,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8508333333333336,
+  "avgLive": 2.85559265442404,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   4,
+   0.2
+  ],
+  "pool": 11589,
+  "eligible": 13645,
+  "mutable": 892,
+  "compact": 4118382,
+  "full": 12637629,
+  "ridgeFrozen": 2.886919831223629,
+  "ridgeLive": 2.882055602358888,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.853211009174312,
+  "avgLive": 2.8508333333333336,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   4,
+   0.3
+  ],
+  "pool": 10889,
+  "eligible": 13645,
+  "mutable": 1274,
+  "compact": 4341627,
+  "full": 11875329,
+  "ridgeFrozen": 2.8627615062761507,
+  "ridgeLive": 2.8651591289782243,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.853211009174312,
+  "avgLive": 2.8508333333333336,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   4,
+   0.5
+  ],
+  "pool": 8887,
+  "eligible": 13645,
+  "mutable": 1790,
+  "compact": 4361229,
+  "full": 9695151,
+  "ridgeFrozen": 2.8699664429530203,
+  "ridgeLive": 2.86756077116513,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8508333333333336,
+  "avgLive": 2.85559265442404,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   4,
+   0.05
+  ],
+  "pool": 13692,
+  "eligible": 15064,
+  "mutable": 208,
+  "compact": 3947172,
+  "full": 14928648,
+  "ridgeFrozen": 2.640200286123033,
+  "ridgeLive": 2.63831308077198,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.640200286123033,
+  "avgLive": 2.640200286123033,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   4,
+   0.1
+  ],
+  "pool": 13480,
+  "eligible": 15064,
+  "mutable": 467,
+  "compact": 4171506,
+  "full": 14697780,
+  "ridgeFrozen": 2.640200286123033,
+  "ridgeLive": 2.6477761836441895,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.651580459770115,
+  "avgLive": 2.651580459770115,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   4,
+   0.2
+  ],
+  "pool": 13051,
+  "eligible": 15064,
+  "mutable": 950,
+  "compact": 4580970,
+  "full": 14230599,
+  "ridgeFrozen": 2.6439828080229226,
+  "ridgeLive": 2.640200286123033,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.651580459770115,
+  "avgLive": 2.653486700215672,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   4,
+   0.3
+  ],
+  "pool": 12392,
+  "eligible": 15064,
+  "mutable": 1407,
+  "compact": 4901136,
+  "full": 13512948,
+  "ridgeFrozen": 2.640200286123033,
+  "ridgeLive": 2.6289173789173788,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.651580459770115,
+  "avgLive": 2.6496769562096194,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   4,
+   0.5
+  ],
+  "pool": 10310,
+  "eligible": 15064,
+  "mutable": 2056,
+  "compact": 5038350,
+  "full": 11245650,
+  "ridgeFrozen": 2.6364285714285716,
+  "ridgeLive": 2.627046263345196,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.653486700215672,
+  "avgLive": 2.659221902017291,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   5,
+   0.05
+  ],
+  "pool": 12244,
+  "eligible": 13645,
+  "mutable": 202,
+  "compact": 3545568,
+  "full": 13350924,
+  "ridgeFrozen": 2.8627615062761507,
+  "ridgeLive": 2.8603678929765888,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8508333333333336,
+  "avgLive": 2.85559265442404,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   5,
+   0.1
+  ],
+  "pool": 12088,
+  "eligible": 13645,
+  "mutable": 431,
+  "compact": 3757923,
+  "full": 13181040,
+  "ridgeFrozen": 2.8723761544920237,
+  "ridgeLive": 2.8723761544920237,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.86756077116513,
+  "avgLive": 2.8699664429530203,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   5,
+   0.2
+  ],
+  "pool": 11581,
+  "eligible": 13645,
+  "mutable": 902,
+  "compact": 4128183,
+  "full": 12628917,
+  "ridgeFrozen": 2.8747899159663866,
+  "ridgeLive": 2.8747899159663866,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8603678929765888,
+  "avgLive": 2.8627615062761507,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   5,
+   0.3
+  ],
+  "pool": 10880,
+  "eligible": 13645,
+  "mutable": 1275,
+  "compact": 4341627,
+  "full": 11865528,
+  "ridgeFrozen": 2.8603678929765888,
+  "ridgeLive": 2.8627615062761507,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8579782790309105,
+  "avgLive": 2.8651591289782243,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   5,
+   0.5
+  ],
+  "pool": 8852,
+  "eligible": 13645,
+  "mutable": 1810,
+  "compact": 4371030,
+  "full": 9657036,
+  "ridgeFrozen": 2.8699664429530203,
+  "ridgeLive": 2.8747899159663866,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8627615062761507,
+  "avgLive": 2.8723761544920237,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   5,
+   0.05
+  ],
+  "pool": 13697,
+  "eligible": 15064,
+  "mutable": 206,
+  "compact": 3944994,
+  "full": 14934093,
+  "ridgeFrozen": 2.630791161796151,
+  "ridgeLive": 2.6326676176890156,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6458781362007167,
+  "avgLive": 2.6458781362007167,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   5,
+   0.1
+  ],
+  "pool": 13466,
+  "eligible": 15064,
+  "mutable": 472,
+  "compact": 4168239,
+  "full": 14682534,
+  "ridgeFrozen": 2.640200286123033,
+  "ridgeLive": 2.640200286123033,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6496769562096194,
+  "avgLive": 2.6496769562096194,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   5,
+   0.2
+  ],
+  "pool": 12990,
+  "eligible": 15064,
+  "mutable": 958,
+  "compact": 4572258,
+  "full": 14164170,
+  "ridgeFrozen": 2.6364285714285716,
+  "ridgeLive": 2.6420901932712955,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6553956834532375,
+  "avgLive": 2.653486700215672,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   5,
+   0.3
+  ],
+  "pool": 12274,
+  "eligible": 15064,
+  "mutable": 1413,
+  "compact": 4868466,
+  "full": 13384446,
+  "ridgeFrozen": 2.6439828080229226,
+  "ridgeLive": 2.6477761836441895,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6496769562096194,
+  "avgLive": 2.6496769562096194,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   5,
+   0.5
+  ],
+  "pool": 10202,
+  "eligible": 15064,
+  "mutable": 2055,
+  "compact": 5006769,
+  "full": 11128038,
+  "ridgeFrozen": 2.627046263345196,
+  "ridgeLive": 2.6233120113717128,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6553956834532375,
+  "avgLive": 2.6553956834532375,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   6,
+   0.05
+  ],
+  "pool": 12265,
+  "eligible": 13645,
+  "mutable": 203,
+  "compact": 3553191,
+  "full": 13373793,
+  "ridgeFrozen": 2.8603678929765888,
+  "ridgeLive": 2.8579782790309105,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.853211009174312,
+  "avgLive": 2.853211009174312,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   6,
+   0.1
+  ],
+  "pool": 12114,
+  "eligible": 13645,
+  "mutable": 417,
+  "compact": 3743766,
+  "full": 13209354,
+  "ridgeFrozen": 2.884485666104553,
+  "ridgeLive": 2.882055602358888,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.86756077116513,
+  "avgLive": 2.8651591289782243,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   6,
+   0.2
+  ],
+  "pool": 11599,
+  "eligible": 13645,
+  "mutable": 889,
+  "compact": 4116204,
+  "full": 12648519,
+  "ridgeFrozen": 2.8579782790309105,
+  "ridgeLive": 2.8603678929765888,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8603678929765888,
+  "avgLive": 2.8579782790309105,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   6,
+   0.3
+  ],
+  "pool": 10904,
+  "eligible": 13645,
+  "mutable": 1269,
+  "compact": 4345983,
+  "full": 11891664,
+  "ridgeFrozen": 2.86756077116513,
+  "ridgeLive": 2.8723761544920237,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.86756077116513,
+  "avgLive": 2.8699664429530203,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   6,
+   0.5
+  ],
+  "pool": 8908,
+  "eligible": 13645,
+  "mutable": 1811,
+  "compact": 4386276,
+  "full": 9718020,
+  "ridgeFrozen": 2.8699664429530203,
+  "ridgeLive": 2.8603678929765888,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8579782790309105,
+  "avgLive": 2.8579782790309105,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   6,
+   0.05
+  ],
+  "pool": 13684,
+  "eligible": 15064,
+  "mutable": 215,
+  "compact": 3952617,
+  "full": 14919936,
+  "ridgeFrozen": 2.63831308077198,
+  "ridgeLive": 2.640200286123033,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.640200286123033,
+  "avgLive": 2.640200286123033,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   6,
+   0.1
+  ],
+  "pool": 13473,
+  "eligible": 15064,
+  "mutable": 471,
+  "compact": 4170417,
+  "full": 14690157,
+  "ridgeFrozen": 2.640200286123033,
+  "ridgeLive": 2.640200286123033,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6420901932712955,
+  "avgLive": 2.6439828080229226,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   6,
+   0.2
+  ],
+  "pool": 12998,
+  "eligible": 15064,
+  "mutable": 952,
+  "compact": 4571169,
+  "full": 14172882,
+  "ridgeFrozen": 2.6326676176890156,
+  "ridgeLive": 2.640200286123033,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.640200286123033,
+  "avgLive": 2.6477761836441895,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   6,
+   0.3
+  ],
+  "pool": 12323,
+  "eligible": 15064,
+  "mutable": 1393,
+  "compact": 4865199,
+  "full": 13437807,
+  "ridgeFrozen": 2.6289173789173788,
+  "ridgeLive": 2.630791161796151,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6364285714285716,
+  "avgLive": 2.6345467523197716,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   6,
+   0.5
+  ],
+  "pool": 10248,
+  "eligible": 15064,
+  "mutable": 2039,
+  "compact": 4998057,
+  "full": 11178132,
+  "ridgeFrozen": 2.6326676176890156,
+  "ridgeLive": 2.630791161796151,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6326676176890156,
+  "avgLive": 2.6326676176890156,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   7,
+   0.05
+  ],
+  "pool": 12251,
+  "eligible": 13645,
+  "mutable": 200,
+  "compact": 3541212,
+  "full": 13358547,
+  "ridgeFrozen": 2.86756077116513,
+  "ridgeLive": 2.8627615062761507,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.853211009174312,
+  "avgLive": 2.853211009174312,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   7,
+   0.1
+  ],
+  "pool": 12084,
+  "eligible": 13645,
+  "mutable": 430,
+  "compact": 3751389,
+  "full": 13176684,
+  "ridgeFrozen": 2.8651591289782243,
+  "ridgeLive": 2.8603678929765888,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8579782790309105,
+  "avgLive": 2.853211009174312,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   7,
+   0.2
+  ],
+  "pool": 11583,
+  "eligible": 13645,
+  "mutable": 878,
+  "compact": 4102047,
+  "full": 12631095,
+  "ridgeFrozen": 2.886919831223629,
+  "ridgeLive": 2.8772077375946172,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.86756077116513,
+  "avgLive": 2.8699664429530203,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   7,
+   0.3
+  ],
+  "pool": 10896,
+  "eligible": 13645,
+  "mutable": 1252,
+  "compact": 4322025,
+  "full": 11882952,
+  "ridgeFrozen": 2.8747899159663866,
+  "ridgeLive": 2.8747899159663866,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8627615062761507,
+  "avgLive": 2.8579782790309105,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   7,
+   0.5
+  ],
+  "pool": 8972,
+  "eligible": 13645,
+  "mutable": 1791,
+  "compact": 4383009,
+  "full": 9787716,
+  "ridgeFrozen": 2.8796296296296298,
+  "ridgeLive": 2.8796296296296298,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8579782790309105,
+  "avgLive": 2.8508333333333336,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   7,
+   0.05
+  ],
+  "pool": 13695,
+  "eligible": 15064,
+  "mutable": 199,
+  "compact": 3936282,
+  "full": 14931915,
+  "ridgeFrozen": 2.6326676176890156,
+  "ridgeLive": 2.6326676176890156,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6458781362007167,
+  "avgLive": 2.6439828080229226,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   7,
+   0.1
+  ],
+  "pool": 13482,
+  "eligible": 15064,
+  "mutable": 451,
+  "compact": 4155171,
+  "full": 14699958,
+  "ridgeFrozen": 2.6345467523197716,
+  "ridgeLive": 2.6364285714285716,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6477761836441895,
+  "avgLive": 2.6477761836441895,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   7,
+   0.2
+  ],
+  "pool": 13030,
+  "eligible": 15064,
+  "mutable": 922,
+  "compact": 4542855,
+  "full": 14207730,
+  "ridgeFrozen": 2.625177809388336,
+  "ridgeLive": 2.6345467523197716,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6477761836441895,
+  "avgLive": 2.6496769562096194,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   7,
+   0.3
+  ],
+  "pool": 12369,
+  "eligible": 15064,
+  "mutable": 1370,
+  "compact": 4853220,
+  "full": 13487901,
+  "ridgeFrozen": 2.6364285714285716,
+  "ridgeLive": 2.6420901932712955,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6496769562096194,
+  "avgLive": 2.6458781362007167,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   7,
+   0.5
+  ],
+  "pool": 10288,
+  "eligible": 15064,
+  "mutable": 2017,
+  "compact": 4991523,
+  "full": 11221692,
+  "ridgeFrozen": 2.6477761836441895,
+  "ridgeLive": 2.63831308077198,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6496769562096194,
+  "avgLive": 2.6496769562096194,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   8,
+   0.05
+  ],
+  "pool": 12252,
+  "eligible": 13645,
+  "mutable": 200,
+  "compact": 3545568,
+  "full": 13359636,
+  "ridgeFrozen": 2.8651591289782243,
+  "ridgeLive": 2.8603678929765888,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.85559265442404,
+  "avgLive": 2.853211009174312,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   8,
+   0.1
+  ],
+  "pool": 12093,
+  "eligible": 13645,
+  "mutable": 430,
+  "compact": 3754656,
+  "full": 13186485,
+  "ridgeFrozen": 2.8699664429530203,
+  "ridgeLive": 2.8699664429530203,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8579782790309105,
+  "avgLive": 2.8579782790309105,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   8,
+   0.2
+  ],
+  "pool": 11574,
+  "eligible": 13645,
+  "mutable": 913,
+  "compact": 4137984,
+  "full": 12621294,
+  "ridgeFrozen": 2.8699664429530203,
+  "ridgeLive": 2.8699664429530203,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8651591289782243,
+  "avgLive": 2.8651591289782243,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   8,
+   0.3
+  ],
+  "pool": 10844,
+  "eligible": 13645,
+  "mutable": 1279,
+  "compact": 4339449,
+  "full": 11826324,
+  "ridgeFrozen": 2.8772077375946172,
+  "ridgeLive": 2.8699664429530203,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8699664429530203,
+  "avgLive": 2.8627615062761507,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   8,
+   0.5
+  ],
+  "pool": 8919,
+  "eligible": 13645,
+  "mutable": 1812,
+  "compact": 4391721,
+  "full": 9729999,
+  "ridgeFrozen": 2.86756077116513,
+  "ridgeLive": 2.8627615062761507,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.86756077116513,
+  "avgLive": 2.8699664429530203,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   8,
+   0.05
+  ],
+  "pool": 13699,
+  "eligible": 15064,
+  "mutable": 207,
+  "compact": 3947172,
+  "full": 14936271,
+  "ridgeFrozen": 2.640200286123033,
+  "ridgeLive": 2.640200286123033,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6458781362007167,
+  "avgLive": 2.6458781362007167,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   8,
+   0.1
+  ],
+  "pool": 13488,
+  "eligible": 15064,
+  "mutable": 464,
+  "compact": 4163883,
+  "full": 14706492,
+  "ridgeFrozen": 2.6477761836441895,
+  "ridgeLive": 2.6439828080229226,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6496769562096194,
+  "avgLive": 2.6477761836441895,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   8,
+   0.2
+  ],
+  "pool": 13032,
+  "eligible": 15064,
+  "mutable": 948,
+  "compact": 4570080,
+  "full": 14209908,
+  "ridgeFrozen": 2.6289173789173788,
+  "ridgeLive": 2.6364285714285716,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6477761836441895,
+  "avgLive": 2.6458781362007167,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   8,
+   0.3
+  ],
+  "pool": 12340,
+  "eligible": 15064,
+  "mutable": 1403,
+  "compact": 4876089,
+  "full": 13456320,
+  "ridgeFrozen": 2.6233120113717128,
+  "ridgeLive": 2.630791161796151,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6439828080229226,
+  "avgLive": 2.651580459770115,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   8,
+   0.5
+  ],
+  "pool": 10246,
+  "eligible": 15064,
+  "mutable": 2061,
+  "compact": 5025282,
+  "full": 11175954,
+  "ridgeFrozen": 2.6364285714285716,
+  "ridgeLive": 2.6439828080229226,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6458781362007167,
+  "avgLive": 2.6496769562096194,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   9,
+   0.05
+  ],
+  "pool": 12236,
+  "eligible": 13645,
+  "mutable": 208,
+  "compact": 3551013,
+  "full": 13342212,
+  "ridgeFrozen": 2.8651591289782243,
+  "ridgeLive": 2.8627615062761507,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8508333333333336,
+  "avgLive": 2.853211009174312,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   9,
+   0.1
+  ],
+  "pool": 12069,
+  "eligible": 13645,
+  "mutable": 445,
+  "compact": 3762279,
+  "full": 13160349,
+  "ridgeFrozen": 2.882055602358888,
+  "ridgeLive": 2.882055602358888,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8603678929765888,
+  "avgLive": 2.8579782790309105,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   9,
+   0.2
+  ],
+  "pool": 11535,
+  "eligible": 13645,
+  "mutable": 938,
+  "compact": 4151052,
+  "full": 12578823,
+  "ridgeFrozen": 2.8723761544920237,
+  "ridgeLive": 2.86756077116513,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.846089850249584,
+  "avgLive": 2.8508333333333336,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   9,
+   0.3
+  ],
+  "pool": 10795,
+  "eligible": 13645,
+  "mutable": 1316,
+  "compact": 4362318,
+  "full": 11772963,
+  "ridgeFrozen": 2.8508333333333336,
+  "ridgeLive": 2.8723761544920237,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8437240232751453,
+  "avgLive": 2.846089850249584,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   0,
+   9,
+   0.5
+  ],
+  "pool": 8750,
+  "eligible": 13645,
+  "mutable": 1821,
+  "compact": 4360140,
+  "full": 9545958,
+  "ridgeFrozen": 2.846089850249584,
+  "ridgeLive": 2.848459616985845,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.846089850249584,
+  "avgLive": 2.846089850249584,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   9,
+   0.05
+  ],
+  "pool": 13684,
+  "eligible": 15064,
+  "mutable": 219,
+  "compact": 3955884,
+  "full": 14919936,
+  "ridgeFrozen": 2.6345467523197716,
+  "ridgeLive": 2.6326676176890156,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6496769562096194,
+  "avgLive": 2.6496769562096194,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   9,
+   0.1
+  ],
+  "pool": 13463,
+  "eligible": 15064,
+  "mutable": 487,
+  "compact": 4185663,
+  "full": 14679267,
+  "ridgeFrozen": 2.6326676176890156,
+  "ridgeLive": 2.6326676176890156,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.663059163059163,
+  "avgLive": 2.651580459770115,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   9,
+   0.2
+  ],
+  "pool": 12976,
+  "eligible": 15064,
+  "mutable": 971,
+  "compact": 4584237,
+  "full": 14148924,
+  "ridgeFrozen": 2.6496769562096194,
+  "ridgeLive": 2.63831308077198,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6496769562096194,
+  "avgLive": 2.651580459770115,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   9,
+   0.3
+  ],
+  "pool": 12289,
+  "eligible": 15064,
+  "mutable": 1437,
+  "compact": 4900047,
+  "full": 13400781,
+  "ridgeFrozen": 2.6345467523197716,
+  "ridgeLive": 2.6364285714285716,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6439828080229226,
+  "avgLive": 2.653486700215672,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   0,
+   9,
+   0.5
+  ],
+  "pool": 10110,
+  "eligible": 15064,
+  "mutable": 2093,
+  "compact": 5025282,
+  "full": 11027850,
+  "ridgeFrozen": 2.630791161796151,
+  "ridgeLive": 2.6214488636363638,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.6553956834532375,
+  "avgLive": 2.651580459770115,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   0,
+   0.05
+  ],
+  "pool": 12704,
+  "eligible": 14217,
+  "mutable": 244,
+  "compact": 3714647,
+  "full": 13852148,
+  "ridgeFrozen": 2.7835531419705197,
+  "ridgeLive": 2.779240898528273,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.781395348837209,
+  "avgLive": 2.779240898528273,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   0,
+   0.1
+  ],
+  "pool": 12530,
+  "eligible": 14217,
+  "mutable": 446,
+  "compact": 3886709,
+  "full": 13662662,
+  "ridgeFrozen": 2.800936768149883,
+  "ridgeLive": 2.798751950078003,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7900466562986,
+  "avgLive": 2.7965705378020265,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   0,
+   0.2
+  ],
+  "pool": 11979,
+  "eligible": 14217,
+  "mutable": 913,
+  "compact": 4244990,
+  "full": 13062623,
+  "ridgeFrozen": 2.816326530612245,
+  "ridgeLive": 2.8229740361919746,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.794392523364486,
+  "avgLive": 2.798751950078003,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   0,
+   0.3
+  ],
+  "pool": 11117,
+  "eligible": 14217,
+  "mutable": 1286,
+  "compact": 4420319,
+  "full": 12123905,
+  "ridgeFrozen": 2.8185388845247448,
+  "ridgeLive": 2.8207547169811322,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7965705378020265,
+  "avgLive": 2.7965705378020265,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   0,
+   0.5
+  ],
+  "pool": 9093,
+  "eligible": 14217,
+  "mutable": 1808,
+  "compact": 4432298,
+  "full": 9919769,
+  "ridgeFrozen": 2.825196850393701,
+  "ridgeLive": 2.816326530612245,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7857142857142856,
+  "avgLive": 2.7900466562986,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   0,
+   0.05
+  ],
+  "pool": 13749,
+  "eligible": 15199,
+  "mutable": 234,
+  "compact": 3994063,
+  "full": 14990785,
+  "ridgeFrozen": 2.7085391672547634,
+  "ridgeLive": 2.7142857142857144,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7104519774011298,
+  "avgLive": 2.7142857142857144,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   0,
+   0.1
+  ],
+  "pool": 13516,
+  "eligible": 15199,
+  "mutable": 468,
+  "compact": 4182460,
+  "full": 14737048,
+  "ridgeFrozen": 2.721985815602837,
+  "ridgeLive": 2.718130311614731,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7277896233120114,
+  "avgLive": 2.725852272727273,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   0,
+   0.2
+  ],
+  "pool": 12970,
+  "eligible": 15199,
+  "mutable": 988,
+  "compact": 4601725,
+  "full": 14142454,
+  "ridgeFrozen": 2.731672597864769,
+  "ridgeLive": 2.725852272727273,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7200566973777462,
+  "avgLive": 2.721985815602837,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   0,
+   0.3
+  ],
+  "pool": 12167,
+  "eligible": 15199,
+  "mutable": 1430,
+  "compact": 4863085,
+  "full": 13267987,
+  "ridgeFrozen": 2.723917672107878,
+  "ridgeLive": 2.7200566973777462,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.723917672107878,
+  "avgLive": 2.7277896233120114,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   0,
+   0.5
+  ],
+  "pool": 9914,
+  "eligible": 15199,
+  "mutable": 1979,
+  "compact": 4845661,
+  "full": 10814470,
+  "ridgeFrozen": 2.731672597864769,
+  "ridgeLive": 2.721985815602837,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.725852272727273,
+  "avgLive": 2.731672597864769,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   1,
+   0.05
+  ],
+  "pool": 12720,
+  "eligible": 14217,
+  "mutable": 242,
+  "compact": 3717914,
+  "full": 13869572,
+  "ridgeFrozen": 2.7900466562986,
+  "ridgeLive": 2.787878787878788,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7857142857142856,
+  "avgLive": 2.787878787878788,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   1,
+   0.1
+  ],
+  "pool": 12547,
+  "eligible": 14217,
+  "mutable": 452,
+  "compact": 3899777,
+  "full": 13681175,
+  "ridgeFrozen": 2.794392523364486,
+  "ridgeLive": 2.7900466562986,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.794392523364486,
+  "avgLive": 2.794392523364486,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   1,
+   0.2
+  ],
+  "pool": 11983,
+  "eligible": 14217,
+  "mutable": 922,
+  "compact": 4255880,
+  "full": 13066979,
+  "ridgeFrozen": 2.8185388845247448,
+  "ridgeLive": 2.803125,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7922178988326847,
+  "avgLive": 2.7965705378020265,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   1,
+   0.3
+  ],
+  "pool": 11067,
+  "eligible": 14217,
+  "mutable": 1302,
+  "compact": 4423586,
+  "full": 12069455,
+  "ridgeFrozen": 2.825196850393701,
+  "ridgeLive": 2.8141176470588234,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.794392523364486,
+  "avgLive": 2.7922178988326847,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   1,
+   0.5
+  ],
+  "pool": 9000,
+  "eligible": 14217,
+  "mutable": 1823,
+  "compact": 4425764,
+  "full": 9818492,
+  "ridgeFrozen": 2.807511737089202,
+  "ridgeLive": 2.798751950078003,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8053166536356526,
+  "avgLive": 2.7965705378020265,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   1,
+   0.05
+  ],
+  "pool": 13760,
+  "eligible": 15199,
+  "mutable": 224,
+  "compact": 3984262,
+  "full": 15002764,
+  "ridgeFrozen": 2.7085391672547634,
+  "ridgeLive": 2.7123674911660776,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.706629055007052,
+  "avgLive": 2.7085391672547634,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   1,
+   0.1
+  ],
+  "pool": 13522,
+  "eligible": 15199,
+  "mutable": 456,
+  "compact": 4173748,
+  "full": 14743582,
+  "ridgeFrozen": 2.7277896233120114,
+  "ridgeLive": 2.7200566973777462,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7336182336182335,
+  "avgLive": 2.72972972972973,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   1,
+   0.2
+  ],
+  "pool": 12953,
+  "eligible": 15199,
+  "mutable": 974,
+  "compact": 4574500,
+  "full": 14123941,
+  "ridgeFrozen": 2.7277896233120114,
+  "ridgeLive": 2.723917672107878,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7277896233120114,
+  "avgLive": 2.725852272727273,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   1,
+   0.3
+  ],
+  "pool": 12145,
+  "eligible": 15199,
+  "mutable": 1419,
+  "compact": 4841305,
+  "full": 13244029,
+  "ridgeFrozen": 2.725852272727273,
+  "ridgeLive": 2.7336182336182335,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.723917672107878,
+  "avgLive": 2.725852272727273,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   1,
+   0.5
+  ],
+  "pool": 9854,
+  "eligible": 15199,
+  "mutable": 1982,
+  "compact": 4836949,
+  "full": 10749130,
+  "ridgeFrozen": 2.721985815602837,
+  "ridgeLive": 2.725852272727273,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.725852272727273,
+  "avgLive": 2.7200566973777462,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   2,
+   0.05
+  ],
+  "pool": 12717,
+  "eligible": 14217,
+  "mutable": 248,
+  "compact": 3722270,
+  "full": 13866305,
+  "ridgeFrozen": 2.7900466562986,
+  "ridgeLive": 2.787878787878788,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.787878787878788,
+  "avgLive": 2.787878787878788,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   2,
+   0.1
+  ],
+  "pool": 12545,
+  "eligible": 14217,
+  "mutable": 449,
+  "compact": 3897599,
+  "full": 13678997,
+  "ridgeFrozen": 2.7900466562986,
+  "ridgeLive": 2.7922178988326847,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.798751950078003,
+  "avgLive": 2.798751950078003,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   2,
+   0.2
+  ],
+  "pool": 11965,
+  "eligible": 14217,
+  "mutable": 928,
+  "compact": 4261325,
+  "full": 13047377,
+  "ridgeFrozen": 2.787878787878788,
+  "ridgeLive": 2.7922178988326847,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7900466562986,
+  "avgLive": 2.7857142857142856,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   2,
+   0.3
+  ],
+  "pool": 11111,
+  "eligible": 14217,
+  "mutable": 1312,
+  "compact": 4444277,
+  "full": 12117371,
+  "ridgeFrozen": 2.803125,
+  "ridgeLive": 2.7965705378020265,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.798751950078003,
+  "avgLive": 2.794392523364486,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   2,
+   0.5
+  ],
+  "pool": 9058,
+  "eligible": 14217,
+  "mutable": 1815,
+  "compact": 4431209,
+  "full": 9881654,
+  "ridgeFrozen": 2.816326530612245,
+  "ridgeLive": 2.807511737089202,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7900466562986,
+  "avgLive": 2.7922178988326847,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   2,
+   0.05
+  ],
+  "pool": 13756,
+  "eligible": 15199,
+  "mutable": 233,
+  "compact": 3986440,
+  "full": 14998408,
+  "ridgeFrozen": 2.7123674911660776,
+  "ridgeLive": 2.716206652512385,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.721985815602837,
+  "avgLive": 2.721985815602837,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   2,
+   0.1
+  ],
+  "pool": 13526,
+  "eligible": 15199,
+  "mutable": 471,
+  "compact": 4193350,
+  "full": 14747938,
+  "ridgeFrozen": 2.7142857142857144,
+  "ridgeLive": 2.721985815602837,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.725852272727273,
+  "avgLive": 2.7277896233120114,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   2,
+   0.2
+  ],
+  "pool": 12960,
+  "eligible": 15199,
+  "mutable": 1003,
+  "compact": 4613704,
+  "full": 14131564,
+  "ridgeFrozen": 2.718130311614731,
+  "ridgeLive": 2.725852272727273,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7375178316690443,
+  "avgLive": 2.7355666429080543,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   2,
+   0.3
+  ],
+  "pool": 12151,
+  "eligible": 15199,
+  "mutable": 1438,
+  "compact": 4867441,
+  "full": 13250563,
+  "ridgeFrozen": 2.7336182336182335,
+  "ridgeLive": 2.7355666429080543,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7277896233120114,
+  "avgLive": 2.7277896233120114,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   2,
+   0.5
+  ],
+  "pool": 9882,
+  "eligible": 15199,
+  "mutable": 1980,
+  "compact": 4841305,
+  "full": 10779622,
+  "ridgeFrozen": 2.72972972972973,
+  "ridgeLive": 2.718130311614731,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7200566973777462,
+  "avgLive": 2.721985815602837,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   3,
+   0.05
+  ],
+  "pool": 12711,
+  "eligible": 14217,
+  "mutable": 246,
+  "compact": 3716825,
+  "full": 13859771,
+  "ridgeFrozen": 2.7857142857142856,
+  "ridgeLive": 2.7835531419705197,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.787878787878788,
+  "avgLive": 2.787878787878788,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   3,
+   0.1
+  ],
+  "pool": 12533,
+  "eligible": 14217,
+  "mutable": 455,
+  "compact": 3897599,
+  "full": 13665929,
+  "ridgeFrozen": 2.7965705378020265,
+  "ridgeLive": 2.787878787878788,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7922178988326847,
+  "avgLive": 2.787878787878788,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   3,
+   0.2
+  ],
+  "pool": 11963,
+  "eligible": 14217,
+  "mutable": 934,
+  "compact": 4260236,
+  "full": 13045199,
+  "ridgeFrozen": 2.8207547169811322,
+  "ridgeLive": 2.8207547169811322,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7922178988326847,
+  "avgLive": 2.7922178988326847,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   3,
+   0.3
+  ],
+  "pool": 11120,
+  "eligible": 14217,
+  "mutable": 1322,
+  "compact": 4459523,
+  "full": 12127172,
+  "ridgeFrozen": 2.8363636363636364,
+  "ridgeLive": 2.8341232227488153,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7857142857142856,
+  "avgLive": 2.7922178988326847,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   3,
+   0.5
+  ],
+  "pool": 9036,
+  "eligible": 14217,
+  "mutable": 1821,
+  "compact": 4432298,
+  "full": 9857696,
+  "ridgeFrozen": 2.816326530612245,
+  "ridgeLive": 2.811912225705329,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.8053166536356526,
+  "avgLive": 2.7965705378020265,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   3,
+   0.05
+  ],
+  "pool": 13753,
+  "eligible": 15199,
+  "mutable": 224,
+  "compact": 3975550,
+  "full": 14995141,
+  "ridgeFrozen": 2.7142857142857144,
+  "ridgeLive": 2.718130311614731,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7085391672547634,
+  "avgLive": 2.706629055007052,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   3,
+   0.1
+  ],
+  "pool": 13518,
+  "eligible": 15199,
+  "mutable": 457,
+  "compact": 4168303,
+  "full": 14739226,
+  "ridgeFrozen": 2.7200566973777462,
+  "ridgeLive": 2.721985815602837,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.731672597864769,
+  "avgLive": 2.731672597864769,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   3,
+   0.2
+  ],
+  "pool": 12952,
+  "eligible": 15199,
+  "mutable": 975,
+  "compact": 4578856,
+  "full": 14122852,
+  "ridgeFrozen": 2.72972972972973,
+  "ridgeLive": 2.718130311614731,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7277896233120114,
+  "avgLive": 2.725852272727273,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   3,
+   0.3
+  ],
+  "pool": 12149,
+  "eligible": 15199,
+  "mutable": 1420,
+  "compact": 4848928,
+  "full": 13248385,
+  "ridgeFrozen": 2.721985815602837,
+  "ridgeLive": 2.718130311614731,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.725852272727273,
+  "avgLive": 2.721985815602837,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   3,
+   0.5
+  ],
+  "pool": 9888,
+  "eligible": 15199,
+  "mutable": 1983,
+  "compact": 4836949,
+  "full": 10786156,
+  "ridgeFrozen": 2.7277896233120114,
+  "ridgeLive": 2.725852272727273,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.723917672107878,
+  "avgLive": 2.72972972972973,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   4,
+   0.05
+  ],
+  "pool": 12705,
+  "eligible": 14217,
+  "mutable": 242,
+  "compact": 3712469,
+  "full": 13853237,
+  "ridgeFrozen": 2.7922178988326847,
+  "ridgeLive": 2.7900466562986,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7857142857142856,
+  "avgLive": 2.7857142857142856,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   4,
+   0.1
+  ],
+  "pool": 12528,
+  "eligible": 14217,
+  "mutable": 456,
+  "compact": 3900866,
+  "full": 13660484,
+  "ridgeFrozen": 2.787878787878788,
+  "ridgeLive": 2.779240898528273,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7922178988326847,
+  "avgLive": 2.794392523364486,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   4,
+   0.2
+  ],
+  "pool": 11932,
+  "eligible": 14217,
+  "mutable": 945,
+  "compact": 4268948,
+  "full": 13011440,
+  "ridgeFrozen": 2.8097102584181677,
+  "ridgeLive": 2.8053166536356526,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7922178988326847,
+  "avgLive": 2.787878787878788,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   4,
+   0.3
+  ],
+  "pool": 11032,
+  "eligible": 14217,
+  "mutable": 1321,
+  "compact": 4434476,
+  "full": 12031340,
+  "ridgeFrozen": 2.8185388845247448,
+  "ridgeLive": 2.8207547169811322,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.794392523364486,
+  "avgLive": 2.798751950078003,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   4,
+   0.5
+  ],
+  "pool": 9024,
+  "eligible": 14217,
+  "mutable": 1823,
+  "compact": 4433387,
+  "full": 9844628,
+  "ridgeFrozen": 2.816326530612245,
+  "ridgeLive": 2.8097102584181677,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7900466562986,
+  "avgLive": 2.7835531419705197,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   4,
+   0.05
+  ],
+  "pool": 13756,
+  "eligible": 15199,
+  "mutable": 231,
+  "compact": 3988618,
+  "full": 14998408,
+  "ridgeFrozen": 2.7085391672547634,
+  "ridgeLive": 2.7085391672547634,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.721985815602837,
+  "avgLive": 2.721985815602837,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   4,
+   0.1
+  ],
+  "pool": 13506,
+  "eligible": 15199,
+  "mutable": 474,
+  "compact": 4180282,
+  "full": 14726158,
+  "ridgeFrozen": 2.7123674911660776,
+  "ridgeLive": 2.7200566973777462,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.72972972972973,
+  "avgLive": 2.7277896233120114,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   4,
+   0.2
+  ],
+  "pool": 12966,
+  "eligible": 15199,
+  "mutable": 992,
+  "compact": 4602814,
+  "full": 14138098,
+  "ridgeFrozen": 2.721985815602837,
+  "ridgeLive": 2.721985815602837,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.725852272727273,
+  "avgLive": 2.723917672107878,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   4,
+   0.3
+  ],
+  "pool": 12130,
+  "eligible": 15199,
+  "mutable": 1431,
+  "compact": 4850017,
+  "full": 13227694,
+  "ridgeFrozen": 2.7200566973777462,
+  "ridgeLive": 2.723917672107878,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.731672597864769,
+  "avgLive": 2.7336182336182335,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   4,
+   0.5
+  ],
+  "pool": 9852,
+  "eligible": 15199,
+  "mutable": 1973,
+  "compact": 4819525,
+  "full": 10746952,
+  "ridgeFrozen": 2.7277896233120114,
+  "ridgeLive": 2.723917672107878,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7142857142857144,
+  "avgLive": 2.7142857142857144,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   5,
+   0.05
+  ],
+  "pool": 12701,
+  "eligible": 14217,
+  "mutable": 246,
+  "compact": 3714647,
+  "full": 13848881,
+  "ridgeFrozen": 2.7835531419705197,
+  "ridgeLive": 2.7857142857142856,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7835531419705197,
+  "avgLive": 2.781395348837209,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   5,
+   0.1
+  ],
+  "pool": 12524,
+  "eligible": 14217,
+  "mutable": 448,
+  "compact": 3886709,
+  "full": 13656128,
+  "ridgeFrozen": 2.794392523364486,
+  "ridgeLive": 2.7922178988326847,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7900466562986,
+  "avgLive": 2.7857142857142856,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   5,
+   0.2
+  ],
+  "pool": 11968,
+  "eligible": 14217,
+  "mutable": 924,
+  "compact": 4250435,
+  "full": 13050644,
+  "ridgeFrozen": 2.8207547169811322,
+  "ridgeLive": 2.8141176470588234,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7965705378020265,
+  "avgLive": 2.7965705378020265,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   5,
+   0.3
+  ],
+  "pool": 11147,
+  "eligible": 14217,
+  "mutable": 1290,
+  "compact": 4434476,
+  "full": 12156575,
+  "ridgeFrozen": 2.803125,
+  "ridgeLive": 2.798751950078003,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7835531419705197,
+  "avgLive": 2.7857142857142856,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   5,
+   0.5
+  ],
+  "pool": 9080,
+  "eligible": 14217,
+  "mutable": 1791,
+  "compact": 4412696,
+  "full": 9905612,
+  "ridgeFrozen": 2.7922178988326847,
+  "ridgeLive": 2.7965705378020265,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.794392523364486,
+  "avgLive": 2.7900466562986,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   5,
+   0.05
+  ],
+  "pool": 13765,
+  "eligible": 15199,
+  "mutable": 227,
+  "compact": 3987529,
+  "full": 15008209,
+  "ridgeFrozen": 2.7104519774011298,
+  "ridgeLive": 2.706629055007052,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7142857142857144,
+  "avgLive": 2.7142857142857144,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   5,
+   0.1
+  ],
+  "pool": 13530,
+  "eligible": 15199,
+  "mutable": 454,
+  "compact": 4174837,
+  "full": 14752294,
+  "ridgeFrozen": 2.721985815602837,
+  "ridgeLive": 2.7277896233120114,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.731672597864769,
+  "avgLive": 2.7355666429080543,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   5,
+   0.2
+  ],
+  "pool": 12995,
+  "eligible": 15199,
+  "mutable": 976,
+  "compact": 4590835,
+  "full": 14169679,
+  "ridgeFrozen": 2.721985815602837,
+  "ridgeLive": 2.721985815602837,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.72972972972973,
+  "avgLive": 2.725852272727273,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   5,
+   0.3
+  ],
+  "pool": 12208,
+  "eligible": 15199,
+  "mutable": 1412,
+  "compact": 4853284,
+  "full": 13312636,
+  "ridgeFrozen": 2.731672597864769,
+  "ridgeLive": 2.7375178316690443,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.72972972972973,
+  "avgLive": 2.7336182336182335,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   5,
+   0.5
+  ],
+  "pool": 10076,
+  "eligible": 15199,
+  "mutable": 1972,
+  "compact": 4884865,
+  "full": 10990888,
+  "ridgeFrozen": 2.72972972972973,
+  "ridgeLive": 2.739471805852962,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.731672597864769,
+  "avgLive": 2.7277896233120114,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   6,
+   0.05
+  ],
+  "pool": 12698,
+  "eligible": 14217,
+  "mutable": 246,
+  "compact": 3716825,
+  "full": 13845614,
+  "ridgeFrozen": 2.7965705378020265,
+  "ridgeLive": 2.7900466562986,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7857142857142856,
+  "avgLive": 2.7857142857142856,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   6,
+   0.1
+  ],
+  "pool": 12524,
+  "eligible": 14217,
+  "mutable": 459,
+  "compact": 3904133,
+  "full": 13656128,
+  "ridgeFrozen": 2.7965705378020265,
+  "ridgeLive": 2.7900466562986,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7922178988326847,
+  "avgLive": 2.7900466562986,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   6,
+   0.2
+  ],
+  "pool": 11928,
+  "eligible": 14217,
+  "mutable": 951,
+  "compact": 4277660,
+  "full": 13007084,
+  "ridgeFrozen": 2.8185388845247448,
+  "ridgeLive": 2.807511737089202,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.794392523364486,
+  "avgLive": 2.798751950078003,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   6,
+   0.3
+  ],
+  "pool": 11028,
+  "eligible": 14217,
+  "mutable": 1322,
+  "compact": 4433387,
+  "full": 12026984,
+  "ridgeFrozen": 2.825196850393701,
+  "ridgeLive": 2.825196850393701,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.807511737089202,
+  "avgLive": 2.811912225705329,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   6,
+   0.5
+  ],
+  "pool": 8922,
+  "eligible": 14217,
+  "mutable": 1824,
+  "compact": 4408340,
+  "full": 9733550,
+  "ridgeFrozen": 2.794392523364486,
+  "ridgeLive": 2.794392523364486,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7965705378020265,
+  "avgLive": 2.7857142857142856,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   6,
+   0.05
+  ],
+  "pool": 13756,
+  "eligible": 15199,
+  "mutable": 229,
+  "compact": 3989707,
+  "full": 14998408,
+  "ridgeFrozen": 2.7142857142857144,
+  "ridgeLive": 2.7123674911660776,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7123674911660776,
+  "avgLive": 2.7123674911660776,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   6,
+   0.1
+  ],
+  "pool": 13507,
+  "eligible": 15199,
+  "mutable": 469,
+  "compact": 4177015,
+  "full": 14727247,
+  "ridgeFrozen": 2.72972972972973,
+  "ridgeLive": 2.72972972972973,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.72972972972973,
+  "avgLive": 2.72972972972973,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   6,
+   0.2
+  ],
+  "pool": 12962,
+  "eligible": 15199,
+  "mutable": 998,
+  "compact": 4601725,
+  "full": 14133742,
+  "ridgeFrozen": 2.7375178316690443,
+  "ridgeLive": 2.7453505007153076,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.72972972972973,
+  "avgLive": 2.7336182336182335,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   6,
+   0.3
+  ],
+  "pool": 12147,
+  "eligible": 15199,
+  "mutable": 1440,
+  "compact": 4866352,
+  "full": 13246207,
+  "ridgeFrozen": 2.731672597864769,
+  "ridgeLive": 2.7277896233120114,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.72972972972973,
+  "avgLive": 2.7336182336182335,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   6,
+   0.5
+  ],
+  "pool": 9864,
+  "eligible": 15199,
+  "mutable": 1988,
+  "compact": 4841305,
+  "full": 10760020,
+  "ridgeFrozen": 2.7277896233120114,
+  "ridgeLive": 2.731672597864769,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.725852272727273,
+  "avgLive": 2.72972972972973,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   7,
+   0.05
+  ],
+  "pool": 12712,
+  "eligible": 14217,
+  "mutable": 245,
+  "compact": 3716825,
+  "full": 13860860,
+  "ridgeFrozen": 2.7900466562986,
+  "ridgeLive": 2.7835531419705197,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.794392523364486,
+  "avgLive": 2.7900466562986,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   7,
+   0.1
+  ],
+  "pool": 12534,
+  "eligible": 14217,
+  "mutable": 453,
+  "compact": 3897599,
+  "full": 13667018,
+  "ridgeFrozen": 2.798751950078003,
+  "ridgeLive": 2.794392523364486,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.800936768149883,
+  "avgLive": 2.794392523364486,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   7,
+   0.2
+  ],
+  "pool": 11974,
+  "eligible": 14217,
+  "mutable": 938,
+  "compact": 4274393,
+  "full": 13057178,
+  "ridgeFrozen": 2.8207547169811322,
+  "ridgeLive": 2.803125,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7900466562986,
+  "avgLive": 2.7900466562986,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   7,
+   0.3
+  ],
+  "pool": 11154,
+  "eligible": 14217,
+  "mutable": 1314,
+  "compact": 4454078,
+  "full": 12164198,
+  "ridgeFrozen": 2.816326530612245,
+  "ridgeLive": 2.8207547169811322,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7900466562986,
+  "avgLive": 2.7835531419705197,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   7,
+   0.5
+  ],
+  "pool": 9014,
+  "eligible": 14217,
+  "mutable": 1810,
+  "compact": 4413785,
+  "full": 9833738,
+  "ridgeFrozen": 2.7922178988326847,
+  "ridgeLive": 2.787878787878788,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7965705378020265,
+  "avgLive": 2.7965705378020265,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   7,
+   0.05
+  ],
+  "pool": 13760,
+  "eligible": 15199,
+  "mutable": 222,
+  "compact": 3983173,
+  "full": 15002764,
+  "ridgeFrozen": 2.7142857142857144,
+  "ridgeLive": 2.7104519774011298,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7200566973777462,
+  "avgLive": 2.7200566973777462,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   7,
+   0.1
+  ],
+  "pool": 13542,
+  "eligible": 15199,
+  "mutable": 456,
+  "compact": 4172659,
+  "full": 14765362,
+  "ridgeFrozen": 2.723917672107878,
+  "ridgeLive": 2.723917672107878,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7355666429080543,
+  "avgLive": 2.7336182336182335,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   7,
+   0.2
+  ],
+  "pool": 13002,
+  "eligible": 15199,
+  "mutable": 980,
+  "compact": 4599547,
+  "full": 14177302,
+  "ridgeFrozen": 2.725852272727273,
+  "ridgeLive": 2.725852272727273,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7355666429080543,
+  "avgLive": 2.7375178316690443,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   7,
+   0.3
+  ],
+  "pool": 12206,
+  "eligible": 15199,
+  "mutable": 1430,
+  "compact": 4870708,
+  "full": 13310458,
+  "ridgeFrozen": 2.725852272727273,
+  "ridgeLive": 2.721985815602837,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7355666429080543,
+  "avgLive": 2.739471805852962,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   7,
+   0.5
+  ],
+  "pool": 9989,
+  "eligible": 15199,
+  "mutable": 1996,
+  "compact": 4883776,
+  "full": 10896145,
+  "ridgeFrozen": 2.7355666429080543,
+  "ridgeLive": 2.7433881343817013,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7336182336182335,
+  "avgLive": 2.7433881343817013,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   8,
+   0.05
+  ],
+  "pool": 12705,
+  "eligible": 14217,
+  "mutable": 246,
+  "compact": 3713558,
+  "full": 13853237,
+  "ridgeFrozen": 2.781395348837209,
+  "ridgeLive": 2.7900466562986,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.781395348837209,
+  "avgLive": 2.781395348837209,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   8,
+   0.1
+  ],
+  "pool": 12528,
+  "eligible": 14217,
+  "mutable": 449,
+  "compact": 3887798,
+  "full": 13660484,
+  "ridgeFrozen": 2.803125,
+  "ridgeLive": 2.7965705378020265,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7835531419705197,
+  "avgLive": 2.794392523364486,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   8,
+   0.2
+  ],
+  "pool": 11990,
+  "eligible": 14217,
+  "mutable": 911,
+  "compact": 4246079,
+  "full": 13074602,
+  "ridgeFrozen": 2.800936768149883,
+  "ridgeLive": 2.8141176470588234,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7965705378020265,
+  "avgLive": 2.794392523364486,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   8,
+   0.3
+  ],
+  "pool": 11127,
+  "eligible": 14217,
+  "mutable": 1288,
+  "compact": 4418141,
+  "full": 12134795,
+  "ridgeFrozen": 2.811912225705329,
+  "ridgeLive": 2.8097102584181677,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7965705378020265,
+  "avgLive": 2.7922178988326847,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   8,
+   0.5
+  ],
+  "pool": 9071,
+  "eligible": 14217,
+  "mutable": 1801,
+  "compact": 4417052,
+  "full": 9895811,
+  "ridgeFrozen": 2.8141176470588234,
+  "ridgeLive": 2.798751950078003,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7900466562986,
+  "avgLive": 2.787878787878788,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   8,
+   0.05
+  ],
+  "pool": 13762,
+  "eligible": 15199,
+  "mutable": 230,
+  "compact": 3990796,
+  "full": 15004942,
+  "ridgeFrozen": 2.7104519774011298,
+  "ridgeLive": 2.706629055007052,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.706629055007052,
+  "avgLive": 2.706629055007052,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   8,
+   0.1
+  ],
+  "pool": 13525,
+  "eligible": 15199,
+  "mutable": 473,
+  "compact": 4185727,
+  "full": 14746849,
+  "ridgeFrozen": 2.716206652512385,
+  "ridgeLive": 2.718130311614731,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.731672597864769,
+  "avgLive": 2.7277896233120114,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   8,
+   0.2
+  ],
+  "pool": 12942,
+  "eligible": 15199,
+  "mutable": 1008,
+  "compact": 4613704,
+  "full": 14111962,
+  "ridgeFrozen": 2.72972972972973,
+  "ridgeLive": 2.731672597864769,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7336182336182335,
+  "avgLive": 2.7336182336182335,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   8,
+   0.3
+  ],
+  "pool": 12118,
+  "eligible": 15199,
+  "mutable": 1450,
+  "compact": 4869619,
+  "full": 13214626,
+  "ridgeFrozen": 2.7473156764495346,
+  "ridgeLive": 2.7414285714285715,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.72972972972973,
+  "avgLive": 2.72972972972973,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   8,
+   0.5
+  ],
+  "pool": 9771,
+  "eligible": 15199,
+  "mutable": 1995,
+  "compact": 4826059,
+  "full": 10658743,
+  "ridgeFrozen": 2.731672597864769,
+  "ridgeLive": 2.731672597864769,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.721985815602837,
+  "avgLive": 2.7200566973777462,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   9,
+   0.05
+  ],
+  "pool": 12704,
+  "eligible": 14217,
+  "mutable": 247,
+  "compact": 3715736,
+  "full": 13852148,
+  "ridgeFrozen": 2.7749419953596286,
+  "ridgeLive": 2.777089783281734,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.779240898528273,
+  "avgLive": 2.779240898528273,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   9,
+   0.1
+  ],
+  "pool": 12530,
+  "eligible": 14217,
+  "mutable": 456,
+  "compact": 3899777,
+  "full": 13662662,
+  "ridgeFrozen": 2.7857142857142856,
+  "ridgeLive": 2.787878787878788,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.781395348837209,
+  "avgLive": 2.7900466562986,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   9,
+   0.2
+  ],
+  "pool": 11950,
+  "eligible": 14217,
+  "mutable": 946,
+  "compact": 4275482,
+  "full": 13031042,
+  "ridgeFrozen": 2.807511737089202,
+  "ridgeLive": 2.8097102584181677,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.798751950078003,
+  "avgLive": 2.7965705378020265,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   9,
+   0.3
+  ],
+  "pool": 11051,
+  "eligible": 14217,
+  "mutable": 1324,
+  "compact": 4445366,
+  "full": 12052031,
+  "ridgeFrozen": 2.787878787878788,
+  "ridgeLive": 2.7922178988326847,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7857142857142856,
+  "avgLive": 2.7857142857142856,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "4B",
+   1,
+   9,
+   0.5
+  ],
+  "pool": 9029,
+  "eligible": 14217,
+  "mutable": 1833,
+  "compact": 4450811,
+  "full": 9850073,
+  "ridgeFrozen": 2.803125,
+  "ridgeLive": 2.807511737089202,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.787878787878788,
+  "avgLive": 2.7965705378020265,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   9,
+   0.05
+  ],
+  "pool": 13766,
+  "eligible": 15199,
+  "mutable": 234,
+  "compact": 3994063,
+  "full": 15009298,
+  "ridgeFrozen": 2.7123674911660776,
+  "ridgeLive": 2.7123674911660776,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.716206652512385,
+  "avgLive": 2.718130311614731,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   9,
+   0.1
+  ],
+  "pool": 13524,
+  "eligible": 15199,
+  "mutable": 478,
+  "compact": 4192261,
+  "full": 14745760,
+  "ridgeFrozen": 2.716206652512385,
+  "ridgeLive": 2.716206652512385,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.721985815602837,
+  "avgLive": 2.723917672107878,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   9,
+   0.2
+  ],
+  "pool": 12958,
+  "eligible": 15199,
+  "mutable": 1003,
+  "compact": 4610437,
+  "full": 14129386,
+  "ridgeFrozen": 2.723917672107878,
+  "ridgeLive": 2.731672597864769,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.731672597864769,
+  "avgLive": 2.7277896233120114,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   9,
+   0.3
+  ],
+  "pool": 12163,
+  "eligible": 15199,
+  "mutable": 1449,
+  "compact": 4879420,
+  "full": 13263631,
+  "ridgeFrozen": 2.723917672107878,
+  "ridgeLive": 2.72972972972973,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.7200566973777462,
+  "avgLive": 2.7200566973777462,
+  "avgRecovered": 8
+ },
+ {
+  "task": [
+   "replication",
+   "32B",
+   1,
+   9,
+   0.5
+  ],
+  "pool": 9904,
+  "eligible": 15199,
+  "mutable": 2011,
+  "compact": 4878331,
+  "full": 10803580,
+  "ridgeFrozen": 2.7277896233120114,
+  "ridgeLive": 2.731672597864769,
+  "ridgeRecovered": 8,
+  "avgFrozen": 2.718130311614731,
+  "avgLive": 2.72972972972973,
+  "avgRecovered": 8
+ }
+]

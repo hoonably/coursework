@@ -1,0 +1,178 @@
+{
+ "external/32B": {
+  "compact": 647972.4791666666,
+  "full": 2086609.75,
+  "quota": 983308.90625,
+  "frozen": 519954.4895833333,
+  "direct": {
+   "exact": 768,
+   "frozen": 768,
+   "quota": 768,
+   "full": 768,
+   "compact_ms": 3.6920744999999995,
+   "full_ms": 4.777378000000001
+  },
+  "avg": {
+   "exact": 768,
+   "frozen": 768,
+   "quota": 768,
+   "full": 768,
+   "compact_ms": 4.786461,
+   "full_ms": 5.829081
+  }
+ },
+ "external/4B": {
+  "compact": 670278.7291666666,
+  "full": 2133731.2708333335,
+  "quota": 1001268.8958333334,
+  "frozen": 531711.09375,
+  "direct": {
+   "exact": 768,
+   "frozen": 768,
+   "quota": 768,
+   "full": 768,
+   "compact_ms": 3.730632,
+   "full_ms": 4.8084715
+  },
+  "avg": {
+   "exact": 768,
+   "frozen": 768,
+   "quota": 768,
+   "full": 768,
+   "compact_ms": 4.798595,
+   "full_ms": 5.832473499999999
+  }
+ },
+ "main/32B": {
+  "compact": 347512.13333333336,
+  "full": 1065152.2666666666,
+  "quota": 574727.4,
+  "frozen": 264683.6666666667,
+  "direct": {
+   "exact": 120,
+   "frozen": 120,
+   "quota": 120,
+   "full": 120,
+   "compact_ms": 3.1556854999999997,
+   "full_ms": 3.7084085
+  },
+  "avg": {
+   "exact": 120,
+   "frozen": 120,
+   "quota": 120,
+   "full": 120,
+   "compact_ms": 4.2706785,
+   "full_ms": 4.876054
+  }
+ },
+ "main/4B": {
+  "compact": 314234.6666666667,
+  "full": 955470.5333333333,
+  "quota": 495008.6666666667,
+  "frozen": 237221.73333333334,
+  "direct": {
+   "exact": 120,
+   "frozen": 120,
+   "quota": 120,
+   "full": 120,
+   "compact_ms": 3.0843815,
+   "full_ms": 3.5797939999999997
+  },
+  "avg": {
+   "exact": 120,
+   "frozen": 120,
+   "quota": 120,
+   "full": 120,
+   "compact_ms": 4.1703205,
+   "full_ms": 4.689941
+  }
+ },
+ "math/32B": {
+  "compact": 1084651.7333333334,
+  "full": 3613022.6333333333,
+  "quota": 1459756.4,
+  "frozen": 901609.0666666667,
+  "direct": {
+   "exact": 240,
+   "frozen": 240,
+   "quota": 240,
+   "full": 240,
+   "compact_ms": 4.557195,
+   "full_ms": 6.4402525
+  },
+  "avg": {
+   "exact": 240,
+   "frozen": 240,
+   "quota": 240,
+   "full": 240,
+   "compact_ms": 5.5832935,
+   "full_ms": 7.400808
+  }
+ },
+ "math/4B": {
+  "compact": 1032522.2,
+  "full": 3393498.7,
+  "quota": 1340214.2666666666,
+  "frozen": 846721.1666666666,
+  "direct": {
+   "exact": 240,
+   "frozen": 240,
+   "quota": 240,
+   "full": 240,
+   "compact_ms": 4.459752999999999,
+   "full_ms": 6.2292985000000005
+  },
+  "avg": {
+   "exact": 240,
+   "frozen": 240,
+   "quota": 240,
+   "full": 240,
+   "compact_ms": 5.49316,
+   "full_ms": 7.22156
+  }
+ },
+ "replication/32B": {
+  "compact": 348324.15,
+  "full": 1078267.65,
+  "quota": 583421.65,
+  "frozen": 267810.0,
+  "direct": {
+   "exact": 160,
+   "frozen": 160,
+   "quota": 160,
+   "full": 160,
+   "compact_ms": 3.1712350000000002,
+   "full_ms": 3.7369545
+  },
+  "avg": {
+   "exact": 160,
+   "frozen": 160,
+   "quota": 160,
+   "full": 160,
+   "compact_ms": 4.299543,
+   "full_ms": 4.9159205
+  }
+ },
+ "replication/4B": {
+  "compact": 318601.85,
+  "full": 976962.0,
+  "quota": 510290.35,
+  "frozen": 242503.3,
+  "direct": {
+   "exact": 160,
+   "frozen": 160,
+   "quota": 160,
+   "full": 160,
+   "compact_ms": 3.114766,
+   "full_ms": 3.6207585
+  },
+  "avg": {
+   "exact": 160,
+   "frozen": 160,
+   "quota": 160,
+   "full": 160,
+   "compact_ms": 4.2204445,
+   "full_ms": 4.7626645
+  }
+ }
+}

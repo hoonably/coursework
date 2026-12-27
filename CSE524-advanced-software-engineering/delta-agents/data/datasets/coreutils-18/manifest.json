@@ -1,0 +1,233 @@
+{
+  "benchmark": "CoREBench Coreutils",
+  "artifact_revision": "647e2a621e7b5e044680fae6fafdb403e4ce0428",
+  "archive_sha256": "b24f5a7621b5461608d621d03ebaa45c8a1b1ec6074a3eafca1e3b5f88709340",
+  "artifact_url": "https://raw.githubusercontent.com/mboehme/corebenchx/647e2a621e7b5e044680fae6fafdb403e4ce0428/corebench.tar.gz",
+  "source_url": "https://github.com/coreutils/coreutils.git",
+  "cases": [
+    {
+      "id": 1,
+      "introducing_commit": "0928c2414ab21682600e6572bc628a405fb1ea80",
+      "fixed_commit": "5ee7d8f55bb0a48fd2cd5bc3c12b3db588d98beb",
+      "benchmark_revision_after_introduction": "0928c2414ab21682600e6572bc628a405fb1ea80",
+      "fixture": "benchmark/corebench/subjects/coreutils/tests/0928c241_5ee7d8f5",
+      "issue": "http://bugs.gnu.org/9308",
+      "parent_of_introducing_commit": "d1ad73e0bf6a1b6c62e424c1f28cf344fca10600",
+      "parent_of_fixed_commit": "3414301f5951c1805aa9185cce13f421f09042de"
+    },
+    {
+      "id": 2,
+      "introducing_commit": "20c0b8701fda7e34f3a2f944d795da487274cf10",
+      "fixed_commit": "51a8f707131c36d7a88753e3bee839b2a4a336e4",
+      "benchmark_revision_after_introduction": "20c0b8701fda7e34f3a2f944d795da487274cf10",
+      "fixture": "benchmark/corebench/subjects/coreutils/tests/20c0b870_51a8f707",
+      "issue": "http://bugs.gnu.org/14530",
+      "parent_of_introducing_commit": "46a811b9e7c0e9fefb75864d198f9a4f3fd0e6cf",
+      "parent_of_fixed_commit": "aeaeb87c134ce748527ba99e749b7369fcba2438"
+    },
+    {
+      "id": 3,
+      "introducing_commit": "3e466ad05181d95057e6612ff11059c91396cd0e",
+      "fixed_commit": "b54b47f954c9b97bdb2dbbf51ead908ccb3a4f13",
+      "benchmark_revision_after_introduction": "3e466ad05181d95057e6612ff11059c91396cd0e",
+      "fixture": "benchmark/corebench/subjects/coreutils/tests/3e466ad0_b54b47f9",
+      "issue": "http://bugs.gnu.org/13127#61",
+      "parent_of_introducing_commit": "e414ff4c4c3fe029a9702c9909bf4eccbef68c21",
+      "parent_of_fixed_commit": "7fbe8f46867aa7539799d981c28bdbd28d3a7dd0"
+    },
+    {
+      "id": 4,
+      "introducing_commit": "d461bfd2743547360793acd2118d4c08ad7b84a8",
+      "fixed_commit": "8f97679836d9d03b687cb854dbda52a8fbf9823f",
+      "benchmark_revision_after_introduction": "d461bfd2743547360793acd2118d4c08ad7b84a8",
+      "fixture": "benchmark/corebench/subjects/coreutils/tests/d461bfd2_8f976798",
+      "issue": "http://lists.gnu.org/archive/html/coreutils/2013-04/msg00003.html",
+      "parent_of_introducing_commit": "1dd8a33169b69716c4a4b92dbe1bd99336d92b23",
+      "parent_of_fixed_commit": "d461bfd2743547360793acd2118d4c08ad7b84a8"
+    },
+    {
+      "id": 5,
+      "introducing_commit": "ae494d4be80df2aff50a2ac46fdc0c23de109ea3",
+      "fixed_commit": "d461bfd2743547360793acd2118d4c08ad7b84a8",
+      "benchmark_revision_after_introduction": "ae494d4be80df2aff50a2ac46fdc0c23de109ea3",
+      "fixture": "benchmark/corebench/subjects/coreutils/tests/ae494d4b_d461bfd2",
+      "issue": "http://lists.gnu.org/archive/html/coreutils/2013-04/msg00003.html",
+      "parent_of_introducing_commit": "358aca5fb9cb67c593aa5f1ddf166dbefcf55f0c",
+      "parent_of_fixed_commit": "1dd8a33169b69716c4a4b92dbe1bd99336d92b23"
+    },
+    {
+      "id": 6,
+      "introducing_commit": "ec48beadfa0ae1216788eaf6bf558ee2013eac18",
+      "fixed_commit": "be7932e863de07c4c7e4fc3c1db3eb6d04ba9af5",
+      "benchmark_revision_after_introduction": "ec48beadfa0ae1216788eaf6bf558ee2013eac18",
+      "fixture": "benchmark/corebench/subjects/coreutils/tests/ec48bead_be7932e8",
+      "issue": "http://bugs.gnu.org/13627",
+      "parent_of_introducing_commit": "00743a1f6e18ab5dfd6957eca638d4f670326f9b",
+      "parent_of_fixed_commit": "d57ebc45ba4c59cc6f8bb0e9a435ecbddc84b982"
+    },
+    {
+      "id": 7,
+      "introducing_commit": "77f89d014be68e42de5107aee0be95d18ee1735c",
+      "fixed_commit": "2238ab574191d30b89a007b760c616efaf9c219c",
+      "benchmark_revision_after_introduction": "77f89d014be68e42de5107aee0be95d18ee1735c",
+      "fixture": "benchmark/corebench/subjects/coreutils/tests/77f89d01_2238ab57",
+      "issue": "http://bugs.gnu.org/13525",
+      "parent_of_introducing_commit": "0b4abe7b42a8236f9d75c4e6f9ddb30111b63990",
+      "parent_of_fixed_commit": "326e5855bc8dd3d0c5b2c0e461c65879d2b5694d"
+    },
+    {
+      "id": 8,
+      "introducing_commit": "3786fb6de3918692675287953825ef623bcff9b6",
+      "fixed_commit": "76f606a9544bd67629bd4766ff6efe8bf42b20d9",
+      "benchmark_revision_after_introduction": "3786fb6de3918692675287953825ef623bcff9b6",
+      "fixture": "benchmark/corebench/subjects/coreutils/tests/3786fb6d_76f606a9",
+      "issue": "http://bugs.gnu.org/13227",
+      "parent_of_introducing_commit": "cb5ff9de6cab8ecc7363b89b34e774e0d5e89abf",
+      "parent_of_fixed_commit": "0568f72d2a09b247176b9ad162e41e3a475a1d53"
+    },
+    {
+      "id": 9,
+      "introducing_commit": "6c5f11fbfe56e4fa717953cdc3166d09fd8fd2ea",
+      "fixed_commit": "64d4a2807d46a85cfe5ab7eb99b3e91b9a75d5ab",
+      "benchmark_revision_after_introduction": "3964d508e210ed4890241289986b14ed6473d39d",
+      "fixture": "benchmark/corebench/subjects/coreutils/tests/3964d508_64d4a280",
+      "issue": "http://bugs.gnu.org/12959",
+      "parent_of_introducing_commit": "75a229e3a3bb0638471ac345e396a85fb070746b",
+      "parent_of_fixed_commit": "ce48a81bce089f703a12871f98ab1240c4c3554c"
+    },
+    {
+      "id": 10,
+      "introducing_commit": "24ebca61a3a0f10d6cd2800b188b3c034d1c4755",
+      "fixed_commit": "62543570d72b756a3b04ca9d1ebec6f4dd2eea4b",
+      "benchmark_revision_after_introduction": "24ebca61a3a0f10d6cd2800b188b3c034d1c4755",
+      "fixture": "benchmark/corebench/subjects/coreutils/tests/24ebca61_62543570",
+      "issue": "http://bugs.gnu.org/13119",
+      "parent_of_introducing_commit": "64be8b40f457f6480f9e79777d98afce40469786",
+      "parent_of_fixed_commit": "10d35b438e731f6f0c1528d4855cdb9cf8b88349"
+    },
+    {
+      "id": 11,
+      "introducing_commit": "2e636af1ef3f6a5ef872bdd2297dd25198c69395",
+      "fixed_commit": "ec48beadfa0ae1216788eaf6bf558ee2013eac18",
+      "benchmark_revision_after_introduction": "2e636af1ef3f6a5ef872bdd2297dd25198c69395",
+      "fixture": "benchmark/corebench/subjects/coreutils/tests/2e636af1_ec48bead",
+      "issue": "http://bugs.gnu.org/13098",
+      "parent_of_introducing_commit": "9f618068755b51d19b22c52bc4a2f8084946948e",
+      "parent_of_fixed_commit": "00743a1f6e18ab5dfd6957eca638d4f670326f9b"
+    },
+    {
+      "id": 12,
+      "introducing_commit": "7380cf792aa35b9328519c5f374036d5260704cb",
+      "fixed_commit": "06aeeecb3fe2655fd5e4e12948b389873a79884b",
+      "benchmark_revision_after_introduction": "7380cf792aa35b9328519c5f374036d5260704cb",
+      "fixture": "benchmark/corebench/subjects/coreutils/tests/7380cf79_06aeeecb",
+      "issue": "http://bugs.gnu.org/12966",
+      "parent_of_introducing_commit": "4dd208a3727a71aaf7d1e04465db3e9f7b301c3e",
+      "parent_of_fixed_commit": "1b874511b60252a5c71c7a29046afdc99e5391bb"
+    },
+    {
+      "id": 13,
+      "introducing_commit": "84457c491e775f664a1c33274cd2c5acadb5be73",
+      "fixed_commit": "a04ddb8dd3fffd3457f927a36f6840fc1465aba2",
+      "benchmark_revision_after_introduction": "84457c491e775f664a1c33274cd2c5acadb5be73",
+      "fixture": "benchmark/corebench/subjects/coreutils/tests/84457c49_a04ddb8d",
+      "issue": "http://bugs.gnu.org/12445",
+      "parent_of_introducing_commit": "4f38e9f24971762540da9d5457dfa9e5e03d53ee",
+      "parent_of_fixed_commit": "c5ccf29bbfaab01ed893c9ca3a3843181c329317"
+    },
+    {
+      "id": 14,
+      "introducing_commit": "bcb9078e380d81be62e8df00c45afc2f57392dc2",
+      "fixed_commit": "6124a3842dfa8484b52e067a8ab8105c3875a4f7",
+      "benchmark_revision_after_introduction": "bcb9078e380d81be62e8df00c45afc2f57392dc2",
+      "fixture": "benchmark/corebench/subjects/coreutils/tests/bcb9078e_6124a384",
+      "issue": "http://bugs.gnu.org/11453",
+      "parent_of_introducing_commit": "280aa28c4dc82f394d423bfceaac29b5b48c3cd2",
+      "parent_of_fixed_commit": "e438a0e8581cfd5ce3df0f37ba46163f725d0bb0"
+    },
+    {
+      "id": 15,
+      "introducing_commit": "cfe1040c093be1c1a9b2403e713f1d1c2242a4bc",
+      "fixed_commit": "f7f398a1d91ca6b09e5282423711a7c785be2789",
+      "benchmark_revision_after_introduction": "cfe1040c093be1c1a9b2403e713f1d1c2242a4bc",
+      "fixture": "benchmark/corebench/subjects/coreutils/tests/cfe1040c_f7f398a1",
+      "issue": "http://bugs.gnu.org/10967",
+      "parent_of_introducing_commit": "021a0664093506394fd8ee0a789ebfe6e6b69deb",
+      "parent_of_fixed_commit": "c1d07237a82a9eeebb6911c1ebb63957dac0c148"
+    },
+    {
+      "id": 16,
+      "introducing_commit": "ae494d4be80df2aff50a2ac46fdc0c23de109ea3",
+      "fixed_commit": "61de57cd2369914542d44d32b4a2e001f638ada8",
+      "benchmark_revision_after_introduction": "ae494d4be80df2aff50a2ac46fdc0c23de109ea3",
+      "fixture": "benchmark/corebench/subjects/coreutils/tests/ae494d4b_61de57cd",
+      "issue": "http://bugs.gnu.org/8544",
+      "parent_of_introducing_commit": "358aca5fb9cb67c593aa5f1ddf166dbefcf55f0c",
+      "parent_of_fixed_commit": "32eb31999f62605872cfc1c32b85bd9a5fcd198e"
+    },
+    {
+      "id": 17,
+      "introducing_commit": "7380cf792aa35b9328519c5f374036d5260704cb",
+      "fixed_commit": "2e636af1ef3f6a5ef872bdd2297dd25198c69395",
+      "benchmark_revision_after_introduction": "7380cf792aa35b9328519c5f374036d5260704cb",
+      "fixture": "benchmark/corebench/subjects/coreutils/tests/7380cf79_2e636af1",
+      "issue": "http://bugs.gnu.org/7993",
+      "parent_of_introducing_commit": "4dd208a3727a71aaf7d1e04465db3e9f7b301c3e",
+      "parent_of_fixed_commit": "9f618068755b51d19b22c52bc4a2f8084946948e"
+    },
+    {
+      "id": 18,
+      "introducing_commit": "6c5f11fbfe56e4fa717953cdc3166d09fd8fd2ea",
+      "fixed_commit": "b8108fd2ddf77ae79cd014f4f37798a52be13fd1",
+      "benchmark_revision_after_introduction": "3964d508e210ed4890241289986b14ed6473d39d",
+      "fixture": "benchmark/corebench/subjects/coreutils/tests/3964d508_b8108fd2",
+      "issue": "http://lists.gnu.org/archive/html/bug-coreutils/2008-02/msg00187.html",
+      "parent_of_introducing_commit": "75a229e3a3bb0638471ac345e396a85fb070746b",
+      "parent_of_fixed_commit": "1d96b88c663881831438d9eceb7763a146d3ace3"
+    },
+    {
+      "id": 19,
+      "introducing_commit": "86e4b778b148bdd82395fdc312ce8d937f303e33",
+      "fixed_commit": "a860ca32b0cadfff722f7639b2158a59be7bd346",
+      "benchmark_revision_after_introduction": "86e4b778b148bdd82395fdc312ce8d937f303e33",
+      "fixture": "benchmark/corebench/subjects/coreutils/tests/86e4b778_a860ca32",
+      "issue": "http://lists.gnu.org/archive/html/bug-coreutils/2007-10/msg00237.html",
+      "parent_of_introducing_commit": "55c53863a87516e73c055c885dbefe80b003df82",
+      "parent_of_fixed_commit": "3e3f8f0161645a7ca3730f1e8307ab7011b8c6f8"
+    },
+    {
+      "id": 20,
+      "introducing_commit": "6c5f11fbfe56e4fa717953cdc3166d09fd8fd2ea",
+      "fixed_commit": "86e4b778b148bdd82395fdc312ce8d937f303e33",
+      "benchmark_revision_after_introduction": "3964d508e210ed4890241289986b14ed6473d39d",
+      "fixture": "benchmark/corebench/subjects/coreutils/tests/3964d508_86e4b778",
+      "issue": "http://lists.gnu.org/archive/html/bug-coreutils/2007-07/msg00055.html",
+      "parent_of_introducing_commit": "75a229e3a3bb0638471ac345e396a85fb070746b",
+      "parent_of_fixed_commit": "55c53863a87516e73c055c885dbefe80b003df82"
+    },
+    {
+      "id": 21,
+      "introducing_commit": "ae5717158f1b9f31b986b0f4416582684039ec55",
+      "fixed_commit": "a6a447fc58a01598682f0914f978d0a3c1cfc4dc",
+      "benchmark_revision_after_introduction": "ae5717158f1b9f31b986b0f4416582684039ec55",
+      "fixture": "benchmark/corebench/subjects/coreutils/tests/ae571715_a6a447fc",
+      "issue": "http://lists.gnu.org/archive/html/bug-coreutils/2007-05/msg00195.html",
+      "parent_of_introducing_commit": "607614ae962f0e76ccaf2df132eff3e4864f75cc",
+      "parent_of_fixed_commit": "ae5717158f1b9f31b986b0f4416582684039ec55"
+    },
+    {
+      "id": 22,
+      "introducing_commit": "7eff5901c419afb8945bd96a5ed12d196802bc79",
+      "fixed_commit": "6fc0ccf717c09d2dc941ee9d6622e7e987653eeb",
+      "benchmark_revision_after_introduction": "7eff5901c419afb8945bd96a5ed12d196802bc79",
+      "fixture": "benchmark/corebench/subjects/coreutils/tests/7eff5901_6fc0ccf7",
+      "issue": "http://lists.gnu.org/archive/html/bug-coreutils/2005-05/msg00189.html",
+      "parent_of_introducing_commit": "9eea26656326f27517c042a88d817a4a32ab938b",
+      "parent_of_fixed_commit": "f3dfdff4602ec74ce15049960c66aeffab7bf87d"
+    }
+  ],
+  "source_archive": {
+    "path": "source.git.tar.gz",
+    "sha256": "f506fa1ba42ea4e016df52525303761498d379dd9de8bbd3f8018c59eeb1c599"
+  }
+}

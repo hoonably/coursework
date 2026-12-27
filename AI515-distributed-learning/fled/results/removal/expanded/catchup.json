@@ -1,0 +1,230 @@
+{
+ "split": [
+  {
+   "cohort": "main",
+   "group": 0,
+   "policy": "Live",
+   "drop": 0,
+   "n": 448,
+   "output_diff": 11,
+   "same_output_feature_diff": 0,
+   "exact_fixed": true,
+   "exact_regenerated": false,
+   "relative_norm": 0.3213230577656678,
+   "heldout_n": 112,
+   "heldout_call_diff": 13,
+   "calls_fixed": 1075,
+   "calls_fresh": 1078,
+   "full": {
+    "calls": 5059,
+    "tokens": 14409,
+    "draft": 20483,
+    "catchups": 1315
+   },
+   "fresh": {
+    "calls": 4437,
+    "tokens": 12698,
+    "draft": 17984,
+    "catchups": 1170
+   }
+  },
+  {
+   "cohort": "main",
+   "group": 0,
+   "policy": "Live",
+   "drop": 7,
+   "n": 448,
+   "output_diff": 14,
+   "same_output_feature_diff": 0,
+   "exact_fixed": true,
+   "exact_regenerated": false,
+   "relative_norm": 0.3704446627790332,
+   "heldout_n": 112,
+   "heldout_call_diff": 9,
+   "calls_fixed": 1077,
+   "calls_fresh": 1072,
+   "full": {
+    "calls": 5059,
+    "tokens": 14409,
+    "draft": 20483,
+    "catchups": 1315
+   },
+   "fresh": {
+    "calls": 4458,
+    "tokens": 12724,
+    "draft": 18059,
+    "catchups": 1171
+   }
+  },
+  {
+   "cohort": "replication",
+   "group": 0,
+   "policy": "Live",
+   "drop": 0,
+   "n": 448,
+   "output_diff": 8,
+   "same_output_feature_diff": 0,
+   "exact_fixed": true,
+   "exact_regenerated": false,
+   "relative_norm": 0.26267745726508923,
+   "heldout_n": 112,
+   "heldout_call_diff": 15,
+   "calls_fixed": 1064,
+   "calls_fresh": 1064,
+   "full": {
+    "calls": 5021,
+    "tokens": 14011,
+    "draft": 20250,
+    "catchups": 1203
+   },
+   "fresh": {
+    "calls": 4419,
+    "tokens": 12237,
+    "draft": 17769,
+    "catchups": 1024
+   }
+  },
+  {
+   "cohort": "replication",
+   "group": 0,
+   "policy": "Live",
+   "drop": 7,
+   "n": 448,
+   "output_diff": 12,
+   "same_output_feature_diff": 0,
+   "exact_fixed": true,
+   "exact_regenerated": false,
+   "relative_norm": 0.2474481686010291,
+   "heldout_n": 112,
+   "heldout_call_diff": 12,
+   "calls_fixed": 1057,
+   "calls_fresh": 1057,
+   "full": {
+    "calls": 5021,
+    "tokens": 14011,
+    "draft": 20250,
+    "catchups": 1203
+   },
+   "fresh": {
+    "calls": 4441,
+    "tokens": 12413,
+    "draft": 17895,
+    "catchups": 1063
+   }
+  }
+ ],
+ "standard": [
+  {
+   "cohort": "main",
+   "group": 0,
+   "policy": "Live",
+   "drop": 0,
+   "n": 448,
+   "output_diff": 8,
+   "same_output_feature_diff": 27,
+   "exact_fixed": true,
+   "exact_regenerated": false,
+   "relative_norm": 0.34283207218669814,
+   "heldout_n": 112,
+   "heldout_call_diff": 13,
+   "calls_fixed": 1074,
+   "calls_fresh": 1072,
+   "full": {
+    "calls": 5048,
+    "tokens": 14418,
+    "draft": 19136,
+    "catchups": 1309
+   },
+   "fresh": {
+    "calls": 4406,
+    "tokens": 12632,
+    "draft": 16706,
+    "catchups": 1167
+   }
+  },
+  {
+   "cohort": "main",
+   "group": 0,
+   "policy": "Live",
+   "drop": 7,
+   "n": 448,
+   "output_diff": 11,
+   "same_output_feature_diff": 31,
+   "exact_fixed": true,
+   "exact_regenerated": false,
+   "relative_norm": 0.3372519106976926,
+   "heldout_n": 112,
+   "heldout_call_diff": 11,
+   "calls_fixed": 1074,
+   "calls_fresh": 1075,
+   "full": {
+    "calls": 5048,
+    "tokens": 14418,
+    "draft": 19136,
+    "catchups": 1309
+   },
+   "fresh": {
+    "calls": 4443,
+    "tokens": 12688,
+    "draft": 16825,
+    "catchups": 1165
+   }
+  },
+  {
+   "cohort": "replication",
+   "group": 0,
+   "policy": "Live",
+   "drop": 0,
+   "n": 448,
+   "output_diff": 10,
+   "same_output_feature_diff": 43,
+   "exact_fixed": true,
+   "exact_regenerated": false,
+   "relative_norm": 0.39080883845004455,
+   "heldout_n": 112,
+   "heldout_call_diff": 10,
+   "calls_fixed": 1067,
+   "calls_fresh": 1061,
+   "full": {
+    "calls": 5023,
+    "tokens": 14038,
+    "draft": 19067,
+    "catchups": 1193
+   },
+   "fresh": {
+    "calls": 4402,
+    "tokens": 12256,
+    "draft": 16696,
+    "catchups": 1021
+   }
+  },
+  {
+   "cohort": "replication",
+   "group": 0,
+   "policy": "Live",
+   "drop": 7,
+   "n": 448,
+   "output_diff": 4,
+   "same_output_feature_diff": 22,
+   "exact_fixed": true,
+   "exact_regenerated": false,
+   "relative_norm": 0.22127548199703656,
+   "heldout_n": 112,
+   "heldout_call_diff": 10,
+   "calls_fixed": 1064,
+   "calls_fresh": 1066,
+   "full": {
+    "calls": 5023,
+    "tokens": 14038,
+    "draft": 19067,
+    "catchups": 1193
+   },
+   "fresh": {
+    "calls": 4446,
+    "tokens": 12404,
+    "draft": 16875,
+    "catchups": 1051
+   }
+  }
+ ]
+}

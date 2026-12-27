@@ -1,0 +1,42 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.pytest_cache/
+.mypy_cache/
+
+# C/C++
+*.o
+*.out
+*.d
+*.dSYM/
+temp_exec
+temp_*.cpp
+
+# Node
+node_modules/
+dist/
+build/
+
+# Xcode / Swift
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.swiftpm/
+
+# CocoaPods
+Pods/
+
+# Coursework-specific local datasets and training outputs
+CSE363-machine-learning/assignment4/src/tiny-imagenet-200/
+CSE363-machine-learning/assignment4/src/tiny-imagenet-200.zip
+CSE402-natural-language-processing/assignment1/src/output/
+CSE402-natural-language-processing/assignment2/src/output/**/*.pth
+CSE472-computer-vision/assignment1/src/BOW/dataset/
+CSE472-computer-vision/assignment1/src/CNN/dataset/
+CSE472-computer-vision/assignment2/src/problem1/data/
+CSE472-computer-vision/assignment2/src/problem2/train/
+CSE472-computer-vision/assignment2/src/problem2/test/

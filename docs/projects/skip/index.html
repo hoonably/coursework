@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://jeonghoonpark.com/skip/">
+  <title>SKiP</title>
+  <meta name="description" content="Outlier-Robust SVM with K-Nearest Neighbors and Probabilistic Weighting">
+  <link rel="stylesheet" href="../project.css">
+  <script src="../citation.js" defer></script>
+  <script src="../presentation.js" defer></script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="frame">
+    <p class="project-name">SKiP</p>
+    <nav aria-label="On this page">
+      <a href="#problem">Problem</a>
+      <a href="#method">Method</a>
+      <a href="#results">Results</a>
+      <a href="#citation">Citation</a>
+    </nav>
+  </div>
+</header>
+<main class="frame" id="main">
+  <header class="intro">
+    <h1>SKiP</h1>
+    <p class="subtitle">Outlier-Robust SVM with K-Nearest Neighbors and Probabilistic Weighting</p>
+    <ul class="authors" aria-label="Authors"><li><a href="https://jeonghoonpark.com/">Jeonghoon Park</a></li><li>Kangjun Lee</li><li>Jaemin Kim</li><li>Doyeol Oh</li></ul>
+    <p class="project-year"><time datetime="2025">2025</time></p>
+    <div class="actions">
+<a class="action primary" href="../../skip.pdf" title="Project PDF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg>PDF</a>
+<a class="action" href="https://github.com/hoonably/SKiP" title="Project source on GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-.95-2.7-.95-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.81.06 1.23.82 1.23.82.71 1.22 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.13 0 0 .67-.21 2.2.82A7.7 7.7 0 0 1 8 3.85c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.13.51.56.82 1.28.82 2.15 0 3.07-1.87 3.74-3.65 3.94.29.25.54.73.54 1.48v2.21c0 .21.14.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>GitHub</a>
+<button class="action slide-toggle" type="button" aria-expanded="false" aria-controls="slides-panel" hidden>
+  Slides
+  <svg class="slide-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+</button>
+    </div>
+  </header>
+  <section class="slides-panel" id="slides-panel" aria-label="Presentation slides" tabindex="0" hidden>
+    <template class="slide-embed">
+      <iframe class="slide-iframe" title="SKiP presentation slides" src="https://docs.google.com/presentation/d/e/2PACX-1vTTAweaj8XmG275-oIuO4Fno3erQY9ZIegVlinZf0eCgxR37tLevs6VhoqppXqMmw/pubembed?start=false&amp;loop=false" allow="fullscreen" allowfullscreen></iframe>
+    </template>
+  </section>
+  <section class="highlight wider-copy" aria-labelledby="highlight-title">
+    <div class="highlight-copy">
+      <h2 id="highlight-title">How much should an outlier affect the margin?</h2>
+      <p class="metric">+11.2 pp</p>
+      <p>On Titanic with 20% label outliers and 20% feature outliers, SKiP reached 66.4% accuracy, tying KNN-SVM. The unweighted baseline reached 55.1%.</p>
+    </div>
+    <figure>
+      <div class="plate"><a href="../../skip.pdf#page=5"><img src="assets/iris-wine-noise.webp" alt="Heatmaps showing accuracy differences between SKiP and unweighted SVM on Iris and Wine under varying label and feature noise." decoding="async" width="1764" height="685"></a></div>
+      <figcaption>Accuracy difference against unweighted SVM across label and feature outlier levels on Iris and Wine.</figcaption>
+    </figure>
+  </section>
+  <div class="article">
+    <section id="problem" aria-labelledby="problem-title">
+      <h2 id="problem-title">Problem</h2>
+      <p>Two points can fall on the wrong side of an SVM’s decision boundary for different reasons. A correctly labeled sample may have unusual features. A typical sample may simply carry the wrong label.</p>
+      <figure class="single-medium">
+        <div class="plate">
+          <a href="../../skip.pdf#page=1"><img src="assets/outlier-types.webp" width="1190" height="536" loading="lazy" decoding="async" alt="Two SVM diagrams showing a feature outlier far from its class on the left and a label outlier near the decision boundary on the right."></a>
+        </div>
+        <figcaption>Figure 1. Feature outliers (left) and label outliers (right) from the SKiP report.</figcaption>
+      </figure>
+      <p>A standard soft-margin SVM charges the same penalty per unit of margin violation for every sample. A single mislabeled point can pull the boundary away from many correctly labeled points. How can we reduce its influence without discarding rare but valid examples?</p>
+    </section>
+    <section id="method" aria-labelledby="method-title">
+      <h2 id="method-title">Method</h2>
+      <h3>Two signals for each training sample</h3>
+      <p>SKiP estimates how well each point fits its assigned class and how often its neighbors agree with that label. We use the average of those scores to weight each margin violation, keeping the usual soft-margin constraints.</p>
+      <p><strong>½ ‖w‖² + C ∑<sub>i</sub> [(p<sub>i</sub> + n<sub>i</sub>) / 2] ξ<sub>i</sub></strong></p>
+      <ul>
+        <li><strong>Class fit (p<sub>i</sub>).</strong> We multiply the class prior by the likelihood of the features under a Gaussian fitted to the assigned class. An unusual feature vector receives less weight from this term.</li>
+        <li><strong>Local agreement (n<sub>i</sub>).</strong> We count the fraction of the K nearest neighbors that share the assigned label. If only one of five agrees, this term is 0.2.</li>
+      </ul>
+      <h3>Why average the two scores?</h3>
+      <p>A small cluster can be far from its class center even when all its neighbors agree. Multiplying the scores would let a near-zero likelihood cancel that local evidence. Averaging preserves half of the neighbor score even in that extreme case. The resulting weight scales the penalty on the point’s slack ξ<sub>i</sub>.</p>
+    </section>
+    <section id="results" aria-labelledby="results-title">
+      <h2 id="results-title">Results</h2>
+      <p>Representative rows from the report. Both noise columns are set to 20% in each row. The CIFAR-10 experiment uses SGD and approximate nearest neighbors.</p>
+      <div class="table-scroll" role="region" aria-label="SKiP accuracy with label and feature noise" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Dataset</th><th scope="col">Unweighted SVM</th><th scope="col">Prob-SVM</th><th scope="col">KNN or ANN</th><th scope="col">SKiP</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Iris</th><td>63.9%</td><td>66.7%</td><td>72.7%</td><td><strong>75.0%</strong></td></tr>
+            <tr><th scope="row">Wine</th><td><strong>74.4%</strong></td><td>72.1%</td><td>72.1%</td><td><strong>74.4%</strong></td></tr>
+            <tr><th scope="row">Titanic</th><td>55.1%</td><td>55.1%</td><td><strong>66.4%</strong></td><td><strong>66.4%</strong></td></tr>
+            <tr><th scope="row">CIFAR-10 (SGD)</th><td>36.5%</td><td>36.8%</td><td>34.8%</td><td><strong>37.7%</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Where did combining the signals help?</h3>
+      <p>On Iris, SKiP gained 11.1 percentage points over the unweighted model and 2.3 over KNN-SVM. On Titanic, neighbor agreement alone matched the combined score. The class model added no visible gain at this noise level.</p>
+      <p>Wine tells a different story. Each signal alone scored 72.1%, while averaging them recovered the baseline of 74.4%. On CIFAR-10 the gain over the baseline was 1.2 points. That experiment also changed the optimizer and neighbor search, so its gain is harder to compare directly with the smaller datasets.</p>
+      <p class="analysis-source"><a href="../../skip_poster.pdf">Project poster (PDF)</a></p>
+    </section>
+<section id="citation" aria-labelledby="citation-title">
+<h2 id="citation-title">Citation</h2>
+<div class="citation-box">
+  <div class="citation-toolbar">
+    <span class="citation-format">BibTeX</span>
+    <button class="citation-copy" type="button" hidden>
+      <svg class="copy-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+      <svg class="copy-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+      <span class="copy-label">Copy</span>
+    </button>
+  </div>
+<pre class="bibtex" tabindex="0" aria-label="BibTeX citation"><code>@techreport{park2025skip,
+  title       = {SKiP: SVM weighted by K-Nearest-Neighbors and class Probability for weakening outliers},
+  author      = {Park, Jeonghoon and Lee, Kangjun and Kim, Jaemin and Oh, Doyeol},
+  institution = {Ulsan National Institute of Science and Technology},
+  year        = {2025},
+  note        = {CSE363 course project},
+  url         = {https://jeonghoonpark.com/skip.pdf}
+}</code></pre>
+  <span class="citation-status" role="status"></span>
+</div>
+</section>
+  </div>
+</main>
+<footer class="frame page-end">
+  <span>SKiP</span>
+  <a href="#top">Back to top ↑</a>
+</footer>
+</body>
+</html>

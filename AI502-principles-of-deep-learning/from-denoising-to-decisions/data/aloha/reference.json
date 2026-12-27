@@ -1,0 +1,2407 @@
+{
+  "0": {
+    "hash": "22de356408f56270e907cda8f99705b9226868d55b33650c787a0a6e51b1cebb",
+    "scores": [
+      0.13034723699092865,
+      0.1307254284620285,
+      0.13076142966747284,
+      0.13005195558071136
+    ],
+    "split": "test",
+    "task": "fold_shirt",
+    "tolerance_mm": 1.315985270490264,
+    "winner": 2
+  },
+  "1": {
+    "hash": "2549a129649754fd2b274d56fdea74a4ad29cb67bba2786996bdf51da75cf484",
+    "scores": [
+      0.23204149305820465,
+      0.23265908658504486,
+      0.2329072207212448,
+      0.2327490597963333
+    ],
+    "split": "test",
+    "task": "fold_shirt",
+    "tolerance_mm": 2.394033442569793,
+    "winner": 2
+  },
+  "10": {
+    "hash": "5e7b7ff88dd6f6dc520306e557439e60a7add724a79abe0a7d60da9bc93c01ed",
+    "scores": [
+      0.23230284452438354,
+      0.23246437311172485,
+      0.23218096792697906,
+      0.2325727939605713
+    ],
+    "split": "test",
+    "task": "fold_shirt",
+    "tolerance_mm": 2.4395493779776576,
+    "winner": 3
+  },
+  "100": {
+    "hash": "479b0e8ae67eb693b5429878f33b793f3e8c15559481c48ea40dca96975a9245",
+    "scores": [
+      0.2621234357357025,
+      0.26258668303489685,
+      0.26261138916015625,
+      0.262638658285141
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "101": {
+    "hash": "003d255b10619f8f9c44d78ef779277ea438f687830af55cc18531fd71a693b6",
+    "scores": [
+      0.41435328125953674,
+      0.4151241183280945,
+      0.41480451822280884,
+      0.41505157947540283
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 2.2384188858839242,
+    "winner": 1
+  },
+  "102": {
+    "hash": "8f6080e3ad2ab46cfcbd01b5931a55b1783f96edd312a1b47cebec9043477e77",
+    "scores": [
+      0.6253025531768799,
+      0.6260263919830322,
+      0.6257684230804443,
+      0.6256820559501648
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 1.0842265341006236,
+    "winner": 1
+  },
+  "103": {
+    "hash": "e3a3e849aa2e02e625050cd817c95e4d5dd891f03c0f0b351c2d0b152718511f",
+    "scores": [
+      0.2604011595249176,
+      0.2601538300514221,
+      0.2605096995830536,
+      0.2604984939098358
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 2.4074819035943946,
+    "winner": 2
+  },
+  "104": {
+    "hash": "58c6353eb6662742429803b38c5ea71fc50435f1d610d746948dce602b4ef5fc",
+    "scores": [
+      0.3741198778152466,
+      0.3742128312587738,
+      0.3744410276412964,
+      0.3752334415912628
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "105": {
+    "hash": "a6748b70003a5da7fb8efae7d1519838d19ac5bc974b16f7a58b02fd60482c24",
+    "scores": [
+      0.6316179037094116,
+      0.6320968866348267,
+      0.6324777007102966,
+      0.6317293643951416
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.47744249609470196,
+    "winner": 2
+  },
+  "106": {
+    "hash": "114cd9d1df0c9864b322b2373930cd6d091ae5aa42097dcbae1533b306408382",
+    "scores": [
+      0.23541638255119324,
+      0.2441195845603943,
+      0.24016308784484863,
+      0.23931659758090973
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.0,
+    "winner": 1
+  },
+  "107": {
+    "hash": "d6deb365a7c3779a094f10acafcf382b7e596957c14b5bbc255bed4e35469ba5",
+    "scores": [
+      0.414903461933136,
+      0.413128525018692,
+      0.4147721529006958,
+      0.41437020897865295
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 1.9570933736092193,
+    "winner": 0
+  },
+  "108": {
+    "hash": "ba94a4858c2fb162087b560103cbc43b3ae93c9eaaa642536818986d666f9635",
+    "scores": [
+      0.5971247553825378,
+      0.598507285118103,
+      0.5978159308433533,
+      0.5976177453994751
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.5836403057378241,
+    "winner": 1
+  },
+  "109": {
+    "hash": "b69a6d4b877ae88796286e9b292da3b723d135c53e506afbd6ed2a6d17a20d67",
+    "scores": [
+      0.22086316347122192,
+      0.2227170467376709,
+      0.22274799644947052,
+      0.22138629853725433
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 1.64194145358983,
+    "winner": 2
+  },
+  "11": {
+    "hash": "8d1c3db66fbb7402fb7f89fb8cc2e15c931c6cb39e57a4cf800a1c8665af0fb8",
+    "scores": [
+      0.5366409420967102,
+      0.5369527339935303,
+      0.5368996858596802,
+      0.5361639857292175
+    ],
+    "split": "test",
+    "task": "fold_shirt",
+    "tolerance_mm": 2.9075089230755977,
+    "winner": 1
+  },
+  "110": {
+    "hash": "89b4dc6f427af7fd6d01121f033c48732f4fa9aad049aa33904b5d236477826e",
+    "scores": [
+      0.37908342480659485,
+      0.3790305554866791,
+      0.37926623225212097,
+      0.37924569845199585
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 2.4401767772571232,
+    "winner": 2
+  },
+  "111": {
+    "hash": "61344187b5a67ad4400f2a834b6bf035566689239576d8168d25b3c13d623086",
+    "scores": [
+      0.6099955439567566,
+      0.6109836101531982,
+      0.6109773516654968,
+      0.6116018891334534
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "112": {
+    "hash": "9a3cb953e2a06a477b1db1019cfa6bf09ad29b29e8f72ddb0d9a3ff12b9fb307",
+    "scores": [
+      0.26833465695381165,
+      0.2687232196331024,
+      0.26975563168525696,
+      0.2688668370246887
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.0,
+    "winner": 2
+  },
+  "113": {
+    "hash": "78795f889a8ca18cc8f102457ebc369a2c2cbea88ef073b0058f8fae4a828e9d",
+    "scores": [
+      0.4215824007987976,
+      0.4218392074108124,
+      0.4210472106933594,
+      0.4206337034702301
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 1.9321677618915971,
+    "winner": 1
+  },
+  "114": {
+    "hash": "e9e5074fdf15bdc0f2441fa77dd19fb6b73abcfc964382903d5875e71e416a10",
+    "scores": [
+      0.6304500699043274,
+      0.6304139494895935,
+      0.6309719085693359,
+      0.6303678750991821
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.8653815909289646,
+    "winner": 2
+  },
+  "115": {
+    "hash": "917c4a5a152ab0cc83052675810cbe70d17adcae056f77f65ca1efc9ac6fb9a0",
+    "scores": [
+      0.2528475522994995,
+      0.2527800500392914,
+      0.25423991680145264,
+      0.25365978479385376
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.5231279275539138,
+    "winner": 2
+  },
+  "116": {
+    "hash": "224bd29d2e613d923ccd804866382825d25f47502ad18029a85fed9b99444fcf",
+    "scores": [
+      0.4251481890678406,
+      0.4251265823841095,
+      0.4247501492500305,
+      0.42580801248550415
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "117": {
+    "hash": "d97bbbfa1beaf721d5f78f034640f20a781ebcd68bc145a1c8c29216f1734a29",
+    "scores": [
+      0.6229063272476196,
+      0.6230071783065796,
+      0.6225888729095459,
+      0.6230648756027222
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 1.1216769838874387,
+    "winner": 3
+  },
+  "118": {
+    "hash": "335684611951afb2aa33860cd0ca85cac2f89e2d0ee98d0aa2a69af55c3f20ce",
+    "scores": [
+      0.24744980037212372,
+      0.2472822517156601,
+      0.24799944460391998,
+      0.2487359642982483
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 1.4205863441406286,
+    "winner": 3
+  },
+  "119": {
+    "hash": "dd2a51847f70e62df44a37a496fe1b7cd802d43c1af3e36b735268a69e5237ab",
+    "scores": [
+      0.4336179196834564,
+      0.4336538314819336,
+      0.4339083135128021,
+      0.43471285700798035
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.588640973223471,
+    "winner": 3
+  },
+  "12": {
+    "hash": "ae5545388d6fdda1df9568b2acd354601064913aa6da98d9d9e61d2df0f7265e",
+    "scores": [
+      0.10470504313707352,
+      0.10530376434326172,
+      0.10481569170951843,
+      0.10510245710611343
+    ],
+    "split": "test",
+    "task": "fold_shirt",
+    "tolerance_mm": 0.0,
+    "winner": 1
+  },
+  "120": {
+    "hash": "be6e8c3dd1feb1104fabaa104ec0b3365d777f0dd10191f991d08575e2519ae8",
+    "scores": [
+      0.637651801109314,
+      0.6379467248916626,
+      0.6385042667388916,
+      0.6375045776367188
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.0,
+    "winner": 2
+  },
+  "121": {
+    "hash": "f209d70422464898409d2a4cd2bdd1dea664822feb08fa6531486b669386b96c",
+    "scores": [
+      0.25452721118927,
+      0.25515395402908325,
+      0.2553325295448303,
+      0.25564733147621155
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 2.6502091767955074,
+    "winner": 3
+  },
+  "122": {
+    "hash": "9cd138d9c5c7c4388213199b3292564f6bb12c125f1317af0b1233bbc80321f4",
+    "scores": [
+      0.4228917360305786,
+      0.4204840064048767,
+      0.4219309091567993,
+      0.4194982647895813
+    ],
+    "split": "cal",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.4677739027197276,
+    "winner": 0
+  },
+  "123": {
+    "hash": "1c9347ecae77a70dc5bedb3fcaa4b6fcadf8fdcc6641e3f2426c529b9ee91e3b",
+    "scores": [
+      0.6300140619277954,
+      0.6303422451019287,
+      0.630638837814331,
+      0.6311036944389343
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "124": {
+    "hash": "5295f0a1c850c4e9f19037162a10775b720dcf60bbc82182064d6ae77435eedc",
+    "scores": [
+      0.1752634346485138,
+      0.17669758200645447,
+      0.17817910015583038,
+      0.17753486335277557
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 2.3089756929135614,
+    "winner": 2
+  },
+  "125": {
+    "hash": "76f7c129668f5adceeed258be6531728896b905d13fffb75499ec1e1d0acc269",
+    "scores": [
+      0.42159223556518555,
+      0.42333489656448364,
+      0.4238848388195038,
+      0.42326241731643677
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 2.038110679169737,
+    "winner": 2
+  },
+  "126": {
+    "hash": "cd1997a488f79631eeb58b7e50cc120acd4f7d72a12b29c7f60f8a8c7fddc186",
+    "scores": [
+      0.6156031489372253,
+      0.6171567440032959,
+      0.6178206205368042,
+      0.618503749370575
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "127": {
+    "hash": "ed6f146c4bec74e0ff5dcd1cbda08c3f17029b1a18917431654ebbd33b89a81d",
+    "scores": [
+      0.26073428988456726,
+      0.2609480321407318,
+      0.26090484857559204,
+      0.26159411668777466
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.6988545275722758,
+    "winner": 3
+  },
+  "128": {
+    "hash": "0899daf782aeebc0446ca8cf2e5c52f89555c8715507c36ab6eead26f0edbd2d",
+    "scores": [
+      0.39683812856674194,
+      0.3981993794441223,
+      0.39872056245803833,
+      0.3971330523490906
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.0,
+    "winner": 2
+  },
+  "129": {
+    "hash": "6993a43441cb90c0057b8eae43c68e697f51bbdf00899cd93c25df0b25cad423",
+    "scores": [
+      0.6316455602645874,
+      0.6322125792503357,
+      0.6318730711936951,
+      0.6312671899795532
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.48130258928602854,
+    "winner": 1
+  },
+  "13": {
+    "hash": "1b6b9e75d88f6717cd694f5192539b54c88c72b502b01a0b53680b5ba0098128",
+    "scores": [
+      0.25519806146621704,
+      0.2556886672973633,
+      0.25612059235572815,
+      0.2553606927394867
+    ],
+    "split": "test",
+    "task": "fold_shirt",
+    "tolerance_mm": 1.4917585114190897,
+    "winner": 2
+  },
+  "130": {
+    "hash": "57dca5416d3be650e790e57fad8ff71449c1aee1887716e6f171e9cc70a49d1a",
+    "scores": [
+      0.2441387176513672,
+      0.24428853392601013,
+      0.24437694251537323,
+      0.24439102411270142
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 2.536731345749421,
+    "winner": 3
+  },
+  "131": {
+    "hash": "041b24ba9cec2048ec378daac80bd0a0d6d1d2002337bb9a9ed19fe659f29248",
+    "scores": [
+      0.3810710608959198,
+      0.3816926181316376,
+      0.38139230012893677,
+      0.3824063539505005
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "132": {
+    "hash": "ca19cd8ea39257e6055c51999b9ddda00d782690ecfdaa422f54b4d83fd9c8e1",
+    "scores": [
+      0.6229028105735779,
+      0.6230624318122864,
+      0.6232526302337646,
+      0.6228429675102234
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 1.0174779897582915,
+    "winner": 2
+  },
+  "133": {
+    "hash": "d9e6214e3e3bc8e5d85b6c83802f5df9f5305a947a5166c61c5ded6aac54e919",
+    "scores": [
+      0.18395785987377167,
+      0.18519169092178345,
+      0.18616123497486115,
+      0.1851348578929901
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 2.496472610874,
+    "winner": 2
+  },
+  "134": {
+    "hash": "a2e835e51471b33005c3eb4c480f3c565b587ab3b45047ea60e5259e524397da",
+    "scores": [
+      0.3734256625175476,
+      0.3759426772594452,
+      0.371894508600235,
+      0.3701370358467102
+    ],
+    "split": "cal",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 1.0815699298720425,
+    "winner": 1
+  },
+  "135": {
+    "hash": "6e5622634fc7af8ba6c264ae6ec1879d71d33a0c5f15c09d87f9e2f5673aac66",
+    "scores": [
+      0.6554540395736694,
+      0.6559826135635376,
+      0.6569591760635376,
+      0.6580488681793213
+    ],
+    "split": "cal",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 2.268415105492373,
+    "winner": 3
+  },
+  "136": {
+    "hash": "001e40a21890f9dbde4cbd2043580ad0b527e0b17f8301906abcfdb1c5794294",
+    "scores": [
+      0.25171658396720886,
+      0.25228187441825867,
+      0.2526020407676697,
+      0.25265786051750183
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 1.3087079610971828,
+    "winner": 3
+  },
+  "137": {
+    "hash": "4659b687647cf308493065808039f2c3ce0a376129e494fc2889f09c4407b516",
+    "scores": [
+      0.4244307279586792,
+      0.42556846141815186,
+      0.4236072301864624,
+      0.4265156090259552
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "138": {
+    "hash": "12f6a0dc78d5be808ec2e472d25db12baed37dd240c3e463bf9a10ad0b2eee00",
+    "scores": [
+      0.6272799372673035,
+      0.6269891262054443,
+      0.6279160976409912,
+      0.6265818476676941
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.0,
+    "winner": 2
+  },
+  "139": {
+    "hash": "8c899f68e8ab3866a55f5c854b88a40e56bbb762394176b4a0d450871518f9bd",
+    "scores": [
+      0.24895325303077698,
+      0.24922628700733185,
+      0.24946771562099457,
+      0.24979957938194275
+    ],
+    "split": "cal",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "14": {
+    "hash": "319237cef94f72bb0220575c4dd1e271672afd4acf9622f0fa3a7e8c39822861",
+    "scores": [
+      0.4434761703014374,
+      0.444526344537735,
+      0.44502732157707214,
+      0.4464373290538788
+    ],
+    "split": "test",
+    "task": "fold_shirt",
+    "tolerance_mm": 0.6102559089907575,
+    "winner": 3
+  },
+  "140": {
+    "hash": "a8ce65c151d906d0ee8cbc3cb2e1806a33d69f97c3003d27bf2f44e81fed1f94",
+    "scores": [
+      0.38262760639190674,
+      0.38246020674705505,
+      0.3828549087047577,
+      0.3833901286125183
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "141": {
+    "hash": "0c4e98500a2b20dd1799ca20482c19ab701ca2cbcc6a99095cfff4711f8c82f1",
+    "scores": [
+      0.6423202753067017,
+      0.6421130299568176,
+      0.6422665119171143,
+      0.6416642665863037
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.0,
+    "winner": 0
+  },
+  "142": {
+    "hash": "f1e78de03332d2214bfd783000f677c47ba563582161528d5e9ccaacee9bf196",
+    "scores": [
+      0.25449272990226746,
+      0.2553424835205078,
+      0.2555716335773468,
+      0.2550908923149109
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.0,
+    "winner": 2
+  },
+  "143": {
+    "hash": "ab1f19ed87b9177d139bef4507d29a267cb81ef4b10a15dba28c66d64cdaef7d",
+    "scores": [
+      0.3754177987575531,
+      0.37596195936203003,
+      0.3756807744503021,
+      0.376164972782135
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 0.626934476907842,
+    "winner": 3
+  },
+  "144": {
+    "hash": "1d9b92dcadd694fa10de3147c5b0d4911c579a86b7112dc0951792c633841f81",
+    "scores": [
+      0.6363402009010315,
+      0.6367419958114624,
+      0.6360086798667908,
+      0.6366013884544373
+    ],
+    "split": "test",
+    "task": "put_candy_in_bag",
+    "tolerance_mm": 2.478687795129345,
+    "winner": 1
+  },
+  "145": {
+    "hash": "ea4930778eb2c7760cec70710bd8fd01c5d6cb1495d8e5cf0ecb44f49f359f60",
+    "scores": [
+      0.7307197451591492,
+      0.7302811741828918,
+      0.7314016819000244,
+      0.7323666214942932
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "146": {
+    "hash": "1d51282380cad9da10b6a4d060e60b5eee294b97a469d369d10dcb870587db97",
+    "scores": [
+      0.832314670085907,
+      0.8326788544654846,
+      0.8330472111701965,
+      0.8322550654411316
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 2
+  },
+  "147": {
+    "hash": "84ab9108c76ace0e814055b14b4028da1e2ec66ffbaec64e71fcd34ccaf960bf",
+    "scores": [
+      0.9147717356681824,
+      0.9151275753974915,
+      0.9153691530227661,
+      0.9156058430671692
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 0.5360414695111912,
+    "winner": 3
+  },
+  "148": {
+    "hash": "85c045b1f6410ccfcdaeaf6e3672bfea25809dd3977e9312cdba53bcfca6882e",
+    "scores": [
+      0.7449668049812317,
+      0.7460814118385315,
+      0.7446739077568054,
+      0.7450720071792603
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 0.44888841447370503,
+    "winner": 1
+  },
+  "149": {
+    "hash": "1007eab4e0909f2704bd61309f5198b301b928f6829eac0770fd211e1bc32f9f",
+    "scores": [
+      0.7860578894615173,
+      0.7864786386489868,
+      0.7861203551292419,
+      0.7897317409515381
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "15": {
+    "hash": "9cb76fa388102f6dba8bb056fdb4a479d14d426d8908362b6982b7c7923928c3",
+    "scores": [
+      0.6992684602737427,
+      0.7009636163711548,
+      0.7013967037200928,
+      0.7012774348258972
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 2.016343282369019,
+    "winner": 2
+  },
+  "150": {
+    "hash": "b3e488980dc6423b2671116a2eb6d78697edd196ca746280f7cb0e8989c7fc55",
+    "scores": [
+      0.9104601740837097,
+      0.9111735224723816,
+      0.9117348790168762,
+      0.9105640649795532
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 1.836206278689735,
+    "winner": 2
+  },
+  "151": {
+    "hash": "5f81830f0dd0e8053ba9ae9cb487063a4c03cfd4f645e4f884acaf3c3e775bbf",
+    "scores": [
+      0.7143468260765076,
+      0.7162941098213196,
+      0.7173572778701782,
+      0.7179256677627563
+    ],
+    "split": "cal",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "152": {
+    "hash": "a793e4edb33c0f09e2fcacb3c05c0247f4506dd62f6672b5af704b4f3e30fdf6",
+    "scores": [
+      0.8439334034919739,
+      0.846835196018219,
+      0.8482220768928528,
+      0.8412798643112183
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 0.537371902793155,
+    "winner": 2
+  },
+  "153": {
+    "hash": "71bb7405e127bb9f7391b1cb6f89b3d6dd26f09b78fcd4cbffe36d8ef5992b5a",
+    "scores": [
+      0.8788524866104126,
+      0.8780505061149597,
+      0.8783359527587891,
+      0.8784227967262268
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 0
+  },
+  "154": {
+    "hash": "145e669d47bea5e7ab9a09ec4e809c493f984fb4b62118b16ac06923c40cf1ec",
+    "scores": [
+      0.686627984046936,
+      0.6867097616195679,
+      0.6903783082962036,
+      0.680905282497406
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 2
+  },
+  "155": {
+    "hash": "8ca7f4d3c53b33cb24ae51106b034252850fd9620559aede0f457aedf88e3888",
+    "scores": [
+      0.8276307582855225,
+      0.8279559016227722,
+      0.8278781771659851,
+      0.828183114528656
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "156": {
+    "hash": "15e5c44173a572d040b4a3794ec001662c1a969d3ee005ade4ee57dab164a314",
+    "scores": [
+      0.8984736204147339,
+      0.8983643651008606,
+      0.8984706997871399,
+      0.8982822895050049
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 2.6906385441805947,
+    "winner": 0
+  },
+  "157": {
+    "hash": "304cf0c7a53d6ec95cf87c724a1f0b3d63a59e8d39935b052151f95996116298",
+    "scores": [
+      0.7309644818305969,
+      0.7314655780792236,
+      0.7312609553337097,
+      0.7313224673271179
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 1.8827393102467627,
+    "winner": 1
+  },
+  "158": {
+    "hash": "d46a9c833a4d1fb8a475607055fbc93351b8860ff6daed3cbdd409bba373be4b",
+    "scores": [
+      0.8130706548690796,
+      0.8135879635810852,
+      0.8139159083366394,
+      0.8136457204818726
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 2.24651199077356,
+    "winner": 2
+  },
+  "159": {
+    "hash": "60a185e583ae58c17e9a894ed2a5a554954e3c594b1e2a49f388332f63c489f8",
+    "scores": [
+      0.9001489281654358,
+      0.9002794623374939,
+      0.9007171392440796,
+      0.899570643901825
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 0.5238821451012258,
+    "winner": 2
+  },
+  "16": {
+    "hash": "0ae7ceb1395f349c82649ae1ff06a7d2c10ac1f63982d41cfbbd468e21389238",
+    "scores": [
+      0.7819424867630005,
+      0.7820698022842407,
+      0.7820256948471069,
+      0.7812414765357971
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 1.9959844963090736,
+    "winner": 1
+  },
+  "160": {
+    "hash": "78627fafeed73c54c3e92dc654cf6d19a4c15458f9b03e916e245356a0ebe2b4",
+    "scores": [
+      0.7249169945716858,
+      0.724071741104126,
+      0.7247170805931091,
+      0.7246599793434143
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 2.128236096895207,
+    "winner": 0
+  },
+  "161": {
+    "hash": "0435c1c162120d6be24ac0651e59f54514c647928a5d11e98157fbb4052c9b93",
+    "scores": [
+      0.8006857633590698,
+      0.799997091293335,
+      0.7997514009475708,
+      0.8013030886650085
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "162": {
+    "hash": "125af932d02cea593ffc2dfec8502367d8640131b021dc7b80e634a69a07d09f",
+    "scores": [
+      0.8881657719612122,
+      0.8897930979728699,
+      0.8881215453147888,
+      0.8887554407119751
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 1.283245180961591,
+    "winner": 1
+  },
+  "163": {
+    "hash": "aa371b3d2ccb3ed407241d72f5cfbba96fdc3a59fccb0211cc77782502939187",
+    "scores": [
+      0.66302490234375,
+      0.6645288467407227,
+      0.6674284338951111,
+      0.6682937145233154
+    ],
+    "split": "cal",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 1.8473443797026636,
+    "winner": 3
+  },
+  "164": {
+    "hash": "1fe831dceb6e3cf92569bebf9454ddd64838b716ec3d3b72216f3f6e23d6aac1",
+    "scores": [
+      0.8534697890281677,
+      0.8527480959892273,
+      0.853235125541687,
+      0.8530217409133911
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 0.5446551639114076,
+    "winner": 0
+  },
+  "165": {
+    "hash": "c83a71afe03b3e3d9fe0013a9e3956e5d45a3da3b22306753a44ade43915a583",
+    "scores": [
+      0.894553542137146,
+      0.8938009738922119,
+      0.8946918249130249,
+      0.8953187465667725
+    ],
+    "split": "cal",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "166": {
+    "hash": "2100afd4acf15a2300e54526e8e09e30f33c3d087f754f7f0d4bcaa0b707a3f3",
+    "scores": [
+      0.7526814341545105,
+      0.7534850835800171,
+      0.7532910704612732,
+      0.7519140243530273
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 1
+  },
+  "167": {
+    "hash": "9eeb514f08ecdaf022b942f4ad01697ebe42aad65cfff10361970585f05d114c",
+    "scores": [
+      0.8108588457107544,
+      0.8113527297973633,
+      0.8113906979560852,
+      0.8118687868118286
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "168": {
+    "hash": "04cbd8855e627123000080475f8c27818294693792c62191ce627ea2421a58fa",
+    "scores": [
+      0.9012874364852905,
+      0.9020195007324219,
+      0.902670681476593,
+      0.9023876190185547
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 1.0854995439182062,
+    "winner": 2
+  },
+  "169": {
+    "hash": "320c82c97a1069c1432f70755260165d21e7436f4ed47e509f665fb3d5c1f322",
+    "scores": [
+      0.7182634472846985,
+      0.716889500617981,
+      0.7176180481910706,
+      0.7186556458473206
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "17": {
+    "hash": "7dcd36b897e32862e33575b7269b6cc059fd66be0974a962f8877958fded9fba",
+    "scores": [
+      0.8734222054481506,
+      0.8735958933830261,
+      0.872837245464325,
+      0.8740171790122986
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.6458967452020927,
+    "winner": 3
+  },
+  "170": {
+    "hash": "35bbb10e1cccbd5131d56b58ea61ac7417b799a6cfb723d03b1d4b57923ffc00",
+    "scores": [
+      0.7960401177406311,
+      0.7961409091949463,
+      0.796398937702179,
+      0.796758234500885
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 1.105293008523502,
+    "winner": 3
+  },
+  "171": {
+    "hash": "8a2e0124ba64d2f04796ef28cefde0db69630244af6c116ad9191219e801a99e",
+    "scores": [
+      0.8937262296676636,
+      0.8937061429023743,
+      0.8945268988609314,
+      0.8931658864021301
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 2
+  },
+  "172": {
+    "hash": "a4fadbb1267a6259dff76e38f2a87dbbe421af3019e9c68106d3276e0044d3dc",
+    "scores": [
+      0.7226611971855164,
+      0.7228316068649292,
+      0.7227259278297424,
+      0.721633791923523
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 2.005552306976155,
+    "winner": 1
+  },
+  "173": {
+    "hash": "f3193c3c6797ee282735fba1dc9305598214f673bbd265923b7c7c9632446c74",
+    "scores": [
+      0.8007866144180298,
+      0.8016522526741028,
+      0.8002007603645325,
+      0.8004804849624634
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 0.5927987971326663,
+    "winner": 1
+  },
+  "174": {
+    "hash": "e965f6a7d1530a774cc9af99d37de8d9899d2969281d5958a285c8716c009840",
+    "scores": [
+      0.8902889490127563,
+      0.8910539150238037,
+      0.8911775946617126,
+      0.8911977410316467
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 1.2582111373944855,
+    "winner": 3
+  },
+  "175": {
+    "hash": "4cf74a5ebe650fe7ff6699238b46e4178dab8bda95f0320348426c81c916e641",
+    "scores": [
+      0.732740581035614,
+      0.733203113079071,
+      0.7332248091697693,
+      0.7332750558853149
+    ],
+    "split": "cal",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 1.585177394795605,
+    "winner": 3
+  },
+  "176": {
+    "hash": "2cc6fe7a72d9329294a2812d85194b3f50dc0bcccf1c4faee5035cd32ae344c5",
+    "scores": [
+      0.83652663230896,
+      0.8358157873153687,
+      0.8353896737098694,
+      0.8367323279380798
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 2.783515859674761,
+    "winner": 3
+  },
+  "177": {
+    "hash": "e10e7b793ec05f710b0acd4f7236e76e8f19342c08b80302f59e769649e59a30",
+    "scores": [
+      0.8688218593597412,
+      0.8689531683921814,
+      0.8694680333137512,
+      0.8694635033607483
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 2.4173832003842515,
+    "winner": 2
+  },
+  "178": {
+    "hash": "40b21fbc3b3c567f93743a9c028c17a4eff440c77476c838fa2fe85cfa57cb4c",
+    "scores": [
+      0.7334397435188293,
+      0.7345072627067566,
+      0.7351210117340088,
+      0.7331418991088867
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 2
+  },
+  "179": {
+    "hash": "b4929815a966a1e0a68c3125e5a265de7da81d4ba4e9502c9dc99cfb860a876b",
+    "scores": [
+      0.8382031321525574,
+      0.8386394381523132,
+      0.838628351688385,
+      0.8378790616989136
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 1.4157959693312776,
+    "winner": 1
+  },
+  "18": {
+    "hash": "45b2af4b3f4fb12f6cc954c281cecc7f7c9336993b1b90445833462f212df93d",
+    "scores": [
+      0.7386290431022644,
+      0.7387955784797668,
+      0.73956298828125,
+      0.7357339262962341
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.8617279896145918,
+    "winner": 2
+  },
+  "180": {
+    "hash": "58252ec3053445f10405c87d63cd47c33fd5a6330c4e53692b9ff2a3a1c52a41",
+    "scores": [
+      0.9083322286605835,
+      0.9090893864631653,
+      0.9097286462783813,
+      0.9096187949180603
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 2.401934745789043,
+    "winner": 2
+  },
+  "181": {
+    "hash": "5a585a8dccab9c8eb4a62345c1ae6541fe2a3f1a8a7f52512714ceaf5c53052c",
+    "scores": [
+      0.7389571666717529,
+      0.7380315065383911,
+      0.739486575126648,
+      0.7390211224555969
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 0.8796695187367258,
+    "winner": 2
+  },
+  "182": {
+    "hash": "ec0cc1ed039fea2eb2fd8698f6e3cbcf82aeda2668ffe7c02e832b901b882968",
+    "scores": [
+      0.8184683322906494,
+      0.8190280795097351,
+      0.8195778727531433,
+      0.8185582756996155
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 1.8603261395777566,
+    "winner": 2
+  },
+  "183": {
+    "hash": "f5ae298a3cca634f0e0aa2fbf8fc7f274ce4bff0622bb051a09116d15f5f76fd",
+    "scores": [
+      0.9078490138053894,
+      0.9081292748451233,
+      0.9085648655891418,
+      0.9081217646598816
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 2.1227872690610354,
+    "winner": 2
+  },
+  "184": {
+    "hash": "000c548b6423881fc5c45910ed2f9bc4946e278869bd399258b8575918220fc1",
+    "scores": [
+      0.7179408669471741,
+      0.7171815037727356,
+      0.718113362789154,
+      0.7193976044654846
+    ],
+    "split": "test",
+    "task": "put_purple_eggplant_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "19": {
+    "hash": "0586b9d9bc5ebb30232145c12244fc0c131e23b54155dde7fe3a6a26ce5ddb53",
+    "scores": [
+      0.7881345748901367,
+      0.7873374223709106,
+      0.7877308130264282,
+      0.7830502986907959
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 2.12854858716537,
+    "winner": 0
+  },
+  "2": {
+    "hash": "fc061d4e3cb66bff60ec1d8f0ea51adfb0fef06c11fb5f5b9a28eee4ee89f4c5",
+    "scores": [
+      0.693084716796875,
+      0.6964487433433533,
+      0.7010026574134827,
+      0.7045962810516357
+    ],
+    "split": "test",
+    "task": "fold_shirt",
+    "tolerance_mm": 0.7100669107892922,
+    "winner": 3
+  },
+  "20": {
+    "hash": "59391cb4234003f3b970150136065a3e728f3b439cf11bd4db6360e893d0fa79",
+    "scores": [
+      0.8800028562545776,
+      0.8796333074569702,
+      0.8803417682647705,
+      0.8801165819168091
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 2.369873603411042,
+    "winner": 2
+  },
+  "21": {
+    "hash": "611e450d07276ef0e18fbce4e4cd4b0d409bcfdf656683417e68a3989caace71",
+    "scores": [
+      0.7253066301345825,
+      0.7244985103607178,
+      0.725223183631897,
+      0.7249412536621094
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 1.7060762110129906,
+    "winner": 0
+  },
+  "22": {
+    "hash": "e4dddc3c78746fe6060e0a98226c876e8ce3d6061b663bfbf6a6a89e2ce2eedd",
+    "scores": [
+      0.817660927772522,
+      0.818488359451294,
+      0.8173006772994995,
+      0.8160625696182251
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.5637073868657996,
+    "winner": 1
+  },
+  "23": {
+    "hash": "32a2220f9213f38139561a24af9594a50b9857008cb21587bb6f3f34c0d7129e",
+    "scores": [
+      0.91768479347229,
+      0.9188660383224487,
+      0.9190694689750671,
+      0.9194498658180237
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "24": {
+    "hash": "3c37e01a2878c9fd8b0f0a86ff680bbcb02afe7451ebd6d80f2829152ab8f310",
+    "scores": [
+      0.7349507808685303,
+      0.7430774569511414,
+      0.7347012758255005,
+      0.7112343907356262
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 1
+  },
+  "25": {
+    "hash": "e2de70710856ac8d6284756863656cd1e3f17213caa3c7e33ed5eb2896c24150",
+    "scores": [
+      0.7976428866386414,
+      0.7969996333122253,
+      0.7967332005500793,
+      0.7986332774162292
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "26": {
+    "hash": "837ac5b1eca914bf61af9bcf4737276477d5f0af1eddc7a42550cf0a286d6fd7",
+    "scores": [
+      0.9302327036857605,
+      0.9338604211807251,
+      0.9339191317558289,
+      0.9278981685638428
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.5188643189427173,
+    "winner": 2
+  },
+  "27": {
+    "hash": "18c6876aa4ef1755b09965c99fa2b7b13eed6e02bd98e3525f054d115236ab6e",
+    "scores": [
+      0.6809607148170471,
+      0.68321692943573,
+      0.6811045408248901,
+      0.6854556798934937
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "28": {
+    "hash": "977ab11c50107b5da2ae53db633d678f243bbde4199373b8616d7fe5f250ac95",
+    "scores": [
+      0.8412237167358398,
+      0.8416160941123962,
+      0.841636598110199,
+      0.8410196900367737
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 1.5443861429126302,
+    "winner": 2
+  },
+  "29": {
+    "hash": "1689d0ce9c43f4024d5d6fd8d289ba0a671ea9ebb9cc0e9ebbe75670cc4b6f08",
+    "scores": [
+      0.8932448625564575,
+      0.895077109336853,
+      0.8948099613189697,
+      0.8966309428215027
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "3": {
+    "hash": "61771de65f26998193838a77c6bb9e123f4d12db804a3b8206505b507be3dfec",
+    "scores": [
+      0.1358608454465866,
+      0.1359691619873047,
+      0.1360899806022644,
+      0.13596226274967194
+    ],
+    "split": "test",
+    "task": "fold_shirt",
+    "tolerance_mm": 1.7808363039812554,
+    "winner": 2
+  },
+  "30": {
+    "hash": "11e03a0d814ec83ab50e4dea0554277fafd640b0d05077bfa2f379c4deeecfc3",
+    "scores": [
+      0.7141314148902893,
+      0.7146230936050415,
+      0.7136536836624146,
+      0.7138141393661499
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.8907879591143325,
+    "winner": 1
+  },
+  "31": {
+    "hash": "88657546c2996b1b329f3d16dd11870e683b03e0a859c1dabe737b580740fc29",
+    "scores": [
+      0.8409096002578735,
+      0.8410741686820984,
+      0.8420135378837585,
+      0.8390980958938599
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 2
+  },
+  "32": {
+    "hash": "0827ceb8b6877e07054f5c7783b6a733a670325af0929ce744d5c04316cdb8c9",
+    "scores": [
+      0.8740720152854919,
+      0.8737389445304871,
+      0.8742825388908386,
+      0.8748520016670227
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.7227463542429251,
+    "winner": 3
+  },
+  "33": {
+    "hash": "d0c8ba2a39aace495586e650d051c6deee046f0bd7dfcde372051c9aa044e15a",
+    "scores": [
+      0.7270427346229553,
+      0.7266282439231873,
+      0.7269443273544312,
+      0.7282664179801941
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "34": {
+    "hash": "dd99d886c50f78a4dd84edcb52495eb8b5bf1019c915a234400394203cb2d224",
+    "scores": [
+      0.7704576849937439,
+      0.7694835066795349,
+      0.7706382870674133,
+      0.7713848352432251
+    ],
+    "split": "cal",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.5329198432385922,
+    "winner": 3
+  },
+  "35": {
+    "hash": "16ad60c5c5b60214f3648687d9a0afd83fbbe7911b55990848b89e857eab4662",
+    "scores": [
+      0.8985128998756409,
+      0.8980327844619751,
+      0.897076427936554,
+      0.8970713019371033
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 0
+  },
+  "36": {
+    "hash": "4d488cad483e122151db3813b1c71a4fbba5ed5f708eacdca80a160d1757bd4b",
+    "scores": [
+      0.7254626154899597,
+      0.7251001000404358,
+      0.7260347008705139,
+      0.726018488407135
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 3.0015306607861647,
+    "winner": 2
+  },
+  "37": {
+    "hash": "6c41cff05d44a920c5a9592e25095ee4fd9c24ff59d52080423ccbab3a5fa780",
+    "scores": [
+      0.8034008145332336,
+      0.8030568957328796,
+      0.8032734394073486,
+      0.8025751709938049
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.9824218861235215,
+    "winner": 0
+  },
+  "38": {
+    "hash": "edb7f4e91ee86a82ebf9baf38518af76b05cc79eba67d3d778a1560c5f3e327a",
+    "scores": [
+      0.8909952640533447,
+      0.8916774392127991,
+      0.8926509618759155,
+      0.8918656706809998
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 2
+  },
+  "39": {
+    "hash": "e584b7e8bb7b55f36a2349af82b8614bf1601e7fb6309ddafb8fb22bd1380b5d",
+    "scores": [
+      0.6923807859420776,
+      0.6923460364341736,
+      0.6901739835739136,
+      0.7083101272583008
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "4": {
+    "hash": "5574ad4947a3f2115b89ad47f1f726af852b850cc28e1c7b988f4d97b680667c",
+    "scores": [
+      0.23923559486865997,
+      0.23959381878376007,
+      0.24029693007469177,
+      0.2398713380098343
+    ],
+    "split": "cal",
+    "task": "fold_shirt",
+    "tolerance_mm": 0.46589560613395986,
+    "winner": 2
+  },
+  "40": {
+    "hash": "313f803c596dc4bc52e925a06816023bb9d82d481ff8fea50f4f3676434d5a3e",
+    "scores": [
+      0.8179682493209839,
+      0.8169591426849365,
+      0.8166000843048096,
+      0.8174372315406799
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.6292168027144399,
+    "winner": 0
+  },
+  "41": {
+    "hash": "376ae5e0eb8892f29d869e70e7c4e9beaca17690d1a2bdc40a4ff4172212a34b",
+    "scores": [
+      0.8982440233230591,
+      0.8985875248908997,
+      0.8988156914710999,
+      0.8978036642074585
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 1.9027553536115256,
+    "winner": 2
+  },
+  "42": {
+    "hash": "211b025b236eda75af88d5e1c1d352f4b6951ba13ddfa06f047b043d183e73a8",
+    "scores": [
+      0.7120934724807739,
+      0.7141085267066956,
+      0.7122296690940857,
+      0.7084047198295593
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 1
+  },
+  "43": {
+    "hash": "c0189655d8a4013e90b973a63baa3f4275b136d26a9fd50d10e956e1897bde2a",
+    "scores": [
+      0.7882739901542664,
+      0.7889510989189148,
+      0.7886266708374023,
+      0.7889180779457092
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.5260259538395319,
+    "winner": 1
+  },
+  "44": {
+    "hash": "2beb6c879a6861de8c61ea018505c38032c1716df29564983410b1b19f219bfc",
+    "scores": [
+      0.8888182044029236,
+      0.8890987038612366,
+      0.8893603086471558,
+      0.88901287317276
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 2.211865573492567,
+    "winner": 2
+  },
+  "45": {
+    "hash": "45e78f5991f41cf9e61a9485f37a1f19292039783f0bb597102e8ea438fec841",
+    "scores": [
+      0.726241409778595,
+      0.7258791327476501,
+      0.7259398102760315,
+      0.7258458733558655
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 1.5945072683877566,
+    "winner": 0
+  },
+  "46": {
+    "hash": "76d473cc7567cd767853159a2458abfda1cd59d4352354d8d704038761e6b72a",
+    "scores": [
+      0.8223628401756287,
+      0.8228471279144287,
+      0.8228943347930908,
+      0.8236151337623596
+    ],
+    "split": "cal",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "47": {
+    "hash": "388b638ecc404f44e55efb1737e9d6a06a6da089d6921a6fe096ba505c361535",
+    "scores": [
+      0.8892906308174133,
+      0.8919079899787903,
+      0.895151674747467,
+      0.8770411014556885
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 2
+  },
+  "48": {
+    "hash": "159ff0b7bb47baaf3ac8e8b17b6e3eba236681e6f264538c49d4047cd76a2e88",
+    "scores": [
+      0.706882119178772,
+      0.7059206366539001,
+      0.706403374671936,
+      0.706558346748352
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 0
+  },
+  "49": {
+    "hash": "6a6fedc643414fe71cd7a77d2cd8c8649a7d98199a9d80288822f7d17d44281e",
+    "scores": [
+      0.8127444982528687,
+      0.8126874566078186,
+      0.8131243586540222,
+      0.8127139806747437
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.577996115110605,
+    "winner": 2
+  },
+  "5": {
+    "hash": "4ef053a34fd5f7e385e90682e2163a3259cd4e2d50b8c46e25f91aeea7629a5e",
+    "scores": [
+      0.46748945116996765,
+      0.4670513868331909,
+      0.46779605746269226,
+      0.4687349200248718
+    ],
+    "split": "test",
+    "task": "fold_shirt",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "50": {
+    "hash": "c37573b79a01febca2f2c41625c5bdee74e96e3d0b8ab7ab51bfb1bfa189ce77",
+    "scores": [
+      0.8978193998336792,
+      0.898196280002594,
+      0.8983341455459595,
+      0.8982421159744263
+    ],
+    "split": "cal",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 2.430160482417136,
+    "winner": 2
+  },
+  "51": {
+    "hash": "857e95a3736b38b32125518ea314e22df19a62e94c55f385fec730ebd736fba2",
+    "scores": [
+      0.7145801186561584,
+      0.7152462601661682,
+      0.7161948084831238,
+      0.7163375616073608
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "52": {
+    "hash": "5ffe639840dce9308b4b02adcde2dcbc4b51f7b1b56383d1010a4e555ab86c0f",
+    "scores": [
+      0.7615811228752136,
+      0.7623266577720642,
+      0.7613052725791931,
+      0.7610860466957092
+    ],
+    "split": "cal",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 1
+  },
+  "53": {
+    "hash": "f8a20367ca9271c060eaccbe959052801bb21e752af97934ab75720148523a45",
+    "scores": [
+      0.9028136134147644,
+      0.9035559296607971,
+      0.9033979773521423,
+      0.903314471244812
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 2.4247936408928905,
+    "winner": 1
+  },
+  "54": {
+    "hash": "fd3106940d45a13bb82163c246316048cb31c2ac965422a48788b5e6a2326766",
+    "scores": [
+      0.7165094017982483,
+      0.717446506023407,
+      0.7170454263687134,
+      0.7166280150413513
+    ],
+    "split": "test",
+    "task": "put_brown_chicken_wing_on_plate",
+    "tolerance_mm": 0.0,
+    "winner": 1
+  },
+  "55": {
+    "hash": "d9faec399ff20d3357b21e85be5d5affb2f336cc36e0dbbbdd8039a23ba3af4a",
+    "scores": [
+      0.20659977197647095,
+      0.20646566152572632,
+      0.20789864659309387,
+      0.2070821076631546
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 1.8422675997460924,
+    "winner": 2
+  },
+  "56": {
+    "hash": "0a6993da284630d26bf9c4c2f96447bfebbd9a03999e312497a3a072f6779a0e",
+    "scores": [
+      0.37562185525894165,
+      0.37551847100257874,
+      0.3756146728992462,
+      0.3754819929599762
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 0.7660677341262537,
+    "winner": 0
+  },
+  "57": {
+    "hash": "00f88155f639b3d2ff0d4db0e1960d67cb1ce8c71317a6bff38b2882a1dd9a97",
+    "scores": [
+      0.6185335516929626,
+      0.6190272569656372,
+      0.6195400953292847,
+      0.6190101504325867
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 0.4775503025522068,
+    "winner": 2
+  },
+  "58": {
+    "hash": "16a0409cb0a6545747d1e18412db19c7652d7e195f36088166444ffc01ff7c84",
+    "scores": [
+      0.21090568602085114,
+      0.21236439049243927,
+      0.21227644383907318,
+      0.2112170159816742
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 1.8782022886512026,
+    "winner": 1
+  },
+  "59": {
+    "hash": "ee20bc5a12efc3d350ae4d6b3e3d885255828ac644d98e8b21b8234270fc916f",
+    "scores": [
+      0.3588115870952606,
+      0.3594432473182678,
+      0.359148234128952,
+      0.35991179943084717
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 0.6196294563528169,
+    "winner": 3
+  },
+  "6": {
+    "hash": "ee52c753491821a78ee6510a9bfa31d811d08012a3c9099be294b2916ac130fe",
+    "scores": [
+      0.1333910971879959,
+      0.1337137520313263,
+      0.13380177319049835,
+      0.1333470344543457
+    ],
+    "split": "cal",
+    "task": "fold_shirt",
+    "tolerance_mm": 1.9223070968648286,
+    "winner": 2
+  },
+  "60": {
+    "hash": "fd99670f7288408a11804fc1e92ba6de21a389bac62a6867754bdf0f27da1082",
+    "scores": [
+      0.6106113195419312,
+      0.6105722784996033,
+      0.6102518439292908,
+      0.609771728515625
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 0.5204469035458634,
+    "winner": 0
+  },
+  "61": {
+    "hash": "2fc101557b72911f270ef224cec86f31b0bbf8c0a4c3d198fd069f97df4ed2c5",
+    "scores": [
+      0.24275758862495422,
+      0.24288181960582733,
+      0.24312935769557953,
+      0.24290043115615845
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 0.46166002461041505,
+    "winner": 2
+  },
+  "62": {
+    "hash": "04a72458f9ac7c84047af0a1709213ac5c32d6a933f60ab6f04e1fb2feaaa834",
+    "scores": [
+      0.3782757520675659,
+      0.37838414311408997,
+      0.37935924530029297,
+      0.37919557094573975
+    ],
+    "split": "cal",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 0.633999126037597,
+    "winner": 2
+  },
+  "63": {
+    "hash": "bd269340612af6fe503bc414e6b03a70d56dfed0c072b741fe8e8c3985bc4022",
+    "scores": [
+      0.6181045770645142,
+      0.6215769648551941,
+      0.6191566586494446,
+      0.6194695830345154
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 0.0,
+    "winner": 1
+  },
+  "64": {
+    "hash": "f33b45e6087bc29a55755ac2b97fd0917e9fd1602d3a07da71a79c154200c429",
+    "scores": [
+      0.22919443249702454,
+      0.22945894300937653,
+      0.2296537458896637,
+      0.22931648790836334
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 1.8448204414344689,
+    "winner": 2
+  },
+  "65": {
+    "hash": "8d8307ec4ded097f84a6009f2c20ec9afb69df1507b28046ed07d4eb7174f9c2",
+    "scores": [
+      0.37582844495773315,
+      0.3758793771266937,
+      0.375710666179657,
+      0.3766945004463196
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "66": {
+    "hash": "9470d7f385d63ea55d84e8084fc88743e20bc9830c667282ea5a9e27f62a2b61",
+    "scores": [
+      0.5867523550987244,
+      0.5871853232383728,
+      0.5873705744743347,
+      0.5868475437164307
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 1.4284614151083943,
+    "winner": 2
+  },
+  "67": {
+    "hash": "42df795aad707b4cdeafa9c1f9a82b1c3968ebd1adb7961710c3202b69a94ada",
+    "scores": [
+      0.2068033516407013,
+      0.20710058510303497,
+      0.20734363794326782,
+      0.20723849534988403
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 2.409659570229995,
+    "winner": 2
+  },
+  "68": {
+    "hash": "644ad37afaa50e4ce8c754254b0a8885d9295f70cc537ac9d91c8662fa8415af",
+    "scores": [
+      0.347947895526886,
+      0.3479941785335541,
+      0.34721413254737854,
+      0.34891146421432495
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 0.5456072514635099,
+    "winner": 3
+  },
+  "69": {
+    "hash": "57aa863a26cfa381135e9e8f8ce9cd4c784020622a2873235b13d841d0a9811f",
+    "scores": [
+      0.6136042475700378,
+      0.6135273575782776,
+      0.613929808139801,
+      0.614048957824707
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 2.725004535880631,
+    "winner": 3
+  },
+  "7": {
+    "hash": "0f19d37da68c3f2c1388fd748c6bf6eb6d4b2508c01a393868539fa9b9b13572",
+    "scores": [
+      0.2326507717370987,
+      0.23268257081508636,
+      0.2331974059343338,
+      0.23255141079425812
+    ],
+    "split": "test",
+    "task": "fold_shirt",
+    "tolerance_mm": 0.5259676676977778,
+    "winner": 2
+  },
+  "70": {
+    "hash": "4c8e031de5256e8cfd900c71bb787117d419ea4f7a5b99768d08ede8dfe2784b",
+    "scores": [
+      0.2193082869052887,
+      0.2197568416595459,
+      0.219991996884346,
+      0.21946993470191956
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 1.5405143800027274,
+    "winner": 2
+  },
+  "71": {
+    "hash": "4d9f9cca6948c9bb67aca56e70de1eb82db1317e8d12d90a3bbfa1a593e833bd",
+    "scores": [
+      0.3686906695365906,
+      0.36821410059928894,
+      0.3687940537929535,
+      0.3686891794204712
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 2.5363497042025047,
+    "winner": 2
+  },
+  "72": {
+    "hash": "a2b6da4dfc71ab3103f76b9f8416dab672c82cce45edd2892e2bc69c2c1eddcd",
+    "scores": [
+      0.5867450833320618,
+      0.5871644616127014,
+      0.5866566896438599,
+      0.5871502161026001
+    ],
+    "split": "cal",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 2.3994827579484186,
+    "winner": 1
+  },
+  "73": {
+    "hash": "3d0120411c9e4d323770debc24c8b22e0b3715bed0805848002d5ad8f6a9ef8b",
+    "scores": [
+      0.2210090160369873,
+      0.22141075134277344,
+      0.22152823209762573,
+      0.22167867422103882
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 2.2146148108434263,
+    "winner": 3
+  },
+  "74": {
+    "hash": "8dbc6b17858edd5f47d59895ade64d1c4b37c2cfe5f54ad9de570d613d01cb2b",
+    "scores": [
+      0.3666306734085083,
+      0.36677971482276917,
+      0.36685600876808167,
+      0.3667198717594147
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 2.3300703076201774,
+    "winner": 2
+  },
+  "75": {
+    "hash": "b9f8bb7cf94a01ba2da00100d55fee56637d665d12d293652fd9006034b8483c",
+    "scores": [
+      0.6215012073516846,
+      0.6209960579872131,
+      0.6212445497512817,
+      0.6206080317497253
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 0.0,
+    "winner": 0
+  },
+  "76": {
+    "hash": "793893f1578d710f4fb5890af228d5725df354d083b3e6d2cf824cc616854751",
+    "scores": [
+      0.23441241681575775,
+      0.234605073928833,
+      0.23460783064365387,
+      0.23441536724567413
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 1.8630198392836657,
+    "winner": 2
+  },
+  "77": {
+    "hash": "5fa026c07044a67726587048a35f0f1e2a4b8a2f2adcf9e830efe19160e13220",
+    "scores": [
+      0.3707405626773834,
+      0.37140628695487976,
+      0.3701671063899994,
+      0.37065163254737854
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 0.6146127691626243,
+    "winner": 1
+  },
+  "78": {
+    "hash": "f4603deacfdb340ef8ca91848e450cf46f894649631f0bff74a2f83455c1cf25",
+    "scores": [
+      0.5964510440826416,
+      0.5964899659156799,
+      0.5973780155181885,
+      0.5976988673210144
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "79": {
+    "hash": "c512bec8913219e86dbac39a87537bed9d1e54f9a84e1ef4eaaf66cfeece5a72",
+    "scores": [
+      0.21126051247119904,
+      0.2127242386341095,
+      0.21365445852279663,
+      0.21269464492797852
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 1.583270161874379,
+    "winner": 2
+  },
+  "8": {
+    "hash": "0afa66237629338fa0566de8d3f15cd4b6f9b8dd2f6f38e3f395042717e193d3",
+    "scores": [
+      0.47668856382369995,
+      0.47838935256004333,
+      0.4775553345680237,
+      0.4780353605747223
+    ],
+    "split": "cal",
+    "task": "fold_shirt",
+    "tolerance_mm": 0.5706789049360683,
+    "winner": 1
+  },
+  "80": {
+    "hash": "fa30973f7b0e2c8a865d8d58bc6e7c3d6cb284dbac8fbd3217ea304e0be18158",
+    "scores": [
+      0.36080873012542725,
+      0.36037343740463257,
+      0.3616512417793274,
+      0.36048170924186707
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 0.0,
+    "winner": 2
+  },
+  "81": {
+    "hash": "2b9363e41b92dfdcb955df1eb769cc7f9eacb64a2bd4ca40cd2aee25424f6f96",
+    "scores": [
+      0.5350695848464966,
+      0.5353231430053711,
+      0.5360130667686462,
+      0.535168468952179
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 1.5589140672005608,
+    "winner": 2
+  },
+  "82": {
+    "hash": "2ac4be729ca2fd49dafebe14323fd13b0c00bcde8e16a1fcee0866048427cc00",
+    "scores": [
+      0.19308938086032867,
+      0.19366022944450378,
+      0.1941877007484436,
+      0.19415266811847687
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 1.919996504558646,
+    "winner": 2
+  },
+  "83": {
+    "hash": "f10738841416ce423c915a69a0a948548092e0425aaa371e2ee4f77b0931276e",
+    "scores": [
+      0.3761213421821594,
+      0.37698158621788025,
+      0.37678712606430054,
+      0.3777349591255188
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "84": {
+    "hash": "99a9d4577c5268cd973f61c62854b2f9c97f767fcd0fc369cc2223030bc1580a",
+    "scores": [
+      0.5901820659637451,
+      0.5900018215179443,
+      0.5903915166854858,
+      0.5903980135917664
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 2.356462588567688,
+    "winner": 3
+  },
+  "85": {
+    "hash": "64e535db0fce97794fc8ad000e537137b897d0aa2fc5a6b039bfdcc0a6799b05",
+    "scores": [
+      0.18337219953536987,
+      0.1847628951072693,
+      0.1847309023141861,
+      0.18501727283000946
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 2.0479126082732155,
+    "winner": 3
+  },
+  "86": {
+    "hash": "49b3bdd435342c208d2b8d6cb3ffd777d22c569e4fa02fa1a44ba3485df6e01f",
+    "scores": [
+      0.3726714253425598,
+      0.3729935884475708,
+      0.37310999631881714,
+      0.3733840882778168
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 1.9195561471617406,
+    "winner": 3
+  },
+  "87": {
+    "hash": "826cb9c0024c3e46dfea979bb1720cfb596285c5edc8f662d017ee39dfd353d6",
+    "scores": [
+      0.5971809029579163,
+      0.5980239510536194,
+      0.5978170037269592,
+      0.5971639752388
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 2.3340662667304355,
+    "winner": 1
+  },
+  "88": {
+    "hash": "84dc4ed5ac35a0b156cd63ef96c75b3be5aa133a8b129871da2880599c34e379",
+    "scores": [
+      0.22564680874347687,
+      0.22571121156215668,
+      0.22659379243850708,
+      0.2258973866701126
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 0.45288544601968406,
+    "winner": 2
+  },
+  "89": {
+    "hash": "38c65cb577bc991f6eb6f3d265b0b1719750994fd214dc3506491c3a592e989b",
+    "scores": [
+      0.37018856406211853,
+      0.3705345690250397,
+      0.37018319964408875,
+      0.36955177783966064
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 1.6982603132742682,
+    "winner": 1
+  },
+  "9": {
+    "hash": "87b812f142f7b15dad5db01bd07f329d515b4fbe2a095ff838ebf2213189c047",
+    "scores": [
+      0.12117454409599304,
+      0.12097585201263428,
+      0.12154758721590042,
+      0.12078669667243958
+    ],
+    "split": "cal",
+    "task": "fold_shirt",
+    "tolerance_mm": 0.37174019198564456,
+    "winner": 2
+  },
+  "90": {
+    "hash": "aca2047a9eeac7ceea8d34cdfea1f0bbf71e05875a810b54f28f9689d545453f",
+    "scores": [
+      0.6086966395378113,
+      0.6085774302482605,
+      0.6086061000823975,
+      0.6079481244087219
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 1.975629952306956,
+    "winner": 0
+  },
+  "91": {
+    "hash": "616733974002fb2830f0c6895d9ee280c91c049e1745224094811e88171332f4",
+    "scores": [
+      0.18938636779785156,
+      0.1897173523902893,
+      0.18897870182991028,
+      0.18939732015132904
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 1.0864422181582998,
+    "winner": 1
+  },
+  "92": {
+    "hash": "bf2a997853ae5a0f51412dea675591e8a8b84a0b1a4910c14c895a5dd221dab9",
+    "scores": [
+      0.3674050569534302,
+      0.3673386871814728,
+      0.3676503598690033,
+      0.36798498034477234
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 2.9307049910470733,
+    "winner": 3
+  },
+  "93": {
+    "hash": "38d94bb2e12ad09ce0ea17c2889aa48624694642daa078a6a8e23861212e7b24",
+    "scores": [
+      0.5768651366233826,
+      0.5763689279556274,
+      0.5771440267562866,
+      0.5759373903274536
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 2.1820186446183283,
+    "winner": 2
+  },
+  "94": {
+    "hash": "59c97c2965cbdae981913664f36922793daaf0dcf9e2bc64f5d26188e91ee258",
+    "scores": [
+      0.2162378877401352,
+      0.21731922030448914,
+      0.21774062514305115,
+      0.21705050766468048
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 1.3225192026662713,
+    "winner": 2
+  },
+  "95": {
+    "hash": "364d9a7fa2d998f9d4b088e3943ca25c0454308074d90ff01cd005fe8586d6cd",
+    "scores": [
+      0.3711076080799103,
+      0.3715718686580658,
+      0.3713620901107788,
+      0.371073454618454
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 2.021006764512201,
+    "winner": 1
+  },
+  "96": {
+    "hash": "ab8dfb58c1b46cc466e000df7b0a5c7f8766bc22f3952d38d8b05b120a19fc2a",
+    "scores": [
+      0.5742877125740051,
+      0.5750100016593933,
+      0.5751577019691467,
+      0.575605034828186
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 0.0,
+    "winner": 3
+  },
+  "97": {
+    "hash": "94f9955c73335b581b8a724be2d822daf19e78181cf33a0c3c598bfcd0e85334",
+    "scores": [
+      0.23128604888916016,
+      0.23131240904331207,
+      0.23135000467300415,
+      0.23180226981639862
+    ],
+    "split": "test",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 2.173350964624259,
+    "winner": 3
+  },
+  "98": {
+    "hash": "0e8e9c96ac93c6131e4470e3b21401573c0d2fe38ce68c2c0321b530cb5d4a41",
+    "scores": [
+      0.36698296666145325,
+      0.36683857440948486,
+      0.3668343126773834,
+      0.3670068681240082
+    ],
+    "split": "cal",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 2.1926049264565823,
+    "winner": 3
+  },
+  "99": {
+    "hash": "95e4b43fa930644074e691bd249f2a4a30c580e5453949585c9ba8a633846148",
+    "scores": [
+      0.5914552807807922,
+      0.5911885499954224,
+      0.5913887619972229,
+      0.5910297632217407
+    ],
+    "split": "cal",
+    "task": "put_candies_in_bowl",
+    "tolerance_mm": 0.9913286527489685,
+    "winner": 0
+  }
+}

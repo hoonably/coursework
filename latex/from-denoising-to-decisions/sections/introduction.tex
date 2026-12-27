@@ -1,0 +1,53 @@
+\section{Introduction}
+A robot can spend longer choosing a motion than executing it. A planner that predicts several futures for each candidate action pays for those predictions, and for scoring them, at every decision.
+
+Vision-language-action models (VLAs) such as OpenVLA and $\pi_0$ map observations and language instructions to robot actions \citep{kim2025openvla,black2025pi}. Recent world-action models (WAMs) also learn to predict how the scene will change as the robot acts. GR00T~2, for example, jointly predicts robot actions and future video \citep{nvidia2026gr00t2}.
+
+Cosmos Policy uses predicted futures to rank candidate action sequences, or chunks \citep{kim2026cosmos}. On two challenging ALOHA tasks, \citet{kim2026cosmos} report a mean score of 59.5 for direct execution and 72.0 for planning with a world model and value function refined on rollout data. Generating two seconds of actions directly takes 0.95\,s on one H100. Choosing among eight proposals takes 4.90\,s with one H100 per proposal (Figure~\ref{fig:motivation}a).
+
+\begin{figure}[t]
+\centering
+\begin{subfigure}[t]{.435\linewidth}
+\centering
+\includegraphics[width=\linewidth]{intro-aloha-tradeoff}
+\caption{ALOHA, published}\label{fig:motivation-tradeoff}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{.555\linewidth}
+\centering
+\includegraphics[width=\linewidth]{intro-planner-time}
+\caption{Our four-proposal planner}\label{fig:motivation-stages}
+\end{subfigure}
+\caption{Planning takes longer than the motion it selects. (a) Scores and latency from \citet[Fig.~7 and Appendix~A.4.2]{kim2026cosmos}. (b) Median stage times and total latency on four H200s. Dashed lines mark the duration of one action chunk.}
+\label{fig:motivation}
+\end{figure}
+
+The same timing constraint arises with fewer proposals. Our four-proposal planner takes 2.96\,s to select 2\,s of motion on ALOHA and 2.80\,s to select 0.8\,s of motion in RoboCasa (Figure~\ref{fig:motivation}b). With synchronous execution, the robot waits for each new decision before moving again. Reducing planning latency therefore shortens every control cycle.
+
+Where does the planner spend this time? Four proposals give rise to twelve predicted futures and sixty value estimates. In RoboCasa, value scoring alone accounts for 168 of 224 denoiser calls and takes 1.68\,s, more than twice the duration of the selected motion. Each stage offers a different opportunity to save computation. Shortening action generation changes the motions available to the planner. Shortening prediction or scoring can leave every candidate intact yet change which one the robot executes.
+
+\paragraph{Goal and hypotheses.}
+We investigate how much denoising computation can be removed from 
+Cosmos Policy while preserving task performance. In the full planner, 
+value scoring accounts for 168 of 224 denoiser evaluations 
+(Figure~\ref{fig:rc-schedules}a), suggesting the largest opportunity 
+for acceleration. We also hypothesize that shortening value scoring 
+affects action selection less than shortening future prediction, 
+since each value estimate contributes only one of fifteen scores 
+per action, whereas each predicted future conditions five value 
+estimates.
+
+\revised{
+Shortening an earlier stage can change the inputs
+to subsequent stages.
+Moreover, reductions that individually preserve
+the selected motion need not satisfy the same
+motion criterion when combined.
+}
+Building on CliffStop, we jointly select the number and placement 
+of denoising calls using motion deviation as a common criterion, 
+while keeping model parameters and sample counts fixed. 
+We investigate when small prediction changes alter action selection 
+and task outcomes, aiming to identify which computations are 
+most important for planning and to inform future adaptive 
+computation strategies.
+

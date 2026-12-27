@@ -1,0 +1,9 @@
+{
+  "stop": true,
+  "selected": "grid_09",
+  "reason": "paper_rule",
+  "selected_budget": 2,
+  "selected_exceed": 0,
+  "lookahead_budget": 3,
+  "lookahead_exceed": 0
+}

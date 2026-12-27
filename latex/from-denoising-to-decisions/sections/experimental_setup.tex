@@ -1,0 +1,14 @@
+\section{Experimental Setup}
+\paragraph{RoboCasa.}
+We run ALOHA-style sequential planning on the released RoboCasa checkpoint \citep{kim2026cosmos}. We use four proposals and the same three futures and five values per future as the eight-proposal study of \citet{park2026aopsi}. Our reference is this four-proposal planner with all calls enabled. We compare it with seven schedules (Table~\ref{tab:robot}).
+
+We use RoboCasa with robosuite 1.5.1 and MuJoCo 3.2.6 \citep{nasiriany2024robocasa,zhu2025robosuite,todorov2012mujoco}. We calibrate on four decisions from each of five tasks. We evaluate the frozen schedules on ten held-out tasks with 50 starts each across five kitchen layouts. The tasks cover object transfer, mug placement and serving, opening a drawer, closing double doors, and operating kitchen appliances and a faucet. We match initial simulator states and random seeds across schedules. After executing up to 16 commands at 20\,Hz, the planner receives a new observation. Each rollout ends at success or the task horizon.
+
+\paragraph{Two levels of evaluation.}
+At the common initial observation, we compare winning indices and the gripper paths over 16 commands. We then let each planner act in closed loop and compare task success on paired starts. We resample starts within each task to compute paired 95\% bootstrap intervals \citep{efron1979bootstrap}.
+
+\paragraph{ALOHA.}
+We calibrate on 20 recorded scenes and evaluate single-stage reductions on 165 other demonstrations from the same five instructions \citep{zhao2023aloha,nvidia2026alohadata}. ALOHA uses a ten-call action grid and a separate planning checkpoint that masks observation and action slots during value prediction. We reconstruct both wrist paths from 50 commands at 25\,Hz using forward kinematics \citep{zakka2022menagerie}.
+
+\paragraph{Latency.}
+We measure wall time from query dispatch to receipt of all four scored proposals, one per H200. We report the ratio of full to shortened median decision times (Appendix~\ref{app:latency}).

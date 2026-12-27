@@ -1,0 +1,399 @@
+\section{Results and Analysis}
+
+\subsection{What changes when we reduce computation?}
+\label{sec:efficiency}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{fig03-robocasa-legend}\par
+\begin{subfigure}[t]{.49\linewidth}
+\centering
+\includegraphics[width=\linewidth]{fig03a-robocasa-allocation}
+\caption{Calls by stage}
+\label{fig:rc-allocation}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{.49\linewidth}
+\centering
+\includegraphics[width=\linewidth]{fig03b-robocasa-success}
+\caption{Speed and success}
+\label{fig:rc-speedup}
+\end{subfigure}
+\caption{RoboCasa schedules. Bars split calls into Action,
+Future, and Value. The dashed line marks the full planner's
+success rate. The nested markers at right show F+V and
+A+F+V.}
+\label{fig:rc-schedules}
+\end{figure}
+
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.56\linewidth]{robocasa-edm-legend}\par
+\begin{subfigure}[t]{.24\linewidth}
+\centering
+\includegraphics[width=\linewidth]{robocasa-edm-direction}
+\caption{Velocity direction}
+\label{fig:edm-direction}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{.24\linewidth}
+\centering
+\includegraphics[width=\linewidth]{robocasa-edm-magnitude}
+\caption{Velocity magnitude}
+\label{fig:edm-magnitude}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{.24\linewidth}
+\centering
+\includegraphics[width=\linewidth]{robocasa-edm-variation}
+\caption{Local variation}
+\label{fig:edm-variation}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{.24\linewidth}
+\centering
+\includegraphics[width=\linewidth]{robocasa-edm-error}
+\caption{Latent error}
+\label{fig:edm-error}
+\end{subfigure}
+\caption{RoboCasa denoising dynamics.
+Curves show medians and interquartile ranges over
+50 held-out observations per stage.
+Vertical lines mark the planner's noise floor
+($\sigma=4$).
+Panel (d) uses the native noise range and a
+50-call reference.}
+\label{fig:edm-dynamics}
+\end{figure*}
+
+
+\paragraph{(1) Substantial computation can be removed.}
+Figure~\ref{fig:rc-schedules}a shows that value scoring
+accounts for 168 of the full planner's 224 denoiser
+evaluations, making it the primary computational
+bottleneck. Value-only removes 100 of these calls
+without reducing the number of value estimates,
+yielding the largest single-stage speedup
+($1.53\times$).
+
+Combining reductions across stages further decreases
+the call count from 224 to 96 and median planning
+latency from 2.80 to 1.55\,s ($1.81\times$).
+Both 96-call schedules succeed on 304 of 500 starts,
+compared with 306 for the full planner
+(Figure~\ref{fig:rc-schedules}b).
+For the three-stage schedule, the paired success
+difference is $-0.4$ percentage points
+(95\% interval $[-2.8,2.0]$).
+This suggests substantial computational redundancy
+without establishing equivalent task performance.
+
+\paragraph{(2) Equal budgets do not imply equal behavior.}
+The two 96-call schedules allocate computation
+differently: the three-stage schedule transfers
+eight action calls to future prediction and value
+scoring. Despite identical aggregate success rates,
+each solves 17 starts that the other misses.
+
+Call placement also matters. Only one of 72
+placements at the three-stage budget satisfies
+the calibration limit, while even spacing produces
+four exceedances rather than the allowed two.
+Furthermore, independently selected reductions
+violate the calibration limit in three of four
+multi-stage configurations, whereas joint search
+satisfies it in all four
+(Table~\ref{tab:offline-selection}).
+Thus, the number of calls alone is insufficient
+to characterize the behavior of a reduced planner.
+
+\paragraph{(3) Initial motion agreement does not
+guarantee similar task outcomes.}
+Value-only and Future-only both produce a mean
+initial path gap of 0.19\,mm, with a paired
+difference of $-0.003$\,mm
+(95\% interval $[-0.055,0.049]$).
+This provides little support for our hypothesis
+that reducing value scoring better preserves motion.
+
+Nevertheless, Future-only succeeds on 306 starts
+and Value-only on 299. Moreover, on 29 of the 34
+starts where the two 96-call schedules differ
+in success, both initial paths remain within
+1\,mm of the reference on average.
+
+
+We next examine why
+individual predictions tolerate fewer evaluations,
+how upstream predictions affect subsequent stages,
+and when changes in action selection affect task success.
+
+
+% ==================================================
+% Numerical redundancy
+% ==================================================
+
+\begin{figure*}[t]
+\centering
+\begin{subfigure}[t]{.43\textwidth}
+\centering
+\includegraphics[width=\linewidth]{conditioning-gain}
+\caption{Directional gain at $\sigma=80$}
+\end{subfigure}\hspace{.025\textwidth}%
+\begin{subfigure}[t]{.43\textwidth}
+\centering
+\includegraphics[width=\linewidth]{conditioning-noise}
+\caption{Sensitivity to conditioning}
+\end{subfigure}
+\caption{\revised{Median RMS gains across 50 held-out observations.
+(a) Diagonal entries perturb the noisy latent and off-diagonal entries perturb upstream inputs.
+N/A denotes unmeasured directions.
+(b) Bands show interquartile ranges across observations.}}
+\label{fig:cross-stage}
+\end{figure*}
+
+\subsection{\revised{Numerical redundancy and conditioning sensitivity}}
+\label{sec:numerical}
+
+Finding (1) suggests that many denoiser evaluations
+may provide redundant information. To investigate
+this possibility, we examine how much the predicted
+clean latent changes during an individual
+denoising process.
+
+\paragraph{Limited variation during denoising.}
+On 50 held-out observations, we trace one draw
+per stage with fixed conditioning and initial noise.
+We measure the sigma-space velocity
+\begin{equation}
+ v=\frac{x_\sigma-D}{\sigma},
+ \qquad D=\hat{x}_0.
+\end{equation}
+
+Figures~\ref{fig:edm-dynamics}a--b show that the
+velocity retains nearly the same direction and
+magnitude within the deployed noise range.
+At the last sampled level, median cosine
+similarities exceed 0.9999 and median norm ratios
+lie within 0.001 of one in all three stages.
+Figure~\ref{fig:edm-dynamics}c further characterizes
+local velocity variation across noise levels.
+
+Why is this relevant to computation reduction?
+Along a continuous trajectory with fixed
+conditioning, $dx_\sigma/d\sigma=v$ implies
+\begin{equation}
+ \frac{dD}{d\sigma}
+ =-\sigma\frac{dv}{d\sigma}.
+\end{equation}
+An exactly constant velocity therefore corresponds
+to an unchanged clean prediction. Limited velocity
+variation suggests that successive evaluations may
+provide similar estimates of the clean latent,
+although it does not directly bound discrete
+sampling error (Appendix~\ref{app:sensitivity}).
+
+\paragraph{Do fewer calls preserve the prediction?}
+Figure~\ref{fig:edm-error} directly compares coarse
+schedules against a 50-call reference.
+With one call, median relative latent errors are
+3.27\%, 4.74\%, and 1.59\% for Action, Future, and
+Value, respectively. A second call reduces them
+to 1.05\%, 1.20\%, and 0.64\%.
+
+These results provide numerical evidence that
+individual predictions can be approximated with
+few evaluations. However, Value exhibits smaller
+relative errors against its own latent reference
+without better preserving the selected motion
+in Finding (3).
+
+The latent representations differ across stages,
+and the numerical experiments hold conditioning
+fixed. Prediction-level accuracy therefore does
+not establish decision-level accuracy or explain
+which noise levels should be retained.
+
+
+\paragraph{\revised{Sensitivity to upstream predictions.}}
+
+The preceding analysis holds conditioning fixed.
+In the actual planner, however, shortening Action
+or Future generation can change the inputs to
+subsequent predictions.
+
+To examine this distinction, we perturb an input
+latent $\xi_j$ and measure the resulting change
+in the target prediction $D_i$:
+
+\begin{equation}
+ C_{ij}=
+ \frac{\mathrm{RMS}(D_i^+-D_i^-)}
+ {\mathrm{RMS}(\xi_j^+-\xi_j^-)}.
+\end{equation}
+
+Figure~\ref{fig:cross-stage} shows that perturbing
+an action changes both future and value predictions.
+At all five noise levels, every observation showed
+the same ordering of measured gains:
+$A{\to}F > A{\to}V > F{\to}V$.
+
+The measured gains include rectified-flow
+preconditioning, which scales noisy inputs by
+$1/(1+\sigma)$ but does not apply the same scaling
+to clean conditioning.
+Their magnitudes therefore cannot be interpreted
+as a direct comparison of intrinsic network
+sensitivities.
+
+These observations illustrate why numerical
+redundancy within an individual prediction does
+not establish stability under changes in its
+conditioning.
+Consequently, reduced schedules should also be
+evaluated through their resulting planning
+decisions.
+
+
+% ==================================================
+% Closed-loop decision sensitivity
+% ==================================================
+\begin{figure*}[t]
+\centering
+\begin{subfigure}[t]{.322\linewidth}
+\centering
+\includegraphics[width=\linewidth]{rc-first-divergence}
+\caption{First disagreement}
+\label{fig:first-divergence}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{.322\linewidth}
+\centering
+\includegraphics[width=\linewidth]{rc-margin-flips}
+\caption{Score margin and choice}
+\label{fig:margin-flips}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{.322\linewidth}
+\centering
+\includegraphics[width=\linewidth]{rc-mug-swap}
+\caption{One action replacement}
+\label{fig:mug-swap}
+\end{subfigure}
+\caption{RoboCasa rollouts.
+(a) Cumulative disagreement with the full planner.
+(b) Disagreement by Value-only margin quartile,
+lowest first.
+(c) Final horizontal offset for eight mug placements
+lost under Value-only, before and after one replacement.
+The dashed line marks the 40\,mm tolerance.}
+\label{fig:fork}
+\end{figure*}
+
+\subsection{When does a different decision matter?}
+\label{sec:fork}
+
+Finding (3) shows that similar initial motions
+can lead to different task outcomes. We now
+examine whether ranking changes arise later
+during execution and whether individual changes
+are consequential for task success.
+
+Future-only, Value-only, and Future + Value
+preserve the action generator. We compare
+their rankings with the full planner up to
+the first disagreement, after which observations
+may differ.
+
+\paragraph{Initial agreement can be misleading.}
+Figure~\ref{fig:first-divergence} shows how
+disagreement accumulates during execution.
+Value-only and Future-only initially disagree
+with the full planner on 96 and 91 starts,
+respectively, but these counts reach 421 and
+411 by decision ten. By termination, at least
+94\% of starts experience disagreement under
+each reduced schedule.
+
+Thus, preserving the initial motion does not
+ensure that later planning decisions remain
+unchanged.
+
+\paragraph{Which decisions are sensitive?}
+
+The planner selects the candidate with the highest
+aggregated score. When two candidates receive
+similar scores, a small difference in their
+estimated values can change which action is selected.
+
+We therefore examine whether the score margin
+can indicate sensitivity to computation reduction.
+
+Let $w$ be the winner under the reduced schedule,
+$j$ a competing candidate, and $\delta S_i$ the
+score change from the reduced to the full schedule.
+The challenger strictly overtakes $w$ when
+\begin{equation}
+ \delta S_j-\delta S_w>S_w-S_j.
+\end{equation}
+
+Figure~\ref{fig:margin-flips} examines this
+relationship during execution using the margin
+between the two highest Value-only scores.
+
+% ===== REPLACE END =====
+Among 2,236 paired decisions with a positive
+winning score, disagreement occurs in 41\%
+of decisions in the lowest margin quartile,
+compared with 2\% in the highest.
+The same ordering holds in nine of ten tasks
+(Appendix~\ref{app:fork}).
+
+This suggests that score margins may help
+identify decisions that are sensitive to
+computation reduction.
+
+\paragraph{Does a single different choice affect success?}
+Of the 27 starts with different success
+outcomes under Value-only and the full planner,
+20 begin with identical commands.
+
+To isolate the effect of an individual choice,
+we intervene on all 13 discordant starts from
+the first three tasks. At the first disagreement,
+we execute the full planner's selected action
+chunk and then return to Value-only.
+All value estimates exceed 0.05 at these
+decisions, so differences in the score means,
+rather than the majority threshold, determine
+the changed ranking.
+
+Figure~\ref{fig:mug-swap} shows that this single
+replacement restores all eight lost mug
+placements. However, the failed stove activation
+is not recovered, and two of the four gains
+under Value-only become failures.
+
+These results show that individual planning
+decisions can affect task success without
+requiring the entire reference rollout to
+be reproduced. They also show that the full
+planner's choice is not uniformly better.
+
+Rather than preserving every prediction or
+ranking, future acceleration methods should
+investigate which decisions benefit from
+additional computation.
+
+% ==================================================
+% ALOHA replay
+% ==================================================
+
+\subsection{Bimanual replay on ALOHA}
+
+We examine whether the computational savings
+observed in RoboCasa extend to bimanual planning.
+On 165 held-out ALOHA scenes, Value-only reduces
+median planning latency from 2.96 to 1.91\,s
+($1.54\times$ speedup), with a mean wrist gap
+of 0.39\,mm compared with 0.41\,mm for Future-only.
+
+These results suggest that value-scoring
+reduction is also useful in bimanual replay,
+although physical task success remains
+untested (Appendix~\ref{app:aloha-detail}).

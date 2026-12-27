@@ -1,0 +1,5834 @@
+{
+ "PolicyQA/4B": {
+  "Fed3R/1": {
+   "all": {
+    "n": 280,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 280,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   },
+   "same_total": {
+    "n": 280,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   }
+  },
+  "Fed3R/2": {
+   "all": {
+    "n": 280,
+    "diff_at": 1551,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 776,
+      "n_changed": 264,
+      "SS": 1409,
+      "SF": 1200,
+      "FS": 649,
+      "SS_vs_SF": 617,
+      "exact_FS": 16,
+      "cases_FS": 221,
+      "cases_SS_vs_SF": 213
+     },
+     {
+      "stage": 4,
+      "n_sites": 675,
+      "n_changed": 248,
+      "SS": 1326,
+      "SF": 1040,
+      "FS": 810,
+      "SS_vs_SF": 805,
+      "exact_FS": 4,
+      "cases_FS": 240,
+      "cases_SS_vs_SF": 232
+     },
+     {
+      "stage": 5,
+      "n_sites": 617,
+      "n_changed": 252,
+      "SS": 1098,
+      "SF": 819,
+      "FS": 758,
+      "SS_vs_SF": 737,
+      "exact_FS": 1,
+      "cases_FS": 238,
+      "cases_SS_vs_SF": 247
+     },
+     {
+      "stage": 6,
+      "n_sites": 572,
+      "n_changed": 244,
+      "SS": 1022,
+      "SF": 691,
+      "FS": 765,
+      "SS_vs_SF": 786,
+      "exact_FS": 1,
+      "cases_FS": 244,
+      "cases_SS_vs_SF": 247
+     },
+     {
+      "stage": 7,
+      "n_sites": 494,
+      "n_changed": 240,
+      "SS": 915,
+      "SF": 626,
+      "FS": 718,
+      "SS_vs_SF": 698,
+      "exact_FS": 1,
+      "cases_FS": 244,
+      "cases_SS_vs_SF": 237
+     },
+     {
+      "stage": 8,
+      "n_sites": 401,
+      "n_changed": 215,
+      "SS": 908,
+      "SF": 560,
+      "FS": 688,
+      "SS_vs_SF": 695,
+      "exact_FS": 1,
+      "cases_FS": 238,
+      "cases_SS_vs_SF": 244
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 5,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 8,
+      "n_changed": 4,
+      "SS": 13,
+      "SF": 10,
+      "FS": 3,
+      "SS_vs_SF": 3,
+      "exact_FS": 1,
+      "cases_FS": 2,
+      "cases_SS_vs_SF": 1
+     },
+     {
+      "stage": 4,
+      "n_sites": 8,
+      "n_changed": 4,
+      "SS": 18,
+      "SF": 13,
+      "FS": 9,
+      "SS_vs_SF": 5,
+      "exact_FS": 1,
+      "cases_FS": 4,
+      "cases_SS_vs_SF": 2
+     },
+     {
+      "stage": 5,
+      "n_sites": 9,
+      "n_changed": 4,
+      "SS": 13,
+      "SF": 10,
+      "FS": 4,
+      "SS_vs_SF": 5,
+      "exact_FS": 0,
+      "cases_FS": 3,
+      "cases_SS_vs_SF": 3
+     },
+     {
+      "stage": 6,
+      "n_sites": 6,
+      "n_changed": 4,
+      "SS": 15,
+      "SF": 6,
+      "FS": 8,
+      "SS_vs_SF": 9,
+      "exact_FS": 0,
+      "cases_FS": 3,
+      "cases_SS_vs_SF": 4
+     },
+     {
+      "stage": 7,
+      "n_sites": 5,
+      "n_changed": 3,
+      "SS": 9,
+      "SF": 7,
+      "FS": 6,
+      "SS_vs_SF": 4,
+      "exact_FS": 0,
+      "cases_FS": 4,
+      "cases_SS_vs_SF": 3
+     },
+     {
+      "stage": 8,
+      "n_sites": 4,
+      "n_changed": 2,
+      "SS": 10,
+      "SF": 5,
+      "FS": 7,
+      "SS_vs_SF": 7,
+      "exact_FS": 0,
+      "cases_FS": 5,
+      "cases_SS_vs_SF": 3
+     }
+    ]
+   },
+   "same_total": {
+    "n": 55,
+    "diff_at": 243,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 131,
+      "n_changed": 50,
+      "SS": 273,
+      "SF": 220,
+      "FS": 115,
+      "SS_vs_SF": 137,
+      "exact_FS": 5,
+      "cases_FS": 41,
+      "cases_SS_vs_SF": 43
+     },
+     {
+      "stage": 4,
+      "n_sites": 132,
+      "n_changed": 48,
+      "SS": 247,
+      "SF": 199,
+      "FS": 147,
+      "SS_vs_SF": 133,
+      "exact_FS": 1,
+      "cases_FS": 44,
+      "cases_SS_vs_SF": 43
+     },
+     {
+      "stage": 5,
+      "n_sites": 135,
+      "n_changed": 51,
+      "SS": 212,
+      "SF": 146,
+      "FS": 153,
+      "SS_vs_SF": 143,
+      "exact_FS": 0,
+      "cases_FS": 46,
+      "cases_SS_vs_SF": 45
+     },
+     {
+      "stage": 6,
+      "n_sites": 111,
+      "n_changed": 45,
+      "SS": 205,
+      "SF": 130,
+      "FS": 155,
+      "SS_vs_SF": 160,
+      "exact_FS": 0,
+      "cases_FS": 45,
+      "cases_SS_vs_SF": 49
+     },
+     {
+      "stage": 7,
+      "n_sites": 96,
+      "n_changed": 46,
+      "SS": 170,
+      "SF": 100,
+      "FS": 149,
+      "SS_vs_SF": 141,
+      "exact_FS": 0,
+      "cases_FS": 47,
+      "cases_SS_vs_SF": 46
+     },
+     {
+      "stage": 8,
+      "n_sites": 88,
+      "n_changed": 45,
+      "SS": 196,
+      "SF": 127,
+      "FS": 143,
+      "SS_vs_SF": 146,
+      "exact_FS": 0,
+      "cases_FS": 50,
+      "cases_SS_vs_SF": 48
+     }
+    ]
+   }
+  },
+  "Fed3R/4": {
+   "all": {
+    "n": 280,
+    "diff_at": 1779,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 742,
+      "n_changed": 269,
+      "SS": 1494,
+      "SF": 1454,
+      "FS": 410,
+      "SS_vs_SF": 411,
+      "exact_FS": 11,
+      "cases_FS": 193,
+      "cases_SS_vs_SF": 190
+     },
+     {
+      "stage": 6,
+      "n_sites": 707,
+      "n_changed": 262,
+      "SS": 1367,
+      "SF": 1281,
+      "FS": 568,
+      "SS_vs_SF": 542,
+      "exact_FS": 2,
+      "cases_FS": 217,
+      "cases_SS_vs_SF": 217
+     },
+     {
+      "stage": 7,
+      "n_sites": 651,
+      "n_changed": 262,
+      "SS": 1224,
+      "SF": 1072,
+      "FS": 602,
+      "SS_vs_SF": 615,
+      "exact_FS": 0,
+      "cases_FS": 242,
+      "cases_SS_vs_SF": 242
+     },
+     {
+      "stage": 8,
+      "n_sites": 570,
+      "n_changed": 247,
+      "SS": 1099,
+      "SF": 1005,
+      "FS": 557,
+      "SS_vs_SF": 577,
+      "exact_FS": 0,
+      "cases_FS": 231,
+      "cases_SS_vs_SF": 233
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 1,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 1,
+      "n_changed": 1,
+      "SS": 3,
+      "SF": 2,
+      "FS": 1,
+      "SS_vs_SF": 1,
+      "exact_FS": 0,
+      "cases_FS": 1,
+      "cases_SS_vs_SF": 1
+     },
+     {
+      "stage": 6,
+      "n_sites": 1,
+      "n_changed": 1,
+      "SS": 2,
+      "SF": 0,
+      "FS": 2,
+      "SS_vs_SF": 2,
+      "exact_FS": 0,
+      "cases_FS": 1,
+      "cases_SS_vs_SF": 1
+     },
+     {
+      "stage": 7,
+      "n_sites": 1,
+      "n_changed": 1,
+      "SS": 2,
+      "SF": 2,
+      "FS": 1,
+      "SS_vs_SF": 0,
+      "exact_FS": 0,
+      "cases_FS": 1,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 2,
+      "SF": 3,
+      "FS": 1,
+      "SS_vs_SF": 1,
+      "exact_FS": 0,
+      "cases_FS": 1,
+      "cases_SS_vs_SF": 1
+     }
+    ]
+   },
+   "same_total": {
+    "n": 34,
+    "diff_at": 207,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 98,
+      "n_changed": 34,
+      "SS": 195,
+      "SF": 192,
+      "FS": 44,
+      "SS_vs_SF": 60,
+      "exact_FS": 0,
+      "cases_FS": 24,
+      "cases_SS_vs_SF": 22
+     },
+     {
+      "stage": 6,
+      "n_sites": 92,
+      "n_changed": 34,
+      "SS": 169,
+      "SF": 131,
+      "FS": 94,
+      "SS_vs_SF": 86,
+      "exact_FS": 0,
+      "cases_FS": 32,
+      "cases_SS_vs_SF": 26
+     },
+     {
+      "stage": 7,
+      "n_sites": 78,
+      "n_changed": 32,
+      "SS": 145,
+      "SF": 125,
+      "FS": 73,
+      "SS_vs_SF": 78,
+      "exact_FS": 0,
+      "cases_FS": 29,
+      "cases_SS_vs_SF": 31
+     },
+     {
+      "stage": 8,
+      "n_sites": 77,
+      "n_changed": 32,
+      "SS": 137,
+      "SF": 120,
+      "FS": 76,
+      "SS_vs_SF": 85,
+      "exact_FS": 0,
+      "cases_FS": 28,
+      "cases_SS_vs_SF": 32
+     }
+    ]
+   }
+  },
+  "Fed3R/7": {
+   "all": {
+    "n": 280,
+    "diff_at": 1464,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 646,
+      "n_changed": 265,
+      "SS": 1307,
+      "SF": 1260,
+      "FS": 229,
+      "SS_vs_SF": 229,
+      "exact_FS": 15,
+      "cases_FS": 135,
+      "cases_SS_vs_SF": 139
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 1,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 1,
+      "n_changed": 1,
+      "SS": 1,
+      "SF": 1,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 0,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   },
+   "same_total": {
+    "n": 52,
+    "diff_at": 222,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 114,
+      "n_changed": 49,
+      "SS": 249,
+      "SF": 233,
+      "FS": 40,
+      "SS_vs_SF": 39,
+      "exact_FS": 3,
+      "cases_FS": 24,
+      "cases_SS_vs_SF": 21
+     }
+    ]
+   }
+  },
+  "FedAvg/1": {
+   "all": {
+    "n": 280,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 280,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   },
+   "same_total": {
+    "n": 280,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   }
+  },
+  "FedAvg/2": {
+   "all": {
+    "n": 280,
+    "diff_at": 172,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 79,
+      "n_changed": 58,
+      "SS": 173,
+      "SF": 164,
+      "FS": 24,
+      "SS_vs_SF": 21,
+      "exact_FS": 222,
+      "cases_FS": 19,
+      "cases_SS_vs_SF": 15
+     },
+     {
+      "stage": 4,
+      "n_sites": 100,
+      "n_changed": 81,
+      "SS": 204,
+      "SF": 194,
+      "FS": 35,
+      "SS_vs_SF": 44,
+      "exact_FS": 171,
+      "cases_FS": 29,
+      "cases_SS_vs_SF": 29
+     },
+     {
+      "stage": 5,
+      "n_sites": 108,
+      "n_changed": 76,
+      "SS": 197,
+      "SF": 163,
+      "FS": 51,
+      "SS_vs_SF": 62,
+      "exact_FS": 146,
+      "cases_FS": 36,
+      "cases_SS_vs_SF": 44
+     },
+     {
+      "stage": 6,
+      "n_sites": 110,
+      "n_changed": 77,
+      "SS": 168,
+      "SF": 146,
+      "FS": 66,
+      "SS_vs_SF": 60,
+      "exact_FS": 125,
+      "cases_FS": 45,
+      "cases_SS_vs_SF": 39
+     },
+     {
+      "stage": 7,
+      "n_sites": 114,
+      "n_changed": 86,
+      "SS": 195,
+      "SF": 167,
+      "FS": 87,
+      "SS_vs_SF": 90,
+      "exact_FS": 112,
+      "cases_FS": 59,
+      "cases_SS_vs_SF": 62
+     },
+     {
+      "stage": 8,
+      "n_sites": 87,
+      "n_changed": 72,
+      "SS": 190,
+      "SF": 144,
+      "FS": 96,
+      "SS_vs_SF": 99,
+      "exact_FS": 108,
+      "cases_FS": 62,
+      "cases_SS_vs_SF": 65
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 178,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 25,
+      "n_changed": 20,
+      "SS": 51,
+      "SF": 50,
+      "FS": 7,
+      "SS_vs_SF": 1,
+      "exact_FS": 158,
+      "cases_FS": 6,
+      "cases_SS_vs_SF": 1
+     },
+     {
+      "stage": 4,
+      "n_sites": 32,
+      "n_changed": 29,
+      "SS": 58,
+      "SF": 60,
+      "FS": 11,
+      "SS_vs_SF": 12,
+      "exact_FS": 137,
+      "cases_FS": 9,
+      "cases_SS_vs_SF": 7
+     },
+     {
+      "stage": 5,
+      "n_sites": 45,
+      "n_changed": 31,
+      "SS": 64,
+      "SF": 61,
+      "FS": 15,
+      "SS_vs_SF": 17,
+      "exact_FS": 123,
+      "cases_FS": 9,
+      "cases_SS_vs_SF": 13
+     },
+     {
+      "stage": 6,
+      "n_sites": 37,
+      "n_changed": 28,
+      "SS": 54,
+      "SF": 49,
+      "FS": 21,
+      "SS_vs_SF": 19,
+      "exact_FS": 112,
+      "cases_FS": 13,
+      "cases_SS_vs_SF": 13
+     },
+     {
+      "stage": 7,
+      "n_sites": 43,
+      "n_changed": 33,
+      "SS": 57,
+      "SF": 64,
+      "FS": 20,
+      "SS_vs_SF": 33,
+      "exact_FS": 104,
+      "cases_FS": 17,
+      "cases_SS_vs_SF": 22
+     },
+     {
+      "stage": 8,
+      "n_sites": 32,
+      "n_changed": 27,
+      "SS": 66,
+      "SF": 60,
+      "FS": 31,
+      "SS_vs_SF": 36,
+      "exact_FS": 100,
+      "cases_FS": 24,
+      "cases_SS_vs_SF": 30
+     }
+    ]
+   },
+   "same_total": {
+    "n": 188,
+    "diff_at": 22,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 29,
+      "n_changed": 23,
+      "SS": 67,
+      "SF": 65,
+      "FS": 7,
+      "SS_vs_SF": 2,
+      "exact_FS": 165,
+      "cases_FS": 6,
+      "cases_SS_vs_SF": 2
+     },
+     {
+      "stage": 4,
+      "n_sites": 41,
+      "n_changed": 35,
+      "SS": 81,
+      "SF": 81,
+      "FS": 14,
+      "SS_vs_SF": 14,
+      "exact_FS": 140,
+      "cases_FS": 12,
+      "cases_SS_vs_SF": 8
+     },
+     {
+      "stage": 5,
+      "n_sites": 52,
+      "n_changed": 36,
+      "SS": 79,
+      "SF": 74,
+      "FS": 20,
+      "SS_vs_SF": 21,
+      "exact_FS": 125,
+      "cases_FS": 12,
+      "cases_SS_vs_SF": 16
+     },
+     {
+      "stage": 6,
+      "n_sites": 46,
+      "n_changed": 34,
+      "SS": 66,
+      "SF": 61,
+      "FS": 25,
+      "SS_vs_SF": 23,
+      "exact_FS": 112,
+      "cases_FS": 16,
+      "cases_SS_vs_SF": 17
+     },
+     {
+      "stage": 7,
+      "n_sites": 49,
+      "n_changed": 37,
+      "SS": 78,
+      "SF": 80,
+      "FS": 28,
+      "SS_vs_SF": 38,
+      "exact_FS": 104,
+      "cases_FS": 22,
+      "cases_SS_vs_SF": 25
+     },
+     {
+      "stage": 8,
+      "n_sites": 39,
+      "n_changed": 33,
+      "SS": 85,
+      "SF": 75,
+      "FS": 39,
+      "SS_vs_SF": 40,
+      "exact_FS": 100,
+      "cases_FS": 29,
+      "cases_SS_vs_SF": 32
+     }
+    ]
+   }
+  },
+  "FedAvg/4": {
+   "all": {
+    "n": 280,
+    "diff_at": 362,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 183,
+      "n_changed": 127,
+      "SS": 345,
+      "SF": 350,
+      "FS": 27,
+      "SS_vs_SF": 37,
+      "exact_FS": 153,
+      "cases_FS": 22,
+      "cases_SS_vs_SF": 34
+     },
+     {
+      "stage": 6,
+      "n_sites": 175,
+      "n_changed": 119,
+      "SS": 351,
+      "SF": 342,
+      "FS": 53,
+      "SS_vs_SF": 46,
+      "exact_FS": 95,
+      "cases_FS": 39,
+      "cases_SS_vs_SF": 39
+     },
+     {
+      "stage": 7,
+      "n_sites": 221,
+      "n_changed": 151,
+      "SS": 377,
+      "SF": 371,
+      "FS": 88,
+      "SS_vs_SF": 84,
+      "exact_FS": 50,
+      "cases_FS": 67,
+      "cases_SS_vs_SF": 62
+     },
+     {
+      "stage": 8,
+      "n_sites": 180,
+      "n_changed": 139,
+      "SS": 362,
+      "SF": 360,
+      "FS": 101,
+      "SS_vs_SF": 96,
+      "exact_FS": 37,
+      "cases_FS": 78,
+      "cases_SS_vs_SF": 67
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 103,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 44,
+      "n_changed": 35,
+      "SS": 85,
+      "SF": 84,
+      "FS": 7,
+      "SS_vs_SF": 7,
+      "exact_FS": 68,
+      "cases_FS": 6,
+      "cases_SS_vs_SF": 6
+     },
+     {
+      "stage": 6,
+      "n_sites": 41,
+      "n_changed": 31,
+      "SS": 78,
+      "SF": 79,
+      "FS": 14,
+      "SS_vs_SF": 13,
+      "exact_FS": 50,
+      "cases_FS": 11,
+      "cases_SS_vs_SF": 12
+     },
+     {
+      "stage": 7,
+      "n_sites": 58,
+      "n_changed": 46,
+      "SS": 109,
+      "SF": 101,
+      "FS": 20,
+      "SS_vs_SF": 29,
+      "exact_FS": 29,
+      "cases_FS": 17,
+      "cases_SS_vs_SF": 19
+     },
+     {
+      "stage": 8,
+      "n_sites": 53,
+      "n_changed": 46,
+      "SS": 86,
+      "SF": 81,
+      "FS": 25,
+      "SS_vs_SF": 33,
+      "exact_FS": 22,
+      "cases_FS": 21,
+      "cases_SS_vs_SF": 23
+     }
+    ]
+   },
+   "same_total": {
+    "n": 128,
+    "diff_at": 60,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 59,
+      "n_changed": 42,
+      "SS": 135,
+      "SF": 136,
+      "FS": 8,
+      "SS_vs_SF": 9,
+      "exact_FS": 86,
+      "cases_FS": 7,
+      "cases_SS_vs_SF": 8
+     },
+     {
+      "stage": 6,
+      "n_sites": 63,
+      "n_changed": 45,
+      "SS": 115,
+      "SF": 115,
+      "FS": 18,
+      "SS_vs_SF": 16,
+      "exact_FS": 57,
+      "cases_FS": 14,
+      "cases_SS_vs_SF": 15
+     },
+     {
+      "stage": 7,
+      "n_sites": 78,
+      "n_changed": 59,
+      "SS": 146,
+      "SF": 141,
+      "FS": 33,
+      "SS_vs_SF": 38,
+      "exact_FS": 34,
+      "cases_FS": 27,
+      "cases_SS_vs_SF": 28
+     },
+     {
+      "stage": 8,
+      "n_sites": 69,
+      "n_changed": 57,
+      "SS": 117,
+      "SF": 114,
+      "FS": 31,
+      "SS_vs_SF": 41,
+      "exact_FS": 24,
+      "cases_FS": 26,
+      "cases_SS_vs_SF": 29
+     }
+    ]
+   }
+  },
+  "FedAvg/7": {
+   "all": {
+    "n": 280,
+    "diff_at": 433,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 203,
+      "n_changed": 146,
+      "SS": 448,
+      "SF": 446,
+      "FS": 15,
+      "SS_vs_SF": 24,
+      "exact_FS": 134,
+      "cases_FS": 13,
+      "cases_SS_vs_SF": 18
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 71,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 45,
+      "n_changed": 35,
+      "SS": 68,
+      "SF": 66,
+      "FS": 1,
+      "SS_vs_SF": 6,
+      "exact_FS": 36,
+      "cases_FS": 1,
+      "cases_SS_vs_SF": 4
+     }
+    ]
+   },
+   "same_total": {
+    "n": 100,
+    "diff_at": 66,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 68,
+      "n_changed": 49,
+      "SS": 118,
+      "SF": 117,
+      "FS": 2,
+      "SS_vs_SF": 7,
+      "exact_FS": 51,
+      "cases_FS": 2,
+      "cases_SS_vs_SF": 5
+     }
+    ]
+   }
+  }
+ },
+ "external/4B": {
+  "Fed3R/1": {
+   "all": {
+    "n": 768,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 768,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   },
+   "same_total": {
+    "n": 768,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   }
+  },
+  "Fed3R/2": {
+   "all": {
+    "n": 768,
+    "diff_at": 5349,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 2261,
+      "n_changed": 725,
+      "SS": 4220,
+      "SF": 3681,
+      "FS": 2007,
+      "SS_vs_SF": 1987,
+      "exact_FS": 43,
+      "cases_FS": 581,
+      "cases_SS_vs_SF": 578
+     },
+     {
+      "stage": 4,
+      "n_sites": 1899,
+      "n_changed": 701,
+      "SS": 3434,
+      "SF": 2878,
+      "FS": 2043,
+      "SS_vs_SF": 2055,
+      "exact_FS": 8,
+      "cases_FS": 645,
+      "cases_SS_vs_SF": 645
+     },
+     {
+      "stage": 5,
+      "n_sites": 1644,
+      "n_changed": 682,
+      "SS": 2927,
+      "SF": 2350,
+      "FS": 2024,
+      "SS_vs_SF": 2038,
+      "exact_FS": 2,
+      "cases_FS": 654,
+      "cases_SS_vs_SF": 657
+     },
+     {
+      "stage": 6,
+      "n_sites": 1434,
+      "n_changed": 640,
+      "SS": 2550,
+      "SF": 1870,
+      "FS": 1843,
+      "SS_vs_SF": 1852,
+      "exact_FS": 0,
+      "cases_FS": 625,
+      "cases_SS_vs_SF": 631
+     },
+     {
+      "stage": 7,
+      "n_sites": 1296,
+      "n_changed": 603,
+      "SS": 2263,
+      "SF": 1591,
+      "FS": 1720,
+      "SS_vs_SF": 1738,
+      "exact_FS": 0,
+      "cases_FS": 612,
+      "cases_SS_vs_SF": 624
+     },
+     {
+      "stage": 8,
+      "n_sites": 1127,
+      "n_changed": 578,
+      "SS": 2047,
+      "SF": 1417,
+      "FS": 1602,
+      "SS_vs_SF": 1624,
+      "exact_FS": 0,
+      "cases_FS": 616,
+      "cases_SS_vs_SF": 613
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 12,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 24,
+      "n_changed": 9,
+      "SS": 24,
+      "SF": 22,
+      "FS": 8,
+      "SS_vs_SF": 7,
+      "exact_FS": 3,
+      "cases_FS": 5,
+      "cases_SS_vs_SF": 5
+     },
+     {
+      "stage": 4,
+      "n_sites": 16,
+      "n_changed": 9,
+      "SS": 17,
+      "SF": 15,
+      "FS": 10,
+      "SS_vs_SF": 8,
+      "exact_FS": 0,
+      "cases_FS": 6,
+      "cases_SS_vs_SF": 4
+     },
+     {
+      "stage": 5,
+      "n_sites": 13,
+      "n_changed": 9,
+      "SS": 18,
+      "SF": 12,
+      "FS": 12,
+      "SS_vs_SF": 10,
+      "exact_FS": 0,
+      "cases_FS": 8,
+      "cases_SS_vs_SF": 6
+     },
+     {
+      "stage": 6,
+      "n_sites": 10,
+      "n_changed": 6,
+      "SS": 19,
+      "SF": 12,
+      "FS": 9,
+      "SS_vs_SF": 13,
+      "exact_FS": 0,
+      "cases_FS": 4,
+      "cases_SS_vs_SF": 6
+     },
+     {
+      "stage": 7,
+      "n_sites": 12,
+      "n_changed": 7,
+      "SS": 10,
+      "SF": 6,
+      "FS": 8,
+      "SS_vs_SF": 8,
+      "exact_FS": 0,
+      "cases_FS": 5,
+      "cases_SS_vs_SF": 7
+     },
+     {
+      "stage": 8,
+      "n_sites": 7,
+      "n_changed": 7,
+      "SS": 14,
+      "SF": 8,
+      "FS": 9,
+      "SS_vs_SF": 12,
+      "exact_FS": 0,
+      "cases_FS": 5,
+      "cases_SS_vs_SF": 6
+     }
+    ]
+   },
+   "same_total": {
+    "n": 134,
+    "diff_at": 734,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 358,
+      "n_changed": 122,
+      "SS": 597,
+      "SF": 530,
+      "FS": 310,
+      "SS_vs_SF": 304,
+      "exact_FS": 12,
+      "cases_FS": 94,
+      "cases_SS_vs_SF": 94
+     },
+     {
+      "stage": 4,
+      "n_sites": 278,
+      "n_changed": 113,
+      "SS": 484,
+      "SF": 442,
+      "FS": 289,
+      "SS_vs_SF": 271,
+      "exact_FS": 2,
+      "cases_FS": 110,
+      "cases_SS_vs_SF": 97
+     },
+     {
+      "stage": 5,
+      "n_sites": 249,
+      "n_changed": 111,
+      "SS": 405,
+      "SF": 334,
+      "FS": 278,
+      "SS_vs_SF": 285,
+      "exact_FS": 2,
+      "cases_FS": 105,
+      "cases_SS_vs_SF": 108
+     },
+     {
+      "stage": 6,
+      "n_sites": 214,
+      "n_changed": 106,
+      "SS": 402,
+      "SF": 304,
+      "FS": 291,
+      "SS_vs_SF": 274,
+      "exact_FS": 0,
+      "cases_FS": 102,
+      "cases_SS_vs_SF": 96
+     },
+     {
+      "stage": 7,
+      "n_sites": 218,
+      "n_changed": 103,
+      "SS": 357,
+      "SF": 233,
+      "FS": 301,
+      "SS_vs_SF": 265,
+      "exact_FS": 0,
+      "cases_FS": 101,
+      "cases_SS_vs_SF": 98
+     },
+     {
+      "stage": 8,
+      "n_sites": 158,
+      "n_changed": 92,
+      "SS": 302,
+      "SF": 205,
+      "FS": 256,
+      "SS_vs_SF": 244,
+      "exact_FS": 0,
+      "cases_FS": 100,
+      "cases_SS_vs_SF": 98
+     }
+    ]
+   }
+  },
+  "Fed3R/4": {
+   "all": {
+    "n": 768,
+    "diff_at": 4714,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 2123,
+      "n_changed": 725,
+      "SS": 4019,
+      "SF": 3838,
+      "FS": 1106,
+      "SS_vs_SF": 1146,
+      "exact_FS": 43,
+      "cases_FS": 494,
+      "cases_SS_vs_SF": 508
+     },
+     {
+      "stage": 6,
+      "n_sites": 1825,
+      "n_changed": 701,
+      "SS": 3374,
+      "SF": 3070,
+      "FS": 1382,
+      "SS_vs_SF": 1380,
+      "exact_FS": 12,
+      "cases_FS": 565,
+      "cases_SS_vs_SF": 568
+     },
+     {
+      "stage": 7,
+      "n_sites": 1670,
+      "n_changed": 685,
+      "SS": 2958,
+      "SF": 2690,
+      "FS": 1440,
+      "SS_vs_SF": 1383,
+      "exact_FS": 5,
+      "cases_FS": 599,
+      "cases_SS_vs_SF": 572
+     },
+     {
+      "stage": 8,
+      "n_sites": 1447,
+      "n_changed": 651,
+      "SS": 2599,
+      "SF": 2290,
+      "FS": 1429,
+      "SS_vs_SF": 1371,
+      "exact_FS": 2,
+      "cases_FS": 600,
+      "cases_SS_vs_SF": 580
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 10,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 17,
+      "n_changed": 8,
+      "SS": 23,
+      "SF": 21,
+      "FS": 7,
+      "SS_vs_SF": 8,
+      "exact_FS": 2,
+      "cases_FS": 6,
+      "cases_SS_vs_SF": 5
+     },
+     {
+      "stage": 6,
+      "n_sites": 18,
+      "n_changed": 8,
+      "SS": 24,
+      "SF": 19,
+      "FS": 13,
+      "SS_vs_SF": 9,
+      "exact_FS": 0,
+      "cases_FS": 6,
+      "cases_SS_vs_SF": 5
+     },
+     {
+      "stage": 7,
+      "n_sites": 11,
+      "n_changed": 7,
+      "SS": 25,
+      "SF": 23,
+      "FS": 12,
+      "SS_vs_SF": 12,
+      "exact_FS": 0,
+      "cases_FS": 9,
+      "cases_SS_vs_SF": 7
+     },
+     {
+      "stage": 8,
+      "n_sites": 16,
+      "n_changed": 8,
+      "SS": 15,
+      "SF": 16,
+      "FS": 10,
+      "SS_vs_SF": 15,
+      "exact_FS": 0,
+      "cases_FS": 7,
+      "cases_SS_vs_SF": 9
+     }
+    ]
+   },
+   "same_total": {
+    "n": 113,
+    "diff_at": 560,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 268,
+      "n_changed": 102,
+      "SS": 524,
+      "SF": 499,
+      "FS": 157,
+      "SS_vs_SF": 151,
+      "exact_FS": 11,
+      "cases_FS": 62,
+      "cases_SS_vs_SF": 73
+     },
+     {
+      "stage": 6,
+      "n_sites": 227,
+      "n_changed": 101,
+      "SS": 461,
+      "SF": 404,
+      "FS": 196,
+      "SS_vs_SF": 184,
+      "exact_FS": 3,
+      "cases_FS": 77,
+      "cases_SS_vs_SF": 76
+     },
+     {
+      "stage": 7,
+      "n_sites": 231,
+      "n_changed": 91,
+      "SS": 435,
+      "SF": 383,
+      "FS": 210,
+      "SS_vs_SF": 187,
+      "exact_FS": 1,
+      "cases_FS": 86,
+      "cases_SS_vs_SF": 76
+     },
+     {
+      "stage": 8,
+      "n_sites": 206,
+      "n_changed": 90,
+      "SS": 347,
+      "SF": 305,
+      "FS": 180,
+      "SS_vs_SF": 196,
+      "exact_FS": 1,
+      "cases_FS": 80,
+      "cases_SS_vs_SF": 87
+     }
+    ]
+   }
+  },
+  "Fed3R/7": {
+   "all": {
+    "n": 768,
+    "diff_at": 3552,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 1689,
+      "n_changed": 705,
+      "SS": 3139,
+      "SF": 3087,
+      "FS": 606,
+      "SS_vs_SF": 638,
+      "exact_FS": 63,
+      "cases_FS": 363,
+      "cases_SS_vs_SF": 355
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 20,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 28,
+      "n_changed": 14,
+      "SS": 46,
+      "SF": 49,
+      "FS": 6,
+      "SS_vs_SF": 5,
+      "exact_FS": 6,
+      "cases_FS": 6,
+      "cases_SS_vs_SF": 5
+     }
+    ]
+   },
+   "same_total": {
+    "n": 149,
+    "diff_at": 552,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 309,
+      "n_changed": 134,
+      "SS": 561,
+      "SF": 549,
+      "FS": 94,
+      "SS_vs_SF": 114,
+      "exact_FS": 15,
+      "cases_FS": 60,
+      "cases_SS_vs_SF": 65
+     }
+    ]
+   }
+  },
+  "FedAvg/1": {
+   "all": {
+    "n": 768,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 768,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   },
+   "same_total": {
+    "n": 768,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   }
+  },
+  "FedAvg/2": {
+   "all": {
+    "n": 768,
+    "diff_at": 501,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 297,
+      "n_changed": 222,
+      "SS": 602,
+      "SF": 565,
+      "FS": 90,
+      "SS_vs_SF": 80,
+      "exact_FS": 546,
+      "cases_FS": 64,
+      "cases_SS_vs_SF": 59
+     },
+     {
+      "stage": 4,
+      "n_sites": 312,
+      "n_changed": 230,
+      "SS": 624,
+      "SF": 589,
+      "FS": 159,
+      "SS_vs_SF": 134,
+      "exact_FS": 428,
+      "cases_FS": 114,
+      "cases_SS_vs_SF": 102
+     },
+     {
+      "stage": 5,
+      "n_sites": 357,
+      "n_changed": 263,
+      "SS": 620,
+      "SF": 579,
+      "FS": 199,
+      "SS_vs_SF": 204,
+      "exact_FS": 338,
+      "cases_FS": 130,
+      "cases_SS_vs_SF": 144
+     },
+     {
+      "stage": 6,
+      "n_sites": 357,
+      "n_changed": 263,
+      "SS": 640,
+      "SF": 580,
+      "FS": 231,
+      "SS_vs_SF": 226,
+      "exact_FS": 280,
+      "cases_FS": 154,
+      "cases_SS_vs_SF": 153
+     },
+     {
+      "stage": 7,
+      "n_sites": 326,
+      "n_changed": 236,
+      "SS": 578,
+      "SF": 515,
+      "FS": 280,
+      "SS_vs_SF": 253,
+      "exact_FS": 252,
+      "cases_FS": 193,
+      "cases_SS_vs_SF": 173
+     },
+     {
+      "stage": 8,
+      "n_sites": 335,
+      "n_changed": 241,
+      "SS": 540,
+      "SF": 466,
+      "FS": 270,
+      "SS_vs_SF": 263,
+      "exact_FS": 229,
+      "cases_FS": 185,
+      "cases_SS_vs_SF": 178
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 474,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 118,
+      "n_changed": 94,
+      "SS": 239,
+      "SF": 205,
+      "FS": 37,
+      "SS_vs_SF": 38,
+      "exact_FS": 380,
+      "cases_FS": 29,
+      "cases_SS_vs_SF": 24
+     },
+     {
+      "stage": 4,
+      "n_sites": 119,
+      "n_changed": 94,
+      "SS": 236,
+      "SF": 219,
+      "FS": 67,
+      "SS_vs_SF": 49,
+      "exact_FS": 323,
+      "cases_FS": 46,
+      "cases_SS_vs_SF": 37
+     },
+     {
+      "stage": 5,
+      "n_sites": 144,
+      "n_changed": 116,
+      "SS": 258,
+      "SF": 235,
+      "FS": 75,
+      "SS_vs_SF": 86,
+      "exact_FS": 269,
+      "cases_FS": 53,
+      "cases_SS_vs_SF": 62
+     },
+     {
+      "stage": 6,
+      "n_sites": 137,
+      "n_changed": 109,
+      "SS": 250,
+      "SF": 227,
+      "FS": 91,
+      "SS_vs_SF": 92,
+      "exact_FS": 238,
+      "cases_FS": 66,
+      "cases_SS_vs_SF": 64
+     },
+     {
+      "stage": 7,
+      "n_sites": 129,
+      "n_changed": 100,
+      "SS": 215,
+      "SF": 194,
+      "FS": 106,
+      "SS_vs_SF": 109,
+      "exact_FS": 219,
+      "cases_FS": 76,
+      "cases_SS_vs_SF": 81
+     },
+     {
+      "stage": 8,
+      "n_sites": 151,
+      "n_changed": 108,
+      "SS": 216,
+      "SF": 199,
+      "FS": 110,
+      "SS_vs_SF": 98,
+      "exact_FS": 201,
+      "cases_FS": 83,
+      "cases_SS_vs_SF": 75
+     }
+    ]
+   },
+   "same_total": {
+    "n": 521,
+    "diff_at": 102,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 152,
+      "n_changed": 116,
+      "SS": 306,
+      "SF": 277,
+      "FS": 46,
+      "SS_vs_SF": 46,
+      "exact_FS": 405,
+      "cases_FS": 35,
+      "cases_SS_vs_SF": 31
+     },
+     {
+      "stage": 4,
+      "n_sites": 150,
+      "n_changed": 117,
+      "SS": 309,
+      "SF": 292,
+      "FS": 76,
+      "SS_vs_SF": 63,
+      "exact_FS": 339,
+      "cases_FS": 53,
+      "cases_SS_vs_SF": 49
+     },
+     {
+      "stage": 5,
+      "n_sites": 176,
+      "n_changed": 139,
+      "SS": 331,
+      "SF": 306,
+      "FS": 95,
+      "SS_vs_SF": 104,
+      "exact_FS": 280,
+      "cases_FS": 62,
+      "cases_SS_vs_SF": 74
+     },
+     {
+      "stage": 6,
+      "n_sites": 170,
+      "n_changed": 133,
+      "SS": 312,
+      "SF": 289,
+      "FS": 113,
+      "SS_vs_SF": 112,
+      "exact_FS": 245,
+      "cases_FS": 80,
+      "cases_SS_vs_SF": 76
+     },
+     {
+      "stage": 7,
+      "n_sites": 159,
+      "n_changed": 122,
+      "SS": 277,
+      "SF": 254,
+      "FS": 132,
+      "SS_vs_SF": 129,
+      "exact_FS": 223,
+      "cases_FS": 92,
+      "cases_SS_vs_SF": 93
+     },
+     {
+      "stage": 8,
+      "n_sites": 176,
+      "n_changed": 126,
+      "SS": 265,
+      "SF": 248,
+      "FS": 134,
+      "SS_vs_SF": 124,
+      "exact_FS": 204,
+      "cases_FS": 98,
+      "cases_SS_vs_SF": 93
+     }
+    ]
+   }
+  },
+  "FedAvg/4": {
+   "all": {
+    "n": 768,
+    "diff_at": 1002,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 528,
+      "n_changed": 371,
+      "SS": 1043,
+      "SF": 1046,
+      "FS": 83,
+      "SS_vs_SF": 92,
+      "exact_FS": 397,
+      "cases_FS": 69,
+      "cases_SS_vs_SF": 74
+     },
+     {
+      "stage": 6,
+      "n_sites": 565,
+      "n_changed": 370,
+      "SS": 1029,
+      "SF": 1017,
+      "FS": 154,
+      "SS_vs_SF": 153,
+      "exact_FS": 229,
+      "cases_FS": 124,
+      "cases_SS_vs_SF": 126
+     },
+     {
+      "stage": 7,
+      "n_sites": 554,
+      "n_changed": 371,
+      "SS": 970,
+      "SF": 966,
+      "FS": 209,
+      "SS_vs_SF": 196,
+      "exact_FS": 145,
+      "cases_FS": 167,
+      "cases_SS_vs_SF": 151
+     },
+     {
+      "stage": 8,
+      "n_sites": 552,
+      "n_changed": 398,
+      "SS": 986,
+      "SF": 967,
+      "FS": 251,
+      "SS_vs_SF": 267,
+      "exact_FS": 87,
+      "cases_FS": 185,
+      "cases_SS_vs_SF": 197
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 280,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 134,
+      "n_changed": 100,
+      "SS": 223,
+      "SF": 217,
+      "FS": 26,
+      "SS_vs_SF": 26,
+      "exact_FS": 180,
+      "cases_FS": 22,
+      "cases_SS_vs_SF": 20
+     },
+     {
+      "stage": 6,
+      "n_sites": 117,
+      "n_changed": 92,
+      "SS": 241,
+      "SF": 242,
+      "FS": 36,
+      "SS_vs_SF": 33,
+      "exact_FS": 130,
+      "cases_FS": 27,
+      "cases_SS_vs_SF": 30
+     },
+     {
+      "stage": 7,
+      "n_sites": 154,
+      "n_changed": 115,
+      "SS": 219,
+      "SF": 202,
+      "FS": 55,
+      "SS_vs_SF": 49,
+      "exact_FS": 86,
+      "cases_FS": 40,
+      "cases_SS_vs_SF": 40
+     },
+     {
+      "stage": 8,
+      "n_sites": 151,
+      "n_changed": 114,
+      "SS": 267,
+      "SF": 250,
+      "FS": 73,
+      "SS_vs_SF": 65,
+      "exact_FS": 55,
+      "cases_FS": 54,
+      "cases_SS_vs_SF": 50
+     }
+    ]
+   },
+   "same_total": {
+    "n": 351,
+    "diff_at": 159,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 182,
+      "n_changed": 134,
+      "SS": 326,
+      "SF": 324,
+      "FS": 32,
+      "SS_vs_SF": 34,
+      "exact_FS": 217,
+      "cases_FS": 27,
+      "cases_SS_vs_SF": 27
+     },
+     {
+      "stage": 6,
+      "n_sites": 182,
+      "n_changed": 131,
+      "SS": 341,
+      "SF": 341,
+      "FS": 46,
+      "SS_vs_SF": 50,
+      "exact_FS": 143,
+      "cases_FS": 37,
+      "cases_SS_vs_SF": 43
+     },
+     {
+      "stage": 7,
+      "n_sites": 218,
+      "n_changed": 158,
+      "SS": 315,
+      "SF": 307,
+      "FS": 76,
+      "SS_vs_SF": 70,
+      "exact_FS": 94,
+      "cases_FS": 59,
+      "cases_SS_vs_SF": 57
+     },
+     {
+      "stage": 8,
+      "n_sites": 207,
+      "n_changed": 157,
+      "SS": 370,
+      "SF": 354,
+      "FS": 99,
+      "SS_vs_SF": 94,
+      "exact_FS": 57,
+      "cases_FS": 75,
+      "cases_SS_vs_SF": 72
+     }
+    ]
+   }
+  },
+  "FedAvg/7": {
+   "all": {
+    "n": 768,
+    "diff_at": 1162,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 628,
+      "n_changed": 426,
+      "SS": 1198,
+      "SF": 1181,
+      "FS": 59,
+      "SS_vs_SF": 49,
+      "exact_FS": 342,
+      "cases_FS": 46,
+      "cases_SS_vs_SF": 39
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 227,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 128,
+      "n_changed": 95,
+      "SS": 237,
+      "SF": 233,
+      "FS": 5,
+      "SS_vs_SF": 8,
+      "exact_FS": 132,
+      "cases_FS": 4,
+      "cases_SS_vs_SF": 8
+     }
+    ]
+   },
+   "same_total": {
+    "n": 314,
+    "diff_at": 228,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 212,
+      "n_changed": 154,
+      "SS": 390,
+      "SF": 384,
+      "FS": 15,
+      "SS_vs_SF": 14,
+      "exact_FS": 160,
+      "cases_FS": 11,
+      "cases_SS_vs_SF": 13
+     }
+    ]
+   }
+  }
+ },
+ "PolicyQA/32B": {
+  "Fed3R/1": {
+   "all": {
+    "n": 280,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 280,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   },
+   "same_total": {
+    "n": 280,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   }
+  },
+  "Fed3R/2": {
+   "all": {
+    "n": 280,
+    "diff_at": 1473,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 700,
+      "n_changed": 264,
+      "SS": 1273,
+      "SF": 1158,
+      "FS": 539,
+      "SS_vs_SF": 528,
+      "exact_FS": 16,
+      "cases_FS": 187,
+      "cases_SS_vs_SF": 187
+     },
+     {
+      "stage": 4,
+      "n_sites": 629,
+      "n_changed": 249,
+      "SS": 1117,
+      "SF": 883,
+      "FS": 660,
+      "SS_vs_SF": 670,
+      "exact_FS": 3,
+      "cases_FS": 230,
+      "cases_SS_vs_SF": 217
+     },
+     {
+      "stage": 5,
+      "n_sites": 570,
+      "n_changed": 238,
+      "SS": 1014,
+      "SF": 715,
+      "FS": 634,
+      "SS_vs_SF": 652,
+      "exact_FS": 0,
+      "cases_FS": 230,
+      "cases_SS_vs_SF": 229
+     },
+     {
+      "stage": 6,
+      "n_sites": 589,
+      "n_changed": 243,
+      "SS": 870,
+      "SF": 610,
+      "FS": 604,
+      "SS_vs_SF": 628,
+      "exact_FS": 0,
+      "cases_FS": 229,
+      "cases_SS_vs_SF": 220
+     },
+     {
+      "stage": 7,
+      "n_sites": 470,
+      "n_changed": 221,
+      "SS": 836,
+      "SF": 534,
+      "FS": 572,
+      "SS_vs_SF": 584,
+      "exact_FS": 0,
+      "cases_FS": 222,
+      "cases_SS_vs_SF": 231
+     },
+     {
+      "stage": 8,
+      "n_sites": 397,
+      "n_changed": 212,
+      "SS": 732,
+      "SF": 447,
+      "FS": 565,
+      "SS_vs_SF": 545,
+      "exact_FS": 0,
+      "cases_FS": 227,
+      "cases_SS_vs_SF": 212
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 6,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 11,
+      "n_changed": 6,
+      "SS": 14,
+      "SF": 7,
+      "FS": 12,
+      "SS_vs_SF": 11,
+      "exact_FS": 0,
+      "cases_FS": 4,
+      "cases_SS_vs_SF": 4
+     },
+     {
+      "stage": 4,
+      "n_sites": 9,
+      "n_changed": 5,
+      "SS": 22,
+      "SF": 13,
+      "FS": 14,
+      "SS_vs_SF": 15,
+      "exact_FS": 0,
+      "cases_FS": 4,
+      "cases_SS_vs_SF": 5
+     },
+     {
+      "stage": 5,
+      "n_sites": 9,
+      "n_changed": 5,
+      "SS": 15,
+      "SF": 2,
+      "FS": 12,
+      "SS_vs_SF": 14,
+      "exact_FS": 0,
+      "cases_FS": 3,
+      "cases_SS_vs_SF": 4
+     },
+     {
+      "stage": 6,
+      "n_sites": 14,
+      "n_changed": 5,
+      "SS": 14,
+      "SF": 4,
+      "FS": 10,
+      "SS_vs_SF": 10,
+      "exact_FS": 0,
+      "cases_FS": 3,
+      "cases_SS_vs_SF": 3
+     },
+     {
+      "stage": 7,
+      "n_sites": 8,
+      "n_changed": 5,
+      "SS": 16,
+      "SF": 1,
+      "FS": 14,
+      "SS_vs_SF": 15,
+      "exact_FS": 0,
+      "cases_FS": 5,
+      "cases_SS_vs_SF": 5
+     },
+     {
+      "stage": 8,
+      "n_sites": 9,
+      "n_changed": 4,
+      "SS": 11,
+      "SF": 3,
+      "FS": 9,
+      "SS_vs_SF": 10,
+      "exact_FS": 0,
+      "cases_FS": 5,
+      "cases_SS_vs_SF": 4
+     }
+    ]
+   },
+   "same_total": {
+    "n": 55,
+    "diff_at": 248,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 138,
+      "n_changed": 53,
+      "SS": 227,
+      "SF": 207,
+      "FS": 110,
+      "SS_vs_SF": 110,
+      "exact_FS": 2,
+      "cases_FS": 37,
+      "cases_SS_vs_SF": 38
+     },
+     {
+      "stage": 4,
+      "n_sites": 114,
+      "n_changed": 46,
+      "SS": 193,
+      "SF": 165,
+      "FS": 126,
+      "SS_vs_SF": 110,
+      "exact_FS": 0,
+      "cases_FS": 44,
+      "cases_SS_vs_SF": 38
+     },
+     {
+      "stage": 5,
+      "n_sites": 98,
+      "n_changed": 45,
+      "SS": 180,
+      "SF": 138,
+      "FS": 107,
+      "SS_vs_SF": 113,
+      "exact_FS": 0,
+      "cases_FS": 42,
+      "cases_SS_vs_SF": 42
+     },
+     {
+      "stage": 6,
+      "n_sites": 91,
+      "n_changed": 44,
+      "SS": 140,
+      "SF": 113,
+      "FS": 90,
+      "SS_vs_SF": 95,
+      "exact_FS": 0,
+      "cases_FS": 41,
+      "cases_SS_vs_SF": 38
+     },
+     {
+      "stage": 7,
+      "n_sites": 89,
+      "n_changed": 46,
+      "SS": 143,
+      "SF": 97,
+      "FS": 103,
+      "SS_vs_SF": 103,
+      "exact_FS": 0,
+      "cases_FS": 38,
+      "cases_SS_vs_SF": 45
+     },
+     {
+      "stage": 8,
+      "n_sites": 82,
+      "n_changed": 41,
+      "SS": 128,
+      "SF": 75,
+      "FS": 99,
+      "SS_vs_SF": 100,
+      "exact_FS": 0,
+      "cases_FS": 44,
+      "cases_SS_vs_SF": 40
+     }
+    ]
+   }
+  },
+  "Fed3R/4": {
+   "all": {
+    "n": 280,
+    "diff_at": 1557,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 765,
+      "n_changed": 263,
+      "SS": 1370,
+      "SF": 1342,
+      "FS": 338,
+      "SS_vs_SF": 404,
+      "exact_FS": 17,
+      "cases_FS": 165,
+      "cases_SS_vs_SF": 177
+     },
+     {
+      "stage": 6,
+      "n_sites": 709,
+      "n_changed": 260,
+      "SS": 1190,
+      "SF": 1101,
+      "FS": 455,
+      "SS_vs_SF": 515,
+      "exact_FS": 4,
+      "cases_FS": 189,
+      "cases_SS_vs_SF": 206
+     },
+     {
+      "stage": 7,
+      "n_sites": 603,
+      "n_changed": 252,
+      "SS": 1046,
+      "SF": 926,
+      "FS": 497,
+      "SS_vs_SF": 482,
+      "exact_FS": 1,
+      "cases_FS": 210,
+      "cases_SS_vs_SF": 208
+     },
+     {
+      "stage": 8,
+      "n_sites": 523,
+      "n_changed": 243,
+      "SS": 923,
+      "SF": 792,
+      "FS": 518,
+      "SS_vs_SF": 519,
+      "exact_FS": 0,
+      "cases_FS": 214,
+      "cases_SS_vs_SF": 208
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 2,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 3,
+      "n_changed": 1,
+      "SS": 7,
+      "SF": 6,
+      "FS": 1,
+      "SS_vs_SF": 1,
+      "exact_FS": 1,
+      "cases_FS": 1,
+      "cases_SS_vs_SF": 1
+     },
+     {
+      "stage": 6,
+      "n_sites": 3,
+      "n_changed": 2,
+      "SS": 2,
+      "SF": 2,
+      "FS": 0,
+      "SS_vs_SF": 2,
+      "exact_FS": 0,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 1
+     },
+     {
+      "stage": 7,
+      "n_sites": 4,
+      "n_changed": 2,
+      "SS": 5,
+      "SF": 5,
+      "FS": 3,
+      "SS_vs_SF": 0,
+      "exact_FS": 0,
+      "cases_FS": 1,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 2,
+      "n_changed": 2,
+      "SS": 5,
+      "SF": 4,
+      "FS": 3,
+      "SS_vs_SF": 1,
+      "exact_FS": 0,
+      "cases_FS": 1,
+      "cases_SS_vs_SF": 1
+     }
+    ]
+   },
+   "same_total": {
+    "n": 51,
+    "diff_at": 270,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 134,
+      "n_changed": 46,
+      "SS": 211,
+      "SF": 213,
+      "FS": 48,
+      "SS_vs_SF": 77,
+      "exact_FS": 5,
+      "cases_FS": 31,
+      "cases_SS_vs_SF": 33
+     },
+     {
+      "stage": 6,
+      "n_sites": 112,
+      "n_changed": 44,
+      "SS": 210,
+      "SF": 195,
+      "FS": 90,
+      "SS_vs_SF": 77,
+      "exact_FS": 2,
+      "cases_FS": 37,
+      "cases_SS_vs_SF": 36
+     },
+     {
+      "stage": 7,
+      "n_sites": 112,
+      "n_changed": 45,
+      "SS": 179,
+      "SF": 164,
+      "FS": 86,
+      "SS_vs_SF": 80,
+      "exact_FS": 0,
+      "cases_FS": 41,
+      "cases_SS_vs_SF": 40
+     },
+     {
+      "stage": 8,
+      "n_sites": 70,
+      "n_changed": 43,
+      "SS": 162,
+      "SF": 134,
+      "FS": 95,
+      "SS_vs_SF": 95,
+      "exact_FS": 0,
+      "cases_FS": 37,
+      "cases_SS_vs_SF": 36
+     }
+    ]
+   }
+  },
+  "Fed3R/7": {
+   "all": {
+    "n": 280,
+    "diff_at": 1284,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 609,
+      "n_changed": 251,
+      "SS": 1100,
+      "SF": 1096,
+      "FS": 193,
+      "SS_vs_SF": 190,
+      "exact_FS": 29,
+      "cases_FS": 112,
+      "cases_SS_vs_SF": 119
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 8,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 8,
+      "n_changed": 5,
+      "SS": 17,
+      "SF": 16,
+      "FS": 2,
+      "SS_vs_SF": 3,
+      "exact_FS": 3,
+      "cases_FS": 2,
+      "cases_SS_vs_SF": 2
+     }
+    ]
+   },
+   "same_total": {
+    "n": 55,
+    "diff_at": 233,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 124,
+      "n_changed": 47,
+      "SS": 206,
+      "SF": 203,
+      "FS": 41,
+      "SS_vs_SF": 36,
+      "exact_FS": 8,
+      "cases_FS": 20,
+      "cases_SS_vs_SF": 21
+     }
+    ]
+   }
+  },
+  "FedAvg/1": {
+   "all": {
+    "n": 280,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 280,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   },
+   "same_total": {
+    "n": 280,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 280,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   }
+  },
+  "FedAvg/2": {
+   "all": {
+    "n": 280,
+    "diff_at": 163,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 90,
+      "n_changed": 72,
+      "SS": 191,
+      "SF": 188,
+      "FS": 26,
+      "SS_vs_SF": 21,
+      "exact_FS": 208,
+      "cases_FS": 19,
+      "cases_SS_vs_SF": 18
+     },
+     {
+      "stage": 4,
+      "n_sites": 122,
+      "n_changed": 87,
+      "SS": 224,
+      "SF": 225,
+      "FS": 48,
+      "SS_vs_SF": 49,
+      "exact_FS": 153,
+      "cases_FS": 35,
+      "cases_SS_vs_SF": 34
+     },
+     {
+      "stage": 5,
+      "n_sites": 118,
+      "n_changed": 84,
+      "SS": 189,
+      "SF": 177,
+      "FS": 48,
+      "SS_vs_SF": 58,
+      "exact_FS": 120,
+      "cases_FS": 38,
+      "cases_SS_vs_SF": 35
+     },
+     {
+      "stage": 6,
+      "n_sites": 119,
+      "n_changed": 87,
+      "SS": 185,
+      "SF": 177,
+      "FS": 61,
+      "SS_vs_SF": 56,
+      "exact_FS": 99,
+      "cases_FS": 52,
+      "cases_SS_vs_SF": 41
+     },
+     {
+      "stage": 7,
+      "n_sites": 106,
+      "n_changed": 90,
+      "SS": 182,
+      "SF": 165,
+      "FS": 76,
+      "SS_vs_SF": 60,
+      "exact_FS": 89,
+      "cases_FS": 56,
+      "cases_SS_vs_SF": 42
+     },
+     {
+      "stage": 8,
+      "n_sites": 141,
+      "n_changed": 95,
+      "SS": 185,
+      "SF": 162,
+      "FS": 84,
+      "SS_vs_SF": 81,
+      "exact_FS": 78,
+      "cases_FS": 68,
+      "cases_SS_vs_SF": 61
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 174,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 38,
+      "n_changed": 31,
+      "SS": 84,
+      "SF": 84,
+      "FS": 14,
+      "SS_vs_SF": 6,
+      "exact_FS": 143,
+      "cases_FS": 10,
+      "cases_SS_vs_SF": 6
+     },
+     {
+      "stage": 4,
+      "n_sites": 54,
+      "n_changed": 41,
+      "SS": 107,
+      "SF": 117,
+      "FS": 18,
+      "SS_vs_SF": 14,
+      "exact_FS": 115,
+      "cases_FS": 13,
+      "cases_SS_vs_SF": 11
+     },
+     {
+      "stage": 5,
+      "n_sites": 49,
+      "n_changed": 40,
+      "SS": 72,
+      "SF": 73,
+      "FS": 22,
+      "SS_vs_SF": 15,
+      "exact_FS": 94,
+      "cases_FS": 18,
+      "cases_SS_vs_SF": 9
+     },
+     {
+      "stage": 6,
+      "n_sites": 46,
+      "n_changed": 37,
+      "SS": 85,
+      "SF": 87,
+      "FS": 21,
+      "SS_vs_SF": 28,
+      "exact_FS": 80,
+      "cases_FS": 18,
+      "cases_SS_vs_SF": 20
+     },
+     {
+      "stage": 7,
+      "n_sites": 58,
+      "n_changed": 49,
+      "SS": 84,
+      "SF": 82,
+      "FS": 34,
+      "SS_vs_SF": 34,
+      "exact_FS": 73,
+      "cases_FS": 25,
+      "cases_SS_vs_SF": 22
+     },
+     {
+      "stage": 8,
+      "n_sites": 63,
+      "n_changed": 46,
+      "SS": 98,
+      "SF": 84,
+      "FS": 37,
+      "SS_vs_SF": 40,
+      "exact_FS": 65,
+      "cases_FS": 30,
+      "cases_SS_vs_SF": 32
+     }
+    ]
+   },
+   "same_total": {
+    "n": 191,
+    "diff_at": 38,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 55,
+      "n_changed": 41,
+      "SS": 109,
+      "SF": 109,
+      "FS": 19,
+      "SS_vs_SF": 12,
+      "exact_FS": 150,
+      "cases_FS": 13,
+      "cases_SS_vs_SF": 11
+     },
+     {
+      "stage": 4,
+      "n_sites": 70,
+      "n_changed": 49,
+      "SS": 127,
+      "SF": 132,
+      "FS": 24,
+      "SS_vs_SF": 23,
+      "exact_FS": 118,
+      "cases_FS": 17,
+      "cases_SS_vs_SF": 17
+     },
+     {
+      "stage": 5,
+      "n_sites": 59,
+      "n_changed": 46,
+      "SS": 88,
+      "SF": 86,
+      "FS": 30,
+      "SS_vs_SF": 22,
+      "exact_FS": 97,
+      "cases_FS": 25,
+      "cases_SS_vs_SF": 15
+     },
+     {
+      "stage": 6,
+      "n_sites": 57,
+      "n_changed": 47,
+      "SS": 99,
+      "SF": 103,
+      "FS": 28,
+      "SS_vs_SF": 32,
+      "exact_FS": 82,
+      "cases_FS": 25,
+      "cases_SS_vs_SF": 23
+     },
+     {
+      "stage": 7,
+      "n_sites": 64,
+      "n_changed": 55,
+      "SS": 94,
+      "SF": 91,
+      "FS": 39,
+      "SS_vs_SF": 39,
+      "exact_FS": 75,
+      "cases_FS": 30,
+      "cases_SS_vs_SF": 26
+     },
+     {
+      "stage": 8,
+      "n_sites": 73,
+      "n_changed": 54,
+      "SS": 111,
+      "SF": 94,
+      "FS": 44,
+      "SS_vs_SF": 45,
+      "exact_FS": 66,
+      "cases_FS": 36,
+      "cases_SS_vs_SF": 36
+     }
+    ]
+   }
+  },
+  "FedAvg/4": {
+   "all": {
+    "n": 280,
+    "diff_at": 315,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 186,
+      "n_changed": 140,
+      "SS": 302,
+      "SF": 308,
+      "FS": 35,
+      "SS_vs_SF": 30,
+      "exact_FS": 140,
+      "cases_FS": 27,
+      "cases_SS_vs_SF": 26
+     },
+     {
+      "stage": 6,
+      "n_sites": 179,
+      "n_changed": 133,
+      "SS": 315,
+      "SF": 303,
+      "FS": 48,
+      "SS_vs_SF": 40,
+      "exact_FS": 82,
+      "cases_FS": 39,
+      "cases_SS_vs_SF": 35
+     },
+     {
+      "stage": 7,
+      "n_sites": 184,
+      "n_changed": 140,
+      "SS": 340,
+      "SF": 322,
+      "FS": 63,
+      "SS_vs_SF": 69,
+      "exact_FS": 51,
+      "cases_FS": 48,
+      "cases_SS_vs_SF": 51
+     },
+     {
+      "stage": 8,
+      "n_sites": 193,
+      "n_changed": 137,
+      "SS": 332,
+      "SF": 322,
+      "FS": 72,
+      "SS_vs_SF": 74,
+      "exact_FS": 33,
+      "cases_FS": 61,
+      "cases_SS_vs_SF": 59
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 112,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 54,
+      "n_changed": 41,
+      "SS": 83,
+      "SF": 88,
+      "FS": 10,
+      "SS_vs_SF": 13,
+      "exact_FS": 71,
+      "cases_FS": 8,
+      "cases_SS_vs_SF": 11
+     },
+     {
+      "stage": 6,
+      "n_sites": 66,
+      "n_changed": 53,
+      "SS": 91,
+      "SF": 90,
+      "FS": 14,
+      "SS_vs_SF": 13,
+      "exact_FS": 41,
+      "cases_FS": 12,
+      "cases_SS_vs_SF": 11
+     },
+     {
+      "stage": 7,
+      "n_sites": 60,
+      "n_changed": 47,
+      "SS": 103,
+      "SF": 101,
+      "FS": 16,
+      "SS_vs_SF": 32,
+      "exact_FS": 27,
+      "cases_FS": 14,
+      "cases_SS_vs_SF": 25
+     },
+     {
+      "stage": 8,
+      "n_sites": 61,
+      "n_changed": 45,
+      "SS": 96,
+      "SF": 94,
+      "FS": 23,
+      "SS_vs_SF": 30,
+      "exact_FS": 20,
+      "cases_FS": 21,
+      "cases_SS_vs_SF": 24
+     }
+    ]
+   },
+   "same_total": {
+    "n": 142,
+    "diff_at": 72,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 84,
+      "n_changed": 62,
+      "SS": 125,
+      "SF": 131,
+      "FS": 14,
+      "SS_vs_SF": 14,
+      "exact_FS": 80,
+      "cases_FS": 11,
+      "cases_SS_vs_SF": 12
+     },
+     {
+      "stage": 6,
+      "n_sites": 94,
+      "n_changed": 76,
+      "SS": 125,
+      "SF": 123,
+      "FS": 17,
+      "SS_vs_SF": 20,
+      "exact_FS": 45,
+      "cases_FS": 15,
+      "cases_SS_vs_SF": 17
+     },
+     {
+      "stage": 7,
+      "n_sites": 90,
+      "n_changed": 68,
+      "SS": 153,
+      "SF": 149,
+      "FS": 25,
+      "SS_vs_SF": 38,
+      "exact_FS": 28,
+      "cases_FS": 21,
+      "cases_SS_vs_SF": 31
+     },
+     {
+      "stage": 8,
+      "n_sites": 87,
+      "n_changed": 64,
+      "SS": 147,
+      "SF": 141,
+      "FS": 35,
+      "SS_vs_SF": 42,
+      "exact_FS": 21,
+      "cases_FS": 31,
+      "cases_SS_vs_SF": 32
+     }
+    ]
+   }
+  },
+  "FedAvg/7": {
+   "all": {
+    "n": 280,
+    "diff_at": 348,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 221,
+      "n_changed": 151,
+      "SS": 394,
+      "SF": 394,
+      "FS": 20,
+      "SS_vs_SF": 16,
+      "exact_FS": 129,
+      "cases_FS": 18,
+      "cases_SS_vs_SF": 14
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 93,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 55,
+      "n_changed": 44,
+      "SS": 90,
+      "SF": 92,
+      "FS": 2,
+      "SS_vs_SF": 2,
+      "exact_FS": 49,
+      "cases_FS": 2,
+      "cases_SS_vs_SF": 2
+     }
+    ]
+   },
+   "same_total": {
+    "n": 124,
+    "diff_at": 64,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 78,
+      "n_changed": 60,
+      "SS": 146,
+      "SF": 148,
+      "FS": 4,
+      "SS_vs_SF": 2,
+      "exact_FS": 64,
+      "cases_FS": 4,
+      "cases_SS_vs_SF": 2
+     }
+    ]
+   }
+  }
+ },
+ "external/32B": {
+  "Fed3R/1": {
+   "all": {
+    "n": 768,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 768,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   },
+   "same_total": {
+    "n": 768,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   }
+  },
+  "Fed3R/2": {
+   "all": {
+    "n": 768,
+    "diff_at": 5351,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 2355,
+      "n_changed": 737,
+      "SS": 4435,
+      "SF": 3986,
+      "FS": 2053,
+      "SS_vs_SF": 2021,
+      "exact_FS": 31,
+      "cases_FS": 614,
+      "cases_SS_vs_SF": 609
+     },
+     {
+      "stage": 4,
+      "n_sites": 1965,
+      "n_changed": 709,
+      "SS": 3595,
+      "SF": 2992,
+      "FS": 2166,
+      "SS_vs_SF": 2224,
+      "exact_FS": 4,
+      "cases_FS": 656,
+      "cases_SS_vs_SF": 661
+     },
+     {
+      "stage": 5,
+      "n_sites": 1752,
+      "n_changed": 680,
+      "SS": 3175,
+      "SF": 2389,
+      "FS": 2150,
+      "SS_vs_SF": 2115,
+      "exact_FS": 1,
+      "cases_FS": 656,
+      "cases_SS_vs_SF": 651
+     },
+     {
+      "stage": 6,
+      "n_sites": 1538,
+      "n_changed": 669,
+      "SS": 2735,
+      "SF": 2079,
+      "FS": 1849,
+      "SS_vs_SF": 1978,
+      "exact_FS": 1,
+      "cases_FS": 639,
+      "cases_SS_vs_SF": 671
+     },
+     {
+      "stage": 7,
+      "n_sites": 1324,
+      "n_changed": 626,
+      "SS": 2370,
+      "SF": 1720,
+      "FS": 1780,
+      "SS_vs_SF": 1783,
+      "exact_FS": 1,
+      "cases_FS": 642,
+      "cases_SS_vs_SF": 646
+     },
+     {
+      "stage": 8,
+      "n_sites": 1213,
+      "n_changed": 589,
+      "SS": 2100,
+      "SF": 1520,
+      "FS": 1610,
+      "SS_vs_SF": 1646,
+      "exact_FS": 1,
+      "cases_FS": 620,
+      "cases_SS_vs_SF": 639
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 8,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 7,
+      "n_changed": 5,
+      "SS": 21,
+      "SF": 18,
+      "FS": 8,
+      "SS_vs_SF": 7,
+      "exact_FS": 3,
+      "cases_FS": 3,
+      "cases_SS_vs_SF": 4
+     },
+     {
+      "stage": 4,
+      "n_sites": 9,
+      "n_changed": 5,
+      "SS": 8,
+      "SF": 9,
+      "FS": 7,
+      "SS_vs_SF": 7,
+      "exact_FS": 1,
+      "cases_FS": 6,
+      "cases_SS_vs_SF": 5
+     },
+     {
+      "stage": 5,
+      "n_sites": 6,
+      "n_changed": 5,
+      "SS": 17,
+      "SF": 11,
+      "FS": 8,
+      "SS_vs_SF": 8,
+      "exact_FS": 1,
+      "cases_FS": 4,
+      "cases_SS_vs_SF": 4
+     },
+     {
+      "stage": 6,
+      "n_sites": 7,
+      "n_changed": 4,
+      "SS": 15,
+      "SF": 7,
+      "FS": 11,
+      "SS_vs_SF": 11,
+      "exact_FS": 1,
+      "cases_FS": 4,
+      "cases_SS_vs_SF": 5
+     },
+     {
+      "stage": 7,
+      "n_sites": 4,
+      "n_changed": 4,
+      "SS": 10,
+      "SF": 7,
+      "FS": 4,
+      "SS_vs_SF": 5,
+      "exact_FS": 1,
+      "cases_FS": 3,
+      "cases_SS_vs_SF": 2
+     },
+     {
+      "stage": 8,
+      "n_sites": 8,
+      "n_changed": 3,
+      "SS": 8,
+      "SF": 6,
+      "FS": 6,
+      "SS_vs_SF": 4,
+      "exact_FS": 1,
+      "cases_FS": 4,
+      "cases_SS_vs_SF": 3
+     }
+    ]
+   },
+   "same_total": {
+    "n": 132,
+    "diff_at": 761,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 346,
+      "n_changed": 118,
+      "SS": 681,
+      "SF": 616,
+      "FS": 335,
+      "SS_vs_SF": 310,
+      "exact_FS": 14,
+      "cases_FS": 104,
+      "cases_SS_vs_SF": 96
+     },
+     {
+      "stage": 4,
+      "n_sites": 323,
+      "n_changed": 118,
+      "SS": 542,
+      "SF": 476,
+      "FS": 343,
+      "SS_vs_SF": 332,
+      "exact_FS": 3,
+      "cases_FS": 109,
+      "cases_SS_vs_SF": 105
+     },
+     {
+      "stage": 5,
+      "n_sites": 275,
+      "n_changed": 113,
+      "SS": 541,
+      "SF": 385,
+      "FS": 368,
+      "SS_vs_SF": 358,
+      "exact_FS": 1,
+      "cases_FS": 108,
+      "cases_SS_vs_SF": 109
+     },
+     {
+      "stage": 6,
+      "n_sites": 263,
+      "n_changed": 110,
+      "SS": 470,
+      "SF": 339,
+      "FS": 328,
+      "SS_vs_SF": 354,
+      "exact_FS": 1,
+      "cases_FS": 109,
+      "cases_SS_vs_SF": 118
+     },
+     {
+      "stage": 7,
+      "n_sites": 210,
+      "n_changed": 103,
+      "SS": 410,
+      "SF": 276,
+      "FS": 309,
+      "SS_vs_SF": 319,
+      "exact_FS": 1,
+      "cases_FS": 104,
+      "cases_SS_vs_SF": 106
+     },
+     {
+      "stage": 8,
+      "n_sites": 220,
+      "n_changed": 100,
+      "SS": 360,
+      "SF": 253,
+      "FS": 283,
+      "SS_vs_SF": 300,
+      "exact_FS": 1,
+      "cases_FS": 110,
+      "cases_SS_vs_SF": 108
+     }
+    ]
+   }
+  },
+  "Fed3R/4": {
+   "all": {
+    "n": 768,
+    "diff_at": 4840,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 2217,
+      "n_changed": 727,
+      "SS": 4181,
+      "SF": 4140,
+      "FS": 1209,
+      "SS_vs_SF": 1254,
+      "exact_FS": 41,
+      "cases_FS": 535,
+      "cases_SS_vs_SF": 522
+     },
+     {
+      "stage": 6,
+      "n_sites": 1945,
+      "n_changed": 725,
+      "SS": 3665,
+      "SF": 3469,
+      "FS": 1473,
+      "SS_vs_SF": 1490,
+      "exact_FS": 6,
+      "cases_FS": 583,
+      "cases_SS_vs_SF": 580
+     },
+     {
+      "stage": 7,
+      "n_sites": 1709,
+      "n_changed": 696,
+      "SS": 3103,
+      "SF": 2848,
+      "FS": 1590,
+      "SS_vs_SF": 1498,
+      "exact_FS": 4,
+      "cases_FS": 619,
+      "cases_SS_vs_SF": 593
+     },
+     {
+      "stage": 8,
+      "n_sites": 1596,
+      "n_changed": 678,
+      "SS": 2707,
+      "SF": 2473,
+      "FS": 1496,
+      "SS_vs_SF": 1479,
+      "exact_FS": 0,
+      "cases_FS": 611,
+      "cases_SS_vs_SF": 581
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 7,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 12,
+      "n_changed": 6,
+      "SS": 16,
+      "SF": 16,
+      "FS": 6,
+      "SS_vs_SF": 6,
+      "exact_FS": 1,
+      "cases_FS": 5,
+      "cases_SS_vs_SF": 3
+     },
+     {
+      "stage": 6,
+      "n_sites": 12,
+      "n_changed": 4,
+      "SS": 22,
+      "SF": 19,
+      "FS": 8,
+      "SS_vs_SF": 7,
+      "exact_FS": 0,
+      "cases_FS": 5,
+      "cases_SS_vs_SF": 4
+     },
+     {
+      "stage": 7,
+      "n_sites": 7,
+      "n_changed": 5,
+      "SS": 15,
+      "SF": 11,
+      "FS": 2,
+      "SS_vs_SF": 6,
+      "exact_FS": 0,
+      "cases_FS": 2,
+      "cases_SS_vs_SF": 4
+     },
+     {
+      "stage": 8,
+      "n_sites": 7,
+      "n_changed": 4,
+      "SS": 12,
+      "SF": 9,
+      "FS": 4,
+      "SS_vs_SF": 5,
+      "exact_FS": 0,
+      "cases_FS": 4,
+      "cases_SS_vs_SF": 4
+     }
+    ]
+   },
+   "same_total": {
+    "n": 148,
+    "diff_at": 835,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 407,
+      "n_changed": 140,
+      "SS": 764,
+      "SF": 785,
+      "FS": 208,
+      "SS_vs_SF": 243,
+      "exact_FS": 8,
+      "cases_FS": 95,
+      "cases_SS_vs_SF": 101
+     },
+     {
+      "stage": 6,
+      "n_sites": 383,
+      "n_changed": 141,
+      "SS": 627,
+      "SF": 611,
+      "FS": 259,
+      "SS_vs_SF": 265,
+      "exact_FS": 0,
+      "cases_FS": 107,
+      "cases_SS_vs_SF": 105
+     },
+     {
+      "stage": 7,
+      "n_sites": 318,
+      "n_changed": 125,
+      "SS": 535,
+      "SF": 532,
+      "FS": 270,
+      "SS_vs_SF": 301,
+      "exact_FS": 0,
+      "cases_FS": 117,
+      "cases_SS_vs_SF": 115
+     },
+     {
+      "stage": 8,
+      "n_sites": 302,
+      "n_changed": 129,
+      "SS": 494,
+      "SF": 449,
+      "FS": 264,
+      "SS_vs_SF": 261,
+      "exact_FS": 0,
+      "cases_FS": 113,
+      "cases_SS_vs_SF": 102
+     }
+    ]
+   }
+  },
+  "Fed3R/7": {
+   "all": {
+    "n": 768,
+    "diff_at": 3793,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 1880,
+      "n_changed": 693,
+      "SS": 3370,
+      "SF": 3224,
+      "FS": 679,
+      "SS_vs_SF": 677,
+      "exact_FS": 75,
+      "cases_FS": 374,
+      "cases_SS_vs_SF": 373
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 15,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 21,
+      "n_changed": 11,
+      "SS": 29,
+      "SF": 29,
+      "FS": 5,
+      "SS_vs_SF": 2,
+      "exact_FS": 4,
+      "cases_FS": 5,
+      "cases_SS_vs_SF": 2
+     }
+    ]
+   },
+   "same_total": {
+    "n": 141,
+    "diff_at": 573,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 314,
+      "n_changed": 127,
+      "SS": 554,
+      "SF": 548,
+      "FS": 110,
+      "SS_vs_SF": 106,
+      "exact_FS": 14,
+      "cases_FS": 65,
+      "cases_SS_vs_SF": 59
+     }
+    ]
+   }
+  },
+  "FedAvg/1": {
+   "all": {
+    "n": 768,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 768,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   },
+   "same_total": {
+    "n": 768,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 2,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 3,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 4,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 5,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 6,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 7,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     },
+     {
+      "stage": 8,
+      "n_sites": 0,
+      "n_changed": 0,
+      "SS": 0,
+      "SF": 0,
+      "FS": 0,
+      "SS_vs_SF": 0,
+      "exact_FS": 768,
+      "cases_FS": 0,
+      "cases_SS_vs_SF": 0
+     }
+    ]
+   }
+  },
+  "FedAvg/2": {
+   "all": {
+    "n": 768,
+    "diff_at": 554,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 324,
+      "n_changed": 234,
+      "SS": 613,
+      "SF": 620,
+      "FS": 74,
+      "SS_vs_SF": 75,
+      "exact_FS": 534,
+      "cases_FS": 59,
+      "cases_SS_vs_SF": 61
+     },
+     {
+      "stage": 4,
+      "n_sites": 385,
+      "n_changed": 274,
+      "SS": 630,
+      "SF": 603,
+      "FS": 137,
+      "SS_vs_SF": 146,
+      "exact_FS": 385,
+      "cases_FS": 99,
+      "cases_SS_vs_SF": 105
+     },
+     {
+      "stage": 5,
+      "n_sites": 362,
+      "n_changed": 258,
+      "SS": 593,
+      "SF": 557,
+      "FS": 194,
+      "SS_vs_SF": 166,
+      "exact_FS": 317,
+      "cases_FS": 143,
+      "cases_SS_vs_SF": 113
+     },
+     {
+      "stage": 6,
+      "n_sites": 319,
+      "n_changed": 245,
+      "SS": 585,
+      "SF": 537,
+      "FS": 221,
+      "SS_vs_SF": 221,
+      "exact_FS": 281,
+      "cases_FS": 156,
+      "cases_SS_vs_SF": 151
+     },
+     {
+      "stage": 7,
+      "n_sites": 332,
+      "n_changed": 248,
+      "SS": 565,
+      "SF": 506,
+      "FS": 234,
+      "SS_vs_SF": 249,
+      "exact_FS": 254,
+      "cases_FS": 169,
+      "cases_SS_vs_SF": 177
+     },
+     {
+      "stage": 8,
+      "n_sites": 344,
+      "n_changed": 255,
+      "SS": 570,
+      "SF": 512,
+      "FS": 264,
+      "SS_vs_SF": 247,
+      "exact_FS": 238,
+      "cases_FS": 175,
+      "cases_SS_vs_SF": 178
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 458,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 104,
+      "n_changed": 89,
+      "SS": 202,
+      "SF": 201,
+      "FS": 25,
+      "SS_vs_SF": 27,
+      "exact_FS": 369,
+      "cases_FS": 21,
+      "cases_SS_vs_SF": 25
+     },
+     {
+      "stage": 4,
+      "n_sites": 130,
+      "n_changed": 104,
+      "SS": 229,
+      "SF": 218,
+      "FS": 52,
+      "SS_vs_SF": 55,
+      "exact_FS": 302,
+      "cases_FS": 40,
+      "cases_SS_vs_SF": 39
+     },
+     {
+      "stage": 5,
+      "n_sites": 134,
+      "n_changed": 103,
+      "SS": 214,
+      "SF": 193,
+      "FS": 79,
+      "SS_vs_SF": 49,
+      "exact_FS": 262,
+      "cases_FS": 57,
+      "cases_SS_vs_SF": 34
+     },
+     {
+      "stage": 6,
+      "n_sites": 121,
+      "n_changed": 104,
+      "SS": 216,
+      "SF": 198,
+      "FS": 96,
+      "SS_vs_SF": 92,
+      "exact_FS": 243,
+      "cases_FS": 71,
+      "cases_SS_vs_SF": 64
+     },
+     {
+      "stage": 7,
+      "n_sites": 127,
+      "n_changed": 96,
+      "SS": 213,
+      "SF": 179,
+      "FS": 85,
+      "SS_vs_SF": 98,
+      "exact_FS": 225,
+      "cases_FS": 70,
+      "cases_SS_vs_SF": 68
+     },
+     {
+      "stage": 8,
+      "n_sites": 151,
+      "n_changed": 114,
+      "SS": 222,
+      "SF": 182,
+      "FS": 104,
+      "SS_vs_SF": 90,
+      "exact_FS": 214,
+      "cases_FS": 71,
+      "cases_SS_vs_SF": 65
+     }
+    ]
+   },
+   "same_total": {
+    "n": 492,
+    "diff_at": 78,
+    "history": [
+     {
+      "stage": 3,
+      "n_sites": 127,
+      "n_changed": 104,
+      "SS": 251,
+      "SF": 251,
+      "FS": 31,
+      "SS_vs_SF": 30,
+      "exact_FS": 388,
+      "cases_FS": 24,
+      "cases_SS_vs_SF": 28
+     },
+     {
+      "stage": 4,
+      "n_sites": 163,
+      "n_changed": 126,
+      "SS": 292,
+      "SF": 278,
+      "FS": 69,
+      "SS_vs_SF": 62,
+      "exact_FS": 310,
+      "cases_FS": 49,
+      "cases_SS_vs_SF": 45
+     },
+     {
+      "stage": 5,
+      "n_sites": 157,
+      "n_changed": 119,
+      "SS": 255,
+      "SF": 230,
+      "FS": 96,
+      "SS_vs_SF": 61,
+      "exact_FS": 266,
+      "cases_FS": 70,
+      "cases_SS_vs_SF": 41
+     },
+     {
+      "stage": 6,
+      "n_sites": 141,
+      "n_changed": 120,
+      "SS": 257,
+      "SF": 244,
+      "FS": 112,
+      "SS_vs_SF": 108,
+      "exact_FS": 246,
+      "cases_FS": 83,
+      "cases_SS_vs_SF": 73
+     },
+     {
+      "stage": 7,
+      "n_sites": 146,
+      "n_changed": 112,
+      "SS": 252,
+      "SF": 219,
+      "FS": 103,
+      "SS_vs_SF": 124,
+      "exact_FS": 227,
+      "cases_FS": 81,
+      "cases_SS_vs_SF": 85
+     },
+     {
+      "stage": 8,
+      "n_sites": 178,
+      "n_changed": 132,
+      "SS": 258,
+      "SF": 216,
+      "FS": 118,
+      "SS_vs_SF": 102,
+      "exact_FS": 216,
+      "cases_FS": 79,
+      "cases_SS_vs_SF": 76
+     }
+    ]
+   }
+  },
+  "FedAvg/4": {
+   "all": {
+    "n": 768,
+    "diff_at": 891,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 525,
+      "n_changed": 353,
+      "SS": 951,
+      "SF": 955,
+      "FS": 63,
+      "SS_vs_SF": 58,
+      "exact_FS": 415,
+      "cases_FS": 52,
+      "cases_SS_vs_SF": 51
+     },
+     {
+      "stage": 6,
+      "n_sites": 555,
+      "n_changed": 379,
+      "SS": 977,
+      "SF": 985,
+      "FS": 117,
+      "SS_vs_SF": 126,
+      "exact_FS": 241,
+      "cases_FS": 102,
+      "cases_SS_vs_SF": 108
+     },
+     {
+      "stage": 7,
+      "n_sites": 584,
+      "n_changed": 390,
+      "SS": 935,
+      "SF": 912,
+      "FS": 202,
+      "SS_vs_SF": 224,
+      "exact_FS": 155,
+      "cases_FS": 163,
+      "cases_SS_vs_SF": 165
+     },
+     {
+      "stage": 8,
+      "n_sites": 583,
+      "n_changed": 395,
+      "SS": 973,
+      "SF": 966,
+      "FS": 260,
+      "SS_vs_SF": 237,
+      "exact_FS": 102,
+      "cases_FS": 185,
+      "cases_SS_vs_SF": 188
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 291,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 120,
+      "n_changed": 91,
+      "SS": 206,
+      "SF": 204,
+      "FS": 12,
+      "SS_vs_SF": 10,
+      "exact_FS": 200,
+      "cases_FS": 11,
+      "cases_SS_vs_SF": 10
+     },
+     {
+      "stage": 6,
+      "n_sites": 154,
+      "n_changed": 119,
+      "SS": 240,
+      "SF": 242,
+      "FS": 30,
+      "SS_vs_SF": 22,
+      "exact_FS": 126,
+      "cases_FS": 28,
+      "cases_SS_vs_SF": 18
+     },
+     {
+      "stage": 7,
+      "n_sites": 164,
+      "n_changed": 119,
+      "SS": 218,
+      "SF": 215,
+      "FS": 54,
+      "SS_vs_SF": 51,
+      "exact_FS": 90,
+      "cases_FS": 51,
+      "cases_SS_vs_SF": 39
+     },
+     {
+      "stage": 8,
+      "n_sites": 168,
+      "n_changed": 123,
+      "SS": 226,
+      "SF": 227,
+      "FS": 59,
+      "SS_vs_SF": 57,
+      "exact_FS": 63,
+      "cases_FS": 49,
+      "cases_SS_vs_SF": 50
+     }
+    ]
+   },
+   "same_total": {
+    "n": 364,
+    "diff_at": 171,
+    "history": [
+     {
+      "stage": 5,
+      "n_sites": 182,
+      "n_changed": 133,
+      "SS": 337,
+      "SF": 334,
+      "FS": 21,
+      "SS_vs_SF": 19,
+      "exact_FS": 231,
+      "cases_FS": 19,
+      "cases_SS_vs_SF": 17
+     },
+     {
+      "stage": 6,
+      "n_sites": 212,
+      "n_changed": 161,
+      "SS": 385,
+      "SF": 389,
+      "FS": 43,
+      "SS_vs_SF": 48,
+      "exact_FS": 142,
+      "cases_FS": 41,
+      "cases_SS_vs_SF": 40
+     },
+     {
+      "stage": 7,
+      "n_sites": 233,
+      "n_changed": 164,
+      "SS": 338,
+      "SF": 332,
+      "FS": 77,
+      "SS_vs_SF": 66,
+      "exact_FS": 99,
+      "cases_FS": 69,
+      "cases_SS_vs_SF": 52
+     },
+     {
+      "stage": 8,
+      "n_sites": 231,
+      "n_changed": 166,
+      "SS": 350,
+      "SF": 348,
+      "FS": 95,
+      "SS_vs_SF": 82,
+      "exact_FS": 67,
+      "cases_FS": 74,
+      "cases_SS_vs_SF": 70
+     }
+    ]
+   }
+  },
+  "FedAvg/7": {
+   "all": {
+    "n": 768,
+    "diff_at": 1095,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 633,
+      "n_changed": 425,
+      "SS": 1122,
+      "SF": 1123,
+      "FS": 56,
+      "SS_vs_SF": 44,
+      "exact_FS": 343,
+      "cases_FS": 53,
+      "cases_SS_vs_SF": 39
+     }
+    ]
+   },
+   "same_calls": {
+    "n": 215,
+    "diff_at": 0,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 134,
+      "n_changed": 97,
+      "SS": 176,
+      "SF": 172,
+      "FS": 12,
+      "SS_vs_SF": 6,
+      "exact_FS": 118,
+      "cases_FS": 10,
+      "cases_SS_vs_SF": 6
+     }
+    ]
+   },
+   "same_total": {
+    "n": 318,
+    "diff_at": 244,
+    "history": [
+     {
+      "stage": 8,
+      "n_sites": 238,
+      "n_changed": 165,
+      "SS": 385,
+      "SF": 384,
+      "FS": 20,
+      "SS_vs_SF": 13,
+      "exact_FS": 153,
+      "cases_FS": 18,
+      "cases_SS_vs_SF": 12
+     }
+    ]
+   }
+  }
+ }
+}

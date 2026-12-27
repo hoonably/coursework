@@ -1,0 +1,806 @@
+{
+  "4B": {
+    "8": {
+      "federations": 32,
+      "saving": 0.6854901668243665,
+      "Fed3R": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "diff": 1032,
+          "pairs": 28672,
+          "tests": 256,
+          "pct": 3.599330357142857
+        },
+        "quarter": {
+          "live_exact": 512,
+          "frozen_exact": 512,
+          "diff": 2450,
+          "pairs": 49152,
+          "tests": 512,
+          "pct": 4.984537760416667
+        }
+      },
+      "FedAvg": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "diff": 353,
+          "pairs": 28672,
+          "tests": 256,
+          "pct": 1.2311662946428572
+        },
+        "quarter": {
+          "live_exact": 512,
+          "frozen_exact": 512,
+          "diff": 834,
+          "pairs": 49152,
+          "tests": 512,
+          "pct": 1.69677734375
+        }
+      },
+      "FedProx": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 346,
+          "pairs": 28672,
+          "tests": 256,
+          "pct": 1.2067522321428572
+        },
+        "quarter": {
+          "live_exact": 512,
+          "frozen_exact": 512,
+          "stale_exact": 0,
+          "diff": 794,
+          "pairs": 49152,
+          "tests": 512,
+          "pct": 1.6153971354166667
+        }
+      },
+      "FedAvgM": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 910,
+          "pairs": 28672,
+          "tests": 256,
+          "pct": 3.173828125
+        },
+        "quarter": {
+          "live_exact": 512,
+          "frozen_exact": 512,
+          "stale_exact": 0,
+          "diff": 2041,
+          "pairs": 49152,
+          "tests": 512,
+          "pct": 4.152425130208333
+        }
+      },
+      "FedAdam": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 729,
+          "pairs": 28672,
+          "tests": 256,
+          "pct": 2.5425502232142856
+        },
+        "quarter": {
+          "live_exact": 512,
+          "frozen_exact": 512,
+          "stale_exact": 0,
+          "diff": 1572,
+          "pairs": 49152,
+          "tests": 512,
+          "pct": 3.1982421875
+        }
+      }
+    },
+    "16": {
+      "federations": 16,
+      "saving": 0.6854901668243665,
+      "Fed3R": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "diff": 1160,
+          "pairs": 61440,
+          "tests": 256,
+          "pct": 1.8880208333333333
+        },
+        "quarter": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "diff": 1527,
+          "pairs": 49152,
+          "tests": 256,
+          "pct": 3.106689453125
+        }
+      },
+      "FedAvg": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "diff": 436,
+          "pairs": 61440,
+          "tests": 256,
+          "pct": 0.7096354166666666
+        },
+        "quarter": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "diff": 634,
+          "pairs": 49152,
+          "tests": 256,
+          "pct": 1.2898763020833333
+        }
+      },
+      "FedProx": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 440,
+          "pairs": 61440,
+          "tests": 256,
+          "pct": 0.7161458333333334
+        },
+        "quarter": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 548,
+          "pairs": 49152,
+          "tests": 256,
+          "pct": 1.1149088541666667
+        }
+      },
+      "FedAvgM": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 959,
+          "pairs": 61440,
+          "tests": 256,
+          "pct": 1.5608723958333333
+        },
+        "quarter": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 1326,
+          "pairs": 49152,
+          "tests": 256,
+          "pct": 2.69775390625
+        }
+      },
+      "FedAdam": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 774,
+          "pairs": 61440,
+          "tests": 256,
+          "pct": 1.259765625
+        },
+        "quarter": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 1005,
+          "pairs": 49152,
+          "tests": 256,
+          "pct": 2.044677734375
+        }
+      }
+    },
+    "32": {
+      "federations": 8,
+      "saving": 0.6854901668243665,
+      "Fed3R": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "diff": 999,
+          "pairs": 126976,
+          "tests": 256,
+          "pct": 0.7867628528225806
+        },
+        "quarter": {
+          "live_exact": 128,
+          "frozen_exact": 128,
+          "diff": 933,
+          "pairs": 49152,
+          "tests": 128,
+          "pct": 1.898193359375
+        }
+      },
+      "FedAvg": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "diff": 382,
+          "pairs": 126976,
+          "tests": 256,
+          "pct": 0.30084425403225806
+        },
+        "quarter": {
+          "live_exact": 128,
+          "frozen_exact": 128,
+          "diff": 373,
+          "pairs": 49152,
+          "tests": 128,
+          "pct": 0.7588704427083334
+        }
+      },
+      "FedProx": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 403,
+          "pairs": 126976,
+          "tests": 256,
+          "pct": 0.3173828125
+        },
+        "quarter": {
+          "live_exact": 128,
+          "frozen_exact": 128,
+          "stale_exact": 0,
+          "diff": 337,
+          "pairs": 49152,
+          "tests": 128,
+          "pct": 0.6856282552083334
+        }
+      },
+      "FedAvgM": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 1008,
+          "pairs": 126976,
+          "tests": 256,
+          "pct": 0.7938508064516129
+        },
+        "quarter": {
+          "live_exact": 128,
+          "frozen_exact": 128,
+          "stale_exact": 0,
+          "diff": 757,
+          "pairs": 49152,
+          "tests": 128,
+          "pct": 1.5401204427083333
+        }
+      },
+      "FedAdam": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 776,
+          "pairs": 126976,
+          "tests": 256,
+          "pct": 0.6111391129032258
+        },
+        "quarter": {
+          "live_exact": 128,
+          "frozen_exact": 128,
+          "stale_exact": 0,
+          "diff": 681,
+          "pairs": 49152,
+          "tests": 128,
+          "pct": 1.385498046875
+        }
+      }
+    },
+    "64": {
+      "federations": 4,
+      "saving": 0.6854901668243665,
+      "Fed3R": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "diff": 998,
+          "pairs": 258048,
+          "tests": 256,
+          "pct": 0.386749751984127
+        },
+        "quarter": {
+          "live_exact": 64,
+          "frozen_exact": 64,
+          "diff": 493,
+          "pairs": 49152,
+          "tests": 64,
+          "pct": 1.0030110677083333
+        }
+      },
+      "FedAvg": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "diff": 443,
+          "pairs": 258048,
+          "tests": 256,
+          "pct": 0.1716734871031746
+        },
+        "quarter": {
+          "live_exact": 64,
+          "frozen_exact": 64,
+          "diff": 225,
+          "pairs": 49152,
+          "tests": 64,
+          "pct": 0.457763671875
+        }
+      },
+      "FedProx": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 364,
+          "pairs": 258048,
+          "tests": 256,
+          "pct": 0.1410590277777778
+        },
+        "quarter": {
+          "live_exact": 64,
+          "frozen_exact": 64,
+          "stale_exact": 0,
+          "diff": 194,
+          "pairs": 49152,
+          "tests": 64,
+          "pct": 0.3946940104166667
+        }
+      },
+      "FedAvgM": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 1053,
+          "pairs": 258048,
+          "tests": 256,
+          "pct": 0.40806361607142855
+        },
+        "quarter": {
+          "live_exact": 64,
+          "frozen_exact": 64,
+          "stale_exact": 0,
+          "diff": 525,
+          "pairs": 49152,
+          "tests": 64,
+          "pct": 1.068115234375
+        }
+      },
+      "FedAdam": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 745,
+          "pairs": 258048,
+          "tests": 256,
+          "pct": 0.2887059771825397
+        },
+        "quarter": {
+          "live_exact": 64,
+          "frozen_exact": 64,
+          "stale_exact": 0,
+          "diff": 366,
+          "pairs": 49152,
+          "tests": 64,
+          "pct": 0.74462890625
+        }
+      }
+    }
+  },
+  "32B": {
+    "8": {
+      "federations": 32,
+      "saving": 0.6890975660386962,
+      "Fed3R": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "diff": 1120,
+          "pairs": 28672,
+          "tests": 256,
+          "pct": 3.90625
+        },
+        "quarter": {
+          "live_exact": 512,
+          "frozen_exact": 512,
+          "diff": 2581,
+          "pairs": 49152,
+          "tests": 512,
+          "pct": 5.251057942708333
+        }
+      },
+      "FedAvg": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "diff": 396,
+          "pairs": 28672,
+          "tests": 256,
+          "pct": 1.3811383928571428
+        },
+        "quarter": {
+          "live_exact": 512,
+          "frozen_exact": 512,
+          "diff": 900,
+          "pairs": 49152,
+          "tests": 512,
+          "pct": 1.8310546875
+        }
+      },
+      "FedProx": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 378,
+          "pairs": 28672,
+          "tests": 256,
+          "pct": 1.318359375
+        },
+        "quarter": {
+          "live_exact": 512,
+          "frozen_exact": 512,
+          "stale_exact": 0,
+          "diff": 865,
+          "pairs": 49152,
+          "tests": 512,
+          "pct": 1.7598470052083333
+        }
+      },
+      "FedAvgM": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 909,
+          "pairs": 28672,
+          "tests": 256,
+          "pct": 3.1703404017857144
+        },
+        "quarter": {
+          "live_exact": 512,
+          "frozen_exact": 512,
+          "stale_exact": 0,
+          "diff": 1885,
+          "pairs": 49152,
+          "tests": 512,
+          "pct": 3.8350423177083335
+        }
+      },
+      "FedAdam": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 671,
+          "pairs": 28672,
+          "tests": 256,
+          "pct": 2.3402622767857144
+        },
+        "quarter": {
+          "live_exact": 512,
+          "frozen_exact": 512,
+          "stale_exact": 0,
+          "diff": 1613,
+          "pairs": 49152,
+          "tests": 512,
+          "pct": 3.2816569010416665
+        }
+      }
+    },
+    "16": {
+      "federations": 16,
+      "saving": 0.6890975660386962,
+      "Fed3R": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "diff": 1024,
+          "pairs": 61440,
+          "tests": 256,
+          "pct": 1.6666666666666667
+        },
+        "quarter": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "diff": 1491,
+          "pairs": 49152,
+          "tests": 256,
+          "pct": 3.033447265625
+        }
+      },
+      "FedAvg": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "diff": 364,
+          "pairs": 61440,
+          "tests": 256,
+          "pct": 0.5924479166666666
+        },
+        "quarter": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "diff": 546,
+          "pairs": 49152,
+          "tests": 256,
+          "pct": 1.11083984375
+        }
+      },
+      "FedProx": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 413,
+          "pairs": 61440,
+          "tests": 256,
+          "pct": 0.6722005208333334
+        },
+        "quarter": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 503,
+          "pairs": 49152,
+          "tests": 256,
+          "pct": 1.0233561197916667
+        }
+      },
+      "FedAvgM": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 972,
+          "pairs": 61440,
+          "tests": 256,
+          "pct": 1.58203125
+        },
+        "quarter": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 1212,
+          "pairs": 49152,
+          "tests": 256,
+          "pct": 2.4658203125
+        }
+      },
+      "FedAdam": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 857,
+          "pairs": 61440,
+          "tests": 256,
+          "pct": 1.3948567708333333
+        },
+        "quarter": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 1109,
+          "pairs": 49152,
+          "tests": 256,
+          "pct": 2.2562662760416665
+        }
+      }
+    },
+    "32": {
+      "federations": 8,
+      "saving": 0.6890975660386962,
+      "Fed3R": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "diff": 1134,
+          "pairs": 126976,
+          "tests": 256,
+          "pct": 0.8930821572580645
+        },
+        "quarter": {
+          "live_exact": 128,
+          "frozen_exact": 128,
+          "diff": 831,
+          "pairs": 49152,
+          "tests": 128,
+          "pct": 1.690673828125
+        }
+      },
+      "FedAvg": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "diff": 470,
+          "pairs": 126976,
+          "tests": 256,
+          "pct": 0.37014868951612906
+        },
+        "quarter": {
+          "live_exact": 128,
+          "frozen_exact": 128,
+          "diff": 413,
+          "pairs": 49152,
+          "tests": 128,
+          "pct": 0.8402506510416666
+        }
+      },
+      "FedProx": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 408,
+          "pairs": 126976,
+          "tests": 256,
+          "pct": 0.32132056451612906
+        },
+        "quarter": {
+          "live_exact": 128,
+          "frozen_exact": 128,
+          "stale_exact": 0,
+          "diff": 350,
+          "pairs": 49152,
+          "tests": 128,
+          "pct": 0.7120768229166666
+        }
+      },
+      "FedAvgM": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 1157,
+          "pairs": 126976,
+          "tests": 256,
+          "pct": 0.9111958165322581
+        },
+        "quarter": {
+          "live_exact": 128,
+          "frozen_exact": 128,
+          "stale_exact": 0,
+          "diff": 866,
+          "pairs": 49152,
+          "tests": 128,
+          "pct": 1.7618815104166667
+        }
+      },
+      "FedAdam": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 888,
+          "pairs": 126976,
+          "tests": 256,
+          "pct": 0.6993447580645161
+        },
+        "quarter": {
+          "live_exact": 128,
+          "frozen_exact": 128,
+          "stale_exact": 0,
+          "diff": 725,
+          "pairs": 49152,
+          "tests": 128,
+          "pct": 1.4750162760416667
+        }
+      }
+    },
+    "64": {
+      "federations": 4,
+      "saving": 0.6890975660386962,
+      "Fed3R": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "diff": 874,
+          "pairs": 258048,
+          "tests": 256,
+          "pct": 0.33869667658730157
+        },
+        "quarter": {
+          "live_exact": 64,
+          "frozen_exact": 64,
+          "diff": 521,
+          "pairs": 49152,
+          "tests": 64,
+          "pct": 1.0599772135416667
+        }
+      },
+      "FedAvg": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "diff": 403,
+          "pairs": 258048,
+          "tests": 256,
+          "pct": 0.15617249503968253
+        },
+        "quarter": {
+          "live_exact": 64,
+          "frozen_exact": 64,
+          "diff": 170,
+          "pairs": 49152,
+          "tests": 64,
+          "pct": 0.3458658854166667
+        }
+      },
+      "FedProx": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 396,
+          "pairs": 258048,
+          "tests": 256,
+          "pct": 0.15345982142857142
+        },
+        "quarter": {
+          "live_exact": 64,
+          "frozen_exact": 64,
+          "stale_exact": 0,
+          "diff": 193,
+          "pairs": 49152,
+          "tests": 64,
+          "pct": 0.3926595052083333
+        }
+      },
+      "FedAvgM": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 1135,
+          "pairs": 258048,
+          "tests": 256,
+          "pct": 0.4398406498015873
+        },
+        "quarter": {
+          "live_exact": 64,
+          "frozen_exact": 64,
+          "stale_exact": 0,
+          "diff": 506,
+          "pairs": 49152,
+          "tests": 64,
+          "pct": 1.0294596354166667
+        }
+      },
+      "FedAdam": {
+        "single": {
+          "live_exact": 256,
+          "frozen_exact": 256,
+          "stale_exact": 0,
+          "diff": 1093,
+          "pairs": 258048,
+          "tests": 256,
+          "pct": 0.42356460813492064
+        },
+        "quarter": {
+          "live_exact": 64,
+          "frozen_exact": 64,
+          "stale_exact": 0,
+          "diff": 386,
+          "pairs": 49152,
+          "tests": 64,
+          "pct": 0.7853190104166666
+        }
+      }
+    }
+  }
+}

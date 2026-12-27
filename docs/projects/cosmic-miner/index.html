@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://jeonghoonpark.com/cosmic-miner/">
+  <title>CosmicMiner Robotics</title>
+  <meta name="description" content="From Manual Control to Cooperative Exploration in Unity">
+  <link rel="icon" href="assets/favicon.png" type="image/png" sizes="64x64">
+  <link rel="stylesheet" href="../project.css">
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="frame">
+    <p class="project-name">CosmicMiner</p>
+    <nav aria-label="On this page">
+      <a href="#project-1">Project 1</a>
+      <a href="#project-2">Project 2</a>
+      <a href="#project-3">Project 3</a>
+      <a href="#results">Results</a>
+    </nav>
+  </div>
+</header>
+<main class="frame" id="main">
+  <header class="intro">
+    <h1>CosmicMiner Robotics</h1>
+    <p class="subtitle">From Manual Control to Cooperative Exploration in Unity</p>
+    <ul class="authors" aria-label="Authors"><li>Wooyoung Song</li><li>Seong-Ji Yang</li><li><a href="https://jeonghoonpark.com/">Jeonghoon Park</a></li></ul>
+    <p class="project-year"><time datetime="2025">2025</time></p>
+    <div class="actions">
+<a class="action primary" href="reports.html?project=3" title="View all project PDFs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg>PDF</a>
+<a class="action" href="https://github.com/hoonably/coursework/tree/main/CSE469-robotics/cosmic-miner" title="Project source on GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-.95-2.7-.95-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.81.06 1.23.82 1.23.82.71 1.22 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.13 0 0 .67-.21 2.2.82A7.7 7.7 0 0 1 8 3.85c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.13.51.56.82 1.28.82 2.15 0 3.07-1.87 3.74-3.65 3.94.29.25.54.73.54 1.48v2.21c0 .21.14.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>GitHub</a>
+    </div>
+  </header>
+  <section class="highlight wider-copy" aria-labelledby="highlight-title">
+    <div class="highlight-copy">
+      <h2 id="highlight-title">Three drones explore with one shared map.</h2>
+      <p class="metric">67.93 s → 57.69 s</p>
+      <p>Mission time for a single drone versus a three-drone team in the Project 3 simulation. The team collected five bonus items, up from two.</p>
+    </div>
+    <figure>
+  <video class="player release drone-demo" controls playsinline preload="none" poster="assets/demo-poster.webp" aria-label="CosmicMiner Robotics demo">
+    <source src="https://github.com/hoonably/coursework/releases/download/assets-v1/cosmicminer.mp4" type="video/mp4">
+  </video>
+  <figcaption>The Project 3 Unity simulation demonstrates coordinated exploration and shared mapping.</figcaption>
+</figure>
+  </section>
+  <div class="article">
+<section id="project-1" aria-labelledby="manual-title">
+  <h2 id="manual-title">Project 1 · Manual Control</h2>
+  <div class="figure-explainer square">
+    <figure>
+      <div class="plate"><img src="assets/manual-control.webp" width="1210" height="862" loading="lazy" alt="Unity model of the rocket with its engine mounted at the end of a long support."/></div>
+      <figcaption>The extended mount gave the engine room to turn.</figcaption>
+    </figure>
+    <div>
+      <h3>Steering with a single engine</h3>
+      <p>Our first task was to fly a rocket through a course by hand. A joystick controlled the angle of a servo carrying the engine. Turning too far cost the rocket speed, so we limited the angle to 90° in either direction.</p>
+      <p>Small joystick movements at startup could change the launch direction. A separate button let the pilot line up the rocket before firing the engine. We finished the course in <strong>48.54 seconds with no collisions</strong>.</p>
+    </div>
+  </div>
+</section>
+<section id="project-2" aria-labelledby="navigation-title">
+  <h2 id="navigation-title">Project 2 · Waypoint Navigation</h2>
+  <h3>Making a turn repeatable</h3>
+  <p>We replaced the pilot’s steering inputs with a timed sequence of servo angles. Initially, changing a single turn meant editing C# and recompiling. Moving the keyframes into a CSV file let us replay different steering schedules against the same course.</p>
+  <figure>
+    <div class="plate"><img src="assets/launch-position.webp" width="2048" height="544" loading="lazy" alt="Two starting setups in section T with arrows showing the initial thrust directions."/></div>
+    <figcaption>Starting lower in the launch area (left) and higher up with the engine aligned for the descent (right).</figcaption>
+  </figure>
+  <p>The first narrow descent exposed a problem with launching sideways. Part of the thrust went into correcting lateral motion. Starting higher and facing down brought the first checkpoint time from <strong>5.83 to 5.46 seconds</strong>. The full run took 26.84 seconds with no collisions.</p>
+</section>
+<section id="project-3" aria-labelledby="method-title">
+  <h2 id="method-title">Project 3 · Cooperative Exploration</h2>
+  <h3 id="method">When should the third drone move?</h3>
+  <p>With three drones, following a route was only part of the task. Sending all three down the same passage could leave an entire branch unexplored. Two lead drones take different branches and record their progress on a shared map. The third waits at the junction until a lead confirms a route or discovers a dead end.</p>
+<figure><div class="plate"><a href="reports.html?project=3&amp;page=9"><img alt="Two Unity views of branch coordination, with one drone waiting at a junction and then joining the confirmed route." decoding="async" height="547" loading="lazy" src="assets/wait-and-join.webp" width="1367"/></a></div><figcaption><em>Wait-and-join in the Project 3 simulation. On the left, two leads explore while the third waits. On the right, it joins the confirmed route after a lead discovers a dead end.</em></figcaption></figure>
+</section>
+<section id="results" aria-labelledby="results-title">
+<h2 id="results-title">Project 3 Results</h2>
+<div aria-label="Results table 1" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Project 3 configuration</th>
+<th scope="col" style="text-align: right;">Mission time</th>
+<th scope="col" style="text-align: right;">Bonus items collected</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Single drone</td>
+<td style="text-align: right;">67.93 s</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Three drones with a shared map</td>
+<td style="text-align: right;"><strong>57.69 s</strong></td>
+<td style="text-align: right;"><strong>5</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>This is the single-versus-team verification case in the Unity simulation.</p>
+<figure><div class="plate"><a href="reports.html?project=3&amp;page=8"><img alt="Unity map views after exploration by one drone and by three drones sharing a map." decoding="async" height="588" loading="lazy" src="assets/single-vs-team-exploration.webp" width="1265"/></a></div><figcaption><em>Project 3’s verification case. The left view records the single-drone run. The right shows the map from the three-drone run.</em></figcaption></figure>
+<div class="result-analysis">
+<h3>What coordination changed in simulation</h3>
+<p>In a narrow-corridor test on Map 2, wall readings could overwrite a turn instruction in the shared grid. Storing routes separately as nodes preserved the instruction. In that verification run the team completed the map and collected seven resources, up from five.</p>
+</div>
+<div class="result-analysis">
+<h3>Launching the drones together</h3>
+<p>A separate deployment test compared immediate departure with waiting until all three drones were ready. The third drone exited the starting cell at 7.43 s with immediate departure and at 0.59 s with synchronized departure on the mission clock. This measures launch coordination in the simulation.</p>
+</div>
+</section>
+  </div>
+</main>
+<footer class="frame page-end">
+  <span>CosmicMiner Robotics</span>
+  <a href="#top">Back to top ↑</a>
+</footer>
+</body>
+</html>

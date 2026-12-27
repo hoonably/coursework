@@ -1,0 +1,4128 @@
+{
+ "report": {
+  "main/Fed3R": {
+   "observed_uniform": {
+    "tpc": 2.819186713790041,
+    "count": 42802,
+    "cases": 120,
+    "changed": 120,
+    "missing": 120,
+    "absent": 798
+   },
+   "observed_frozen": {
+    "tpc": 2.824946025236528,
+    "count": 42802,
+    "cases": 120,
+    "changed": 120,
+    "missing": 120,
+    "absent": 815
+   },
+   "observed_live": {
+    "tpc": 2.8210317783218577,
+    "count": 42802,
+    "cases": 120,
+    "changed": 120,
+    "missing": 120,
+    "absent": 788
+   },
+   "safe_uniform": {
+    "tpc": 2.821290979080397,
+    "count": 42802,
+    "cases": 120,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8253801470149416,
+    "count": 42802,
+    "cases": 120,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8221781274700026,
+    "count": 42802,
+    "cases": 120,
+    "changed": 120,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  "main/FedAvg": {
+   "observed_uniform": {
+    "tpc": 2.822779971730925,
+    "count": 42802,
+    "cases": 120,
+    "changed": 119,
+    "missing": 107,
+    "absent": 310
+   },
+   "observed_frozen": {
+    "tpc": 2.8218078651939273,
+    "count": 42802,
+    "cases": 120,
+    "changed": 115,
+    "missing": 102,
+    "absent": 276
+   },
+   "observed_live": {
+    "tpc": 2.821986376903492,
+    "count": 42802,
+    "cases": 120,
+    "changed": 120,
+    "missing": 112,
+    "absent": 334
+   },
+   "safe_uniform": {
+    "tpc": 2.821756207776624,
+    "count": 42802,
+    "cases": 120,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8217814333349147,
+    "count": 42802,
+    "cases": 120,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.819986004722223,
+    "count": 42802,
+    "cases": 120,
+    "changed": 120,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  "replication/Fed3R": {
+   "observed_uniform": {
+    "tpc": 2.841356482827626,
+    "count": 58342,
+    "cases": 160,
+    "changed": 160,
+    "missing": 160,
+    "absent": 1129
+   },
+   "observed_frozen": {
+    "tpc": 2.8420263748381607,
+    "count": 58342,
+    "cases": 160,
+    "changed": 160,
+    "missing": 160,
+    "absent": 973
+   },
+   "observed_live": {
+    "tpc": 2.8407464940701357,
+    "count": 58342,
+    "cases": 160,
+    "changed": 160,
+    "missing": 160,
+    "absent": 979
+   },
+   "safe_uniform": {
+    "tpc": 2.841749275399173,
+    "count": 58342,
+    "cases": 160,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8393304647396387,
+    "count": 58342,
+    "cases": 160,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.836385042273421,
+    "count": 58342,
+    "cases": 160,
+    "changed": 160,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  "replication/FedAvg": {
+   "observed_uniform": {
+    "tpc": 2.828488170804268,
+    "count": 58342,
+    "cases": 160,
+    "changed": 159,
+    "missing": 144,
+    "absent": 420
+   },
+   "observed_frozen": {
+    "tpc": 2.8259425835065475,
+    "count": 58342,
+    "cases": 160,
+    "changed": 154,
+    "missing": 143,
+    "absent": 346
+   },
+   "observed_live": {
+    "tpc": 2.8278759715157706,
+    "count": 58342,
+    "cases": 160,
+    "changed": 160,
+    "missing": 124,
+    "absent": 315
+   },
+   "safe_uniform": {
+    "tpc": 2.8294844753444814,
+    "count": 58342,
+    "cases": 160,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8281588164983544,
+    "count": 58342,
+    "cases": 160,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8272805645359,
+    "count": 58342,
+    "cases": 160,
+    "changed": 159,
+    "missing": 0,
+    "absent": 0
+   }
+  }
+ },
+ "tasks": [
+  [
+   "main",
+   0,
+   0,
+   false
+  ],
+  [
+   "main",
+   0,
+   0,
+   true
+  ],
+  [
+   "main",
+   0,
+   1,
+   false
+  ],
+  [
+   "main",
+   0,
+   1,
+   true
+  ],
+  [
+   "main",
+   0,
+   2,
+   false
+  ],
+  [
+   "main",
+   0,
+   2,
+   true
+  ],
+  [
+   "main",
+   1,
+   0,
+   false
+  ],
+  [
+   "main",
+   1,
+   0,
+   true
+  ],
+  [
+   "main",
+   1,
+   1,
+   false
+  ],
+  [
+   "main",
+   1,
+   1,
+   true
+  ],
+  [
+   "main",
+   1,
+   2,
+   false
+  ],
+  [
+   "main",
+   1,
+   2,
+   true
+  ],
+  [
+   "main",
+   2,
+   0,
+   false
+  ],
+  [
+   "main",
+   2,
+   0,
+   true
+  ],
+  [
+   "main",
+   2,
+   1,
+   false
+  ],
+  [
+   "main",
+   2,
+   1,
+   true
+  ],
+  [
+   "main",
+   2,
+   2,
+   false
+  ],
+  [
+   "main",
+   2,
+   2,
+   true
+  ],
+  [
+   "main",
+   3,
+   0,
+   false
+  ],
+  [
+   "main",
+   3,
+   0,
+   true
+  ],
+  [
+   "main",
+   3,
+   1,
+   false
+  ],
+  [
+   "main",
+   3,
+   1,
+   true
+  ],
+  [
+   "main",
+   3,
+   2,
+   false
+  ],
+  [
+   "main",
+   3,
+   2,
+   true
+  ],
+  [
+   "main",
+   4,
+   0,
+   false
+  ],
+  [
+   "main",
+   4,
+   0,
+   true
+  ],
+  [
+   "main",
+   4,
+   1,
+   false
+  ],
+  [
+   "main",
+   4,
+   1,
+   true
+  ],
+  [
+   "main",
+   4,
+   2,
+   false
+  ],
+  [
+   "main",
+   4,
+   2,
+   true
+  ],
+  [
+   "replication",
+   0,
+   0,
+   false
+  ],
+  [
+   "replication",
+   0,
+   0,
+   true
+  ],
+  [
+   "replication",
+   0,
+   1,
+   false
+  ],
+  [
+   "replication",
+   0,
+   1,
+   true
+  ],
+  [
+   "replication",
+   0,
+   2,
+   false
+  ],
+  [
+   "replication",
+   0,
+   2,
+   true
+  ],
+  [
+   "replication",
+   0,
+   3,
+   false
+  ],
+  [
+   "replication",
+   0,
+   3,
+   true
+  ],
+  [
+   "replication",
+   0,
+   4,
+   false
+  ],
+  [
+   "replication",
+   0,
+   4,
+   true
+  ],
+  [
+   "replication",
+   0,
+   5,
+   false
+  ],
+  [
+   "replication",
+   0,
+   5,
+   true
+  ],
+  [
+   "replication",
+   0,
+   6,
+   false
+  ],
+  [
+   "replication",
+   0,
+   6,
+   true
+  ],
+  [
+   "replication",
+   0,
+   7,
+   false
+  ],
+  [
+   "replication",
+   0,
+   7,
+   true
+  ],
+  [
+   "replication",
+   0,
+   8,
+   false
+  ],
+  [
+   "replication",
+   0,
+   8,
+   true
+  ],
+  [
+   "replication",
+   0,
+   9,
+   false
+  ],
+  [
+   "replication",
+   0,
+   9,
+   true
+  ],
+  [
+   "replication",
+   1,
+   0,
+   false
+  ],
+  [
+   "replication",
+   1,
+   0,
+   true
+  ],
+  [
+   "replication",
+   1,
+   1,
+   false
+  ],
+  [
+   "replication",
+   1,
+   1,
+   true
+  ],
+  [
+   "replication",
+   1,
+   2,
+   false
+  ],
+  [
+   "replication",
+   1,
+   2,
+   true
+  ],
+  [
+   "replication",
+   1,
+   3,
+   false
+  ],
+  [
+   "replication",
+   1,
+   3,
+   true
+  ],
+  [
+   "replication",
+   1,
+   4,
+   false
+  ],
+  [
+   "replication",
+   1,
+   4,
+   true
+  ],
+  [
+   "replication",
+   1,
+   5,
+   false
+  ],
+  [
+   "replication",
+   1,
+   5,
+   true
+  ],
+  [
+   "replication",
+   1,
+   6,
+   false
+  ],
+  [
+   "replication",
+   1,
+   6,
+   true
+  ],
+  [
+   "replication",
+   1,
+   7,
+   false
+  ],
+  [
+   "replication",
+   1,
+   7,
+   true
+  ],
+  [
+   "replication",
+   1,
+   8,
+   false
+  ],
+  [
+   "replication",
+   1,
+   8,
+   true
+  ],
+  [
+   "replication",
+   1,
+   9,
+   false
+  ],
+  [
+   "replication",
+   1,
+   9,
+   true
+  ]
+ ],
+ "rows": [
+  {
+   "observed_uniform": {
+    "tpc": 2.8514931396287326,
+    "count": 2919,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 26
+   },
+   "observed_frozen": {
+    "tpc": 2.860728744939271,
+    "count": 2919,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 42
+   },
+   "observed_live": {
+    "tpc": 2.8537964458804526,
+    "count": 2919,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 51
+   },
+   "safe_uniform": {
+    "tpc": 2.844605475040258,
+    "count": 2919,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8630470016207457,
+    "count": 2919,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8630470016207457,
+    "count": 2919,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8561034761519806,
+    "count": 2919,
+    "cases": 8,
+    "changed": 8,
+    "missing": 7,
+    "absent": 26
+   },
+   "observed_frozen": {
+    "tpc": 2.844605475040258,
+    "count": 2919,
+    "cases": 8,
+    "changed": 7,
+    "missing": 7,
+    "absent": 22
+   },
+   "observed_live": {
+    "tpc": 2.842316975060338,
+    "count": 2919,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 21
+   },
+   "safe_uniform": {
+    "tpc": 2.8491935483870967,
+    "count": 2919,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.842316975060338,
+    "count": 2919,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.846897663174859,
+    "count": 2919,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.842316975060338,
+    "count": 2914,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 46
+   },
+   "observed_frozen": {
+    "tpc": 2.8537964458804526,
+    "count": 2914,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 35
+   },
+   "observed_live": {
+    "tpc": 2.846897663174859,
+    "count": 2914,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 36
+   },
+   "safe_uniform": {
+    "tpc": 2.842316975060338,
+    "count": 2914,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.844605475040258,
+    "count": 2914,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.844605475040258,
+    "count": 2914,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.835473515248796,
+    "count": 2914,
+    "cases": 8,
+    "changed": 8,
+    "missing": 6,
+    "absent": 10
+   },
+   "observed_frozen": {
+    "tpc": 2.842316975060338,
+    "count": 2914,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 24
+   },
+   "observed_live": {
+    "tpc": 2.844605475040258,
+    "count": 2914,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 27
+   },
+   "safe_uniform": {
+    "tpc": 2.835473515248796,
+    "count": 2914,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.840032154340836,
+    "count": 2914,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8377510040160643,
+    "count": 2914,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8491935483870967,
+    "count": 2913,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 57
+   },
+   "observed_frozen": {
+    "tpc": 2.844605475040258,
+    "count": 2913,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 47
+   },
+   "observed_live": {
+    "tpc": 2.833199679230152,
+    "count": 2913,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 43
+   },
+   "safe_uniform": {
+    "tpc": 2.8514931396287326,
+    "count": 2913,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8309294871794872,
+    "count": 2913,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8264,
+    "count": 2913,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8537964458804526,
+    "count": 2913,
+    "cases": 8,
+    "changed": 8,
+    "missing": 6,
+    "absent": 12
+   },
+   "observed_frozen": {
+    "tpc": 2.8630470016207457,
+    "count": 2913,
+    "cases": 8,
+    "changed": 7,
+    "missing": 7,
+    "absent": 19
+   },
+   "observed_live": {
+    "tpc": 2.860728744939271,
+    "count": 2913,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 23
+   },
+   "safe_uniform": {
+    "tpc": 2.8537964458804526,
+    "count": 2913,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8514931396287326,
+    "count": 2913,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.846897663174859,
+    "count": 2913,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.7721311475409838,
+    "count": 2848,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 48
+   },
+   "observed_frozen": {
+    "tpc": 2.78125,
+    "count": 2848,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 41
+   },
+   "observed_live": {
+    "tpc": 2.76759410801964,
+    "count": 2848,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 34
+   },
+   "safe_uniform": {
+    "tpc": 2.785831960461285,
+    "count": 2848,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.78125,
+    "count": 2848,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.7835390946502057,
+    "count": 2848,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.7950413223140496,
+    "count": 2848,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 19
+   },
+   "observed_frozen": {
+    "tpc": 2.785831960461285,
+    "count": 2848,
+    "cases": 8,
+    "changed": 8,
+    "missing": 7,
+    "absent": 16
+   },
+   "observed_live": {
+    "tpc": 2.788128606760099,
+    "count": 2848,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 24
+   },
+   "safe_uniform": {
+    "tpc": 2.7996688741721854,
+    "count": 2848,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.788128606760099,
+    "count": 2848,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.7904290429042904,
+    "count": 2848,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.7950413223140496,
+    "count": 2843,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 66
+   },
+   "observed_frozen": {
+    "tpc": 2.7973531844499586,
+    "count": 2843,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 41
+   },
+   "observed_live": {
+    "tpc": 2.7950413223140496,
+    "count": 2843,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 24
+   },
+   "safe_uniform": {
+    "tpc": 2.7904290429042904,
+    "count": 2843,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.7973531844499586,
+    "count": 2843,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.7904290429042904,
+    "count": 2843,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.7973531844499586,
+    "count": 2843,
+    "cases": 8,
+    "changed": 8,
+    "missing": 7,
+    "absent": 26
+   },
+   "observed_frozen": {
+    "tpc": 2.8066390041493774,
+    "count": 2843,
+    "cases": 8,
+    "changed": 8,
+    "missing": 5,
+    "absent": 10
+   },
+   "observed_live": {
+    "tpc": 2.8066390041493774,
+    "count": 2843,
+    "cases": 8,
+    "changed": 8,
+    "missing": 6,
+    "absent": 19
+   },
+   "safe_uniform": {
+    "tpc": 2.7996688741721854,
+    "count": 2843,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8066390041493774,
+    "count": 2843,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8066390041493774,
+    "count": 2843,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.78125,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 59
+   },
+   "observed_frozen": {
+    "tpc": 2.8113050706566916,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 52
+   },
+   "observed_live": {
+    "tpc": 2.8019884009942007,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 59
+   },
+   "safe_uniform": {
+    "tpc": 2.785831960461285,
+    "count": 2858,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.792733278282411,
+    "count": 2858,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.792733278282411,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.785831960461285,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 22
+   },
+   "observed_frozen": {
+    "tpc": 2.7904290429042904,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 6,
+    "absent": 9
+   },
+   "observed_live": {
+    "tpc": 2.7950413223140496,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 18
+   },
+   "safe_uniform": {
+    "tpc": 2.7835390946502057,
+    "count": 2858,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.785831960461285,
+    "count": 2858,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.7835390946502057,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8456591639871385,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 57
+   },
+   "observed_frozen": {
+    "tpc": 2.8433734939759034,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 44
+   },
+   "observed_live": {
+    "tpc": 2.8297362110311752,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 61
+   },
+   "safe_uniform": {
+    "tpc": 2.8433734939759034,
+    "count": 2858,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.838813151563753,
+    "count": 2858,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8297362110311752,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.834267413931145,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 7,
+    "absent": 13
+   },
+   "observed_frozen": {
+    "tpc": 2.825219473264166,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 7,
+    "absent": 22
+   },
+   "observed_live": {
+    "tpc": 2.825219473264166,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 7,
+    "absent": 17
+   },
+   "safe_uniform": {
+    "tpc": 2.8365384615384617,
+    "count": 2858,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8274760383386583,
+    "count": 2858,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8229665071770333,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8162291169451072,
+    "count": 2862,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 45
+   },
+   "observed_frozen": {
+    "tpc": 2.8229665071770333,
+    "count": 2862,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 65
+   },
+   "observed_live": {
+    "tpc": 2.825219473264166,
+    "count": 2862,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 72
+   },
+   "safe_uniform": {
+    "tpc": 2.8207171314741037,
+    "count": 2862,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.832,
+    "count": 2862,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8207171314741037,
+    "count": 2862,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.838813151563753,
+    "count": 2862,
+    "cases": 8,
+    "changed": 7,
+    "missing": 5,
+    "absent": 12
+   },
+   "observed_frozen": {
+    "tpc": 2.825219473264166,
+    "count": 2862,
+    "cases": 8,
+    "changed": 7,
+    "missing": 6,
+    "absent": 11
+   },
+   "observed_live": {
+    "tpc": 2.8229665071770333,
+    "count": 2862,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 22
+   },
+   "safe_uniform": {
+    "tpc": 2.838813151563753,
+    "count": 2862,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8229665071770333,
+    "count": 2862,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.825219473264166,
+    "count": 2862,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.841091492776886,
+    "count": 2855,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 30
+   },
+   "observed_frozen": {
+    "tpc": 2.8274760383386583,
+    "count": 2855,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 65
+   },
+   "observed_live": {
+    "tpc": 2.841091492776886,
+    "count": 2855,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 58
+   },
+   "safe_uniform": {
+    "tpc": 2.8456591639871385,
+    "count": 2855,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.857142857142857,
+    "count": 2855,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.832,
+    "count": 2855,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8229665071770333,
+    "count": 2855,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 12
+   },
+   "observed_frozen": {
+    "tpc": 2.8274760383386583,
+    "count": 2855,
+    "cases": 8,
+    "changed": 8,
+    "missing": 6,
+    "absent": 17
+   },
+   "observed_live": {
+    "tpc": 2.8274760383386583,
+    "count": 2855,
+    "cases": 8,
+    "changed": 8,
+    "missing": 6,
+    "absent": 23
+   },
+   "safe_uniform": {
+    "tpc": 2.8207171314741037,
+    "count": 2855,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8297362110311752,
+    "count": 2855,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.825219473264166,
+    "count": 2855,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.7953488372093025,
+    "count": 2832,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 41
+   },
+   "observed_frozen": {
+    "tpc": 2.7975174553917768,
+    "count": 2832,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 66
+   },
+   "observed_live": {
+    "tpc": 2.801864801864802,
+    "count": 2832,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 59
+   },
+   "safe_uniform": {
+    "tpc": 2.799689440993789,
+    "count": 2832,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.799689440993789,
+    "count": 2832,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8040435458786934,
+    "count": 2832,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.812792511700468,
+    "count": 2832,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 21
+   },
+   "observed_frozen": {
+    "tpc": 2.7975174553917768,
+    "count": 2832,
+    "cases": 8,
+    "changed": 8,
+    "missing": 5,
+    "absent": 8
+   },
+   "observed_live": {
+    "tpc": 2.793183578621224,
+    "count": 2832,
+    "cases": 8,
+    "changed": 8,
+    "missing": 6,
+    "absent": 8
+   },
+   "safe_uniform": {
+    "tpc": 2.799689440993789,
+    "count": 2832,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.799689440993789,
+    "count": 2832,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.801864801864802,
+    "count": 2832,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8040435458786934,
+    "count": 2837,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 65
+   },
+   "observed_frozen": {
+    "tpc": 2.810600155884645,
+    "count": 2837,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 55
+   },
+   "observed_live": {
+    "tpc": 2.806225680933852,
+    "count": 2837,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 51
+   },
+   "safe_uniform": {
+    "tpc": 2.806225680933852,
+    "count": 2837,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.808411214953271,
+    "count": 2837,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8149882903981265,
+    "count": 2837,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.801864801864802,
+    "count": 2837,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 21
+   },
+   "observed_frozen": {
+    "tpc": 2.7953488372093025,
+    "count": 2837,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 26
+   },
+   "observed_live": {
+    "tpc": 2.793183578621224,
+    "count": 2837,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 29
+   },
+   "safe_uniform": {
+    "tpc": 2.8040435458786934,
+    "count": 2837,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.7953488372093025,
+    "count": 2837,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.793183578621224,
+    "count": 2837,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.793183578621224,
+    "count": 2831,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 48
+   },
+   "observed_frozen": {
+    "tpc": 2.8040435458786934,
+    "count": 2831,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 81
+   },
+   "observed_live": {
+    "tpc": 2.7867078825347757,
+    "count": 2831,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 56
+   },
+   "safe_uniform": {
+    "tpc": 2.793183578621224,
+    "count": 2831,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8040435458786934,
+    "count": 2831,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.799689440993789,
+    "count": 2831,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.799689440993789,
+    "count": 2831,
+    "cases": 8,
+    "changed": 8,
+    "missing": 6,
+    "absent": 11
+   },
+   "observed_frozen": {
+    "tpc": 2.801864801864802,
+    "count": 2831,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 29
+   },
+   "observed_live": {
+    "tpc": 2.801864801864802,
+    "count": 2831,
+    "cases": 8,
+    "changed": 8,
+    "missing": 7,
+    "absent": 23
+   },
+   "safe_uniform": {
+    "tpc": 2.7975174553917768,
+    "count": 2831,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8040435458786934,
+    "count": 2831,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.7953488372093025,
+    "count": 2831,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.83589329021827,
+    "count": 2808,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 76
+   },
+   "observed_frozen": {
+    "tpc": 2.838187702265372,
+    "count": 2808,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 51
+   },
+   "observed_live": {
+    "tpc": 2.83589329021827,
+    "count": 2808,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 67
+   },
+   "safe_uniform": {
+    "tpc": 2.842787682333874,
+    "count": 2808,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8450932684509325,
+    "count": 2808,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.842787682333874,
+    "count": 2808,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8336025848142166,
+    "count": 2808,
+    "cases": 8,
+    "changed": 8,
+    "missing": 7,
+    "absent": 23
+   },
+   "observed_frozen": {
+    "tpc": 2.8450932684509325,
+    "count": 2808,
+    "cases": 8,
+    "changed": 7,
+    "missing": 7,
+    "absent": 16
+   },
+   "observed_live": {
+    "tpc": 2.840485829959514,
+    "count": 2808,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 22
+   },
+   "safe_uniform": {
+    "tpc": 2.83589329021827,
+    "count": 2808,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8450932684509325,
+    "count": 2808,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.840485829959514,
+    "count": 2808,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.829032258064516,
+    "count": 2809,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 61
+   },
+   "observed_frozen": {
+    "tpc": 2.8450932684509325,
+    "count": 2809,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 68
+   },
+   "observed_live": {
+    "tpc": 2.8520325203252033,
+    "count": 2809,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 59
+   },
+   "safe_uniform": {
+    "tpc": 2.829032258064516,
+    "count": 2809,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8474025974025974,
+    "count": 2809,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.854353132628153,
+    "count": 2809,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.842787682333874,
+    "count": 2809,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 48
+   },
+   "observed_frozen": {
+    "tpc": 2.8520325203252033,
+    "count": 2809,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 25
+   },
+   "observed_live": {
+    "tpc": 2.854353132628153,
+    "count": 2809,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 30
+   },
+   "safe_uniform": {
+    "tpc": 2.838187702265372,
+    "count": 2809,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8520325203252033,
+    "count": 2809,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8520325203252033,
+    "count": 2809,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.83589329021827,
+    "count": 2815,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 73
+   },
+   "observed_frozen": {
+    "tpc": 2.83589329021827,
+    "count": 2815,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 62
+   },
+   "observed_live": {
+    "tpc": 2.838187702265372,
+    "count": 2815,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 58
+   },
+   "safe_uniform": {
+    "tpc": 2.838187702265372,
+    "count": 2815,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.838187702265372,
+    "count": 2815,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8336025848142166,
+    "count": 2815,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8313155770782887,
+    "count": 2815,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 34
+   },
+   "observed_frozen": {
+    "tpc": 2.824476650563607,
+    "count": 2815,
+    "cases": 8,
+    "changed": 7,
+    "missing": 7,
+    "absent": 22
+   },
+   "observed_live": {
+    "tpc": 2.8336025848142166,
+    "count": 2815,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 28
+   },
+   "safe_uniform": {
+    "tpc": 2.8336025848142166,
+    "count": 2815,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.83589329021827,
+    "count": 2815,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8313155770782887,
+    "count": 2815,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.86756077116513,
+    "count": 2867,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 56
+   },
+   "observed_frozen": {
+    "tpc": 2.8723761544920237,
+    "count": 2867,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 37
+   },
+   "observed_live": {
+    "tpc": 2.882055602358888,
+    "count": 2867,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 56
+   },
+   "safe_uniform": {
+    "tpc": 2.8627615062761507,
+    "count": 2867,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8723761544920237,
+    "count": 2867,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.86756077116513,
+    "count": 2867,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8603678929765888,
+    "count": 2867,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 31
+   },
+   "observed_frozen": {
+    "tpc": 2.853211009174312,
+    "count": 2867,
+    "cases": 8,
+    "changed": 6,
+    "missing": 6,
+    "absent": 12
+   },
+   "observed_live": {
+    "tpc": 2.848459616985845,
+    "count": 2867,
+    "cases": 8,
+    "changed": 8,
+    "missing": 7,
+    "absent": 15
+   },
+   "safe_uniform": {
+    "tpc": 2.85559265442404,
+    "count": 2867,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.853211009174312,
+    "count": 2867,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8413621262458473,
+    "count": 2867,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.882055602358888,
+    "count": 2871,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 51
+   },
+   "observed_frozen": {
+    "tpc": 2.8699664429530203,
+    "count": 2871,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 55
+   },
+   "observed_live": {
+    "tpc": 2.882055602358888,
+    "count": 2871,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 49
+   },
+   "safe_uniform": {
+    "tpc": 2.889358108108108,
+    "count": 2871,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.882055602358888,
+    "count": 2871,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8796296296296298,
+    "count": 2871,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8651591289782243,
+    "count": 2871,
+    "cases": 8,
+    "changed": 8,
+    "missing": 7,
+    "absent": 23
+   },
+   "observed_frozen": {
+    "tpc": 2.8508333333333336,
+    "count": 2871,
+    "cases": 8,
+    "changed": 8,
+    "missing": 6,
+    "absent": 9
+   },
+   "observed_live": {
+    "tpc": 2.8508333333333336,
+    "count": 2871,
+    "cases": 8,
+    "changed": 8,
+    "missing": 5,
+    "absent": 10
+   },
+   "safe_uniform": {
+    "tpc": 2.8627615062761507,
+    "count": 2871,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.85559265442404,
+    "count": 2871,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.853211009174312,
+    "count": 2871,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8918005071851227,
+    "count": 2855,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 60
+   },
+   "observed_frozen": {
+    "tpc": 2.884485666104553,
+    "count": 2855,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 79
+   },
+   "observed_live": {
+    "tpc": 2.889358108108108,
+    "count": 2855,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 72
+   },
+   "safe_uniform": {
+    "tpc": 2.8918005071851227,
+    "count": 2855,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.884485666104553,
+    "count": 2855,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8796296296296298,
+    "count": 2855,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8627615062761507,
+    "count": 2855,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 27
+   },
+   "observed_frozen": {
+    "tpc": 2.8579782790309105,
+    "count": 2855,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 22
+   },
+   "observed_live": {
+    "tpc": 2.85559265442404,
+    "count": 2855,
+    "cases": 8,
+    "changed": 8,
+    "missing": 7,
+    "absent": 17
+   },
+   "safe_uniform": {
+    "tpc": 2.8699664429530203,
+    "count": 2855,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8651591289782243,
+    "count": 2855,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8603678929765888,
+    "count": 2855,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8942470389170896,
+    "count": 2865,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 51
+   },
+   "observed_frozen": {
+    "tpc": 2.8747899159663866,
+    "count": 2865,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 59
+   },
+   "observed_live": {
+    "tpc": 2.8796296296296298,
+    "count": 2865,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 57
+   },
+   "safe_uniform": {
+    "tpc": 2.886919831223629,
+    "count": 2865,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8699664429530203,
+    "count": 2865,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8699664429530203,
+    "count": 2865,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8579782790309105,
+    "count": 2865,
+    "cases": 8,
+    "changed": 8,
+    "missing": 6,
+    "absent": 11
+   },
+   "observed_frozen": {
+    "tpc": 2.853211009174312,
+    "count": 2865,
+    "cases": 8,
+    "changed": 8,
+    "missing": 7,
+    "absent": 24
+   },
+   "observed_live": {
+    "tpc": 2.8579782790309105,
+    "count": 2865,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 26
+   },
+   "safe_uniform": {
+    "tpc": 2.8603678929765888,
+    "count": 2865,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.85559265442404,
+    "count": 2865,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8627615062761507,
+    "count": 2865,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8723761544920237,
+    "count": 2874,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 43
+   },
+   "observed_frozen": {
+    "tpc": 2.884485666104553,
+    "count": 2874,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 21
+   },
+   "observed_live": {
+    "tpc": 2.8651591289782243,
+    "count": 2874,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 32
+   },
+   "safe_uniform": {
+    "tpc": 2.884485666104553,
+    "count": 2874,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.882055602358888,
+    "count": 2874,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8651591289782243,
+    "count": 2874,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8723761544920237,
+    "count": 2874,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 20
+   },
+   "observed_frozen": {
+    "tpc": 2.8603678929765888,
+    "count": 2874,
+    "cases": 8,
+    "changed": 8,
+    "missing": 7,
+    "absent": 19
+   },
+   "observed_live": {
+    "tpc": 2.8699664429530203,
+    "count": 2874,
+    "cases": 8,
+    "changed": 8,
+    "missing": 6,
+    "absent": 12
+   },
+   "safe_uniform": {
+    "tpc": 2.8723761544920237,
+    "count": 2874,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8603678929765888,
+    "count": 2874,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8699664429530203,
+    "count": 2874,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8603678929765888,
+    "count": 2873,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 56
+   },
+   "observed_frozen": {
+    "tpc": 2.8747899159663866,
+    "count": 2873,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 62
+   },
+   "observed_live": {
+    "tpc": 2.884485666104553,
+    "count": 2873,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 61
+   },
+   "safe_uniform": {
+    "tpc": 2.8699664429530203,
+    "count": 2873,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8796296296296298,
+    "count": 2873,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8747899159663866,
+    "count": 2873,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8627615062761507,
+    "count": 2873,
+    "cases": 8,
+    "changed": 7,
+    "missing": 7,
+    "absent": 24
+   },
+   "observed_frozen": {
+    "tpc": 2.8508333333333336,
+    "count": 2873,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 22
+   },
+   "observed_live": {
+    "tpc": 2.8579782790309105,
+    "count": 2873,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 40
+   },
+   "safe_uniform": {
+    "tpc": 2.85559265442404,
+    "count": 2873,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.853211009174312,
+    "count": 2873,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.853211009174312,
+    "count": 2873,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8627615062761507,
+    "count": 2875,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 59
+   },
+   "observed_frozen": {
+    "tpc": 2.8627615062761507,
+    "count": 2875,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 44
+   },
+   "observed_live": {
+    "tpc": 2.8627615062761507,
+    "count": 2875,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 39
+   },
+   "safe_uniform": {
+    "tpc": 2.8603678929765888,
+    "count": 2875,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.85559265442404,
+    "count": 2875,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.853211009174312,
+    "count": 2875,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8579782790309105,
+    "count": 2875,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 33
+   },
+   "observed_frozen": {
+    "tpc": 2.85559265442404,
+    "count": 2875,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 26
+   },
+   "observed_live": {
+    "tpc": 2.8627615062761507,
+    "count": 2875,
+    "cases": 8,
+    "changed": 8,
+    "missing": 5,
+    "absent": 14
+   },
+   "safe_uniform": {
+    "tpc": 2.8579782790309105,
+    "count": 2875,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8603678929765888,
+    "count": 2875,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8603678929765888,
+    "count": 2875,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8651591289782243,
+    "count": 2873,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 41
+   },
+   "observed_frozen": {
+    "tpc": 2.8747899159663866,
+    "count": 2873,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 38
+   },
+   "observed_live": {
+    "tpc": 2.8699664429530203,
+    "count": 2873,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 44
+   },
+   "safe_uniform": {
+    "tpc": 2.8651591289782243,
+    "count": 2873,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8651591289782243,
+    "count": 2873,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8699664429530203,
+    "count": 2873,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.85559265442404,
+    "count": 2873,
+    "cases": 8,
+    "changed": 8,
+    "missing": 6,
+    "absent": 11
+   },
+   "observed_frozen": {
+    "tpc": 2.8508333333333336,
+    "count": 2873,
+    "cases": 8,
+    "changed": 8,
+    "missing": 7,
+    "absent": 20
+   },
+   "observed_live": {
+    "tpc": 2.85559265442404,
+    "count": 2873,
+    "cases": 8,
+    "changed": 8,
+    "missing": 5,
+    "absent": 9
+   },
+   "safe_uniform": {
+    "tpc": 2.8603678929765888,
+    "count": 2873,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.85559265442404,
+    "count": 2873,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.85559265442404,
+    "count": 2873,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8942470389170896,
+    "count": 2871,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 68
+   },
+   "observed_frozen": {
+    "tpc": 2.884485666104553,
+    "count": 2871,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 64
+   },
+   "observed_live": {
+    "tpc": 2.8772077375946172,
+    "count": 2871,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 74
+   },
+   "safe_uniform": {
+    "tpc": 2.889358108108108,
+    "count": 2871,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.886919831223629,
+    "count": 2871,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8699664429530203,
+    "count": 2871,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8579782790309105,
+    "count": 2871,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 21
+   },
+   "observed_frozen": {
+    "tpc": 2.8627615062761507,
+    "count": 2871,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 16
+   },
+   "observed_live": {
+    "tpc": 2.8723761544920237,
+    "count": 2871,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 17
+   },
+   "safe_uniform": {
+    "tpc": 2.8627615062761507,
+    "count": 2871,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.86756077116513,
+    "count": 2871,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.86756077116513,
+    "count": 2871,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8918005071851227,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 68
+   },
+   "observed_frozen": {
+    "tpc": 2.884485666104553,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 44
+   },
+   "observed_live": {
+    "tpc": 2.882055602358888,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 45
+   },
+   "safe_uniform": {
+    "tpc": 2.8918005071851227,
+    "count": 2858,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8723761544920237,
+    "count": 2858,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8772077375946172,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.853211009174312,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 46
+   },
+   "observed_frozen": {
+    "tpc": 2.8508333333333336,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 5,
+    "absent": 12
+   },
+   "observed_live": {
+    "tpc": 2.8579782790309105,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 7,
+    "absent": 13
+   },
+   "safe_uniform": {
+    "tpc": 2.8508333333333336,
+    "count": 2858,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.853211009174312,
+    "count": 2858,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8508333333333336,
+    "count": 2858,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.807511737089202,
+    "count": 2969,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 48
+   },
+   "observed_frozen": {
+    "tpc": 2.8097102584181677,
+    "count": 2969,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 37
+   },
+   "observed_live": {
+    "tpc": 2.8141176470588234,
+    "count": 2969,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 32
+   },
+   "safe_uniform": {
+    "tpc": 2.8274231678487,
+    "count": 2969,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8185388845247448,
+    "count": 2969,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8229740361919746,
+    "count": 2969,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.803125,
+    "count": 2969,
+    "cases": 8,
+    "changed": 8,
+    "missing": 5,
+    "absent": 8
+   },
+   "observed_frozen": {
+    "tpc": 2.800936768149883,
+    "count": 2969,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 27
+   },
+   "observed_live": {
+    "tpc": 2.803125,
+    "count": 2969,
+    "cases": 8,
+    "changed": 8,
+    "missing": 6,
+    "absent": 24
+   },
+   "safe_uniform": {
+    "tpc": 2.8097102584181677,
+    "count": 2969,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.807511737089202,
+    "count": 2969,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8097102584181677,
+    "count": 2969,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8274231678487,
+    "count": 2970,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 69
+   },
+   "observed_frozen": {
+    "tpc": 2.8207547169811322,
+    "count": 2970,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 45
+   },
+   "observed_live": {
+    "tpc": 2.816326530612245,
+    "count": 2970,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 40
+   },
+   "safe_uniform": {
+    "tpc": 2.8318863456985004,
+    "count": 2970,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8097102584181677,
+    "count": 2970,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.8053166536356526,
+    "count": 2970,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.798751950078003,
+    "count": 2970,
+    "cases": 8,
+    "changed": 8,
+    "missing": 7,
+    "absent": 19
+   },
+   "observed_frozen": {
+    "tpc": 2.7922178988326847,
+    "count": 2970,
+    "cases": 8,
+    "changed": 7,
+    "missing": 7,
+    "absent": 17
+   },
+   "observed_live": {
+    "tpc": 2.7857142857142856,
+    "count": 2970,
+    "cases": 8,
+    "changed": 8,
+    "missing": 6,
+    "absent": 17
+   },
+   "safe_uniform": {
+    "tpc": 2.7965705378020265,
+    "count": 2970,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.7835531419705197,
+    "count": 2970,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.777089783281734,
+    "count": 2970,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.807511737089202,
+    "count": 2969,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 54
+   },
+   "observed_frozen": {
+    "tpc": 2.807511737089202,
+    "count": 2969,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 54
+   },
+   "observed_live": {
+    "tpc": 2.8097102584181677,
+    "count": 2969,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 38
+   },
+   "safe_uniform": {
+    "tpc": 2.803125,
+    "count": 2969,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.798751950078003,
+    "count": 2969,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.807511737089202,
+    "count": 2969,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.7922178988326847,
+    "count": 2969,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 23
+   },
+   "observed_frozen": {
+    "tpc": 2.7922178988326847,
+    "count": 2969,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 11
+   },
+   "observed_live": {
+    "tpc": 2.798751950078003,
+    "count": 2969,
+    "cases": 8,
+    "changed": 8,
+    "missing": 5,
+    "absent": 10
+   },
+   "safe_uniform": {
+    "tpc": 2.7922178988326847,
+    "count": 2969,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.7965705378020265,
+    "count": 2969,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.798751950078003,
+    "count": 2969,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.800936768149883,
+    "count": 2962,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 51
+   },
+   "observed_frozen": {
+    "tpc": 2.7900466562986,
+    "count": 2962,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 38
+   },
+   "observed_live": {
+    "tpc": 2.800936768149883,
+    "count": 2962,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 36
+   },
+   "safe_uniform": {
+    "tpc": 2.7922178988326847,
+    "count": 2962,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.7857142857142856,
+    "count": 2962,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.7922178988326847,
+    "count": 2962,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.7922178988326847,
+    "count": 2962,
+    "cases": 8,
+    "changed": 8,
+    "missing": 7,
+    "absent": 15
+   },
+   "observed_frozen": {
+    "tpc": 2.7900466562986,
+    "count": 2962,
+    "cases": 8,
+    "changed": 8,
+    "missing": 7,
+    "absent": 10
+   },
+   "observed_live": {
+    "tpc": 2.794392523364486,
+    "count": 2962,
+    "cases": 8,
+    "changed": 8,
+    "missing": 4,
+    "absent": 7
+   },
+   "safe_uniform": {
+    "tpc": 2.7965705378020265,
+    "count": 2962,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.794392523364486,
+    "count": 2962,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.798751950078003,
+    "count": 2962,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.798751950078003,
+    "count": 2959,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 61
+   },
+   "observed_frozen": {
+    "tpc": 2.811912225705329,
+    "count": 2959,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 51
+   },
+   "observed_live": {
+    "tpc": 2.798751950078003,
+    "count": 2959,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 59
+   },
+   "safe_uniform": {
+    "tpc": 2.7965705378020265,
+    "count": 2959,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8053166536356526,
+    "count": 2959,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.800936768149883,
+    "count": 2959,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.7922178988326847,
+    "count": 2959,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 23
+   },
+   "observed_frozen": {
+    "tpc": 2.798751950078003,
+    "count": 2959,
+    "cases": 8,
+    "changed": 7,
+    "missing": 7,
+    "absent": 15
+   },
+   "observed_live": {
+    "tpc": 2.794392523364486,
+    "count": 2959,
+    "cases": 8,
+    "changed": 8,
+    "missing": 5,
+    "absent": 8
+   },
+   "safe_uniform": {
+    "tpc": 2.7965705378020265,
+    "count": 2959,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.798751950078003,
+    "count": 2959,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.803125,
+    "count": 2959,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.798751950078003,
+    "count": 2963,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 41
+   },
+   "observed_frozen": {
+    "tpc": 2.807511737089202,
+    "count": 2963,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 42
+   },
+   "observed_live": {
+    "tpc": 2.803125,
+    "count": 2963,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 42
+   },
+   "safe_uniform": {
+    "tpc": 2.8053166536356526,
+    "count": 2963,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.816326530612245,
+    "count": 2963,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.807511737089202,
+    "count": 2963,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.803125,
+    "count": 2963,
+    "cases": 8,
+    "changed": 8,
+    "missing": 6,
+    "absent": 12
+   },
+   "observed_frozen": {
+    "tpc": 2.8097102584181677,
+    "count": 2963,
+    "cases": 8,
+    "changed": 6,
+    "missing": 5,
+    "absent": 10
+   },
+   "observed_live": {
+    "tpc": 2.800936768149883,
+    "count": 2963,
+    "cases": 8,
+    "changed": 8,
+    "missing": 2,
+    "absent": 3
+   },
+   "safe_uniform": {
+    "tpc": 2.807511737089202,
+    "count": 2963,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.803125,
+    "count": 2963,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.803125,
+    "count": 2963,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8097102584181677,
+    "count": 2961,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 52
+   },
+   "observed_frozen": {
+    "tpc": 2.807511737089202,
+    "count": 2961,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 53
+   },
+   "observed_live": {
+    "tpc": 2.794392523364486,
+    "count": 2961,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 43
+   },
+   "safe_uniform": {
+    "tpc": 2.800936768149883,
+    "count": 2961,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.798751950078003,
+    "count": 2961,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.7965705378020265,
+    "count": 2961,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.794392523364486,
+    "count": 2961,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 21
+   },
+   "observed_frozen": {
+    "tpc": 2.7900466562986,
+    "count": 2961,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 19
+   },
+   "observed_live": {
+    "tpc": 2.7900466562986,
+    "count": 2961,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 20
+   },
+   "safe_uniform": {
+    "tpc": 2.798751950078003,
+    "count": 2961,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.7965705378020265,
+    "count": 2961,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.7857142857142856,
+    "count": 2961,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.803125,
+    "count": 2971,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 68
+   },
+   "observed_frozen": {
+    "tpc": 2.8097102584181677,
+    "count": 2971,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 49
+   },
+   "observed_live": {
+    "tpc": 2.8053166536356526,
+    "count": 2971,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 48
+   },
+   "safe_uniform": {
+    "tpc": 2.8053166536356526,
+    "count": 2971,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.8097102584181677,
+    "count": 2971,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.803125,
+    "count": 2971,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.798751950078003,
+    "count": 2971,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 16
+   },
+   "observed_frozen": {
+    "tpc": 2.803125,
+    "count": 2971,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 13
+   },
+   "observed_live": {
+    "tpc": 2.803125,
+    "count": 2971,
+    "cases": 8,
+    "changed": 8,
+    "missing": 7,
+    "absent": 11
+   },
+   "safe_uniform": {
+    "tpc": 2.7965705378020265,
+    "count": 2971,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.807511737089202,
+    "count": 2971,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.800936768149883,
+    "count": 2971,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.7857142857142856,
+    "count": 2972,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 60
+   },
+   "observed_frozen": {
+    "tpc": 2.803125,
+    "count": 2972,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 56
+   },
+   "observed_live": {
+    "tpc": 2.794392523364486,
+    "count": 2972,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 54
+   },
+   "safe_uniform": {
+    "tpc": 2.777089783281734,
+    "count": 2972,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.7900466562986,
+    "count": 2972,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.787878787878788,
+    "count": 2972,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.7900466562986,
+    "count": 2972,
+    "cases": 8,
+    "changed": 8,
+    "missing": 6,
+    "absent": 17
+   },
+   "observed_frozen": {
+    "tpc": 2.7922178988326847,
+    "count": 2972,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 28
+   },
+   "observed_live": {
+    "tpc": 2.794392523364486,
+    "count": 2972,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 28
+   },
+   "safe_uniform": {
+    "tpc": 2.7900466562986,
+    "count": 2972,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.7965705378020265,
+    "count": 2972,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.7900466562986,
+    "count": 2972,
+    "cases": 8,
+    "changed": 7,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.8053166536356526,
+    "count": 2964,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 72
+   },
+   "observed_frozen": {
+    "tpc": 2.8053166536356526,
+    "count": 2964,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 45
+   },
+   "observed_live": {
+    "tpc": 2.803125,
+    "count": 2964,
+    "cases": 8,
+    "changed": 8,
+    "missing": 8,
+    "absent": 58
+   },
+   "safe_uniform": {
+    "tpc": 2.803125,
+    "count": 2964,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.803125,
+    "count": 2964,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.7965705378020265,
+    "count": 2964,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  },
+  {
+   "observed_uniform": {
+    "tpc": 2.798751950078003,
+    "count": 2964,
+    "cases": 8,
+    "changed": 8,
+    "missing": 7,
+    "absent": 19
+   },
+   "observed_frozen": {
+    "tpc": 2.803125,
+    "count": 2964,
+    "cases": 8,
+    "changed": 8,
+    "missing": 7,
+    "absent": 14
+   },
+   "observed_live": {
+    "tpc": 2.803125,
+    "count": 2964,
+    "cases": 8,
+    "changed": 8,
+    "missing": 7,
+    "absent": 14
+   },
+   "safe_uniform": {
+    "tpc": 2.7965705378020265,
+    "count": 2964,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_frozen": {
+    "tpc": 2.798751950078003,
+    "count": 2964,
+    "cases": 8,
+    "changed": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "safe_live": {
+    "tpc": 2.803125,
+    "count": 2964,
+    "cases": 8,
+    "changed": 8,
+    "missing": 0,
+    "absent": 0
+   }
+  }
+ ]
+}

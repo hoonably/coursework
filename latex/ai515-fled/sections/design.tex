@@ -1,0 +1,39 @@
+\subsection{When Is Subtraction Enough?}
+\label{sec:design}
+Let $L_{it}^{S}$ be client $i$'s ordered positions, features, targets and weights at stage $t$ with participants $S$. For any nonempty survivor set $S\subseteq\mathcal N$, a sufficient condition for exact Fed3R subtraction is
+\begin{equation}
+L_{it}^{S}=L_{it}^{\mathcal N}\quad\forall i\in S,\ t.
+\label{eq:invariant}
+\end{equation}
+Indeed, every survivor contributes the same $A_i,B_i$. Subtracting departing clients leaves exactly the system in Eq.~\ref{eq:ridge} for $S$, with a unique solution since $\lambda>0$.
+
+Different records can still yield the same head. Let $\Delta A,\Delta B$ be historical minus recollected survivor sums and $W_S^\star$ the recollected solution. Substituting $W_S^\star$ into the historical system gives the necessary and sufficient condition
+\begin{equation}
+W_{\rm sub}=W_S^\star\iff \Delta B=\Delta A W_S^\star .
+\label{eq:residual}
+\end{equation}
+For iterative updates, Eq.~\ref{eq:invariant} permits reuse of local records. The incoming head and total mass still depend on participation, so we recompute masses and rerun every round from initialization.
+
+\subsection{Removal by Design}
+\label{sec:guaranteed}
+\paragraph{Guaranteed proposals.}
+Track possible streak lengths $R_j\subseteq\{0,\ldots,K\}$ before position $j$, starting at $R_1=\{0\}$ with $K=4$. Each active streak $s<K$ advances to $s+1$ on a hit and resets to zero on a miss. If $K\in R_j$, the position could be a bonus. Without reading it, include zero for the bonus path and allow both outcomes for active streaks.
+
+Otherwise the draft must propose. A correct top choice with $p_1-p_2>\delta$ must hit. A target outside the top eight or with $p_1-p_y>\delta$ must miss. Allow both outcomes elsewhere, except in the first stage where $W=0$ fixes the prediction. The union of successors contains the true next streak by induction. Reading only guaranteed positions makes the eligible pool independent of participation.
+
+\paragraph{Invariant samples.}
+To limit storage \citep{Gong_2023}, each client keeps $n=\min(m,\max(2,\lfloor m/4\rfloor))$ of $m$ eligible rows per stage. Uniform takes the first $n$ in seeded priority order with weight $m/n$ for $n>0$. Inspired by loss stratification \citep{Shin_2022}, Frozen splits the quota approximately equally between errors and hits of the frozen draft, filling shortages from the other stratum. Selecting the first $b>0$ of $M$ rows per stratum assigns weight $M/b$. Both rules satisfy Eq.~\ref{eq:invariant} with stable client seeds.
+
+\subsection{Removal by Replay}
+\label{sec:replay}
+Live stratifies by the current head's errors. A changed prediction can displace even a fixed row from the sample. Each client archives features for mutable rows $M_i$ (those whose hit status can change) and possible priority samples $K_i$. At the first stage only selected features are needed.
+
+\paragraph{Which rows can enter?}
+Let $P_s,G_s$ be possible and guaranteed members of stratum $s$. Its nominal quota $q_s$ can grow if the other stratum runs short, but that stratum has at least $|G_{\bar s}|$ rows. An upper bound is
+\begin{equation}
+Q_s=\min\{|P_s|,\max(q_s,n-|G_{\bar s}|)\}.
+\end{equation}
+For each $s$, keep rows in $P_s$ with fewer than $Q_s$ guaranteed predecessors in priority order. A discarded row has enough guaranteed predecessors to exclude it from either stratum it could join.
+
+\paragraph{Why replay works.}
+Packets store request lengths and four bits per position for eligibility, initial hit, mutability and feature retention. Given the same incoming head as recollection, fixed flags and recomputed mutable predictions restore stratum sizes, including discarded rows. The seed restores priorities, hence the same ordered sample and weights. With identical arithmetic and reduction order, each update restores the next head and optimizer state. Induction from $W=0$ recovers the entire trajectory.

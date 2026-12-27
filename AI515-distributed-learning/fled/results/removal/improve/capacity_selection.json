@@ -1,0 +1,34 @@
+{
+ "choices": {
+  "base/linear/prob": "base/linear/prob/0.04/1.0",
+  "base/linear/ce": "base/linear/ce/0.12/1.0",
+  "base/mlp/prob": "base/mlp/prob/0.02/1.0",
+  "base/mlp/ce": "base/mlp/ce/0.12/1.0",
+  "spread/linear/prob": "spread/linear/prob/0.04/1.0",
+  "spread/linear/ce": "spread/linear/ce/0.12/0.5",
+  "spread/mlp/prob": "spread/mlp/prob/0.02/1.0",
+  "spread/mlp/ce": "spread/mlp/ce/0.36/0.5"
+ },
+ "scores": {
+  "base/linear/prob/0.04/0.5": 2.8238783918313186,
+  "base/linear/prob/0.04/1.0": 2.8271793633408255,
+  "base/linear/ce/0.12/0.5": 2.8218172540378257,
+  "base/linear/ce/0.12/1.0": 2.829558908464651,
+  "base/mlp/prob/0.02/0.5": 2.819610323413652,
+  "base/mlp/prob/0.02/1.0": 2.824416300950923,
+  "base/mlp/ce/0.12/0.5": 2.8218458893876006,
+  "base/mlp/ce/0.12/1.0": 2.8271304312991172,
+  "base/mlp/ce/0.36/0.5": 2.823061025563137,
+  "base/mlp/ce/0.36/1.0": 2.822391852390984,
+  "spread/linear/prob/0.04/0.5": 2.825661285940461,
+  "spread/linear/prob/0.04/1.0": 2.8260179250886277,
+  "spread/linear/ce/0.12/0.5": 2.8288612445399024,
+  "spread/linear/ce/0.12/1.0": 2.8273845432275464,
+  "spread/mlp/prob/0.02/0.5": 2.823842651874732,
+  "spread/mlp/prob/0.02/1.0": 2.824268817503516,
+  "spread/mlp/ce/0.12/0.5": 2.829368808069633,
+  "spread/mlp/ce/0.12/1.0": 2.8297554298242646,
+  "spread/mlp/ce/0.36/0.5": 2.834567549214514,
+  "spread/mlp/ce/0.36/1.0": 2.828254037524806
+ }
+}

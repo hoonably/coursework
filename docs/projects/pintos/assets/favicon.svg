@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-73 -73 146 146">
+  <title>Pintos kernel</title>
+  <defs>
+    <path id="pins" d="M-36 0v12m18-12v12M0 0v12m18-12v12m18-12v12" stroke="#8496a4" stroke-width="5"/>
+  </defs>
+  <g text-anchor="middle" font-family="system-ui, sans-serif">
+    <use href="#pins" y="61"/>
+    <use href="#pins" y="61" transform="rotate(90)"/>
+    <use href="#pins" y="61" transform="rotate(180)"/>
+    <use href="#pins" y="61" transform="rotate(270)"/>
+    <rect x="-61" y="-61" width="122" height="122" rx="12" fill="#edf2f6" stroke="#607689" stroke-width="3.5"/>
+    <circle cx="-45" cy="-45" r="3.5" fill="#8699a8"/>
+    <text y="-1" font-size="31" font-weight="650" fill="#344c60">Pintos</text>
+    <text y="27" font-size="18" letter-spacing="2.5" fill="#576e80">KERNEL</text>
+  </g>
+</svg>

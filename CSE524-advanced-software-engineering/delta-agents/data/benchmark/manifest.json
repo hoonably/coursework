@@ -1,0 +1,230 @@
+{
+  "archive": {
+    "path": "observations.tar.gz",
+    "sha256": "e2fa9006d90cde4f58a33ad5f0ddef6582b7ad5c4bce437a2c450dd518a512fe"
+  },
+  "candidates": 1488,
+  "cases": [
+    {
+      "case": "12",
+      "date": 1102167168,
+      "path": "cases/coreutils-18/7380cf792aa35b9328519c5f374036d5260704cb",
+      "post": "7380cf792aa35b9328519c5f374036d5260704cb",
+      "project": "coreutils-18",
+      "size": 80,
+      "split": "history"
+    },
+    {
+      "case": "9",
+      "date": 1151712426,
+      "path": "cases/coreutils-18/6c5f11fbfe56e4fa717953cdc3166d09fd8fd2ea",
+      "post": "6c5f11fbfe56e4fa717953cdc3166d09fd8fd2ea",
+      "project": "coreutils-18",
+      "size": 14,
+      "split": "history"
+    },
+    {
+      "case": "21",
+      "date": 1179834994,
+      "path": "cases/coreutils-18/ae5717158f1b9f31b986b0f4416582684039ec55",
+      "post": "ae5717158f1b9f31b986b0f4416582684039ec55",
+      "project": "coreutils-18",
+      "size": 90,
+      "split": "history"
+    },
+    {
+      "case": "2",
+      "date": 1213391278,
+      "path": "cases/coreutils-18/20c0b8701fda7e34f3a2f944d795da487274cf10",
+      "post": "20c0b8701fda7e34f3a2f944d795da487274cf10",
+      "project": "coreutils-18",
+      "size": 132,
+      "split": "history"
+    },
+    {
+      "case": "11",
+      "date": 1297067151,
+      "path": "cases/coreutils-18/2e636af1ef3f6a5ef872bdd2297dd25198c69395",
+      "post": "2e636af1ef3f6a5ef872bdd2297dd25198c69395",
+      "project": "coreutils-18",
+      "size": 91,
+      "split": "history"
+    },
+    {
+      "case": "13",
+      "date": 1317431712,
+      "path": "cases/coreutils-18/84457c491e775f664a1c33274cd2c5acadb5be73",
+      "post": "84457c491e775f664a1c33274cd2c5acadb5be73",
+      "project": "coreutils-18",
+      "size": 408,
+      "split": "development"
+    },
+    {
+      "case": "7",
+      "date": 1347622491,
+      "path": "cases/coreutils-18/77f89d014be68e42de5107aee0be95d18ee1735c",
+      "post": "77f89d014be68e42de5107aee0be95d18ee1735c",
+      "project": "coreutils-18",
+      "size": 47,
+      "split": "development"
+    },
+    {
+      "case": "8",
+      "date": 1347661375,
+      "path": "cases/coreutils-18/3786fb6de3918692675287953825ef623bcff9b6",
+      "post": "3786fb6de3918692675287953825ef623bcff9b6",
+      "project": "coreutils-18",
+      "size": 64,
+      "split": "development"
+    },
+    {
+      "case": "3",
+      "date": 1367254467,
+      "path": "cases/coreutils-18/3e466ad05181d95057e6612ff11059c91396cd0e",
+      "post": "3e466ad05181d95057e6612ff11059c91396cd0e",
+      "project": "coreutils-18",
+      "size": 77,
+      "split": "holdout"
+    },
+    {
+      "case": "Csv-1",
+      "date": 1332809357,
+      "path": "cases/commons-csv-16/de1838ea067f3fbc4c7c21b9eeae077c739ecb73",
+      "post": "de1838ea067f3fbc4c7c21b9eeae077c739ecb73",
+      "project": "commons-csv-16",
+      "size": 6,
+      "split": "history"
+    },
+    {
+      "case": "Csv-10",
+      "date": 1402352482,
+      "path": "cases/commons-csv-16/1282503fb97d621b4225bd031757adbfada66181",
+      "post": "1282503fb97d621b4225bd031757adbfada66181",
+      "project": "commons-csv-16",
+      "size": 99,
+      "split": "development"
+    },
+    {
+      "case": "Csv-14",
+      "date": 1469949695,
+      "path": "cases/commons-csv-16/190390bf5dd83d6137ca3045902fcecbeafa3227",
+      "post": "190390bf5dd83d6137ca3045902fcecbeafa3227",
+      "project": "commons-csv-16",
+      "size": 105,
+      "split": "holdout"
+    },
+    {
+      "case": "Csv-16",
+      "date": 1526675090,
+      "path": "cases/commons-csv-16/f368f64fa7f9acdcc01084f676e8b9c2b86f946e",
+      "post": "f368f64fa7f9acdcc01084f676e8b9c2b86f946e",
+      "project": "commons-csv-16",
+      "size": 17,
+      "split": "holdout"
+    },
+    {
+      "case": "Cli-25",
+      "date": 1235727490,
+      "ids": [
+        25
+      ],
+      "java_source": "src/java",
+      "java_tests": "src/test",
+      "path": "cases/commons-cli-expansion/6a585453d385449dc23d90479488f92f02cd6b83",
+      "post": "6a585453d385449dc23d90479488f92f02cd6b83",
+      "pre": "02dd7c20646bf67dcfb6f7da6beeb7cdffc6ac22",
+      "project": "commons-cli-expansion",
+      "size": 53
+    },
+    {
+      "case": "Cli-28",
+      "date": 1276646414,
+      "ids": [
+        28
+      ],
+      "java_source": "src/java",
+      "java_tests": "src/test",
+      "path": "cases/commons-cli-expansion/3433f467554985a6bd9bf530a4810376be6fe250",
+      "post": "3433f467554985a6bd9bf530a4810376be6fe250",
+      "pre": "10b14afb9ff42a3f216296f526f65d001b545e3f",
+      "project": "commons-cli-expansion",
+      "size": 12
+    },
+    {
+      "case": "Cli-30",
+      "date": 1276761458,
+      "ids": [
+        30
+      ],
+      "java_source": "src/main/java",
+      "java_tests": "src/test/java",
+      "path": "cases/commons-cli-expansion/324b7f901b91614927926a5bab1d9e0e2325f018",
+      "post": "324b7f901b91614927926a5bab1d9e0e2325f018",
+      "pre": "5560a086886c4d6dba2c30eb75e57e3167765c6e",
+      "project": "commons-cli-expansion",
+      "size": 64
+    },
+    {
+      "case": "Cli-37",
+      "date": 1473279572,
+      "ids": [
+        37
+      ],
+      "java_source": "src/main/java",
+      "java_tests": "src/test/java",
+      "path": "cases/commons-cli-expansion/1bf9e6c551b6a2e7d37291673a1ff77c338ce131",
+      "post": "1bf9e6c551b6a2e7d37291673a1ff77c338ce131",
+      "pre": "9e51962309fac2806f5fe0e4e3df94e0e187607a",
+      "project": "commons-cli-expansion",
+      "size": 53
+    },
+    {
+      "case": "Cli-38",
+      "date": 1473313019,
+      "ids": [
+        38
+      ],
+      "java_source": "src/main/java",
+      "java_tests": "src/test/java",
+      "path": "cases/commons-cli-expansion/ac2a1c85616f0140418de9190389fe7b80296c39",
+      "post": "ac2a1c85616f0140418de9190389fe7b80296c39",
+      "pre": "5764b6270287a74d31cb83f70ab38bdd916e619e",
+      "project": "commons-cli-expansion",
+      "size": 56
+    },
+    {
+      "case": "Cli-39",
+      "date": 1497427009,
+      "ids": [
+        39
+      ],
+      "java_source": "src/main/java",
+      "java_tests": "src/test/java",
+      "path": "cases/commons-cli-expansion/0b453953fa5f55cf2e8fd034d4d55972deb7647a",
+      "post": "0b453953fa5f55cf2e8fd034d4d55972deb7647a",
+      "pre": "70a392756c713f404fed0e3ddd48aa18ce20485f",
+      "project": "commons-cli-expansion",
+      "size": 10
+    },
+    {
+      "case": "Cli-40",
+      "date": 1519665820,
+      "ids": [
+        40
+      ],
+      "java_source": "src/main/java",
+      "java_tests": "src/test/java",
+      "path": "cases/commons-cli-expansion/b0024d482050a08efc36c3cabee37c0af0e57a10",
+      "post": "b0024d482050a08efc36c3cabee37c0af0e57a10",
+      "pre": "e400f9256a2af526e9a06b9d5d2965965109a8db",
+      "project": "commons-cli-expansion",
+      "size": 10
+    }
+  ],
+  "confirmed": 59,
+  "projects": {
+    "coreutils-18": 9,
+    "commons-csv-16": 4,
+    "commons-cli-expansion": 7
+  }
+}

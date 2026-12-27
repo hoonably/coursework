@@ -1,0 +1,17 @@
+{
+  "FedProx": {
+    "cases": 128,
+    "stages": 8,
+    "bytes_per_client": 655488
+  },
+  "FedAvgM": {
+    "cases": 128,
+    "stages": 8,
+    "bytes_per_client": 655488
+  },
+  "FedAdam": {
+    "cases": 128,
+    "stages": 8,
+    "bytes_per_client": 655488
+  }
+}

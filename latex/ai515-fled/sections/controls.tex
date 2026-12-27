@@ -1,0 +1,56 @@
+\section{Training, Evaluation and Proposal Features}
+\label{sec:controls}
+\paragraph{Local baselines.}
+Each local 4B PolicyQA model trains and predicts on its own site using the priorities and budgets of Table~\ref{tab:paired}. We pool calls and tokens within each group and order before averaging TPC.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lllrrrr@{}}
+\toprule
+\spanhead{Sites} & \spanhead{Rule} & \spanhead{Unadapted} &\multicolumn{2}{c}{Ridge}&\multicolumn{2}{c}{Gradient updates}\\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+&& & Local & Fed3R & Local GD & FedAvg\\
+\midrule
+\tablerows{local-rows}
+\bottomrule
+\end{tabular}
+\captionof{table}{\textbf{TPC before removal on guaranteed proposals.} Unadapted always takes the first candidate.}
+\label{tab:local}
+\end{center}
+
+Local ridge solves Eq.~\ref{eq:ridge} for a single site with $\lambda=4$. Local GD carries its own head across stages and takes 25 full-batch steps per stage with $N=n_i$, $\eta=0.04$ and $\lambda=4$. The two fixed policies give each site identical weighted examples in the local and shared fits. Live allows each model to collect its own errors.
+
+\paragraph{FedAvg hyperparameters.}
+Each configuration uses five rounds per stage on the same requests and priorities, including 280 Live removals. Our default learning rate and local step count are $(\eta,E)=(0.04,5)$.
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}rr*{2}{rrrr}@{}}
+\toprule
+\spanhead{$\eta$} & \spanhead{$E$} &\multicolumn{4}{c}{Main}&\multicolumn{4}{c}{Replication}\\
+\cmidrule(lr){3-6}\cmidrule(lr){7-10}
+& & Uniform & Frozen & Live & Diff. & Uniform & Frozen & Live & Diff.\\
+\midrule
+\tablerows{grid-rows}
+\bottomrule
+\end{tabular}
+\captionof{table}{\textbf{FedAvg on guaranteed proposals.} Policy columns give TPC before removal. Diff.\ is the percentage of survivor queries with unequal call counts under fixed Live logs and recollection. Each row uses the same number of communications, with different local computation.}
+\label{tab:grid}
+\end{center}
+
+On S256 we include $\eta=0.01$. The best stable Frozen configuration $(0.04,10)$ reached 3.1750 and 3.0790 TPC at 4B and 32B. We exclude configurations with nonfinite or absolute weights of 100 or more in any round.
+
+\paragraph{Removal benchmark.}
+Table~\ref{tab:routes} uses 16 CPU workers, one BLAS thread each and randomized method order. After warmup, we take the median of five runs per departure and then the median over 560 departures per update. Storage includes eight clients and metadata. Timing includes seven survivor packet reads but excludes generation, packing, disk and network traffic.
+
+Fixed logs store dense Fed3R statistics or ordered features, probabilities, ranks, weights and stage boundaries for iterative fitting. All replay archives use one reader and rescore only mutable rows.
+
+\paragraph{Proposal features.}\label{sec:features}
+The 128 entries comprise a constant, eight full-vocabulary draft probabilities, seven log gaps to rank one (divided by five and capped at three), entropy divided by three, six position features, 32 copy features, 72 identity indicators and the squared leading probability. At zero-based position $t$, we encode $t=0,1,2$, $t<5$, $\log(1+t)/4$ and $1/(1+t)$. For each candidate we count prompt occurrences (capped at four and divided by four), test for prefix membership and check whether one or two preceding tokens match the context of a prompt occurrence. Each of the top two candidates is compared with the 36 dictionary tokens. The prefix includes earlier proposals in the current block. Cached rows use only earlier verifier tokens on the committed path. The current verifier token supplies the label after feature construction.
+
+\paragraph{Partition control.}\label{sec:partition}
+For each group and order we draw five assignments per condition, keeping eight requests per client per stage and shuffling evaluation separately. Random assignment raised question-type variation to 0.640 and 0.645. To balance types, we sort requests by type with random tie breaking and assign each successive eight to distinct clients subject to stage quotas. Both optimizers use identical Frozen records within each assignment.
+
+\paragraph{Correction bound.}
+On PolicyQA with 25\% sampling, we test $\delta\in\{0.05,0.10,0.20,0.30,0.50\}$. Across the endpoints, guaranteed coverage falls from 90.0\% to 65.4\% of eligible positions, compact storage rises from 3.79 to 4.64 MB and savings over full replay fall from 73.4\% to 55.1\%. Both Fed3R and FedAvg recover all single departures under Live on fixed prefixes at each bound.
