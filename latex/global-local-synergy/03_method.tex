@@ -47,14 +47,14 @@
 
 
 \subsection{Overview}
-We present \textit{\system{}} (Global Overview and Local Detail fusion), a simple yet effective three-stage framework for efficient and accurate GUI grounding. The key challenge in this task is balancing global context with local precision: grounding requires awareness of the entire screen layout while also attending to small, fine-grained elements such as buttons, icons, or text. Processing the full-resolution image end-to-end with a VLM is computationally expensive, while using only downsampled inputs sacrifices detail. Our solution is a hierarchical pipeline that progressively narrows the search space and then reconciles global and local cues.
+We present \textit{\system{}} (Global Overview and Local Detail fusion), a simple yet effective three-stage framework for efficient and accurate GUI grounding. The key challenge in this task is balancing global context with local precision: grounding requires awareness of the entire screen layout while also attending to small, fine-grained elements such as buttons, icons, or text. Processing the full-resolution image end-to-end with a VLM is computationally expensive, while using only downsampled inputs sacrifices detail. Our solution is a hierarchical pipeline that progressively narrows the search space and then reconciles global and local cues.  
 
-Figure~\ref{fig:main_figure} illustrates the overall design of GOLD, together with a taxonomy of representative failure modes across different stages, and how they are resolved by three stages. \system{} consists of three stages:
-(i) \emph{\stageOne{}}, which downscales the input screen and identifies a small set of candidate regions using attention maps, filtering out irrelevant background at low cost;
-(ii) \emph{\stageTwo{}}, which restores these regions to their original resolution and re-encodes them to recover fine-grained details, producing precise candidate focal points;
-and (iii) \emph{\stageThree{}}, which integrates the coarse global context with the refined local evidence, ensuring the final prediction is both contextually aware and spatially precise.
+Figure~\ref{fig:main_figure} illustrates the overall design of GOLD, together with a taxonomy of representative failure modes across different stages, and how they are resolved by three stages. \system{} consists of three stages:  
+(i) \emph{\stageOne{}}, which downscales the input screen and identifies a small set of candidate regions using attention maps, filtering out irrelevant background at low cost;  
+(ii) \emph{\stageTwo{}}, which restores these regions to their original resolution and re-encodes them to recover fine-grained details, producing precise candidate focal points;  
+and (iii) \emph{\stageThree{}}, which integrates the coarse global context with the refined local evidence, ensuring the final prediction is both contextually aware and spatially precise.  
 
-This global-local fusion allows \system{} to achieve accurate grounding with significantly reduced computation, reusing signals already available at each stage rather than requiring redundant VLM forward passes.
+This global-local fusion allows \system{} to achieve accurate grounding with significantly reduced computation, reusing signals already available at each stage rather than requiring redundant VLM forward passes. 
 
 
 
@@ -62,8 +62,8 @@ This global-local fusion allows \system{} to achieve accurate grounding with sig
 
 The goal of the \stageOneSm{} is to efficiently detect candidate regions from low-resolution inputs, thereby reducing computational overhead. Our intuition is that identifying broad regions of interest is simpler than pinpointing the exact action location; thus, high-resolution images are unnecessary at this stage. By lowering image resolution, we significantly cut computational cost while still preserving salient information. This lightweight pre-selection filters out irrelevant background and retains only promising regions, narrowing the search space for subsequent fine-grained grounding.
 
-Specifically, we introduce a downsampling operator $\operatorname{D}_s(\cdot)$, which rescales an image by a scaling factor $s \in (0,1]$.
-We downsample the input screen $I$ to obtain $I_s = \operatorname{D}_s(I)$
+Specifically, we introduce a downsampling operator $\operatorname{D}_s(\cdot)$, which rescales an image by a scaling factor $s \in (0,1]$. 
+We downsample the input screen $I$ to obtain $I_s = \operatorname{D}_s(I)$ 
 and then query a VLM to produce a global attention map:
 \[
 \mA = \operatorname{Att}(I_s, q) \in \mathbb{R}^{h \times w},
@@ -79,7 +79,7 @@ where $h$ is the height and $w$ is the width of the screen. To localize areas of
 \end{cases}
 \qquad \tau \in (0,1] .
 \]
-Each entry $\mM_{ij}$ corresponds to a patch, the basic unit of processing in the VLM. A mask value of 1 indicates patches that are potentially relevant to the query.
+Each entry $\mM_{ij}$ corresponds to a patch, the basic unit of processing in the VLM. A mask value of 1 indicates patches that are potentially relevant to the query. 
 
 Using the binary mask values, we form candidate regions by clustering patches with $\mM_{ij}=1$ if they are adjacent under 8-neighborhood connectivity (horizontal, vertical, or diagonal) following \cite{xu2025attention}. This clustering ensures that spatially contiguous patches are grouped together, preserving locality and structural coherence for accurate grounding. Each connected cluster defines a candidate region $R_k$, which we score by summing its raw attention values:
 \[
@@ -92,22 +92,22 @@ By operating on downsampled inputs, the \stageOneSm{} effectively filters out ir
 \subsection{\stageTwo{}}
 The \stageTwoSm{} recovers details that may be lost at low resolution by re-examining the original-scale regions retained from the \stageOneSm{}. While the \stageOneSm{} efficiently prunes irrelevant background, its downsampled view inevitably blurs small but semantically important interface elements such as icons or text labels. The refinement stage addresses this by restoring resolution and enabling precise grounding within the filtered regions.
 
-Let $\{R^o_k\}_{k=1}^{C}$ denote these regions, each cropped at the original image resolution without further resizing.
-We jointly encode all $C$ regions in a single multi-image prompt to the VLM, explicitly preserving their identities and original coordinate metadata for fusion. This design avoids treating the regions as a single merged input, reducing the loss of fine-grained details and enabling the model to perceive each region with greater fidelity. This setup ensures that fine-grained perception benefits from both high-resolution detail and explicit spatial grounding, which is essential for distinguishing between visually similar interface elements.
+Let $\{R^o_k\}_{k=1}^{C}$ denote these regions, each cropped at the original image resolution without further resizing. 
+We jointly encode all $C$ regions in a single multi-image prompt to the VLM, explicitly preserving their identities and original coordinate metadata for fusion. This design avoids treating the regions as a single merged input, reducing the loss of fine-grained details and enabling the model to perceive each region with greater fidelity. This setup ensures that fine-grained perception benefits from both high-resolution detail and explicit spatial grounding, which is essential for distinguishing between visually similar interface elements.  
 
 For each region $R^o_k$ paired with query $q$, the VLM produces a fine-grained attention map:
 \[
 \mF_k = \operatorname{Att}(R^o_k, q) \in \mathbb{R}^{h_k \times w_k},
 \]
-where $h_k$ and $w_k$ denote the height and width of region $R^o_k$ at its original scale. From each map $\mF_k$, we select the top $P$ locations with the highest scores. For each candidate location $(x_{k,j},y_{k,j})$ in region $k$, we record its score:
+where $h_k$ and $w_k$ denote the height and width of region $R^o_k$ at its original scale. From each map $\mF_k$, we select the top $P$ locations with the highest scores. For each candidate location $(x_{k,j},y_{k,j})$ in region $k$, we record its score:  
 \[
 s^{\mathrm{local}}_{k,j} = \mF_k[y_{k,j},x_{k,j}],
-\]
+\]  
 and define the normalized coordinates as
 \[
 ({\hat{x}}_{k,j}, {\hat{y}}_{k,j}) = \Bigl(\tfrac{x_{k,j}}{w_k}, \tfrac{y_{k,j}}{h_k}\Bigr).
 \]
-These normalized coordinates are then mapped to the original image frame using the stored coordinates of the region, applying only scaling and translation without resampling. The \stageTwoSm{} thus outputs a candidate set $\mathcal{P}$, which is passed unchanged to the fusion stage for score-level integration with the global coarse attention map $\mA$:
+These normalized coordinates are then mapped to the original image frame using the stored coordinates of the region, applying only scaling and translation without resampling. The \stageTwoSm{} thus outputs a candidate set $\mathcal{P}$, which is passed unchanged to the fusion stage for score-level integration with the global coarse attention map $\mA$:  
 \[
 \mathcal{P} = \bigcup_{k=1}^{C}\{(\hat{x}_{k,j}, \hat{y}_{k,j}, s_{k,j}) \mid j=1,\dots,P\}.
 \]
@@ -119,17 +119,17 @@ These normalized coordinates are then mapped to the original image frame using t
 \subsection{\stageThree{}}
 While the \stageOneSm{} efficiently captures the global structure and the \stageTwoSm{} recovers local details, neither is sufficient on its own. Global attention maps lack the resolution needed to distinguish visually similar interface elements, and local crops, although precise, lose the broader layout context once separated from the full image. In particular, because the global view preserves structural relationships, overall layout topology, and the underlying UI hierarchy, combining the two becomes especially important for GUI grounding. Reliable GUI grounding therefore requires integrating both global and local cues.
 
-The fusion stage integrates fine-level evidence from the candidate set $\mathcal{P}$ with coarse context preserved in the global attention map $\mA$. Each candidate’s normalized coordinate $({\hat{x}}_{k,j}, {\hat{y}}_{k,j})$ is mapped back to the original image frame using stored crop metadata, yielding global coordinates $(x_{k,j}, y_{k,j})$. Because fusion directly reuses $\mA$ and $\mathcal{P}$ computed upstream, it introduces no additional VLM forward passes, keeping the process computationally efficient.
+The fusion stage integrates fine-level evidence from the candidate set $\mathcal{P}$ with coarse context preserved in the global attention map $\mA$. Each candidate’s normalized coordinate $({\hat{x}}_{k,j}, {\hat{y}}_{k,j})$ is mapped back to the original image frame using stored crop metadata, yielding global coordinates $(x_{k,j}, y_{k,j})$. Because fusion directly reuses $\mA$ and $\mathcal{P}$ computed upstream, it introduces no additional VLM forward passes, keeping the process computationally efficient.  
 
-The global score for each candidate is obtained by patch lookup on $\mA$:
+The global score for each candidate is obtained by patch lookup on $\mA$:  
 \[
 s^{\mathrm{global}}_{k,j} = \mA[y_{k,j}, x_{k,j}].
 \]
 
-Both global and local scores are then normalized by their respective maxima to ensure comparability:
+Both global and local scores are then normalized by their respective maxima to ensure comparability:  
 % \[
-% m_{\mathrm{global}} =  \max_{k,j} s^{\mathrm{global}}_{k,j},
-% \qquad
+% m_{\mathrm{global}} =  \max_{k,j} s^{\mathrm{global}}_{k,j}, 
+% \qquad 
 % m_{\mathrm{local}} = \max_{k,j} s^{\mathrm{local}}_{k,j},
 % \]
 \[
@@ -140,7 +140,7 @@ Both global and local scores are then normalized by their respective maxima to e
 \hat{s}^{\mathrm{local}}_{k,j} = \frac{s^{\mathrm{local}}_{k,j}}{\max_{k,j} s^{\mathrm{local}}_{k,j}}.
 \]
 
-The final fused score integrates both signals:
+The final fused score integrates both signals:  
 % \[
 % S_{k,j} = \hat{s}^{\mathrm{coarse}}_{k,j} + \hat{s}^{\mathrm{fine}}_{k,j}.
 % \]
@@ -148,7 +148,7 @@ The final fused score integrates both signals:
 S_{k,j}=\alpha\,\hat{s}^{\mathrm{global}}_{k,j}+(1-\alpha)\,\hat{s}^{\mathrm{local}}_{k,j}\,,\qquad \alpha\in[0,1].
 \]
 
-The final prediction is obtained by selecting the candidate with the maximum fused score:
+The final prediction is obtained by selecting the candidate with the maximum fused score:  
 \[
 (x^\star, y^\star) = \arg\max_{k,j} S_{k,j}.
 \]

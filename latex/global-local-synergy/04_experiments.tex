@@ -43,10 +43,10 @@ GUI-Actor-3B \textbf{+ \system{}} & \textbf{93.4} & 17.1 & \textbf{90.4} & 19.6 
 \begin{tabular}{c l l cc cc cc cc}
 \toprule
 \multirow{2.5}{*}{Input} & \multirow{2.5}{*}{Planner} & \multirow{2.5}{*}{Grounding} & \multicolumn{2}{c}{Cross-Task} & \multicolumn{2}{c}{Cross-Website} & \multicolumn{2}{c}{Cross-Domain} & \multicolumn{2}{c}{Avg} \\
-\cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(l){8-9} \cmidrule(lr){10-11}
+\cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(l){8-9} \cmidrule(lr){10-11} 
  & & & Acc & TFLOPs & Acc & TFLOPs & Acc & TFLOPs & Acc & TFLOPs \\
 \midrule
-\multirow{2}{*}{Image + Text}
+\multirow{2}{*}{Image + Text} 
 & \multirow{2}{*}{GPT-4}
   & Choice\citep{gpt4vis}
   & 46.4 & - & 38.0 & - & 42.4 & - & 42.3 & - \\
@@ -66,7 +66,7 @@ GUI-Actor-3B \textbf{+ \system{}} & \textbf{93.4} & 17.1 & \textbf{90.4} & 19.6 
  &  & \textbf{+ \system{}}
   & 52.0 & 8.3 & 53.0 & 8.6 & 52.5 & 8.4 & 52.5 & 8.4  \\
 \cmidrule(lr){2-11}
- & \multirow{5}{*}{GPT-4o}
+ & \multirow{5}{*}{GPT-4o} 
  &    UGround-V1-2B~\citep{gou2025navigating}
  & 48.6 & 234.1 & 47.6 & 232.5 & 47.7 & 233.9 & 47.9 & 233.7 \\
   &  & GUI-Actor-2B~\citep{wu2025guiactorcoordinatefreevisualgrounding}
@@ -168,15 +168,15 @@ As shown in Table \ref{tab:agentEval}, our framework significantly outperforms t
 
 
 \subsection{Comparison with training-free visual compression method}
-In this section, we conduct a comparative evaluation against other training-free visual compression models. Particular emphasis is placed on benchmarking our approach against FastV ~\citep{chen2024image}
+In this section, we conduct a comparative evaluation against other training-free visual compression models. Particular emphasis is placed on benchmarking our approach against FastV ~\citep{chen2024image} 
 and SparseVLM ~\citep{zhang2024sparsevlm}
 , both of which are widely regarded as strong and reliable visual compression methods. To further assess the practical effectiveness of our method, we apply it to the powerful foundation model Qwen2.5-VL as well as the state-of-the-art model ZonUI, and evaluate their performance on the \screenspot{} benchmark.
 
 
 
 \paragraph{Settings.}
-We evaluate the efficiency of our proposed attention-driven grounding method across different backbone models. Specifically, we focus on Qwen2.5-VL \citep{bai2025qwen25vltechnicalreport}, a widely used foundation model; GUI-Actor \citep{wu2025guiactorcoordinatefreevisualgrounding}, a leading attention-driven GUI grounding backbone; and ZonUI~\citep{hsieh2025zonui3blightweightvisionlanguagemodel}, another recent state-of-the-art model that has shown strong performance in GUI grounding tasks. For Qwen2.5-VL and ZonUI, we introduce an attention-driven grounding mode. As a comparative baseline, we adopt FastV ~\citep{chen2024image}, a strong training-free token-reduction method that drops a fixed ratio of low-attention vision tokens at a designated layer.
-We also experiment with SparseVLM ~\citep{zhang2024sparsevlm}, which prunes vision tokens based on important text tokens.
+We evaluate the efficiency of our proposed attention-driven grounding method across different backbone models. Specifically, we focus on Qwen2.5-VL \citep{bai2025qwen25vltechnicalreport}, a widely used foundation model; GUI-Actor \citep{wu2025guiactorcoordinatefreevisualgrounding}, a leading attention-driven GUI grounding backbone; and ZonUI~\citep{hsieh2025zonui3blightweightvisionlanguagemodel}, another recent state-of-the-art model that has shown strong performance in GUI grounding tasks. For Qwen2.5-VL and ZonUI, we introduce an attention-driven grounding mode. As a comparative baseline, we adopt FastV ~\citep{chen2024image}, a strong training-free token-reduction method that drops a fixed ratio of low-attention vision tokens at a designated layer. 
+We also experiment with SparseVLM ~\citep{zhang2024sparsevlm}, which prunes vision tokens based on important text tokens. 
 Further implementation details are provided in Appendix~\ref{app:implDetail}.
 
 
@@ -244,7 +244,7 @@ To evaluate the contribution of each stage in \system{}, we perform an ablation 
 
 
 
-\paragraph{Impact of scaling factor $s$.}
+\paragraph{Impact of scaling factor $s$.}  
 We investigate the role of input resizing by varying the downsampling factor $s$ at the global pruning stage. Specifically, we compare two settings: (i) our method, where the screenshot image $I$ is downsampled by $s$ for global pruning and subsequently refined during the fine grounding stage and further enhanced at the fusion stage, and (ii) a baseline setting, where the same downsampling is applied directly to the vanilla model, GUI-Actor, for grounding without any refinement. All experiments are conducted on the \screenspot{} benchmark. As shown in Figure \ref{fig:ablation_resize_ratio}, the vanilla model exhibits a sharp performance drop, especially in web and desktop datasets, around the low scaling factor. This phenomenon can be attributed to the effect of resizing: fine-grained elements such as text and icons become increasingly blurry, thereby impairing grounding accuracy (a visual example is in Figure~\ref{fig:resize1}). In contrast, our method avoids this degradation by selectively magnifying regions that demand fine-grained detail during the fine stage. Consequently, accuracy remains stable while computational cost does not increase substantially. These results demonstrate the cost-effectiveness of our framework, highlighting its ability to preserve fine-grained information under constrained computational budgets. Furthermore, by surpassing the baseline even in high-TFLOPs settings, our method proves that it not only ensures efficiency but also elevates grounding performance itself.
 
 
@@ -403,9 +403,9 @@ $\geq$5 & 1    & 0.08  & 0.00 \\
 
 \paragraph{Impact of fusion ratio $\alpha$.} In the global-local context fusion stage, $\alpha$ is defined as the fusion weight between the global attention map and the local attention map, determining how much emphasis is placed on local detail. $\alpha = 0$ corresponds to using only the local attention map, while $\alpha = 1$ corresponds to using only the global attention map. Figure~\ref{fig:ablation_fusion_ratio} shows that grounding accuracy reaches its minimum at $\alpha = 0$, relying solely on local detail without global overview leads to a loss of contextual information. Performance improves as $\alpha$ increases, achieving its peak at $\alpha = 0.7$ with 91.43\%. However, accuracy decreases when $\alpha = 1$, reaching 90.49\%, suggesting that discarding local detail is also suboptimal. Therefore, the results demonstrate that both global overview and local detail are essential, and optimal performance is achieved when they are balanced. By default, we use $\alpha=0.7$ throughout the experiment.
 
-% Note that Recall@C is different from final accuracy. we need local-refinement and fusion to accuractely locate the position of interest ...
+% Note that Recall@C is different from final accuracy. we need local-refinement and fusion to accuractely locate the position of interest ... 
 
-% This pattern aligns with the design of \system{}: Global Pruning provides a strong ordering of candidate regions, while Local Refinement focuses on fine-grained point selection within each crop. In rare cases where global scores are nearly tied, local evidence can slightly reorder the top few candidates, but such tie-breaking is limited to the top 2--3 regions. Consequently, setting $C=3$ is sufficient to capture all meaningful candidates while avoiding unnecessary computation.
+% This pattern aligns with the design of \system{}: Global Pruning provides a strong ordering of candidate regions, while Local Refinement focuses on fine-grained point selection within each crop. In rare cases where global scores are nearly tied, local evidence can slightly reorder the top few candidates, but such tie-breaking is limited to the top 2--3 regions. Consequently, setting $C=3$ is sufficient to capture all meaningful candidates while avoiding unnecessary computation. 
 % Values of $C>3$ increase TFLOPs and peak memory without improving accuracy.
 
 

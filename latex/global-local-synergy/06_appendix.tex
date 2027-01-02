@@ -51,8 +51,8 @@ GUI-Actor-3B & 89.3 & 18.3 & 92.8 & 19.7 & 85.8 & 19.1 & 88.6 & 15.1 \\
 
 \section{Qualitative Examples}
 
-The following presents qualitative examples of the vanilla GUI-Actor and GOLD.
-Figure~\ref{fig:resize_overall} illustrates
+The following presents qualitative examples of the vanilla GUI-Actor and GOLD. 
+Figure~\ref{fig:resize_overall} illustrates 
 a representative failure case where excessive screenshot downsampling causes the vanilla model to misidentify the target. In contrast, GOLD successfully corrects such cases by retaining the correct region during \stageOne{} and refining it through its \stageTwo{}{} and \stageThree{}.
 Figures~\ref{fig:250_add_a_new_tab}, ~\ref{fig:337_close_the_alart_window}, and~\ref{fig:effect_of_fusion_stage} present detailed, stage-wise qualitative examples corresponding to the failure modes illustrated in Fig.~\ref{fig:main_figure} (b-d), providing step-by-step visualizations of how global-local fusion resolves each case.
 
@@ -113,11 +113,11 @@ Figure~\ref{fig:ordinal_element_grounding} presents an ordinal-element example, 
         \caption{\stageThree{} of GOLD.}
         \label{fig:resize4}
     \end{subfigure}
-
+    
     \caption{
     \textbf{Failure of vanilla grounding and recovery by GOLD.} Instruction: “Open videos folder.”
         (a–b) Heavy downsampling introduces severe blurring and loss of fine-grained detail, causing the vanilla model---i.e., only the Global Pruning Stage of GOLD---to misidentify the target.
-        (c) The correct region still appears among the pruned candidate crops, enabling the Local Refinement Stage to recover a clear high-resolution signal.
+        (c) The correct region still appears among the pruned candidate crops, enabling the Local Refinement Stage to recover a clear high-resolution signal. 
         (d) The Fusion Stage combines global region scores with the recovered local evidence to select the correct target.
         }
     \label{fig:resize_overall}
@@ -153,14 +153,14 @@ Figure~\ref{fig:ordinal_element_grounding} presents an ordinal-element example, 
 
 \section{Detailed Implementation Details}\label{app:implDetail}
 
-For GUI-Actor, we use the attention map produced by the action head to guide grounding.
-For Qwen2.5-VL, we adopt an attention-driven grounding strategy that averages the attention maps from layers 20 to 31 to identify the highest-scoring patch.
-This choice is motivated by prior work \citep{luo2025largevisionlanguagemodelmeets}, which shows that deeper layers provide stronger alignment between text prompts and the regions they attend to.
+For GUI-Actor, we use the attention map produced by the action head to guide grounding. 
+For Qwen2.5-VL, we adopt an attention-driven grounding strategy that averages the attention maps from layers 20 to 31 to identify the highest-scoring patch. 
+This choice is motivated by prior work \citep{luo2025largevisionlanguagemodelmeets}, which shows that deeper layers provide stronger alignment between text prompts and the regions they attend to. 
 We report a comparison of different layer ranges in Table~\ref{tab:qwenlayercomp}, where the 20 to 31 range yields the best grounding accuracy.
 
-For FastV, the procedure is similar to GUI-Actor but requires additional handling because Qwen2.5-VL prunes vision tokens at layer $K$.
-To determine a stable configuration for grounding, we sweep over pruning layers $K$ and pruning ratios $R$, as summarized in Table~\ref{tab:fastvparam}.
-Based on this analysis, we set $K=3$ and $R=0.7$, which provide a reasonable balance between grounding accuracy and computational cost.
+For FastV, the procedure is similar to GUI-Actor but requires additional handling because Qwen2.5-VL prunes vision tokens at layer $K$. 
+To determine a stable configuration for grounding, we sweep over pruning layers $K$ and pruning ratios $R$, as summarized in Table~\ref{tab:fastvparam}. 
+Based on this analysis, we set $K=3$ and $R=0.7$, which provide a reasonable balance between grounding accuracy and computational cost. 
 The pruned tokens are later reinjected by assigning zero scores in the final attention map to maintain structural consistency.
 
 For SparseVLM, to remain consistent with the official implementation, the token recycling mechanism used a recycling ratio of $0.3$ to select top-ranked candidates from the deleted pool, and a cluster-center ratio $\theta$ of $0.1$ to determine the number of centroids. The sparsification scaling factor $\lambda$, which controls layer-wise pruning intensity, was set to $0.02$.
@@ -179,14 +179,14 @@ For GOLD, in the Local Refinement Stage, we select the top $P=10$ highest-scorin
 \multicolumn{1}{c}{Layers} &
 \multicolumn{1}{c}{Acc} \\
 \midrule
-36 & 0 - 35 & 19.2 \\
+36 & 0 - 35 & 19.2 \\ 
 12 & 0 - 11 & 1.6 \\
-12 & 4 - 15 & 5.5 \\
-12 & 8 - 19 & 6.9 \\
-12 & 12 - 23 & 30.0 \\
-12 & 16 - 27 & 31.4 \\
-12 & 20 - 31 & 32.2 \\
-12 & 24 - 35 & 19.9 \\
+12 & 4 - 15 & 5.5 \\ 
+12 & 8 - 19 & 6.9 \\ 
+12 & 12 - 23 & 30.0 \\ 
+12 & 16 - 27 & 31.4 \\ 
+12 & 20 - 31 & 32.2 \\ 
+12 & 24 - 35 & 19.9 \\ 
 \bottomrule
 \end{tabular}
 \end{minipage}
@@ -219,7 +219,7 @@ For GOLD, in the Local Refinement Stage, we select the top $P=10$ highest-scorin
 \label{appendix:tau_adaptive}
 
 While we use a fixed threshold ($\tau = 0.12$) in the Global Pruning Stage to localize regions of interest, one may imagine adapting this threshold based on properties of the global attention distribution, by analyzing how the attention mass is concentrated or dispersed and selecting a data-driven cutoff that separates salient patches from background ones.
-Motivated by this, we additionally evaluate several adaptive rules, including Otsu thresholding~\citep{otsu1975threshold}, a Pareto-front–style elbow heuristic~\citep{satopaa2011finding}, and a Shannon-entropy–based selection rule~\citep{shannon1948mathematical}.
+Motivated by this, we additionally evaluate several adaptive rules, including Otsu thresholding~\citep{otsu1975threshold}, a Pareto-front–style elbow heuristic~\citep{satopaa2011finding}, and a Shannon-entropy–based selection rule~\citep{shannon1948mathematical}. 
 This experiment serves as an ablation to examine how different $\tau$-selection strategies influence region extraction quality.
 
 \paragraph{Implementation details.}
@@ -234,7 +234,7 @@ For the Pareto-front–style elbow heuristic, we flatten $A$, sort values in des
 All subsequent stages (8-neighborhood clustering, region scoring, local refinement, and global–local fusion) remain unchanged. Thus, these adaptive rules serve as drop-in replacements for the fixed threshold in the Global Pruning Stage.
 
 
-\paragraph{Findings.} As shown in Table~\ref{tab:adaptive_tau}, the fixed threshold $\tau = 0.12$ achieves the highest accuracy across both $s=0.3$ and $s=0.5$. Among adaptive rules, Otsu performs closest to the fixed threshold, followed by entropy-based and Pareto-front thresholding. Although most adaptive strategies yield reasonable accuracy, they generally perform worse than the fixed $\tau$, suggesting that the simple relative threshold remains well aligned with our scenario.
+\paragraph{Findings.} As shown in Table~\ref{tab:adaptive_tau}, the fixed threshold $\tau = 0.12$ achieves the highest accuracy across both $s=0.3$ and $s=0.5$. Among adaptive rules, Otsu performs closest to the fixed threshold, followed by entropy-based and Pareto-front thresholding. Although most adaptive strategies yield reasonable accuracy, they generally perform worse than the fixed $\tau$, suggesting that the simple relative threshold remains well aligned with our scenario. 
 At the same time, these findings indicate the potential of fully automatic threshold selection. Adaptive $\tau$ mechanisms already show stable performance, and with further exploration---such as incorporating simple cues from the attention-map distribution (e.g., its sharpness or overall spread)---they may generalize better across diverse real-world GUI environments. In this work, the fixed threshold remains effective under the conditions studied, while adaptive thresholding presents a promising direction for future research.
 
 
@@ -281,14 +281,14 @@ To demonstrate that the theoretical savings translate into practical speedups fo
 \multicolumn{1}{c}{Acc} &
 \multicolumn{1}{c}{Latency(s)} \\
 \midrule
-Qwen2.5-VL-3B~\cite{bai2025qwen25vltechnicalreport} & 54.0 & 9.4 \\
-ZonUI-3B~\citep{hsieh2025zonui3blightweightvisionlanguagemodel} & 63.5 & 8.8 \\
-ShowUI-2B TS~\citep{lin2025showui} & 48.0 & 4.2 \\
-OS-Atlas-4B~\citep{wu2024atlas} & 42.2 & 5.0 \\
-GUI-Actor-2B~\citep{wu2025guiactorcoordinatefreevisualgrounding} & 89.3 & 3.5 \\
-GUI-Actor-2B~\citep{wu2025guiactorcoordinatefreevisualgrounding} + \textbf{GOLD} & 87.5 & \textbf{0.7} \\
-GUI-Actor-3B~\citep{wu2025guiactorcoordinatefreevisualgrounding} & 90.7 & 4.4 \\
-GUI-Actor-3B~\citep{wu2025guiactorcoordinatefreevisualgrounding} + \textbf{GOLD} & \textbf{91.4} & 1.2 \\
+Qwen2.5-VL-3B~\cite{bai2025qwen25vltechnicalreport} & 54.0 & 9.4 \\ 
+ZonUI-3B~\citep{hsieh2025zonui3blightweightvisionlanguagemodel} & 63.5 & 8.8 \\ 
+ShowUI-2B TS~\citep{lin2025showui} & 48.0 & 4.2 \\ 
+OS-Atlas-4B~\citep{wu2024atlas} & 42.2 & 5.0 \\ 
+GUI-Actor-2B~\citep{wu2025guiactorcoordinatefreevisualgrounding} & 89.3 & 3.5 \\ 
+GUI-Actor-2B~\citep{wu2025guiactorcoordinatefreevisualgrounding} + \textbf{GOLD} & 87.5 & \textbf{0.7} \\ 
+GUI-Actor-3B~\citep{wu2025guiactorcoordinatefreevisualgrounding} & 90.7 & 4.4 \\ 
+GUI-Actor-3B~\citep{wu2025guiactorcoordinatefreevisualgrounding} + \textbf{GOLD} & \textbf{91.4} & 1.2 \\ 
 \bottomrule
 \end{tabular}
 \hfill
