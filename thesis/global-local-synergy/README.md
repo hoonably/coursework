@@ -41,7 +41,7 @@ The [thesis PDF](report.pdf) also reports Multimodal-Mind2Web results and ablati
 
 ## Build the thesis
 
-[LaTeX source and Tectonic build instructions](../../latex/global-local-synergy/)
+[LaTeX source and pdfLaTeX build instructions](../../latex/global-local-synergy/)
 
 ## Citation
 
