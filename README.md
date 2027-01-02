@@ -121,7 +121,18 @@ Notes, assignments, and projects from my undergraduate and graduate coursework a
 
 ## Undergraduate thesis
 
-[Global-Local Synergy for Efficient Visual Grounding in GUI Agents](thesis/global-local-synergy/)
+<table width="33%">
+  <tr>
+    <td width="100%" align="center" valign="middle"><a href="thesis/global-local-synergy/"><img src="thesis/global-local-synergy/cover.webp" width="100%" alt="Global-Local Synergy research figure"></a></td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <strong><a href="thesis/global-local-synergy/">Global-Local Synergy for Efficient Visual Grounding in GUI Agents</a></strong><br>
+      Combines screen-wide context with local detail to reduce visual grounding compute.<br><br>
+      <a href="thesis/global-local-synergy/report.pdf">Thesis PDF ↗</a>
+    </td>
+  </tr>
+</table>
 
 ## Course index
 
