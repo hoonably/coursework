@@ -14,6 +14,8 @@ UNIST · Undergraduate Thesis · 2026
 
 **78% less compute and 0.7 percentage points higher grounding accuracy.** On ScreenSpot-V2, GOLD raised GUI-Actor-3B accuracy from **90.7% to 91.4%** while reducing compute from **70.7 to 15.9 TFLOPs**.
 
+[![ScreenSpot-V2 compute comparison for GUI-Actor-2B and 3B, with grounding accuracy shown above each pair.](highlight.svg)](#results)
+
 ## Method
 
 GOLD locates a UI control from a screenshot and a natural-language instruction in three stages.
