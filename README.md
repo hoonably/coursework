@@ -2,7 +2,7 @@
 
 Notes, assignments, and projects from my undergraduate and graduate coursework at UNIST, spanning computer science, engineering, and AI.
 
-[Projects](#projects) · [Graduate courses](#graduate-courses) · [Undergraduate courses](#undergraduate-courses)
+[Projects](#projects) · [Undergraduate thesis](#undergraduate-thesis) · [Graduate courses](#graduate-courses) · [Undergraduate courses](#undergraduate-courses)
 
 ## Projects
 
@@ -118,6 +118,10 @@ Notes, assignments, and projects from my undergraduate and graduate coursework a
     </td>
   </tr>
 </table>
+
+## Undergraduate thesis
+
+[Global-Local Synergy for Efficient Visual Grounding in GUI Agents](thesis/global-local-synergy/)
 
 ## Course index
 

@@ -1,0 +1,159 @@
+
+\documentclass{article}
+
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{booktabs} % for professional tables
+
+\usepackage{hyperref}
+
+
+\newcommand{\theHalgorithm}{\arabic{algorithm}}
+
+\usepackage[preprint]{icml2026}
+
+
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage{amsthm}
+
+
+\usepackage[capitalize,noabbrev]{cleveref}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{assumption}[theorem]{Assumption}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\usepackage[textsize=tiny]{todonotes}
+
+\usepackage{multirow} % Required for multirow cells
+
+\usepackage{listings}
+\usepackage{fvextra}
+\usepackage{tcolorbox}
+\tcbuselibrary{breakable}
+\DefineVerbatimEnvironment{CodeBlock}{Verbatim}
+{fontsize=\footnotesize, breaklines=true, breakanywhere=true, showspaces=false, showtabs=false, obeytabs=false, breaksymbolleft=, breaksymbolright=}
+
+\usepackage{subcaption}
+\usepackage{wrapfig}
+\usepackage{pifont}
+\usepackage{xcolor}
+\usepackage{stfloats}
+\usepackage{amsmath, amsfonts}
+\usepackage{bm}
+
+\def\mA{{\bm{A}}}
+\def\mB{{\bm{B}}}
+\def\mC{{\bm{C}}}
+\def\mD{{\bm{D}}}
+\def\mE{{\bm{E}}}
+\def\mF{{\bm{F}}}
+\def\mG{{\bm{G}}}
+\def\mH{{\bm{H}}}
+\def\mI{{\bm{I}}}
+\def\mJ{{\bm{J}}}
+\def\mK{{\bm{K}}}
+\def\mL{{\bm{L}}}
+\def\mM{{\bm{M}}}
+\def\mN{{\bm{N}}}
+\def\mO{{\bm{O}}}
+\def\mP{{\bm{P}}}
+\def\mQ{{\bm{Q}}}
+\def\mR{{\bm{R}}}
+\def\mS{{\bm{S}}}
+\def\mT{{\bm{T}}}
+\def\mU{{\bm{U}}}
+\def\mV{{\bm{V}}}
+\def\mW{{\bm{W}}}
+\def\mX{{\bm{X}}}
+\def\mY{{\bm{Y}}}
+\def\mZ{{\bm{Z}}}
+\def\mBeta{{\bm{\beta}}}
+\def\mPhi{{\bm{\Phi}}}
+\def\mLambda{{\bm{\Lambda}}}
+\def\mSigma{{\bm{\Sigma}}}
+
+\newcommand{\fix}{\marginpar{FIX}}
+\newcommand{\new}{\marginpar{NEW}}
+\newcommand{\system}{GOLD}
+\newcommand{\stageOne}{Global Pruning Stage}
+\newcommand{\stageOneSm}{global pruning stage}
+\newcommand{\stageTwo}{Local Refinement Stage}
+\newcommand{\stageTwoSm}{local refinement stage}
+\newcommand{\stageThree}{Global-Local Context Fusion Stage}
+\newcommand{\stageThreeSm}{global-local context fusion stage}
+\newcommand{\framework}{Global Overview to Local Detail}
+\newcommand{\screenspot}{ScreenSpot-V2}
+
+
+
+\icmltitlerunning{Global-Local Synergy for Efficient Visual Grounding in GUI Agents}
+
+\hypersetup{pdftitle={Global-Local Synergy for Efficient Visual Grounding in GUI Agents},pdfauthor={Jeonghoon Park, Mingyu Kim, Hojun Lee, Taesik Gong}}
+\begin{document}
+
+\twocolumn[
+  \icmltitle{Global-Local Synergy for Efficient Visual Grounding in GUI Agents}
+
+  \begin{center}
+    Jeonghoon Park, Mingyu Kim, Hojun Lee, Taesik Gong
+  \end{center}
+  \vskip 0.3in
+]
+
+
+
+
+\makeatletter\icml@noticeprintedtrue\makeatother
+\begin{abstract}
+  \input{00_abstract}
+\end{abstract}
+
+\input{01_intro}
+\input{02_rel_work}
+\input{03_method}
+\input{04_experiments}
+\input{05_conclusion}
+
+
+
+
+
+
+
+
+
+
+
+\section*{Impact Statement}
+
+This paper presents work whose goal is to advance the field of Machine
+Learning. There are many potential societal consequences of our work, none
+which we feel must be specifically highlighted here.
+
+
+
+
+
+\bibliography{ref}
+\bibliographystyle{icml2026}
+
+\newpage
+\appendix
+\onecolumn
+\input{06_appendix}
+
+
+
+\end{document}

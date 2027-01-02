@@ -15,6 +15,7 @@ From Denoising to Decisions는 [이 폴더](from-denoising-to-decisions/)에서 
 | `delta-agents` | `main.tex` | pdfLaTeX | 2026 |
 | `doyolongo` | `main.tex` | pdfLaTeX | 2025 |
 | `from-denoising-to-decisions` | `final.tex` | pdfLaTeX | 2026 |
+| [`global-local-synergy`](global-local-synergy/) | `0_paper.tex` | Tectonic 0.15.0 | Tectonic 번들 사용 |
 | `gradient-optimizer` | `main.tex` | pdfLaTeX | 2025 |
 | `harmony` | `main.tex` | pdfLaTeX | 2025 |
 | `skip` | `main.tex` | pdfLaTeX | 2025 |

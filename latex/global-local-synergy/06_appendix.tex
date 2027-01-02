@@ -1,0 +1,410 @@
+
+\section{Prompts used for fine-grained filtering}~\label{app:prompt_fine}
+\vspace{-1.8em}
+\begin{tcolorbox}[breakable, title=Prompts used for \system{}, colback=white, colframe=black, width=\linewidth]
+\begin{CodeBlock}
+system prompt:
+<Global Pruning Stage>
+This is a resized screenshot of the whole GUI, scaled by {resize_ratio}.
+You are a GUI agent.
+Given a screenshot of the current GUI and a human instruction, your task is to locate the screen element that corresponds to the instruction.
+You should output a PyAutoGUI action that performs a click on the correct position.
+To indicate the click location, we will use some special tokens, which is used to refer to a visual patch later.
+For example, you can output: pyautogui.click(<your_special_token_here>).
+
+<Local Refinement Stage>
+This is a list of {# of crops} cropped screenshots of the GUI, each showing a part of the GUI.
+You are a GUI agent.
+Given a screenshot of the current GUI and a human instruction, your task is to locate the screen element that corresponds to the instruction.
+You should output a PyAutoGUI action that performs a click on the correct position.
+To indicate the click location, we will use some special tokens, which is used to refer to a visual patch later.
+For example, you can output: pyautogui.click(<your_special_token_here>).
+
+user prompt:
+\end{CodeBlock}
+\end{tcolorbox}
+
+\section{Grounding accuracy on different max pixel}
+During evaluation, we further noticed a key sensitivity to resolution: the maximum pixel setting of the image processor significantly impacts both accuracy and computational cost (TFLOPs). For fair comparison, we fix the maximum pixel setting to 3,211,264, balancing accuracy and computational cost following previous work \citep{lu2025uir1enhancingefficientaction}. However, as different models are pre-trained with varying max pixel settings, direct comparison may be unfair. To address this, we additionally report results under each model’s default training resolution at Table \ref{tab:diffMaxPixel}. Specifically, ShowUI was trained with a maximum pixel resolution of 1,003,520, TAG with 1,806,336, and OS-Atlas with 1,204,224. Evaluation was conducted using the \screenspot{} benchmark.
+
+\begin{table}[ht!] % max pixel 1280*28*28(=1003520)
+\caption{Grounding accuracy with different max pixel settings.}
+\centering
+\label{tab:diffMaxPixel}
+\begin{tabular}{l cc cc cc cc}
+\toprule
+\multirow{2.5}{*}{Model} & \multicolumn{2}{c}{Avg} & \multicolumn{2}{c}{Mobile} & \multicolumn{2}{c}{Web} & \multicolumn{2}{c}{Desktop} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9}
+& Acc & TFLOPs & Acc & TFLOPs & Acc & TFLOPs & Acc & TFLOPs \\
+\midrule
+% Qwen 2 VL 2B & 9.3 & & & & & & & \\
+ShowUI-2B & 76.5 & 13.8 & 84.2 & 15.0 & 70.5 & 14.5 & 72.8 & 11.3 \\
+TAG-8.5B & 59.8 & 19.0 & 64.9 & 19.7 & 54.1 & 19.8 & 59.6 & 17.1 \\
+OS-Atlas-4B & 70.1 & 10.9 & 75.3 & 10.6 & 73.9 & \textbf{8.9} & 57.5 & 13.7 \\
+GUI-Actor-3B & 89.3 & 18.3 & 92.8 & 19.7 & 85.8 & 19.1 & 88.6 & 15.1 \\
+\textbf{+ \system{} ($s = 0.3$)} & 89.2 & \textbf{9.2} & 91.4 & \textbf{9.7} & 86.7 & 9.7 & 89.2 & \textbf{7.9} \\
+\textbf{+ \system{} ($s = 0.5$)} & \textbf{91.9} & 16.2 & \textbf{92.8} & 17.6 & \textbf{91.5} & 20.0 & \textbf{91.0} & 9.4 \\
+
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Qualitative Examples}
+
+The following presents qualitative examples of the vanilla GUI-Actor and GOLD.
+Figure~\ref{fig:resize_overall} illustrates
+a representative failure case where excessive screenshot downsampling causes the vanilla model to misidentify the target. In contrast, GOLD successfully corrects such cases by retaining the correct region during \stageOne{} and refining it through its \stageTwo{}{} and \stageThree{}.
+Figures~\ref{fig:250_add_a_new_tab}, ~\ref{fig:337_close_the_alart_window}, and~\ref{fig:effect_of_fusion_stage} present detailed, stage-wise qualitative examples corresponding to the failure modes illustrated in Fig.~\ref{fig:main_figure} (b-d), providing step-by-step visualizations of how global-local fusion resolves each case.
+
+
+
+
+Figure~\ref{fig:ordinal_element_grounding} presents an ordinal-element example, showing that GOLD’s \stageOne{} already captures the correct ordering and passes a reliable signal to the later stages.
+
+
+
+% \begin{figure}[ht!]
+
+%     \centering
+%     \begin{subfigure}[b]{0.49\linewidth}
+%         \centering
+%         \includegraphics[width=\linewidth]{figure/resize1.png}
+%         \caption{Downsampled screenshot image.}
+%         \label{fig:resize1}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}[b]{0.49\linewidth}
+%         \centering
+%         \includegraphics[width=\linewidth]{figure/resize2.png}
+%         \caption{Model makes a wrong prediction due to blurriness.}
+%         \label{fig:resize2}
+%     \end{subfigure}
+%     \caption{\textcolor{red}{\ding{55}}~\textbf{Instruction: “Open videos folder”.} The screenshot is downsampled, making the visual information unclear and leading to grounding errors for the model.}
+%     \label{fig:resize_overall}
+% \end{figure}
+
+\begin{figure}[ht!]
+    \centering
+    \begin{subfigure}[b]{0.49\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/resize1.png}
+        \caption{Downsampled screenshot image.}
+        \label{fig:resize1}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.49\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/resize2.png}
+        \caption{Model makes a wrong prediction due to blurriness.}
+        \label{fig:resize2}
+    \end{subfigure}
+
+    \centering
+    \begin{subfigure}[b]{0.49\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/1_open_videos_folder_s2.png}
+        \caption{\stageTwo{} of GOLD.}
+        \label{fig:resize3}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.49\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/1_open_videos_folder_s3.png}
+        \caption{\stageThree{} of GOLD.}
+        \label{fig:resize4}
+    \end{subfigure}
+
+    \caption{
+    \textbf{Failure of vanilla grounding and recovery by GOLD.} Instruction: “Open videos folder.”
+        (a–b) Heavy downsampling introduces severe blurring and loss of fine-grained detail, causing the vanilla model---i.e., only the Global Pruning Stage of GOLD---to misidentify the target.
+        (c) The correct region still appears among the pruned candidate crops, enabling the Local Refinement Stage to recover a clear high-resolution signal.
+        (d) The Fusion Stage combines global region scores with the recovered local evidence to select the correct target.
+        }
+    \label{fig:resize_overall}
+\end{figure}
+
+\begin{figure}[ht!]
+    \hfill
+    \hfill
+    \begin{subfigure}[b]{0.13\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/example_screenspot_v2_mobile_start_threadmill_recordding.png}
+        \caption{\textcolor[rgb]{0,0.5,0}{\ding{51}}}
+        \label{fig:example_screenspot_v2_mobile}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.36\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/example_screenspot_v2_desktop_select_python_interpreter.png}
+        \caption{\textcolor[rgb]{0,0.5,0}{\ding{51}}}
+        \label{fig:example_screenspot_v2_desktop}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.49\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/example_screenspot_v2_web_view_all_personal_projects.png}
+        \caption{\textcolor[rgb]{0,0.5,0}{\ding{51}}}
+        \label{fig:example_screenspot_v2_web}
+    \end{subfigure}
+    \caption{\textbf{Qualitative examples across different GUI tasks in ScreenSpot-V2.} (a) “start threadmill recording” in mobile, (b)  “view all personal projects” in web, (c) “select python interpreter” in desktop. The green box indicates the ground truth, and the red dot represents model's prediction.}
+    \label{fig:ss2_examples}
+\end{figure}
+
+
+\section{Detailed Implementation Details}\label{app:implDetail}
+
+For GUI-Actor, we use the attention map produced by the action head to guide grounding.
+For Qwen2.5-VL, we adopt an attention-driven grounding strategy that averages the attention maps from layers 20 to 31 to identify the highest-scoring patch.
+This choice is motivated by prior work \citep{luo2025largevisionlanguagemodelmeets}, which shows that deeper layers provide stronger alignment between text prompts and the regions they attend to.
+We report a comparison of different layer ranges in Table~\ref{tab:qwenlayercomp}, where the 20 to 31 range yields the best grounding accuracy.
+
+For FastV, the procedure is similar to GUI-Actor but requires additional handling because Qwen2.5-VL prunes vision tokens at layer $K$.
+To determine a stable configuration for grounding, we sweep over pruning layers $K$ and pruning ratios $R$, as summarized in Table~\ref{tab:fastvparam}.
+Based on this analysis, we set $K=3$ and $R=0.7$, which provide a reasonable balance between grounding accuracy and computational cost.
+The pruned tokens are later reinjected by assigning zero scores in the final attention map to maintain structural consistency.
+
+For SparseVLM, to remain consistent with the official implementation, the token recycling mechanism used a recycling ratio of $0.3$ to select top-ranked candidates from the deleted pool, and a cluster-center ratio $\theta$ of $0.1$ to determine the number of centroids. The sparsification scaling factor $\lambda$, which controls layer-wise pruning intensity, was set to $0.02$.
+
+For GOLD, in the Local Refinement Stage, we select the top $P=10$ highest-scoring locations from each candidate region based on the local attention map. This choice provides a good balance between retaining fine-grained details and limiting the number of candidates forwarded to the fusion stage.
+
+\begin{table*}[ht!]
+\centering
+\begin{minipage}{0.48\linewidth}
+\centering
+\caption{Layer selection study for Qwen2.5-VL.}
+\label{tab:qwenlayercomp}
+\begin{tabular}{c r r}
+\toprule
+\multicolumn{1}{c}{\# of layers} &
+\multicolumn{1}{c}{Layers} &
+\multicolumn{1}{c}{Acc} \\
+\midrule
+36 & 0 - 35 & 19.2 \\
+12 & 0 - 11 & 1.6 \\
+12 & 4 - 15 & 5.5 \\
+12 & 8 - 19 & 6.9 \\
+12 & 12 - 23 & 30.0 \\
+12 & 16 - 27 & 31.4 \\
+12 & 20 - 31 & 32.2 \\
+12 & 24 - 35 & 19.9 \\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\hfill
+\begin{minipage}{0.48\linewidth}
+\centering
+\caption{FastV pruning parameter selection.}
+\label{tab:fastvparam}
+\begin{tabular}{cccc}
+\toprule
+\multicolumn{1}{c}{K} &\multicolumn{1}{c}{R} &\multicolumn{1}{c}{Acc} &\multicolumn{1}{c}{TFLOPs} \\
+\midrule
+\multirow{3}{*}{2} & 0.5 & 79.6 & 59.4 \\
+    & 0.7 & 75.2 & 55.1 \\
+    & 0.9 & 57.0 & 51.0 \\
+\midrule
+\multirow{3}{*}{3} & 0.5 & 78.6 & 59.8 \\
+    & 0.7 & 72.0 & 55.5 \\
+    & 0.9 & 51.6 & 51.6 \\
+\midrule
+\multirow{3}{*}{5} & 0.5 & 77.1 & 60.4 \\
+    & 0.7 & 70.0 & 56.4 \\
+    & 0.9 & 50.4 & 52.7 \\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\end{table*}
+
+\section{Adaptive $\tau$ Estimation}
+\label{appendix:tau_adaptive}
+
+While we use a fixed threshold ($\tau = 0.12$) in the Global Pruning Stage to localize regions of interest, one may imagine adapting this threshold based on properties of the global attention distribution, by analyzing how the attention mass is concentrated or dispersed and selecting a data-driven cutoff that separates salient patches from background ones.
+Motivated by this, we additionally evaluate several adaptive rules, including Otsu thresholding~\citep{otsu1975threshold}, a Pareto-front–style elbow heuristic~\citep{satopaa2011finding}, and a Shannon-entropy–based selection rule~\citep{shannon1948mathematical}.
+This experiment serves as an ablation to examine how different $\tau$-selection strategies influence region extraction quality.
+
+\paragraph{Implementation details.}
+%[Need detailed explanation how we implemented this (input/output, etc.)]
+%[chat GPT generated]
+%For each method, we apply the adaptive rule directly to the raw global attention map $A$ (before normalization). Otsu chooses a data-driven threshold that maximizes inter-class variance. The entropy-based method selects the threshold maximizing Shannon entropy. Pareto-front selection identifies the point at which marginal gains in sorted attention values begin to diminish. The resulting threshold $\tau$ is then used exactly as in the main pipeline to construct the binary mask $M$ and extract clusters. All subsequent stages (local refinement and global--local fusion) are unchanged. Thus, these adaptive methods act as drop-in replacements for the fixed threshold in region selection.
+
+For each method, we apply the adaptive rule directly to the raw global attention map $A$ (before normalization). Each method produces a scalar threshold $\tau$, which is then used to construct the binary mask $M_{ij}=\mathbf{1}[A_{ij}\ge\tau]$ exactly as in the main pipeline.
+
+For the Pareto-front–style elbow heuristic, we flatten $A$, sort values in descending order, compute adjacent differences, and select the point with the largest drop; the corresponding attention value becomes $\tau$. For Otsu thresholding, we lightly smooth $A$ with a Gaussian filter and apply the classical Otsu rule to the blurred map to obtain $\tau$. For the entropy-based method, we normalize $A$ into a probability distribution, compute Shannon entropy, and convert it into a threshold via $\tau=\exp(-H)$.
+
+All subsequent stages (8-neighborhood clustering, region scoring, local refinement, and global–local fusion) remain unchanged. Thus, these adaptive rules serve as drop-in replacements for the fixed threshold in the Global Pruning Stage.
+
+
+\paragraph{Findings.} As shown in Table~\ref{tab:adaptive_tau}, the fixed threshold $\tau = 0.12$ achieves the highest accuracy across both $s=0.3$ and $s=0.5$. Among adaptive rules, Otsu performs closest to the fixed threshold, followed by entropy-based and Pareto-front thresholding. Although most adaptive strategies yield reasonable accuracy, they generally perform worse than the fixed $\tau$, suggesting that the simple relative threshold remains well aligned with our scenario.
+At the same time, these findings indicate the potential of fully automatic threshold selection. Adaptive $\tau$ mechanisms already show stable performance, and with further exploration---such as incorporating simple cues from the attention-map distribution (e.g., its sharpness or overall spread)---they may generalize better across diverse real-world GUI environments. In this work, the fixed threshold remains effective under the conditions studied, while adaptive thresholding presents a promising direction for future research.
+
+
+\begin{table}[t]
+\centering
+\caption{Comparison of fixed and adaptive $\tau$ estimation methods across two scaling factors ($s{=}0.3$ and $s{=}0.5$).}
+\label{tab:adaptive_tau}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{l c cc cc cc cc cc}
+\toprule
+\multirow{2.5}{*}{Model} & \multirow{2.5}{*}{Resize Ratio} & \multicolumn{2}{c}{Mobile} & \multicolumn{2}{c}{Web} & \multicolumn{2}{c}{Desktop} & \multicolumn{2}{c}{Avg} \\
+\cmidrule(lr){3-5} \cmidrule(lr){5-6} \cmidrule(lr){7-8} \cmidrule(lr){9-10}
+& & Acc & TFLOPs & Acc & TFLOPs & Acc & TFLOPs & Acc & TFLOPs \\
+\midrule
+GUI-Actor-3B ~\citep{wu2025guiactorcoordinatefreevisualgrounding} & X & 92.4 & 81.8 & 89.0 & 87.2 & 90.4 & 35.0 & 90.7 & 70.7 \\
+\midrule
++ Resizing & 0.3 & 89.0 & 5.2 & 74.1 & 5.6 & 44.0 & 2.8 & 72.1 & 4.7 \\
++ \textbf{\system{}} (\textbf{$\tau$ = 0.12}) & 0.3 & \textbf{89.2} & 9.2 & \textbf{85.4} & 9.7 & \textbf{86.7} & 9.7 & \textbf{89.2} & 8.8 \\
++ \textbf{\system{}} (\textbf{Pareto front}~\citep{satopaa2011finding})   & 0.3 & 88.4 & 6.9 & 74.1 & 7.2 & 63.5 & 4.2 & 77.0 & 6.3 \\
++ \textbf{\system{}} (\textbf{Entropy}~\citep{shannon1948mathematical})   & 0.3 & 91.0 & 8.0 & 84.2 & 8.2 & 78.4 & 6.3 & 85.4 & 7.4 \\
++ \textbf{\system{}} (\textbf{Otsu}~\citep{otsu1975threshold})   & 0.3 & 91.0 & 8.8 & 85.8 & 9.0 & 84.4 & 5.6 & 87.5 & 8.2 \\
+\midrule
++ Resizing & 0.5 & 92.6 & 1.42 & 83.8 & 17.2 & 76.9 & 7.4 & 85.5 & 13.4 \\
++ \textbf{\system{}} (\textbf{$\tau$ = 0.12}) & 0.5   & \textbf{93.4} & 17.1 & \textbf{90.4} & 19.6 & \textbf{89.8} & 9.2 & \textbf{91.4} & 15.9 \\
++ \textbf{\system{}} (\textbf{Pareto front}~\citep{satopaa2011finding})  & 0.5  & 91.2 & 15.7 & 83.8 & 18.7 & 81.4 & 8.6 & 86.1 & 14.9\\
++ \textbf{\system{}} (\textbf{Entropy}~\citep{shannon1948mathematical})  & 0.5  & 93.2 & 16.4 & 88.8 & 19.2 & 88.0 & 9.2 & 90.3 & 15.4 \\
++ \textbf{\system{}} (\textbf{Otsu}~\citep{otsu1975threshold})  & 0.5  & 92.4 & 16.9 & 89.7 & 19.5 & 89.5 & 8.9 & 91.0 & 15.8\\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+
+\section{Latency Comparison}
+To demonstrate that the theoretical savings translate into practical speedups for real-world GUI agents, we also measured latency on an NVIDIA A100 80GB. As shown in Table \ref{tab:latencycomp}, when applied to the GUI-Actor-3B model, GOLD achieves a 3.7× latency speedup while delivering the highest accuracy and the lowest TFLOPs.
+
+\begin{table}[ht!]
+\centering
+\caption{Latency Comparison.}
+\label{tab:latencycomp}
+\begin{tabular}{l c c}
+\toprule
+\multicolumn{1}{c}{Model} &
+\multicolumn{1}{c}{Acc} &
+\multicolumn{1}{c}{Latency(s)} \\
+\midrule
+Qwen2.5-VL-3B~\cite{bai2025qwen25vltechnicalreport} & 54.0 & 9.4 \\
+ZonUI-3B~\citep{hsieh2025zonui3blightweightvisionlanguagemodel} & 63.5 & 8.8 \\
+ShowUI-2B TS~\citep{lin2025showui} & 48.0 & 4.2 \\
+OS-Atlas-4B~\citep{wu2024atlas} & 42.2 & 5.0 \\
+GUI-Actor-2B~\citep{wu2025guiactorcoordinatefreevisualgrounding} & 89.3 & 3.5 \\
+GUI-Actor-2B~\citep{wu2025guiactorcoordinatefreevisualgrounding} + \textbf{GOLD} & 87.5 & \textbf{0.7} \\
+GUI-Actor-3B~\citep{wu2025guiactorcoordinatefreevisualgrounding} & 90.7 & 4.4 \\
+GUI-Actor-3B~\citep{wu2025guiactorcoordinatefreevisualgrounding} + \textbf{GOLD} & \textbf{91.4} & 1.2 \\
+\bottomrule
+\end{tabular}
+\hfill
+\end{table}
+
+
+
+
+\begin{figure}[ht!]
+    \centering
+    \begin{subfigure}[b]{0.67\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/250_add_a_new_tab_s1.png}
+        \caption{ \textcolor{red}{\ding{55}} \stageOne{}}
+        \label{fig:250_add_a_new_tab_s1}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.67\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/250_add_a_new_tab_s2.png}
+        \caption{ \textcolor[rgb]{0,0.5,0}{\ding{51}} \stageTwo{}}
+        \label{fig:250_add_a_new_tab_s2}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.67\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/250_add_a_new_tab_s3.pdf}
+        \caption{ \textcolor[rgb]{0,0.5,0}{\ding{51}} \stageThree{}}
+        \label{fig:250_add_a_new_tab_s3}
+    \end{subfigure}
+    \caption{\textbf{Stage-wise visualization of GOLD: global miss corrected by local refinement and fusion.}
+    Instruction: “add a new tab”. In the \stageOne{}, the “new tab” button is too small to be directly identified, so the model focuses its attention on a broader region around the tab bar. Consequently, the nearby area is selected rather than the precise target. In the \stageTwo{}, fine-grained details are captured, enabling the system to accurately locate and click the small content element — the “new tab” button itself. This demonstrates how the global-local pipeline progressively narrows down from coarse attention to precise action.}
+    \label{fig:250_add_a_new_tab}
+\end{figure}
+
+\begin{figure}[ht!]
+    \centering
+    \begin{subfigure}[b]{0.8\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/337_close_the_alart_window_s1.png}
+        \caption{ \textcolor[rgb]{0,0.5,0}{\ding{51}} \stageOne{}}
+        \label{fig:337_close_the_alart_window_s1}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.6\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/337_close_the_alart_window_s2.png}
+        \caption{ \textcolor{red}{\ding{55}} \stageTwo{}}
+        \label{fig:337_close_the_alart_window_s2}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.8\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/337_close_the_alart_window_s3.pdf}
+        \caption{ \textcolor[rgb]{0,0.5,0}{\ding{51}} \stageThree{}}
+        \label{fig:337_close_the_alart_window_s3}
+    \end{subfigure}
+    \caption{\textbf{Stage-wise visualization of GOLD: local ambiguity resolved by global-local fusion.}
+    Instruction: “close the alart window”.In the \stageOne{}, the model correctly identifies the alert dialog as the relevant region by leveraging the global screen-level context. In the In the \stageTwo{}, the cropped view contains multiple visually similar close ($\times$) icons, including one outside the alert dialog on the underlying webpage; when considered in isolation, the local stage assigns a slightly higher score to the incorrect close button due to their near-identical appearance. After fusion, the system combines the coarse global attention with fine-grained local candidates, re-ranking them toward the alert dialog and correctly selecting the intended close control.}
+
+    \label{fig:337_close_the_alart_window}
+\end{figure}
+
+
+\begin{figure}[ht!]
+    \centering
+    \begin{subfigure}[b]{0.8\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/225_view_more_option_of_edit_button_s1.png}
+        \caption{\textcolor{red}{\ding{55}} \stageOne{}}
+        \label{fig:225_view_more_option_of_edit_button_s1}
+    \end{subfigure}
+
+    \begin{subfigure}[b]{0.8\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/225_view_more_option_of_edit_button_s2.png}
+        \caption{\textcolor{red}{\ding{55}} \stageTwo{}}
+        \label{fig:225_view_more_option_of_edit_button_s2}
+    \end{subfigure}
+
+    \begin{subfigure}[b]{0.8\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/225_view_more_option_of_edit_button_s3.pdf}
+        \caption{\textcolor[rgb]{0,0.5,0}{\ding{51}} \stageThree{}}
+        \label{fig:225_view_more_option_of_edit_button_s3}
+    \end{subfigure}
+
+    \caption{\textbf{Stage-wise visualization of GOLD: joint global and local failure recovered by fusion.}
+    Instruction: “view more option of edit button”. In the \stageOne{}, the model focuses on the correct general region along the top toolbar, but the low-resolution global map cannot resolve the small target precisely, leading to a near-miss. In the \stageTwo{}, the crops are examined at high resolution but without global context; the model selects a salient element in a different crop altogether. After Fusion, the system combines the coarse global attention with the fine local candidates, re-ranking them to the intended control and correctly clicking the target.}
+    \label{fig:effect_of_fusion_stage}
+\end{figure}
+
+\begin{figure}[ht!]
+    \centering
+    \begin{subfigure}[b]{0.8\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/151_subscribe_the_second_book_s1.png}
+        \caption{\textcolor[rgb]{0,0.5,0}{\ding{51}} \stageOne{}}
+        \label{fig:151_subscribe_the_second_book_s1}
+    \end{subfigure}
+
+    \begin{subfigure}[b]{0.8\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/151_subscribe_the_second_book_s2.png}
+        \caption{\textcolor[rgb]{0,0.5,0}{\ding{51}} \stageTwo{}}
+        \label{fig:151_subscribe_the_second_book_s2}
+    \end{subfigure}
+
+    \begin{subfigure}[b]{0.8\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/151_subscribe_the_second_book_s3.pdf}
+        \caption{\textcolor[rgb]{0,0.5,0}{\ding{51}} \stageThree{}}
+        \label{fig:151_subscribe_the_second_book_s3}
+    \end{subfigure}
+
+    \caption{\textbf{Ordinal-element grounding.} Instruction: “subscribe the second book”.
+    In the \stageOne{}, the region corresponding to the second item receives a sufficiently strong attention response to remain within the Top-3 candidate crops. During Fusion, the system leverages the strong global signal to select this region over competing candidates, leading to the correct grounding.}
+    \label{fig:ordinal_element_grounding}
+\end{figure}

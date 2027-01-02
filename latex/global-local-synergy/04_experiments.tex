@@ -1,0 +1,450 @@
+
+%%%%%% Main Table START %%%%%%
+\begin{table*}
+\centering
+% citation 각각 달기
+\caption{Grounding accuracy (\%) on ScreenSpot-V2. Bold type indicates those of the highest accuracy. Results by Operator and GPT-4o are from \cite{wu2025guiactorcoordinatefreevisualgrounding}.}
+\label{tab:main_res}
+% \resizebox{0.9\textwidth}{!}{%
+\begin{tabular}{l cc cc cc cc}
+\toprule
+\multirow{2.5}{*}{Model} & \multicolumn{2}{c}{Mobile} & \multicolumn{2}{c}{Web} & \multicolumn{2}{c}{Desktop} & \multicolumn{2}{c}{Avg} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9}
+& Acc & TFLOPs & Acc & TFLOPs & Acc & TFLOPs & Acc & TFLOPs \\
+\midrule
+Operator~\citep{OpenAI2025Operator} & 44.9 & - & 88.9 & - & 86.1 & - & 70.8 & - \\
+GPT-4o + OmniParser-v2~\citep{openai_gpt4o_2024} & 86.7 & - & 74.8 & - & 79.1 & - & 80.6 & - \\
+ \midrule
+Qwen2-VL-2B~\citep{bai2025qwen2} & 9.6 & 68.0 & 5.9 & 74.9 & 8.7 & 28.3 & 9.3 & 60.0 \\
+Qwen2.5-VL-3B~\cite{bai2025qwen25vltechnicalreport} & 67.3 & 81.3 & 35.2 & 89.2 & 58.4 & 34.8 & 54.0 & 71.8 \\
+OS-Atlas-4B~\citep{wu2024atlas} & 60.1 & 27.8 & 23.8 & 48.6 & 39.5 & 42.0 & 42.2 & 38.7 \\
+ZonUI-3B~\citep{hsieh2025zonui3blightweightvisionlanguagemodel} & 81.2 & 81.2 & 32.5 & 86.7 & 77.5 & 34.7 & 63.5 & 70.9 \\
+TAG-8.5B~\citep{xu2025attention} & 64.8 & 19.7 & 54.1 & 19.8 & 59.6 & 17.1 & 59.8 & 19.1 \\
+ % \midrule
+ShowUI-2B~\citep{lin2025showui} & 42.5 & 68.0 & 48.7 & 74.9 & 72.5 & 28.3 & 52.5 & 59.9 \\
+ShowUI-2B TS~\citep{lin2025showui} & 45.4 & 63.3 & 9.0 & 70.0 & 64.1 & 26.5 & 48.0 & 55.9 \\
+GUI-Actor-2B~\citep{wu2025guiactorcoordinatefreevisualgrounding} & 89.6 & 68.0 & 89.9 & 72.8 & 88.0 & 28.2 & 89.3 & 59.2 \\
+GUI-Actor-3B~\citep{wu2025guiactorcoordinatefreevisualgrounding} & 92.4 & 81.8 & 89.0 & 87.3 & \textbf{90.4} & 35.0 & 90.7 & 70.7 \\
+GUI-Actor-2B \textbf{+ \system{}} & 90.4 & \textbf{13.1} & 87.2 & \textbf{14.9} & 83.5 & \textbf{6.8} & 87.5 &  \textbf{12.0} \\
+GUI-Actor-3B \textbf{+ \system{}} & \textbf{93.4} & 17.1 & \textbf{90.4} & 19.6 & 89.8 & 9.2 & \textbf{91.4} & 15.9 \\
+\bottomrule
+\end{tabular}
+% }
+\end{table*}
+
+%%%%%% Main Table %%%%%%
+
+%%%%%% Agent Eval Table START %%%%%%
+\begin{table*}[t]
+\centering
+\caption{Element accuracy (\%) on Multimodal-Mind2Web. Results by Choice and SoM are from \cite{gpt4vis}.}
+\label{tab:agentEval}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{c l l cc cc cc cc}
+\toprule
+\multirow{2.5}{*}{Input} & \multirow{2.5}{*}{Planner} & \multirow{2.5}{*}{Grounding} & \multicolumn{2}{c}{Cross-Task} & \multicolumn{2}{c}{Cross-Website} & \multicolumn{2}{c}{Cross-Domain} & \multicolumn{2}{c}{Avg} \\
+\cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(l){8-9} \cmidrule(lr){10-11}
+ & & & Acc & TFLOPs & Acc & TFLOPs & Acc & TFLOPs & Acc & TFLOPs \\
+\midrule
+\multirow{2}{*}{Image + Text}
+& \multirow{2}{*}{GPT-4}
+  & Choice\citep{gpt4vis}
+  & 46.4 & - & 38.0 & - & 42.4 & - & 42.3 & - \\
+ & & SoM\citep{gpt4vis}
+  & 29.6 & - & 20.1 & - & 27.0 & - & 25.6 & - \\
+\midrule
+\multirow{10.5}{*}{\begin{tabular}[c]{@{}l@{}}Image\end{tabular}}
+ & \multirow{5}{*}{GPT-4}
+&    UGround-V1-2B~\citep{gou2025navigating}
+  & 46.4 & 234.1 & 46.2 & 232.5 & 46.5 & 233.9 & 46.4 & 233.7 \\ % 표랑 확인 완료 |
+ &  & GUI-Actor-2B~\citep{wu2025guiactorcoordinatefreevisualgrounding}
+  & 60.8  & 21.7  & 59.7  & 21.7  & 52.8  & 21.8  & 55.6  & 21.8  \\
+ &  & \textbf{+ \system{}}
+  & 50.8 & \textbf{5.7} & 53.8 & \textbf{5.9} & \textbf{53.1} & 5.8 & 52.7 & \textbf{5.8} \\
+ &  & GUI-Actor-3B~\citep{wu2025guiactorcoordinatefreevisualgrounding}
+  & \textbf{52.5} & 27.7 & \textbf{54.7} & 27.7 & 52.8 & 27.7 & \textbf{53.0} & 27.7 \\
+ &  & \textbf{+ \system{}}
+  & 52.0 & 8.3 & 53.0 & 8.6 & 52.5 & 8.4 & 52.5 & 8.4  \\
+\cmidrule(lr){2-11}
+ & \multirow{5}{*}{GPT-4o}
+ &    UGround-V1-2B~\citep{gou2025navigating}
+ & 48.6 & 234.1 & 47.6 & 232.5 & 47.7 & 233.9 & 47.9 & 233.7 \\
+  &  & GUI-Actor-2B~\citep{wu2025guiactorcoordinatefreevisualgrounding}
+    & 50.9  & 21.8  & 52.6  & 21.8  & 62.4  &  21.7 & 58.4  &  21.8 \\
+ &  & \textbf{+ \system{}}
+ & 60.5 & \textbf{5.8} & \textbf{60.7} & \textbf{5.9} & 61.6 & \textbf{5.8} & 61.2 & \textbf{5.8} \\
+ &  & GUI-Actor-3B~\citep{wu2025guiactorcoordinatefreevisualgrounding}
+  & \textbf{61.3} & 27.7 & \textbf{60.7} & 27.6 & \textbf{62.3} & 27.7 & \textbf{61.8} & 27.7 \\
+ &  & \textbf{+ \system{}}
+  & 60.3 & 8.5 & \textbf{60.7} & 8.6 & 61.7 & 8.3 & 61.3 & 8.4 \\
+\bottomrule
+
+\end{tabular}
+}
+\end{table*}
+%%%%%% Agent Eval Table END %%%%%%
+
+\section{Experiments}
+
+% overview
+In this section, we evaluate the performance of \system{} on two widely used GUI grounding and navigation benchmarks: \screenspot{}~\citep{wu2024atlas} and Multimodal-Mind2Web~\citep{gpt4vis}. To verify that our approach is not limited to a single model, we evaluate it not only on GUI-Actor but also on Qwen2.5-VL~\citep{bai2025qwen25vltechnicalreport}, a strong foundation model widely used for GUI grounding tasks.
+We use a scaling factor of $s = 0.5$ and a fusion ratio of $\alpha = 0.7$ for \system{} by default, unless otherwise specified.
+We further perform ablation studies to analyze the effects of the scaling factor and the fusion ratio on grounding performance. All experiments are conducted on a single NVIDIA A100 80GB GPU.
+
+\subsection{GUI Grounding}
+\paragraph{Dataset.}
+For GUI grounding evaluation, we use \screenspot{} dataset \citep{wu2024atlas}, a realistic benchmark specifically designed for visual GUI grounding. It contains 1,272 single-step instructions paired with corresponding bounding boxes over GUI elements, covering both text and widget/icon types. Compared to the original ScreenSpot \citep{cheng2024seeclick} dataset, ScreenSpot-V2 improves annotation quality by re-labeling 11.32\% of samples that were previously incorrect, resulting in more reliable evaluation.
+
+\paragraph{Baselines.}
+We benchmark against several categories of models. For closed-source foundation models, we include OpenAI GPT-4o~\citep{openai_gpt4o_2024} and OpenAI Operator~\citep{OpenAI2025Operator}. For open-source foundation models, we evaluate Qwen2-VL~\citep{bai2025qwen2} and Qwen2.5-VL~\cite{bai2025qwen25vltechnicalreport}. We also compare with state-of-the-art GUI grounding systems, OS-Atlas~\citep{wu2024atlas} and ZonUI~\citep{hsieh2025zonui3blightweightvisionlanguagemodel}. For efficiency-oriented approaches, we consider ShowUI~\citep{lin2025showui}, where ShowUI-TS applies token selection to discard up to 50\% of redundant background visual tokens. Finally, attention-based grounding approaches such as TAG~\citep{xu2025attention} and GUI-Actor~\citep{wu2025guiactorcoordinatefreevisualgrounding} leverage structural attention mechanisms as representative architectures.
+
+
+\paragraph{Results.}
+As summarized in Table \ref{tab:main_res}, state-of-the-art methods such as TAG and GUI-Actor achieve strong grounding performance on \screenspot{}. Our \system{} further improves the results. In particular, \system{} not only surpasses the original GUI-Actor model in accuracy but also reduces computational cost by 78\% in terms of TFLOPs. Compared to efficiency-oriented baselines such as ShowUI, our method attains higher accuracy while requiring significantly less computation, highlighting the effectiveness of adaptive token selection for efficient GUI grounding.
+
+
+% Furthermore, \system{}-2B maintains accuracy close to the vanilla GUI-Actor baseline, with only a 0.5\% drop, while cutting TFLOPs by 86\%. These results demonstrate that background token reduction and adaptive token selection enable highly efficient grounding without significant sacrifice in accuracy.
+% 결과 고치기
+% As shown in \ref{tab:main_res}, our approach achieves accuracy comparable to the state-of-the-art models on the GUI grounding benchmarks. More importantly, it does so with substantially reduced computational cost. In particular, \system{}-0.5 delivers accuracy only 0.2\% lower than the best-performing GUI-Actor, yet reduces TFLOPs by 76\%. \system{}-0.3 exhibits only a marginal drop in accuracy (0.5\% lower than the vanilla GUI-Actor baseline), yet achieves an 86\% reduction in TFLOPs. Compared to efficiency-oriented baselines such as ShowUI, our method attains higher accuracy while requiring significantly less computation, highlighting the effectiveness of adaptive token selection for efficient GUI grounding.
+
+
+%%%%%% Qwen Eval Table START %%%%%%
+\begin{table*}[t]
+\centering
+\caption{Comparison between training-free visual compression method.}
+\label{tab:qwenEval}
+
+% \resizebox{0.9\textwidth}{!}{%
+\begin{tabular}{l cc cc cc cc cc}
+\toprule
+\multirow{2.5}{*}{Model} & \multicolumn{2}{c}{Mobile} & \multicolumn{2}{c}{Web} & \multicolumn{2}{c}{Desktop} & \multicolumn{2}{c}{Avg} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9}
+& Acc & TFLOPs & Acc & TFLOPs & Acc & TFLOPs & Acc & TFLOPs \\
+\midrule
+Qwen-2.5-VL 3B~\citep{bai2025qwen25vltechnicalreport} & 16.6 & 81.1 & 3.9  & 86.6 & 22.8 & 34.6 & 13.9 & 70.8 \\
+ + FastV ~\citep{chen2024image}  & 12.0 & 63.1 & 6.9  & 67.6 & 21.3 & 26.2 & 12.7 & 55.0 \\
+% + SparseVLM~\citep{zhang2024sparsevlm} & 3.2 & 80.5 & 3.2 & 85.9 & 8.4 & 34.4 & 4.5 & 70.3 \\
+ +\textbf{ \system{} }   & \textbf{40.1} & \textbf{18.8} & \textbf{23.8} & \textbf{20.4} & \textbf{40.4} & \textbf{11.6}  & \textbf{34.6} & \textbf{17.5} \\
+\midrule
+ZonUI-3B~\citep{hsieh2025zonui3blightweightvisionlanguagemodel} & 24.8 & 81.1 & 9.4 & 86.6 & 27.5 & 34.6 & 20.2 & 70.8 \\
++ FastV~\citep{chen2024image}  & 37.3 & 63.1 & 13.5 & 67.6 & 29.9 & 26.2 & 27.2 & 55.0 \\
+% + SparseVLM~\citep{zhang2024sparsevlm} & 7.4 & 80.5 & 5.0 & 85.9 & 17.4 & 34.4 & 9.2 & 70.3 \\
+\textbf{+ \system{}}   & \textbf{55.1} & \textbf{26.1} & \textbf{37.8} & \textbf{29.0} & \textbf{58.1} & \textbf{19.8} & \textbf{49.9} & \textbf{25.4} \\
+
+\midrule
+GUI-Actor-2B ~\citep{wu2025guiactorcoordinatefreevisualgrounding}  & 89.4 & 68.0 & \textbf{89.9} & 72.8 & \textbf{89.2} & 28.2 & \textbf{89.5} & 59.2 \\
++ FastV~\citep{chen2024image}  & 71.5 & 58.7 & 63.9 & 63.0 & 62.6 & 24.0 & 66.5 & 51.1 \\
++ SparseVLM~\citep{zhang2024sparsevlm} & 65.3 & 65.5 & 63.2 & 70.2 & 68.3 & 27.2 & 65.3 & 57.1 \\
++ \textbf{\system{}}   & \textbf{90.6} & \textbf{12.6} & 87.6 & \textbf{14.4} & 84.4 & \textbf{6.43} & 88.0 & \textbf{12.6} \\
+\midrule
+GUI-Actor-3B ~\citep{wu2025guiactorcoordinatefreevisualgrounding}  & 92.4 & 81.8 & 89.0 & 87.2 & \textbf{90.4} & 35.0 & 90.7 & 70.7 \\
++ FastV~\citep{chen2024image}  & 68.6 & 63.4 & 68.2 & 68.0 & 74.3 & 26.5 & 70.0 & 55.3 \\
++ SparseVLM~\citep{zhang2024sparsevlm} & 59.9 & 74.9 & 55.4 & 80.0 & 69.2 & 31.9 & 60.8 & 65.4 \\
+\textbf{+ \system{}}   & \textbf{93.4} & \textbf{17.1} & \textbf{90.4} & \textbf{19.6} & 89.8 & \textbf{9.23} & \textbf{91.4} & \textbf{15.9} \\
+
+\bottomrule
+\end{tabular}
+% }
+
+\end{table*}
+%%%%%% Qwen Eval Table END %%%%%%
+
+
+\subsection{GUI Agent Evaluation}
+We conduct offline agent evaluation to measure grounding ability in realistic web tasks following \cite{gou2025navigating}. In this setup, a planner model translates high-level user instructions into detailed grounding instructions, and our grounding model is responsible for selecting the correct GUI element. We use GPT-4 Turbo and GPT-4o models~\citep{openai_gpt4o_2024} as the planner and evaluate grounding performance conditioned on its outputs. We report element accuracy as our approach mainly focuses on the GUI grounding task.
+
+
+\paragraph{Dataset.}
+We use Multimodal-Mind2Web ~\citep{gpt4vis}, the multimodal extension of Mind2Web ~\citep{deng2023mind2web}, for evaluation. The test split consists of 1,013 tasks across diverse websites. Each task includes a high-level instruction and a sequence of actions, with a screenshot before each action forming the golden trajectory. To enable reproducibility, we follow ~\cite{gou2025navigating} and leverage cached outputs from a GPT-based planner.
+
+\paragraph{Baselines.}
+We compare our approach to several grounding strategies commonly used in agent evaluation. Specifically, we consider planner-only methods, including Choice, where the planner selects from a filtered list of HTML elements, and SoM~\citep{yang2023setofmarkpromptingunleashesextraordinary}, where the input screenshot is overlaid with Set-of-Mark labels for element selection. These baselines examine planner performance without grounding support. We also evaluate against UGround ~\citep{gou2025navigating}, a powerful GUI grounding model tailored for this task, as well as GUI-Actor ~\citep{wu2025guiactorcoordinatefreevisualgrounding}, the backbone model on which our approach is built.
+
+
+\paragraph{Results.}
+As shown in Table \ref{tab:agentEval}, our framework significantly outperforms the UGround baseline in terms of efficiency, achieving 13\%p higher accuracy with substantially fewer TFLOPs. Compared to the backbone GUI-Actor model, our method attains nearly the same performance, while reducing TFLOPs by 69\%. These findings demonstrate the efficiency of our framework in realistic agent settings, where both accuracy and computational cost are critical.
+
+
+
+
+\subsection{Comparison with training-free visual compression method}
+In this section, we conduct a comparative evaluation against other training-free visual compression models. Particular emphasis is placed on benchmarking our approach against FastV ~\citep{chen2024image}
+and SparseVLM ~\citep{zhang2024sparsevlm}
+, both of which are widely regarded as strong and reliable visual compression methods. To further assess the practical effectiveness of our method, we apply it to the powerful foundation model Qwen2.5-VL as well as the state-of-the-art model ZonUI, and evaluate their performance on the \screenspot{} benchmark.
+
+
+
+\paragraph{Settings.}
+We evaluate the efficiency of our proposed attention-driven grounding method across different backbone models. Specifically, we focus on Qwen2.5-VL \citep{bai2025qwen25vltechnicalreport}, a widely used foundation model; GUI-Actor \citep{wu2025guiactorcoordinatefreevisualgrounding}, a leading attention-driven GUI grounding backbone; and ZonUI~\citep{hsieh2025zonui3blightweightvisionlanguagemodel}, another recent state-of-the-art model that has shown strong performance in GUI grounding tasks. For Qwen2.5-VL and ZonUI, we introduce an attention-driven grounding mode. As a comparative baseline, we adopt FastV ~\citep{chen2024image}, a strong training-free token-reduction method that drops a fixed ratio of low-attention vision tokens at a designated layer.
+We also experiment with SparseVLM ~\citep{zhang2024sparsevlm}, which prunes vision tokens based on important text tokens.
+Further implementation details are provided in Appendix~\ref{app:implDetail}.
+
+
+\paragraph{Results.}
+Our results demonstrate consistent efficiency gains across both Qwen2.5-VL and GUI-Actor. FastV reduces TFLOPs by 15\% when applied to Qwen2.5-VL, but this results in a drop in accuracy, as tokens are discarded before the model fully processes the screenshot context. In contrast, our method prunes unnecessary regions only after the model has already formed a global overview of the input. This design improves accuracy by 20\%p, while achieving a substantial 77\% reduction in TFLOPs. When applied to GUI-Actor-3B, our approach also achieves higher accuracy and lower TFLOPs than all other baselines. Overall, these results highlight the cost-effectiveness of our method compared to conventional token reduction strategies, underscoring its potential as a general efficiency enhancement technique for vision-language grounding.
+
+
+
+
+%%%%%% Stage Ablation Table START %%%%%%
+\begin{table*}[t]
+\centering
+\caption{Ablation study on each stage of \system{}.}
+\label{tab:ablation_stage}
+% \resizebox{0.8\textwidth}{!}{%
+\begin{tabular}{l cc cc cc cc cc}
+\toprule
+\multirow{2.5}{*}{Model} & \multicolumn{2}{c}{Mobile} & \multicolumn{2}{c}{Web} & \multicolumn{2}{c}{Desktop} & \multicolumn{2}{c}{Avg} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9}
+& Acc & TFLOPs & Acc & TFLOPs & Acc & TFLOPs & Acc & TFLOPs \\
+\midrule
+Vanilla & 92.4 & 81.8 & 89.0 & 87.2 & 90.4 & 35.0 & 90.7 & 70.7 \\
+ + Global Stage     & 92.4 & 14.3 & 83.8 & 17.4 & 76.7 & 7.5 & 85.3 & 13.6 \\
+ + Local Stage   & 91.2 & 17.1 & 89.2 & 19.6 & 87.7 & 9.2 & 89.6 & 15.9 \\
+ + Fusion Stage  & 93.4 & 17.1 & 90.4 & 19.6 & 89.8 & 9.2  & 91.4 & 15.9 \\
+\bottomrule
+\end{tabular}
+% }
+\end{table*}
+%%%%%% Stage Ablation Table END %%%%%%
+
+\begin{figure*}[t]
+    \centering
+    \begin{subfigure}[b]{0.32\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/ablation_task_mobile.pdf}
+        \caption{Mobile dataset.}
+        \label{fig:ablation_mobile}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.32\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/ablation_task_web.pdf}
+        \caption{Web dataset.}
+        \label{fig:ablation_web}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.32\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figure/ablation_task_desktop.pdf}
+        \caption{Desktop dataset.}
+        \label{fig:ablation_desktop}
+    \end{subfigure}
+    \caption{Grounding accuracy (\%) versus TFLOPs on \screenspot{} as a function of the scaling factor $s$. The percentages next to each point indicate the value of $s$.
+    % Grounding accuracy (\%) vs. TFLOPs on \screenspot{} with respect to scaling factor $s$. Numbers above and below each point shows the scaling factor $s$ in percentage.
+    }
+    \label{fig:ablation_resize_ratio}
+\end{figure*}
+
+\subsection{Ablation Study}\label{sec:abl}
+
+\paragraph{Impact of each stage of \system{}.}
+
+To evaluate the contribution of each stage in \system{}, we perform an ablation study by incrementally adding them to the vanilla GUI-Actor-3B model on the ScreenSpot-V2 dataset. The results are summarized in Table~\ref{tab:ablation_stage}. Incorporating the \stageOneSm{} drastically reduces TFLOPs relative to the vanilla model, but applying it alone lowers accuracy due to the downsampling effect. Adding the \stageTwoSm{} recovers much of this loss, improving accuracy by about 4\%p, although using it alone still underperforms the vanilla case because it lacks global context. Finally, introducing the \stageThreeSm{} resolves this limitation, providing an additional accuracy gain of 1.81\%p. Notably, the \stageThreeSm{} introduces no extra TFLOPs, since it only performs score lookups on precomputed coordinates without additional VLM inference.
+
+
+
+\paragraph{Impact of scaling factor $s$.}
+We investigate the role of input resizing by varying the downsampling factor $s$ at the global pruning stage. Specifically, we compare two settings: (i) our method, where the screenshot image $I$ is downsampled by $s$ for global pruning and subsequently refined during the fine grounding stage and further enhanced at the fusion stage, and (ii) a baseline setting, where the same downsampling is applied directly to the vanilla model, GUI-Actor, for grounding without any refinement. All experiments are conducted on the \screenspot{} benchmark. As shown in Figure \ref{fig:ablation_resize_ratio}, the vanilla model exhibits a sharp performance drop, especially in web and desktop datasets, around the low scaling factor. This phenomenon can be attributed to the effect of resizing: fine-grained elements such as text and icons become increasingly blurry, thereby impairing grounding accuracy (a visual example is in Figure~\ref{fig:resize1}). In contrast, our method avoids this degradation by selectively magnifying regions that demand fine-grained detail during the fine stage. Consequently, accuracy remains stable while computational cost does not increase substantially. These results demonstrate the cost-effectiveness of our framework, highlighting its ability to preserve fine-grained information under constrained computational budgets. Furthermore, by surpassing the baseline even in high-TFLOPs settings, our method proves that it not only ensures efficiency but also elevates grounding performance itself.
+
+
+\paragraph{Impact of crop count $C$.}
+We investigate the effect of the crop count parameter $C$, which determines how many candidate regions from Global Pruning are forwarded to the subsequent high-resolution stages. We quantify this using Recall@$C$, the probability that the ground-truth region remains within the Top-$C$ candidates after Global Pruning. As shown in Table~\ref{tab:recall_c}, Recall@$C$ monotonically increases with larger $C$, but the final accuracy saturates at $C=3$ without further improvement for $C>3$. This suggests that forwarding more than three crops does not contribute additional useful information for the downstream refinement.
+Importantly, Recall@$C$ is different from the final accuracy: even if the ground-truth region survives the pruning stage, the model still needs Local Refinement and Fusion to precisely localize the point of interest within each candidate crop. Increasing $C$ only ensures that the correct region is retained, but it does not guarantee that the downstream stages will benefit from additional candidates.
+We analyze which regions are selected during Fusion step when no pruning is applied. The distribution in Table~\ref{tab:fusion_rank} shows that 98.82\% of all predictions rely on the top-1 region from Global Pruning, and 99.92\% fall within the top-3 regions. Only a single case (0.08\%) involves a region ranked $6$, and this case results in an incorrect prediction. Thus, regions beyond the top-3 contribute negligibly to the final decision while increasing the computational cost of high-resolution inference.
+
+% \begin{table}[t]
+% \centering
+% \caption{Recall@$C$ (Candidate Region Recall in Global Pruning).}
+% \label{tab:recall_c}
+% \begin{tabular}{r r r}
+% \toprule
+% \multicolumn{1}{c}{$C$} &
+% \multicolumn{1}{c}{Recall@$C$} &
+% \multicolumn{1}{c}{Final Acc} \\
+% \midrule
+% 1 & 95.36 & 91.27 \\
+% 2 & 97.41 & 91.35 \\
+% \textbf{3} & \textbf{97.80} & \textbf{91.43} \\
+% 4 & 98.03 & 91.43 \\
+% 5 & 98.19 & 91.43 \\
+% \bottomrule
+% \end{tabular}
+% \end{table}
+
+
+% \begin{table}[h]
+% \centering
+% \caption{Fusion-selected region rank distribution (no pruning).}
+% \label{tab:fusion_rank}
+% \begin{tabular}{r r r r}
+% \toprule
+% \multicolumn{1}{c}{Rank} &
+% \multicolumn{1}{c}{Count} &
+% \multicolumn{1}{c}{Percentage} &
+% \multicolumn{1}{c}{Acc} \\
+% \midrule
+% 1      & 1257 & 98.82 & 90.78 \\
+% 2      & 12   & 0.94  & 50.00 \\
+% 3      & 2    & 0.16  & 100.00 \\
+% 4      & 0    & 0.00  & - \\
+% $\geq$5 & 1   & 0.08  & 0.00 \\
+% \bottomrule
+% \end{tabular}
+% \end{table}
+
+% \begin{table*}[t]
+% \centering
+% \begin{minipage}{0.48\linewidth}
+% \centering
+% \caption{Recall@$C$ (Candidate Region Recall in Global Pruning).}
+% \label{tab:recall_c}
+% \begin{tabular}{r r r}
+% \toprule
+% \multicolumn{1}{c}{$C$} &
+% \multicolumn{1}{c}{Recall@$C$} &
+% \multicolumn{1}{c}{Final Acc} \\
+% \midrule
+% 1 & 95.36 & 91.27 \\
+% 2 & 97.41 & 91.35 \\
+% \textbf{3} & \textbf{97.80} & \textbf{91.43} \\
+% 4 & 98.03 & 91.43 \\
+% 5 & 98.19 & 91.43 \\
+% \bottomrule
+% \end{tabular}
+% \end{minipage}
+% \hfill
+% \begin{minipage}{0.48\linewidth}
+% \centering
+% \caption{Fusion-selected region rank distribution (no pruning).}
+% \label{tab:fusion_rank}
+% \begin{tabular}{r r r r}
+% \toprule
+% \multicolumn{1}{c}{Rank} &
+% \multicolumn{1}{c}{Count} &
+% \multicolumn{1}{c}{Percentage} &
+% \multicolumn{1}{c}{Acc} \\
+% \midrule
+% 1      & 1257 & 98.82 & 90.78 \\
+% 2      & 12   & 0.94  & 50.00 \\
+% 3      & 2    & 0.16  & 100.00 \\
+% 4      & 0    & 0.00  & - \\
+% $\geq$5 & 1   & 0.08  & 0.00 \\
+% \bottomrule
+% \end{tabular}
+% \end{minipage}
+% \end{table*}
+
+% \begin{wrapfigure}{h}{0.45\linewidth}
+%     \vspace{-0.3cm}
+% % \begin{figure}[h!]
+%     \centering
+%     \includegraphics[width=\linewidth]{figure/ablation_fusion_ratio.pdf}
+%     \caption{Impact of fusion ratio $\alpha$.}
+%     \label{fig:ablation_fusion_ratio}
+% % \end{figure}
+%     \vspace{-0.3cm}
+% \end{wrapfigure}
+
+\begin{table*}[t]
+\setlength{\abovecaptionskip}{2pt} % 리부탈때 지우기
+\setlength{\belowcaptionskip}{0pt} % 리부탈때 지우기
+\centering
+% 첫 번째 표: Recall@C
+\begin{minipage}{0.32\linewidth}
+\centering
+\caption{Recall@$C$ (Candidate Region Recall in Global Pruning).}
+\label{tab:recall_c}
+\begin{tabular}{r r r}
+\toprule
+\multicolumn{1}{c}{$C$} &
+\multicolumn{1}{c}{Recall@$C$} &
+\multicolumn{1}{c}{Final Acc} \\
+\midrule
+1 & 95.36 & 91.27 \\
+2 & 97.41 & 91.35 \\
+\textbf{3} & \textbf{97.80} & \textbf{91.43} \\
+4 & 98.03 & 91.43 \\
+5 & 98.19 & 91.43 \\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\hfill
+% 두 번째 표: Fusion-selected region rank
+\begin{minipage}{0.35\linewidth}
+\centering
+\caption{Fusion-selected region rank distribution (no pruning).}
+\label{tab:fusion_rank}
+\begin{tabular}{r r r r}
+\toprule
+\multicolumn{1}{c}{Rank} &
+\multicolumn{1}{c}{Count} &
+\multicolumn{1}{c}{Percentage} &
+\multicolumn{1}{c}{Acc} \\
+\midrule
+1      & 1257 & 98.82 & 90.78 \\
+2      & 12   & 0.94  & 50.00 \\
+3      & 2    & 0.16  & 100.00 \\
+4      & 0    & 0.00  & - \\
+$\geq$5 & 1    & 0.08  & 0.00 \\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\hfill
+% 세 번째 영역: 그림 (Figure)
+\begin{minipage}{0.30\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{figure/ablation_fusion_ratio.pdf}
+    \captionof{figure}{Impact of fusion ratio $\alpha$.}
+    \label{fig:ablation_fusion_ratio}
+\end{minipage}
+\vspace{-4pt} % 나중에 리부탈때 제거
+\end{table*}
+
+\paragraph{Impact of fusion ratio $\alpha$.} In the global-local context fusion stage, $\alpha$ is defined as the fusion weight between the global attention map and the local attention map, determining how much emphasis is placed on local detail. $\alpha = 0$ corresponds to using only the local attention map, while $\alpha = 1$ corresponds to using only the global attention map. Figure~\ref{fig:ablation_fusion_ratio} shows that grounding accuracy reaches its minimum at $\alpha = 0$, relying solely on local detail without global overview leads to a loss of contextual information. Performance improves as $\alpha$ increases, achieving its peak at $\alpha = 0.7$ with 91.43\%. However, accuracy decreases when $\alpha = 1$, reaching 90.49\%, suggesting that discarding local detail is also suboptimal. Therefore, the results demonstrate that both global overview and local detail are essential, and optimal performance is achieved when they are balanced. By default, we use $\alpha=0.7$ throughout the experiment.
+
+% Note that Recall@C is different from final accuracy. we need local-refinement and fusion to accuractely locate the position of interest ...
+
+% This pattern aligns with the design of \system{}: Global Pruning provides a strong ordering of candidate regions, while Local Refinement focuses on fine-grained point selection within each crop. In rare cases where global scores are nearly tied, local evidence can slightly reorder the top few candidates, but such tie-breaking is limited to the top 2--3 regions. Consequently, setting $C=3$ is sufficient to capture all meaningful candidates while avoiding unnecessary computation.
+% Values of $C>3$ increase TFLOPs and peak memory without improving accuracy.
+
+
+% Go to Appendix
+% \begin{table}[h]
+% \centering
+% \caption{Recall@$C$ (Candidate Region Recall in Global Pruning).}
+% \label{tab:recall_c}
+% \begin{tabular}{r r r}
+% \toprule
+% \multicolumn{1}{c}{$C$} &
+% \multicolumn{1}{c}{Recall@$C$} &
+% \multicolumn{1}{c}{Final Acc} \\
+% \midrule
+% 1 & 95.36 & 91.27 \\
+% 2 & 97.41 & 91.35 \\
+% \textbf{3} & \textbf{97.80} & \textbf{91.43} \\
+% 4 & 98.03 & 91.43 \\
+% 5 & 98.19 & 91.43 \\
+% \bottomrule
+% \end{tabular}
+% \end{table}
+
+% \begin{table}[h]
+% \centering
+% \caption{Fusion-selected region rank distribution (no pruning).}
+% \label{tab:fusion_rank}
+% \begin{tabular}{r r r r}
+% \toprule
+% \multicolumn{1}{c}{Rank} &
+% \multicolumn{1}{c}{Count} &
+% \multicolumn{1}{c}{Percentage} &
+% \multicolumn{1}{c}{Acc} \\
+% \midrule
+% 1      & 1257 & 98.82 & 90.78 \\
+% 2      & 12   & 0.94  & 50.00 \\
+% 3      & 2    & 0.16  & 100.00 \\
+% 4      & 0    & 0.00  & - \\
+% $\geq$5 & 1   & 0.08  & 0.00 \\
+% \bottomrule
+% \end{tabular}
+% \end{table}
