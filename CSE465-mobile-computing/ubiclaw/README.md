@@ -67,6 +67,6 @@ Prepare the optional HexGL workload from the project directory with:
   author       = {Park, Jeonghoon and Kim, Jaemin and Jo, Seongwoon and Lee, Jongwon},
   institution  = {Ulsan National Institute of Science and Technology},
   year         = {2026},
-  url          = {https://jeonghoonpark.com/ubiclaw/assets/report.pdf}
+  url          = {https://jeonghoonpark.com/ubiclaw/report.pdf}
 }
 ```

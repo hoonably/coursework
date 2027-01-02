@@ -67,6 +67,6 @@ python src/visualize.py
   author       = {Park, Jeonghoon},
   institution  = {Ulsan National Institute of Science and Technology},
   year         = {2026},
-  url          = {https://jeonghoonpark.com/gradient-optimizer/assets/report.pdf}
+  url          = {https://jeonghoonpark.com/gradient-optimizer/report.pdf}
 }
 ```

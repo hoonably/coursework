@@ -72,6 +72,6 @@ Select the training, baseline, ConstraintRAG, or ablation run in the notebook’
   author       = {Park, Jeonghoon},
   institution  = {Ulsan National Institute of Science and Technology},
   year         = {2026},
-  url          = {https://jeonghoonpark.com/constraintrag/assets/report.pdf}
+  url          = {https://jeonghoonpark.com/constraintrag/report.pdf}
 }
 ```

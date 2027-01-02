@@ -66,6 +66,6 @@ python src/plot_regret.py
   author       = {Park, Jeonghoon},
   institution  = {Ulsan National Institute of Science and Technology},
   year         = {2026},
-  url          = {https://jeonghoonpark.com/vsco/assets/report.pdf}
+  url          = {https://jeonghoonpark.com/vsco/report.pdf}
 }
 ```

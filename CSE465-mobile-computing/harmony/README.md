@@ -77,6 +77,6 @@ uv run --no-project --with pandas --with numpy --with matplotlib --with seaborn 
   author       = {Park, Jeonghoon},
   institution  = {Ulsan National Institute of Science and Technology},
   year         = {2026},
-  url          = {https://jeonghoonpark.com/harmony/assets/report.pdf}
+  url          = {https://jeonghoonpark.com/harmony/report.pdf}
 }
 ```

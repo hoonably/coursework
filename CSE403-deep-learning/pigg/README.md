@@ -75,6 +75,6 @@ python 4_finetune_person.py 0 --lora
   author       = {Park, Jeonghoon and Cho, Seungmin},
   howpublished = {Ulsan National Institute of Science and Technology CSE403 course project presentation},
   year         = {2025},
-  url          = {https://jeonghoonpark.com/pigg/assets/slides.pdf}
+  url          = {https://jeonghoonpark.com/pigg/slides.pdf}
 }
 ```

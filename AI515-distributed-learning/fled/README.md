@@ -69,6 +69,6 @@ Run `uv run --project src python src/FLED.py --workflow` for the larger experime
   author       = {Park, Jeonghoon},
   institution  = {Ulsan National Institute of Science and Technology},
   year         = {2026},
-  url          = {https://jeonghoonpark.com/fled/assets/report.pdf}
+  url          = {https://jeonghoonpark.com/fled/report.pdf}
 }
 ```

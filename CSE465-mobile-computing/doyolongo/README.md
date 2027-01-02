@@ -71,6 +71,6 @@ Configure signing for the doYOLOngo target, run on a physical iPhone, and allow 
   author       = {Park, Jeonghoon},
   institution  = {Ulsan National Institute of Science and Technology},
   year         = {2026},
-  url          = {https://jeonghoonpark.com/doyolongo/assets/report.pdf}
+  url          = {https://jeonghoonpark.com/doyolongo/report.pdf}
 }
 ```
